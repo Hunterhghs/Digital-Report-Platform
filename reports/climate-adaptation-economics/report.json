@@ -1,0 +1,55 @@
+{
+  "number": "2026-93",
+  "title": "Climate Adaptation Economics",
+  "subtitle": "The study of the costs, incentives, investments, and economic benefits associated with adapting economic systems to climate change",
+  "strapline": "Climate adaptation is not simply an environmental necessity—it is a core economic development priority that protects productive capacity, preserves human capital, and sustains long-term growth.",
+  "dek": "As physical climate risks intensify, adapting infrastructure, agriculture, water systems, cooling, and cities becomes a decisive determinant of national productivity and macroeconomic stability. This report establishes the analytical framework of Climate Adaptation Economics—evaluating exposure costs, incentive failures, benefit-cost returns, and the integration of adaptation into public policy and investment strategy.",
+  "abstract": [
+    "Climate Adaptation Economics is the study of the costs, incentives, investments, and economic benefits associated with adapting economic systems to climate change. Rather than treating adaptation as a narrow environmental expenditure or post-disaster charity, the field examines how economies adjust to physical, environmental, and socioeconomic climate impacts while minimizing losses and strengthening long-term productive capacity.",
+    "This report formalizes the analytical architecture of Climate Adaptation Economics across three pillars: the macroeconomic costs of climate exposure, the structural market and governance failures that cause chronic underinvestment in adaptation, and the empirical returns generated across five core investment domains—resilient infrastructure, agricultural adaptation, water management, cooling technologies, and climate-resistant urban development.",
+    "Synthesizing empirical findings from the Global Commission on Adaptation, the World Bank, UNEP, and climate-econometrics literature, alongside an interactive 20-year Adaptation Return Model, the report demonstrates why proactive adaptation routinely generates high benefit-cost ratios and unlocks a 'triple dividend' of avoided damages, accelerated investment, and social co-benefits. It concludes with practical levers for mainstreaming adaptation into sovereign fiscal planning, infrastructure procurement, and Clean Economic Convergence while guarding against maladaptation."
+  ],
+  "jel": "Q54, Q58, O11, H54, Q15 — climate and natural disasters; environmental policy; macroeconomic development; public infrastructure; land ownership, agriculture, and water management",
+  "method": "Conceptual formalization and empirical synthesis drawing on climate-econometrics and adaptation-finance scholarship (Carleton & Hsiang 2016; Burke, Hsiang & Miguel 2015; Hallegatte, Rentschler & Rozenberg 2019; Global Commission on Adaptation 2019; UNEP Adaptation Gap Report 2024; IPCC AR6 WGII). Table 1 synthesizes the Triple Dividend of Resilience framework; Figure 1 plots empirical benefit-cost ratio midpoints and ranges reported by the Global Commission on Adaptation and World Bank Lifelines; Figure 2 is a deterministic 20-year illustrative accounting model examining how upfront adaptation investment and financing costs compare against unadapted cumulative climate damages. Model outputs are analytical illustrations, not econometric forecasts.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-01",
+  "updated": "2026-12-01",
+  "readingTime": 8,
+  "charts": true,
+  "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
+  "themeColor": "#047857",
+  "topics": [
+    "Climate Adaptation",
+    "Development Finance",
+    "Infrastructure",
+    "Emerging Markets"
+  ],
+  "keywords": [
+    "climate adaptation economics",
+    "benefit-cost ratio",
+    "resilient infrastructure",
+    "agricultural adaptation",
+    "cooling technologies",
+    "water management",
+    "triple dividend",
+    "clean economic convergence",
+    "H Heuristics",
+    "Hunter Hughes"
+  ],
+  "sections": [
+    { "id": "abstract", "label": "Abstract" },
+    { "id": "foundations", "label": "1. Foundations" },
+    { "id": "incentives", "label": "2. Costs & Incentives" },
+    { "id": "domains", "label": "3. Five Domains" },
+    { "id": "model", "label": "4. Return Model" },
+    { "id": "policy", "label": "5. Policy & Limits" },
+    { "id": "references", "label": "References" }
+  ],
+  "highlights": [
+    { "value": "2×–10×", "label": "Typical empirical benefit-cost ratio across core adaptation investments (Global Commission on Adaptation)" },
+    { "value": "$4.2T", "label": "Estimated net benefit of investing in resilient power, water, and transport infrastructure in developing countries (World Bank)" },
+    { "value": "$187B–$359B", "label": "Estimated annual adaptation finance gap in developing economies (UNEP Adaptation Gap Report 2024)" },
+    { "value": "5 Domains", "label": "Resilient infrastructure, agriculture, water management, cooling technologies, and climate-resistant cities" }
+  ]
+}
