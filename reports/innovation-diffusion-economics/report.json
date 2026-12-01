@@ -1,0 +1,56 @@
+{
+  "number": "2026-90",
+  "title": "Innovation Diffusion Economics",
+  "subtitle": "The study of the economic mechanisms, incentives, constraints, and outcomes governing the spread of innovations throughout economies",
+  "strapline": "The economic value of innovation extends beyond its creation to the scale, speed, and distribution of its adoption.",
+  "dek": "Invention creates economic potential, but diffusion realizes it. This report establishes the analytical framework of Innovation Diffusion Economics—examining how learning curves, network effects, and six structural constraints determine whether new technologies translate into broad productivity gains, higher living standards, and Clean Economic Convergence.",
+  "abstract": [
+    "Innovation Diffusion Economics is the study of the economic mechanisms, incentives, constraints, and outcomes governing the spread of innovations throughout economies. While traditional growth analysis concentrates heavily on frontier R&D and patent creation, empirical evidence demonstrates that invention alone does not guarantee economic progress. Cross-country differences in technology adoption intensity account for a substantial share of global income divergence, meaning that the pace and breadth of diffusion are primary determinants of national productivity and human flourishing.",
+    "This report synthesizes the economic architecture of diffusion across four linked stages: creation, adoption incentives, structural friction, and macroeconomic spillover. Drawing on foundational diffusion scholarship (Griliches, Mansfield, Rogers, Bass, Comin & Hobijn, Comin & Mestieri) alongside contemporary empirical benchmarks in modular clean energy, digital connectivity, and clean cooking, it examines why some general-purpose technologies required 40 to 60 years to reach mass adoption while modular, low-capex innovations can compress the S-curve to under a decade when financing and infrastructure bottlenecks are cleared.",
+    "The report maps six binding constraints that govern diffusion velocity and equity—financial constraints, infrastructure limitations, institutional capacity, education and absorptive capacity, market incentives, and unequal access—and provides an interactive browser-based Diffusion Value Engine allowing readers to test how removing friction multiplies realized economic value. It concludes with a multidimensional spillover framework and four high-leverage institutional levers to accelerate widespread adoption and Clean Economic Convergence this century."
+  ],
+  "jel": "O33, O31, O11, O47, L16 — technological change: choices and consequences, diffusion processes; innovation and invention; macroeconomic analyses of economic development; empirical studies of economic growth; industrial organization and macroeconomics",
+  "method": "Analytical synthesis of foundational diffusion economics literature (Griliches 1957; Mansfield 1961; Rogers 1962/2003; Bass 1969; Comin & Hobijn 2010; Comin & Mestieri 2018) paired with empirical adoption benchmarks from the Cross-Country Historical Adoption of Technology (CHAT) dataset, Our World in Data, the International Energy Agency (IEA), the World Bank World Development Indicators (WDI), and GSMA. Figure 1 plots stylized historical adoption benchmarks from U.S. and global household/industrial series; Figure 2 decomposes illustrative constraint severity and policy leverage synthesized from cross-country empirical surveys; the Interactive Diffusion Value Engine (Figure 3) is a deterministic logistic-Bass accounting model designed to illustrate how friction parameters shift adoption speed, cumulative economic value, and distributional reach. It is an analytical tool, not a statistical forecast.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-01",
+  "updated": "2026-12-01",
+  "readingTime": 8,
+  "charts": true,
+  "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
+  "themeColor": "#2563eb",
+  "topics": [
+    "Technology",
+    "Emerging Markets",
+    "Infrastructure",
+    "Institutions & Governance",
+    "Energy Transition"
+  ],
+  "keywords": [
+    "innovation diffusion economics",
+    "technology adoption",
+    "S-curve",
+    "learning curves",
+    "absorptive capacity",
+    "clean economic convergence",
+    "productivity",
+    "leapfrog infrastructure",
+    "H Heuristics",
+    "Hunter Hughes"
+  ],
+  "sections": [
+    { "id": "overview", "label": "Overview" },
+    { "id": "mechanisms", "label": "1. Mechanisms" },
+    { "id": "constraints", "label": "2. Constraints" },
+    { "id": "simulator", "label": "3. Value Engine" },
+    { "id": "outcomes", "label": "4. Outcomes" },
+    { "id": "agenda", "label": "5. Policy Agenda" },
+    { "id": "references", "label": "References" }
+  ],
+  "highlights": [
+    { "value": "~25%–50%", "label": "Share of cross-country per-capita income differences explained by technology adoption lags and intensity (Comin & Hobijn / Comin & Mestieri)" },
+    { "value": "89%", "label": "Decline in utility-scale solar PV levelized cost (2010–2023) driven by Wright's Law manufacturing learning curves (IRENA)" },
+    { "value": "4× faster", "label": "Typical adoption compression of modular leapfrog technologies (mobile, PAYGO solar) versus legacy grid-heavy systems" },
+    { "value": "6 Constraints", "label": "Core economic frictions—finance, infrastructure, institutions, education, incentives, and access—governing realized value" }
+  ]
+}

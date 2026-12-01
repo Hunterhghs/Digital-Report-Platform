@@ -69,14 +69,19 @@ function loadReports() {
         return null;
       }
       const record = JSON.parse(read(recordPath));
+      const pagePath = path.join(base, 'page.html');
       const bodyPath = path.join(base, 'body.html');
-      if (!fs.existsSync(bodyPath)) throw new Error(`reports/${e.name}/body.html is missing`);
+      const hasCustomPage = fs.existsSync(pagePath);
+      if (!hasCustomPage && !fs.existsSync(bodyPath)) {
+        throw new Error(`reports/${e.name}/body.html (or page.html) is missing`);
+      }
 
       // The directory name is the URL, so it is the slug — no way for the two
       // to drift apart and publish a report at an address nothing links to.
       record.slug = e.name;
       record.dir = base;
-      record.body = read(bodyPath);
+      record.hasCustomPage = hasCustomPage;
+      record.body = read(hasCustomPage ? pagePath : bodyPath);
 
       // Optional per-report assets, detected rather than declared, so dropping
       // the file in is all it takes to give a report its own look or card.

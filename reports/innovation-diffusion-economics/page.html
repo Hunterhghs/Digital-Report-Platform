@@ -1,0 +1,520 @@
+<div class="ide-progress" aria-hidden="true"><div class="ide-progress__fill" id="ide-progress-fill"></div></div>
+
+<nav class="ide-topbar" aria-label="Primary navigation">
+  <div class="ide-topbar__inner">
+    <a class="ide-brand" href="/">
+      <span class="ide-brand__dot" aria-hidden="true"></span>
+      <span>H Heuristics</span>
+      <span class="ide-brand__sep">/</span>
+      <span class="ide-brand__sub">Digital Reports</span>
+    </a>
+
+    <div class="ide-topbar__chapters" aria-label="Quick section links">
+      <a href="#system">System</a>
+      <a href="#mechanisms">Mechanisms</a>
+      <a href="#constraints">Constraints</a>
+      <a href="#engine">Value Engine</a>
+      <a href="#cascades">Cascades</a>
+      <a href="#levers">Levers</a>
+    </div>
+
+    <div class="ide-topbar__meta">
+      <span class="ide-pill">8 min read</span>
+      <a class="ide-link-muted" href="/reports/">All Reports</a>
+    </div>
+  </div>
+</nav>
+
+<header class="ide-hero">
+  <div class="ide-hero__inner">
+    <div class="ide-hero__copy">
+      <div class="ide-hero__eyebrow">
+        <span class="ide-tag">Report № 2026-90</span>
+        <span>December 2026</span>
+      </div>
+
+      <h1 class="ide-hero__title">Innovation Diffusion Economics</h1>
+
+      <p class="ide-hero__def">
+        The study of the economic mechanisms, incentives, constraints, and outcomes governing the spread of innovations throughout economies.
+      </p>
+
+      <div class="ide-hero__actions">
+        <a class="ide-btn ide-btn--primary" href="#engine">Launch Value Simulator ↓</a>
+        <a class="ide-btn ide-btn--ghost" href="#system">Read the Framework</a>
+      </div>
+
+      <div class="ide-hero__byline">
+        <span><strong>Hunter Hughes</strong> · H Heuristics</span>
+        <span>·</span>
+        <span>Standalone Research Essay</span>
+      </div>
+    </div>
+
+    <div class="ide-hero__visual" aria-hidden="true">
+      <div class="ide-hero-card">
+        <div class="ide-hero-card__top">
+          <span>DIFFUSION CURVE MODEL</span>
+          <span class="ide-live-dot">LIVE THESIS</span>
+        </div>
+        <svg viewBox="0 0 420 260" class="ide-hero-svg">
+          <defs>
+            <linearGradient id="heroCurveGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="#60a5fa"/>
+              <stop offset="52%" stop-color="#3b82f6"/>
+              <stop offset="100%" stop-color="#10b981"/>
+            </linearGradient>
+            <linearGradient id="heroAreaGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+              <stop offset="0%" stop-color="#3b82f6" stop-opacity="0.28"/>
+              <stop offset="100%" stop-color="#3b82f6" stop-opacity="0"/>
+            </linearGradient>
+          </defs>
+          <!-- Subtle grid -->
+          <g stroke="#ffffff" stroke-opacity="0.07" stroke-width="1">
+            <line x1="28" y1="44" x2="396" y2="44"/>
+            <line x1="28" y1="98" x2="396" y2="98"/>
+            <line x1="28" y1="152" x2="396" y2="152"/>
+            <line x1="28" y1="206" x2="396" y2="206"/>
+          </g>
+          <!-- High-friction stalled dashed curve -->
+          <path d="M 28 206 C 125 204, 210 188, 290 165 C 335 152, 368 145, 396 142"
+                fill="none" stroke="#94a3b8" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="5 5"/>
+          <text x="294" y="182" fill="#94a3b8" font-size="10" font-family="JetBrains Mono, monospace">High-friction stall</text>
+          <!-- Area under fast diffusion curve -->
+          <path d="M 28 206 C 102 204, 148 175, 198 118 C 248 60, 305 48, 396 44 L 396 206 Z"
+                fill="url(#heroAreaGrad)"/>
+          <!-- Fast diffusion curve -->
+          <path d="M 28 206 C 102 204, 148 175, 198 118 C 248 60, 305 48, 396 44"
+                fill="none" stroke="url(#heroCurveGrad)" stroke-width="3.5" stroke-linecap="round"/>
+          <!-- Milestone nodes -->
+          <circle cx="88" cy="196" r="5" fill="#60a5fa"/>
+          <circle cx="198" cy="118" r="6.5" fill="#3b82f6" stroke="#ffffff" stroke-width="2"/>
+          <circle cx="348" cy="48" r="5.5" fill="#10b981" stroke="#ffffff" stroke-width="2"/>
+
+          <!-- Labels -->
+          <text x="34" y="184" fill="#cbd5e1" font-size="10" font-family="JetBrains Mono, monospace">01 Invention</text>
+          <text x="128" y="102" fill="#93c5fd" font-size="10.5" font-weight="600" font-family="JetBrains Mono, monospace">Tipping Point</text>
+          <text x="275" y="34" fill="#6ee7b7" font-size="10.5" font-weight="600" font-family="JetBrains Mono, monospace">Mass Convergence</text>
+
+          <!-- Bottom axis -->
+          <text x="28" y="232" fill="#64748b" font-size="9.5" font-family="JetBrains Mono, monospace">YEAR 0</text>
+          <text x="180" y="232" fill="#64748b" font-size="9.5" font-family="JetBrains Mono, monospace">SPEED →</text>
+          <text x="342" y="232" fill="#64748b" font-size="9.5" font-family="JetBrains Mono, monospace">YEAR 20</text>
+        </svg>
+        <div class="ide-hero-card__chips">
+          <span>Scale</span>
+          <span>Speed</span>
+          <span>Distribution</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main class="ide-main" id="main">
+
+  <!-- BENTO THESIS + HEADLINE STATS -->
+  <section class="ide-bento" aria-label="Core thesis and headline evidence">
+    <div class="ide-bento__thesis">
+      <span class="ide-kicker ide-kicker--light">Central Proposition</span>
+      <h2>The economic value of innovation extends beyond its creation to the scale, speed, and distribution of its adoption.</h2>
+      <p>Innovation alone does not guarantee economic progress. The benefits of technological advancement depend on the ability of individuals, businesses, governments, and institutions to access, adopt, adapt, and integrate new technologies into existing systems—translating existing breakthroughs into productivity, higher living standards, and Clean Economic Convergence.</p>
+    </div>
+
+    <div class="ide-stat">
+      <span class="ide-stat__badge ide-stat__badge--blue">Income Gap</span>
+      <div class="ide-stat__num">25%–50%</div>
+      <p class="ide-stat__desc">Share of cross-country per-capita income divergence explained by technology adoption lags and intensity.</p>
+      <span class="ide-stat__src">Comin &amp; Hobijn; Comin &amp; Mestieri</span>
+    </div>
+
+    <div class="ide-stat">
+      <span class="ide-stat__badge ide-stat__badge--emerald">Learning Curve</span>
+      <div class="ide-stat__num">−89%</div>
+      <p class="ide-stat__desc">Drop in utility-scale solar PV electricity cost (2010–2023) driven by global manufacturing scale.</p>
+      <span class="ide-stat__src">IRENA Power Costs (2024)</span>
+    </div>
+
+    <div class="ide-stat">
+      <span class="ide-stat__badge ide-stat__badge--blue">Modularity</span>
+      <div class="ide-stat__num">4× Faster</div>
+      <p class="ide-stat__desc">Adoption speed of modular leapfrog tech (mobile, solar) versus legacy grid-heavy infrastructure.</p>
+      <span class="ide-stat__src">CHAT / Our World in Data</span>
+    </div>
+
+    <div class="ide-stat">
+      <span class="ide-stat__badge ide-stat__badge--amber">Diffusion Gap</span>
+      <div class="ide-stat__num">2.1B</div>
+      <p class="ide-stat__desc">People still lacking clean cooking access despite commercially mature, life-saving solutions.</p>
+      <span class="ide-stat__src">IEA / WHO SDG 7 (2024)</span>
+    </div>
+  </section>
+
+  <!-- CHAPTER 01: SYSTEM ARCHITECTURE -->
+  <section class="ide-section" id="system">
+    <div class="ide-section__head">
+      <span class="ide-kicker">01 · Analytical Architecture</span>
+      <h2>How Invention Becomes Economic Progress</h2>
+      <p class="ide-lead">Rather than treating technological change as an automatic shock once a patent is filed, Innovation Diffusion Economics maps the full feedback system from frontier creation to national convergence.</p>
+    </div>
+
+    <div class="ide-flow-grid">
+      <div class="ide-flow-step ide-flow-step--dark">
+        <span class="ide-flow-step__num">01</span>
+        <h3>Creation</h3>
+        <p>New technologies, industrial processes, products, and institutional practices emerge—establishing <em>potential</em> economic value only.</p>
+      </div>
+      <div class="ide-flow-step">
+        <span class="ide-flow-step__num">02</span>
+        <h3>Economic Engines</h3>
+        <p>Wright’s Law cost declines, network externalities, peer learning, and relative profitability drive early uptake toward a tipping point.</p>
+      </div>
+      <div class="ide-flow-step">
+        <span class="ide-flow-step__num">03</span>
+        <h3>Realized Adoption</h3>
+        <p>Filtered by six structural constraints, adoption unfolds across three decisive dimensions: <strong>scale, speed, and distribution</strong>.</p>
+      </div>
+      <div class="ide-flow-step ide-flow-step--emerald">
+        <span class="ide-flow-step__num">04</span>
+        <h3>Convergence Outcomes</h3>
+        <p>Widespread integration lifts total factor productivity, industrial capability, living standards, and <strong>Clean Economic Convergence</strong>.</p>
+      </div>
+    </div>
+
+    <div class="ide-feedback-bar">
+      <span class="ide-feedback-bar__tag">2nd-Order Feedback Loop</span>
+      <p>Scale drives down unit costs and expands local technician networks—making each subsequent wave of adoption faster, cheaper, and more inclusive.</p>
+    </div>
+  </section>
+
+  <!-- CHAPTER 02: MECHANISMS & S-CURVES -->
+  <section class="ide-section" id="mechanisms">
+    <div class="ide-section__head">
+      <span class="ide-kicker">02 · Economic Mechanisms</span>
+      <h2>Why Modular Technologies Compress the S-Curve</h2>
+      <p class="ide-lead">From Zvi Griliches’s 1957 hybrid corn study to Frank Bass’s diffusion equation, adoption follows an S-shaped trajectory. Four economic engines control how steep that climb becomes.</p>
+    </div>
+
+    <div class="ide-split">
+      <div class="ide-mech-list">
+        <article class="ide-mech-item">
+          <h3>Wright’s Law (Learning Curves)</h3>
+          <p>Every doubling of cumulative production cuts unit cost by a predictable fraction—roughly 18%–22% for solar PV and lithium-ion batteries—turning niche hardware into the cheapest mass option.</p>
+        </article>
+        <article class="ide-mech-item">
+          <h3>Network Externalities</h3>
+          <p>Technologies like mobile money (M-Pesa, UPI) and charging networks grow more valuable with every new user, creating self-reinforcing adoption flywheels.</p>
+        </article>
+        <article class="ide-mech-item">
+          <h3>Peer Learning &amp; Risk Reduction</h3>
+          <p>Watching neighboring households or rival firms profit from a new tool lowers perceived risk and information asymmetry without requiring permanent subsidies.</p>
+        </article>
+        <article class="ide-mech-item">
+          <h3>Modularity &amp; Low Unit Scale</h3>
+          <p>Small, standardized, mass-produced units (smartphones, DC solar kits, induction stoves) iterate and diffuse far faster than lumpy, bespoke megaprojects.</p>
+        </article>
+      </div>
+
+      <div class="ide-chart-card">
+        <div class="ide-chart-card__head">
+          <div>
+            <span class="ide-kicker">Figure 1 · Adoption Velocity</span>
+            <h3>Legacy Infrastructure vs. Modular Leapfrog</h3>
+          </div>
+          <span class="ide-badge">Years since 5% penetration</span>
+        </div>
+        <div class="ide-canvas-wrap"><canvas id="chart-scurves"></canvas></div>
+        <p class="ide-chart-note">Stylized empirical benchmarks from Comin &amp; Hobijn (CHAT), Our World in Data, and IEA. Modular platforms compress the steepest ascent from 40+ years down to ~10–15 years.</p>
+      </div>
+    </div>
+
+    <div class="ide-insight-strip">
+      <strong>The Intensive-Margin Paradox:</strong> Comin &amp; Mestieri (2018) show that while new technologies now <em>arrive</em> in developing economies much faster than a century ago (the extensive margin), how <em>deeply</em> firms and households actually use them (the intensive margin) still drives global income gaps.
+    </div>
+  </section>
+
+  <!-- CHAPTER 03: THE SIX BINDING CONSTRAINTS -->
+  <section class="ide-section" id="constraints">
+    <div class="ide-section__head">
+      <span class="ide-kicker">03 · Structural Friction</span>
+      <h2>The Six Binding Constraints on Diffusion</h2>
+      <p class="ide-lead">When proven, cost-effective technologies stall, the barrier is rarely scientific. It is almost always one—or a combination—of six economic constraints.</p>
+    </div>
+
+    <div class="ide-constraint-grid">
+      <div class="ide-constraint">
+        <div class="ide-constraint__top">
+          <h3>1. Financial Constraints</h3>
+          <span>Capital Gap</span>
+        </div>
+        <p>High upfront capex and missing credit markets block households and SMEs from adopting tools that are cheaper over their lifetime.</p>
+        <div class="ide-unlock">Unlock → PAYGO micro-leasing, blended risk guarantees</div>
+      </div>
+
+      <div class="ide-constraint">
+        <div class="ide-constraint__top">
+          <h3>2. Infrastructure Limitations</h3>
+          <span>Complements</span>
+        </div>
+        <p>Adoption stalls when complementary power, broadband, cold chains, roads, or spare-parts logistics are intermittent or absent.</p>
+        <div class="ide-unlock">Unlock → Decentralized leapfrog meshes (DC solar-battery)</div>
+      </div>
+
+      <div class="ide-constraint">
+        <div class="ide-constraint__top">
+          <h3>3. Institutional Capacity</h3>
+          <span>Governance</span>
+        </div>
+        <p>Slow permitting, unclear technical standards, weak contract enforcement, and fragmented procurement raise transaction costs.</p>
+        <div class="ide-unlock">Unlock → Harmonized standards, fast-track type approval</div>
+      </div>
+
+      <div class="ide-constraint">
+        <div class="ide-constraint__top">
+          <h3>4. Education &amp; Absorptive Capacity</h3>
+          <span>Human Capital</span>
+        </div>
+        <p>Sustained adoption requires local technicians, managers, and users able to operate, maintain, and adapt innovations locally.</p>
+        <div class="ide-unlock">Unlock → Certified technician networks &amp; extension services</div>
+      </div>
+
+      <div class="ide-constraint">
+        <div class="ide-constraint__top">
+          <h3>5. Market Incentives</h3>
+          <span>Price Signals</span>
+        </div>
+        <p>Incumbent monopolies, legacy fossil subsidies, and split incentives distort prices and shield obsolete systems from competition.</p>
+        <div class="ide-unlock">Unlock → Subsidy reallocation, open-access competition</div>
+      </div>
+
+      <div class="ide-constraint">
+        <div class="ide-constraint__top">
+          <h3>6. Unequal Access</h3>
+          <span>Distribution</span>
+        </div>
+        <p>Geographic remoteness, gender asset gaps, and income stratification confine early gains to urban elites, curbing network effects.</p>
+        <div class="ide-unlock">Unlock → Last-mile hubs, targeted vouchers, digital ID</div>
+      </div>
+    </div>
+
+    <div class="ide-chart-card">
+      <div class="ide-chart-card__head">
+        <div>
+          <span class="ide-kicker">Figure 2 · Cross-Country Diagnostic</span>
+          <h3>Where Friction Bites Hardest by Economy Tier</h3>
+        </div>
+        <span class="ide-badge">Illustrative Severity Index (0–100)</span>
+      </div>
+      <div class="ide-canvas-wrap ide-canvas-wrap--short"><canvas id="chart-constraints"></canvas></div>
+      <p class="ide-chart-note">Synthesized from World Bank Enterprise Surveys, IEA financing diagnostics, and OECD diffusion reviews. Emerging economies face acute capital, infrastructure, and last-mile access barriers; advanced economies are slowed most by permitting and incumbent market lock-in.</p>
+    </div>
+  </section>
+
+  <!-- CHAPTER 04: INTERACTIVE DIFFUSION VALUE ENGINE -->
+  <section class="ide-studio" id="engine">
+    <div class="ide-studio__head">
+      <div>
+        <span class="ide-kicker ide-kicker--light">04 · Interactive Economic Model</span>
+        <h2>The Diffusion Value Engine</h2>
+        <p>The invention at Year 0 is identical across every scenario. Adjust financing, infrastructure, and institutional capacity to see how lowering friction multiplies realized economic value.</p>
+      </div>
+      <div class="ide-presets" role="group" aria-label="Scenario presets">
+        <button type="button" class="ide-preset" data-preset="stalled">Stalled</button>
+        <button type="button" class="ide-preset is-on" data-preset="baseline">Moderate Reform</button>
+        <button type="button" class="ide-preset" data-preset="convergence">Clean Convergence</button>
+      </div>
+    </div>
+
+    <div class="ide-studio__grid">
+      <div class="ide-studio__controls">
+        <div class="ide-slider">
+          <div class="ide-slider__top">
+            <label for="sim-finance">Financing &amp; Affordability</label>
+            <output id="out-finance" for="sim-finance">60 / 100</output>
+          </div>
+          <input type="range" id="sim-finance" min="15" max="95" step="5" value="60">
+          <span>Credit access, PAYGO leasing, upfront cost-down</span>
+        </div>
+
+        <div class="ide-slider">
+          <div class="ide-slider__top">
+            <label for="sim-infra">Complementary Infrastructure</label>
+            <output id="out-infra" for="sim-infra">55 / 100</output>
+          </div>
+          <input type="range" id="sim-infra" min="15" max="95" step="5" value="55">
+          <span>Power reliability, connectivity, last-mile logistics</span>
+        </div>
+
+        <div class="ide-slider">
+          <div class="ide-slider__top">
+            <label for="sim-inst">Institutions &amp; Human Capital</label>
+            <output id="out-inst" for="sim-inst">55 / 100</output>
+          </div>
+          <input type="range" id="sim-inst" min="15" max="95" step="5" value="55">
+          <span>Clear standards, local technicians, open competition</span>
+        </div>
+
+        <div class="ide-studio__kpis">
+          <div class="ide-skpi">
+            <span>Time to 50%</span>
+            <strong id="m-half">—</strong>
+            <small id="m-half-sub">vs. stalled baseline</small>
+          </div>
+          <div class="ide-skpi">
+            <span>Year-20 Reach</span>
+            <strong id="m-reach">—</strong>
+            <small>Addressable market</small>
+          </div>
+          <div class="ide-skpi ide-skpi--accent">
+            <span>Value Multiplier</span>
+            <strong id="m-value">—</strong>
+            <small>Cumulative surplus</small>
+          </div>
+          <div class="ide-skpi">
+            <span>Equity Index</span>
+            <strong id="m-equity">—</strong>
+            <small id="m-equity-sub">Inclusion tier</small>
+          </div>
+        </div>
+      </div>
+
+      <div class="ide-studio__chart">
+        <div class="ide-canvas-wrap ide-canvas-wrap--sim"><canvas id="chart-simulator"></canvas></div>
+        <p class="ide-studio__note">Deterministic Logistic-Bass accounting model comparing the active scenario (blue) against a high-friction baseline (dashed). Moving from stalled to frontier diffusion multiplies 20-year realized economic value by ~4×–5× without a single new patent.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CHAPTER 05: 2ND- & 3RD-ORDER CASCADES -->
+  <section class="ide-section" id="cascades">
+    <div class="ide-section__head">
+      <span class="ide-kicker">05 · Multidimensional Outcomes</span>
+      <h2>2nd- and 3rd-Order Cascades Into Clean Convergence</h2>
+      <p class="ide-lead">Widespread diffusion never stops at a single balance sheet. Adopting clean, modular technologies triggers compounding spillovers across health, time poverty, productivity, and fiscal stability.</p>
+    </div>
+
+    <div class="ide-cascades">
+      <article class="ide-cascade">
+        <div class="ide-cascade__domain">Clean Energy &amp; Solar Microgrids</div>
+        <div class="ide-cascade__steps">
+          <div><span>1st Order</span><p>Reliable, lower-cost power for previously unserved communities.</p></div>
+          <div><span>2nd Order</span><p>Cold-chain storage, grain milling, and extended SME operating hours.</p></div>
+          <div class="ide-cascade__end"><span>3rd Order</span><p>Lower fossil-import bills, stronger trade balance, clean industrial growth.</p></div>
+        </div>
+      </article>
+
+      <article class="ide-cascade">
+        <div class="ide-cascade__domain">Clean Cooking &amp; e-Cooking</div>
+        <div class="ide-cascade__steps">
+          <div><span>1st Order</span><p>Elimination of household smoke and toxic indoor air pollution.</p></div>
+          <div><span>2nd Order</span><p>Sharp drop in respiratory illness and hours freed from fuelwood gathering.</p></div>
+          <div class="ide-cascade__end"><span>3rd Order</span><p>Higher female labor participation, preserved forests, lower healthcare costs.</p></div>
+        </div>
+      </article>
+
+      <article class="ide-cascade">
+        <div class="ide-cascade__domain">Digital Payments &amp; Connectivity</div>
+        <div class="ide-cascade__steps">
+          <div><span>1st Order</span><p>Near-zero transaction friction and instant financial inclusion.</p></div>
+          <div><span>2nd Order</span><p>Formal credit histories for informal micro-enterprises and faster remittances.</p></div>
+          <div class="ide-cascade__end"><span>3rd Order</span><p>Deeper domestic capital mobilization and scalable digital commerce.</p></div>
+        </div>
+      </article>
+
+      <article class="ide-cascade">
+        <div class="ide-cascade__domain">Industrial &amp; Agri Process Tech</div>
+        <div class="ide-cascade__steps">
+          <div><span>1st Order</span><p>Higher output per worker and reduced material and water waste.</p></div>
+          <div><span>2nd Order</span><p>Export-grade quality compliance and regional value-chain integration.</p></div>
+          <div class="ide-cascade__end"><span>3rd Order</span><p>Sustained TFP growth and durable middle-income wage expansion.</p></div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- CHAPTER 06: FOUR POLICY LEVERS -->
+  <section class="ide-section" id="levers">
+    <div class="ide-section__head">
+      <span class="ide-kicker">06 · Action Agenda</span>
+      <h2>Four Levers to Accelerate Diffusion</h2>
+      <p class="ide-lead">Practical mechanisms for governments, development banks, and market builders to turn latent inventions into broad prosperity.</p>
+    </div>
+
+    <div class="ide-levers">
+      <div class="ide-lever">
+        <span class="ide-lever__num">01</span>
+        <h3>Convert Capex into Opex</h3>
+        <p>Replace prohibitive upfront purchase barriers with PAYGO metering, utility on-bill financing, and de-risked local-currency credit so adopters pay out of realized savings.</p>
+      </div>
+      <div class="ide-lever">
+        <span class="ide-lever__num">02</span>
+        <h3>Anchor Demand via Procurement</h3>
+        <p>Aggregate public procurement—for school kitchens, clinic solar-storage, or digital public rails—to guarantee early volume, push costs down the learning curve, and prove local viability.</p>
+      </div>
+      <div class="ide-lever">
+        <span class="ide-lever__num">03</span>
+        <h3>Standardize &amp; Interoperate Early</h3>
+        <p>Adopt open technical standards and fast-track mutual equipment certification to prevent vendor lock-in, shrink spare-parts costs, and unlock cross-border network effects.</p>
+      </div>
+      <div class="ide-lever">
+        <span class="ide-lever__num">04</span>
+        <h3>Build the Technician Layer</h3>
+        <p>Pair hardware rollouts with certified local installers, repair networks, and practical extension services. Diffusion endures only when local ecosystems can maintain and adapt what they adopt.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- COLLAPSIBLE SCHOLARLY RECORD (ABSTRACT, METHOD, REFERENCES, CITATION) -->
+  <section class="ide-scholarly" id="references">
+    <details class="ide-drawer" open>
+      <summary>
+        <span>Scholarly Record · Abstract, Methodology &amp; References</span>
+        <span class="ide-drawer__hint">Toggle</span>
+      </summary>
+      <div class="ide-drawer__body">
+        <div class="ide-scholarly__cols">
+          <div>
+            <h4>Abstract</h4>
+            <p>Innovation Diffusion Economics is the study of the economic mechanisms, incentives, constraints, and outcomes governing the spread of innovations throughout economies. Empirical evidence demonstrates that invention alone does not guarantee economic progress: cross-country differences in technology adoption intensity account for a substantial share of global income divergence.</p>
+            <p>This report synthesizes foundational diffusion scholarship alongside contemporary benchmarks in modular clean energy, digital connectivity, and clean cooking; maps six binding structural constraints; provides an interactive Logistic-Bass Value Engine; and outlines four institutional levers to accelerate widespread adoption and Clean Economic Convergence.</p>
+            <h4>JEL &amp; Method</h4>
+            <p class="ide-meta-small"><strong>JEL:</strong> O33, O31, O11, O47, L16. Analytical synthesis of Griliches (1957), Mansfield (1961), Rogers (1962/2003), Bass (1969), Comin &amp; Hobijn (2010), and Comin &amp; Mestieri (2018) paired with CHAT, Our World in Data, IRENA, IEA/WHO, and World Bank benchmarks. Figure 3 is a deterministic illustrative accounting model, not a statistical forecast.</p>
+          </div>
+
+          <div>
+            <h4>Principal References</h4>
+            <ul class="ide-refs">
+              <li><strong>Griliches (1957)</strong> — <a href="https://www.jstor.org/stable/1905380" rel="noopener" target="_blank">Hybrid Corn: An Exploration in the Economics of Technological Change</a>, <em>Econometrica</em>.</li>
+              <li><strong>Mansfield (1961)</strong> — <a href="https://www.jstor.org/stable/1911817" rel="noopener" target="_blank">Technical Change and the Rate of Imitation</a>, <em>Econometrica</em>.</li>
+              <li><strong>Rogers (1962; 2003)</strong> — <em>Diffusion of Innovations</em>, Free Press.</li>
+              <li><strong>Bass (1969)</strong> — <a href="https://doi.org/10.1287/mnsc.15.5.215" rel="noopener" target="_blank">A New Product Growth Model for Consumer Durables</a>, <em>Management Science</em>.</li>
+              <li><strong>Comin &amp; Hobijn (2010)</strong> — <a href="https://doi.org/10.1257/aer.100.5.2031" rel="noopener" target="_blank">An Exploration of Technology Diffusion</a>, <em>AER</em>.</li>
+              <li><strong>Comin &amp; Mestieri (2018)</strong> — <a href="https://doi.org/10.1257/mac.20150175" rel="noopener" target="_blank">If Technology Has Arrived Everywhere, Why Has Income Diverged?</a>, <em>AEJ: Macro</em>.</li>
+              <li><strong>IRENA (2024)</strong> — <a href="https://www.irena.org/Publications/2024/Sep/Renewable-Power-Generation-Costs-in-2023" rel="noopener" target="_blank">Renewable Power Generation Costs in 2023</a>.</li>
+              <li><strong>IEA / WHO (2024)</strong> — <a href="https://trackingsdg7.esmap.org/" rel="noopener" target="_blank">Tracking SDG 7: The Energy Progress Report</a>.</li>
+              <li><strong>Our World in Data</strong> — <a href="https://ourworldindata.org/technology-adoption" rel="noopener" target="_blank">Technology Adoption Series</a>.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="ide-cite">
+          <strong>Cite as:</strong> Hughes, Hunter (2026). “Innovation Diffusion Economics.” <em>H Heuristics Digital Report № 2026-90</em>, December 2026. https://digitalreports.hheuristics.com/reports/innovation-diffusion-economics/
+        </div>
+      </div>
+    </details>
+  </section>
+</main>
+
+<footer class="ide-footer">
+  <div class="ide-footer__inner">
+    <div>
+      <strong>H Heuristics</strong> · Independent Research &amp; Strategic Advisory
+    </div>
+    <div class="ide-footer__links">
+      <a href="/">Digital Reports Home</a>
+      <a href="/reports/">All Reports</a>
+      <a href="https://researchreports.hheuristics.com" rel="noopener" target="_blank">Research Archive</a>
+      <a href="https://www.hheuristics.com" rel="noopener" target="_blank">hheuristics.com</a>
+    </div>
+  </div>
+</footer>
