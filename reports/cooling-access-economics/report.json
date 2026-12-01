@@ -1,0 +1,55 @@
+{
+  "number": "2026-94",
+  "title": "Cooling Access Economics",
+  "subtitle": "The economics of expanding affordable, reliable, and energy-efficient cooling infrastructure and services",
+  "strapline": "Cooling access is no longer a luxury comfort good—it is foundational economic infrastructure for labor productivity, public health, food security, education, and human development.",
+  "dek": "As global temperatures rise and populations expand in heat-exposed regions, over 1.1 billion people face acute risks from lack of cooling access. This report establishes Cooling Access Economics—evaluating the costs, incentives, technologies, and distributional effects of expanding affordable, reliable, and sustainable cooling across households, cold chains, buildings, and grids.",
+  "abstract": [
+    "Cooling Access Economics is the study of the economic costs, incentives, investments, infrastructure, technologies, and distributional effects associated with expanding affordable, reliable, and energy-efficient access to cooling services. As extreme heat intensifies across densely populated developing and emerging regions, access to cooling has shifted from a discretionary household amenity into an essential determinant of economic participation, public health, and human development.",
+    "This report formalizes the analytical framework of Cooling Access Economics across five economic channels—labor productivity, agricultural cold chains, healthcare and medicine preservation, educational attainment, and grid stability—and evaluates the seven physical and infrastructural pillars required to meet surging demand sustainably: passive cooling, efficient building design, high-efficiency air conditioning, district cooling, cold-chain infrastructure, refrigeration, and reliable electricity access.",
+    "Synthesizing empirical findings from the International Energy Agency (IEA), UNEP Global Cooling Watch, Sustainable Energy for All (SEforALL), and the International Labour Organization (ILO), alongside an interactive Sustainable Cooling Economics Simulator, the paper demonstrates how a passive-first, efficiency-led, solar-coupled deployment hierarchy cuts household operating bills, prevents peak-grid overload, and advances Clean Economic Convergence without triggering fossil-powered maladaptation traps."
+  ],
+  "jel": "Q41, Q54, O13, I15, R31 — energy demand and efficiency; climate adaptation; agriculture, cold chains, and natural resources; health and economic development; housing and building design",
+  "method": "Conceptual formalization and empirical synthesis drawing on IEA The Future of Cooling (2018/2023), UNEP Global Cooling Watch (2023), SEforALL Chilling Prospects (2023/2024), ILO Working on a Warmer Planet (2019), and peer-reviewed econometrics on heat, cognition, and productivity (Park et al., 2020; Somanathan et al., 2021). Figure 1 plots stylized residential air-conditioning ownership benchmarks across heat-exposed economies from IEA data; Figure 2 is a deterministic 2025–2050 accounting model illustrating how passive design, appliance efficiency standards (MEPS), and clean electricity shift peak cooling load, household bills, and emissions. Model outputs are illustrative analytical scenarios, not demand forecasts.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-01",
+  "updated": "2026-12-01",
+  "readingTime": 8,
+  "charts": true,
+  "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
+  "themeColor": "#0284c7",
+  "topics": [
+    "Climate Adaptation",
+    "Energy Transition",
+    "Infrastructure",
+    "Public Health",
+    "Emerging Markets"
+  ],
+  "keywords": [
+    "cooling access economics",
+    "passive cooling",
+    "cold-chain infrastructure",
+    "district cooling",
+    "air conditioning efficiency",
+    "heat productivity",
+    "clean economic convergence",
+    "H Heuristics",
+    "Hunter Hughes"
+  ],
+  "sections": [
+    { "id": "abstract", "label": "Abstract" },
+    { "id": "foundations", "label": "1. Foundations" },
+    { "id": "trilemma", "label": "2. Access Gap" },
+    { "id": "stack", "label": "3. Seven Pillars" },
+    { "id": "model", "label": "4. Cooling Model" },
+    { "id": "policy", "label": "5. Policy" },
+    { "id": "references", "label": "References" }
+  ],
+  "highlights": [
+    { "value": "1.1B+", "label": "People globally at high risk from lack of access to cooling for nutrition, health, and thermal safety (SEforALL)" },
+    { "value": "$2.4T", "label": "Projected annual global economic losses from heat stress by 2030, concentrated in developing regions (ILO)" },
+    { "value": "<10%", "label": "Household air-conditioning ownership in hot emerging markets like India and much of Sub-Saharan Africa vs. ~90% in the U.S. (IEA)" },
+    { "value": "−60%", "label": "Potential cut in 2050 cooling emissions and peak grid strain through passive-first design and high-efficiency standards (UNEP)" }
+  ]
+}
