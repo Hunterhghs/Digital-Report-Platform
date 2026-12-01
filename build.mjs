@@ -123,9 +123,10 @@ function loadReports() {
     seen.set(r.number, r.slug);
   }
 
-  // Newest first; ties broken by report number so ordering is deterministic.
+  // Newest first; ties broken numerically by report number so 2026-100 > 2026-99.
   reports.sort((a, b) =>
-    b.published.localeCompare(a.published) || String(b.number).localeCompare(String(a.number)),
+    b.published.localeCompare(a.published) ||
+    String(b.number).localeCompare(String(a.number), undefined, { numeric: true }),
   );
   return reports;
 }
