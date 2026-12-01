@@ -1,0 +1,55 @@
+{
+  "number": "2026-101",
+  "title": "Development Optimization Economics",
+  "subtitle": "The study of how resources, investments, technologies, institutions, and policies can be allocated and coordinated to maximize long-term economic and human development outcomes",
+  "strapline": "Long-term developmental progress depends not only on the quantity of resources invested, but on their allocation, sequencing, coordination, efficiency, and cumulative effects.",
+  "dek": "Countries investing comparable shares of GDP achieve vastly different living-standard gains depending on how capital is allocated and sequenced. This report establishes Development Optimization Economics—formalizing how societies coordinate investments across six interconnected dimensions to maximize cumulative human and economic development.",
+  "abstract": [
+    "Development Optimization Economics is the study of how resources, investments, technologies, institutions, and policies can be allocated and coordinated to maximize long-term economic and human development outcomes. Moving beyond debates centered solely on aggregate spending volume, the field examines how allocation, sequencing, cross-sector coordination, administrative efficiency, and cumulative spillover effects determine the developmental progress achieved per unit of scarce capital.",
+    "Building on multidimensional welfare theory (Sen, 1999), growth diagnostics (Hausmann, Rodrik, & Velasco, 2005), and empirical public-investment efficiency assessments (IMF, 2015), this report formalizes a six-dimension optimization architecture spanning economic development, human development, technological development, institutional development, environmental development, and resilience.",
+    "Paired with a six-dimension frontier profile and an interactive Development Allocation Optimizer, the paper demonstrates why balanced, properly sequenced portfolios outperform fragmented spending—providing finance ministries and development institutions with a disciplined framework for advancing living standards and Clean Economic Convergence."
+  ],
+  "jel": "O21, O11, H54, O43, Q01 — development planning and policy; macroeconomic analyses of economic development; public infrastructure and investment efficiency; institutions and growth; sustainable development",
+  "method": "Conceptual formalization and analytical synthesis drawing on multidimensional development theory, growth diagnostics, and public-investment efficiency scholarship (Sen 1999; Hausmann, Rodrik & Velasco 2005; Banerjee & Duflo 2011; IMF 2015; UNDP 2024; World Bank 2024). Table 1 maps the six core dimensions of development optimization; Figure 1 plots an illustrative six-axis frontier comparing single-objective versus multi-dimensional allocation; Figure 2 is a deterministic 20-year portfolio-allocation model illustrating how budget balance and execution efficiency govern cumulative living-standard gains. Interactive outputs are illustrative analytical scenarios, not econometric forecasts.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-01",
+  "updated": "2026-12-01",
+  "readingTime": 8,
+  "charts": true,
+  "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
+  "themeColor": "#1d4ed8",
+  "topics": [
+    "Development Finance",
+    "Emerging Markets",
+    "Institutions & Governance",
+    "Human Capital",
+    "Infrastructure"
+  ],
+  "keywords": [
+    "development optimization economics",
+    "resource allocation",
+    "public investment efficiency",
+    "sequencing",
+    "human development",
+    "institutional development",
+    "clean economic convergence",
+    "H Heuristics",
+    "Hunter Hughes"
+  ],
+  "sections": [
+    { "id": "abstract", "label": "Abstract" },
+    { "id": "foundations", "label": "1. Imperative" },
+    { "id": "dimensions", "label": "2. Six Dimensions" },
+    { "id": "frontier", "label": "3. Frontier" },
+    { "id": "model", "label": "4. Optimizer" },
+    { "id": "governance", "label": "5. Governance" },
+    { "id": "references", "label": "References" }
+  ],
+  "highlights": [
+    { "value": "5 Variables", "label": "Allocation, sequencing, coordination, efficiency, and cumulative effects—not merely spending quantity" },
+    { "value": "6 Dimensions", "label": "Economic, human, technological, institutional, environmental development, and systemic resilience" },
+    { "value": "~30%–40%", "label": "Average public-investment efficiency gap in emerging and low-income economies recoverable via better governance (IMF)" },
+    { "value": "Frontier Goal", "label": "Maximizing cumulative human and economic development per unit of scarce public and private capital" }
+  ]
+}
