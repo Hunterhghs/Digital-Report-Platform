@@ -1,0 +1,55 @@
+{
+  "number": "2026-99",
+  "title": "Human Exposure Economics",
+  "subtitle": "An economic framework for understanding the consequences of human exposure to systemic hazards",
+  "strapline": "Human exposure is an underexamined determinant of economic outcomes—shaping labor productivity, public health, human capital, household solvency, and long-term development.",
+  "dek": "Populations face vastly unequal exposure to environmental, climatic, technological, social, and geopolitical hazards depending on geography, infrastructure, institutions, and protective technologies. This report establishes Human Exposure Economics—tracing how exposure converts into macroeconomic drag and how targeted protective investments reduce exposure costs.",
+  "abstract": [
+    "Human Exposure Economics is an economic framework for understanding the consequences of human exposure to systemic hazards, including the economic costs, vulnerabilities, productivity losses, health effects, and development constraints associated with exposure to environmental, climatic, technological, social, and geopolitical risks.",
+    "Building on environmental health econometrics (Graff Zivin & Neidell, 2012; Landrigan et al., 2018) and welfare-centered disaster economics (Hallegatte et al., 2017), this report formalizes why hazard intensity alone does not determine economic loss: geographic location, economic circumstances, infrastructure quality, institutional capacity, and access to protective technologies mediate how deeply hazards penetrate daily life. It traces six core transmission channels—reduced labor productivity, deteriorating health, diminished human capital, higher household expenditures, infrastructure losses, and slower economic development.",
+    "Paired with cross-income exposure-burden benchmarks and an interactive 20-year Human Exposure & Protection Simulator, the paper demonstrates how investments in protective infrastructure, clean technological diffusion, adaptation, and broad-based development decouple living standards from systemic hazards and accelerate Clean Economic Convergence."
+  ],
+  "jel": "I15, Q53, Q54, O15, D63 — health and economic development; air pollution and environmental hazards; climate impacts; human resources and development; equity, vulnerability, and welfare measurement",
+  "method": "Conceptual formalization and empirical synthesis drawing on environmental health economics, disaster welfare analysis, and global burden-of-exposure assessments (Graff Zivin & Neidell 2012; Hallegatte et al. 2017; Landrigan et al. 2018; ILO 2019; World Bank 2022; WHO 2024). Table 1 categorizes the five systemic hazard domains; Figure 1 plots illustrative GDP-equivalent burden shares across income tiers synthesized from Lancet Commission, World Bank, and ILO estimates; Figure 2 is a deterministic 20-year accounting model illustrating how protective infrastructure, technology diffusion, and institutional capacity compress exposure-driven economic losses. Model outputs are illustrative analytical scenarios, not econometric forecasts.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-01",
+  "updated": "2026-12-01",
+  "readingTime": 8,
+  "charts": true,
+  "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
+  "themeColor": "#c2410c",
+  "topics": [
+    "Public Health",
+    "Human Capital",
+    "Climate Adaptation",
+    "Infrastructure",
+    "Emerging Markets"
+  ],
+  "keywords": [
+    "human exposure economics",
+    "systemic hazards",
+    "labor productivity",
+    "environmental health economics",
+    "protective technologies",
+    "human capital",
+    "clean economic convergence",
+    "H Heuristics",
+    "Hunter Hughes"
+  ],
+  "sections": [
+    { "id": "abstract", "label": "Abstract" },
+    { "id": "foundations", "label": "1. Exposure" },
+    { "id": "channels", "label": "2. Consequences" },
+    { "id": "buffers", "label": "3. Buffers" },
+    { "id": "model", "label": "4. Exposure Model" },
+    { "id": "policy", "label": "5. Policy" },
+    { "id": "references", "label": "References" }
+  ],
+  "highlights": [
+    { "value": "5 Hazard Domains", "label": "Environmental, climatic, technological, social, and geopolitical risks mediated by geography and protective buffers" },
+    { "value": "6 Channels", "label": "Labor productivity, health, human capital, household expenditures, infrastructure losses, and slower development" },
+    { "value": "~6.1% GDP", "label": "Estimated global welfare cost of PM2.5 air pollution alone—heavily skewed toward developing economies (World Bank)" },
+    { "value": "Decoupling", "label": "Infrastructure, clean tech diffusion, and adaptation sever the link between ambient hazard and economic loss" }
+  ]
+}
