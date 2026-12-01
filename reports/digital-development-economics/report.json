@@ -1,0 +1,55 @@
+{
+  "number": "2026-91",
+  "title": "Digital Development Economics",
+  "subtitle": "The study of how digital infrastructure, connectivity, platforms, and technologies contribute to economic development",
+  "strapline": "Digital infrastructure functions as a foundational pillar of modern economic development—generating cross-sector multipliers that reach far beyond the technology sector.",
+  "dek": "Connectivity, digital public infrastructure, fintech, cloud computing, and AI are redefining how emerging economies build productive capacity. This report establishes the framework of Digital Development Economics—examining why closing the usage and affordability gap unlocks compounding multipliers across human capital, institutions, and economic convergence.",
+  "abstract": [
+    "Digital Development Economics is the study of how digital infrastructure, connectivity, platforms, and technologies contribute to economic development. It examines how investments in broadband connectivity, mobile networks, digital public infrastructure (DPI), financial technology, cloud computing, and artificial intelligence expand the productive capacity of economies—particularly in developing and emerging markets.",
+    "A central proposition of the field is that digital infrastructure functions as an increasingly vital foundation of modern economic development. Connectivity expands access to information, education, financial services, employment opportunities, and global markets, while digital platforms lower transaction costs and improve coordination across sectors. Empirical research demonstrates that these effects extend far beyond the ICT sector itself, generating broad development multipliers through human capital, institutional capacity, entrepreneurship, and total factor productivity.",
+    "Because hardware rollout alone does not guarantee broad-based growth, Digital Development Economics evaluates not only technology adoption, but also diffusion, accessibility, affordability, and integration into wider economic systems. Featuring a 6-layer architectural stack, empirical coverage-versus-usage diagnostics, and an interactive Digital Development Multiplier simulator, this report maps how inclusive digital transformation accelerates Clean Economic Convergence and long-term living-standard gains."
+  ],
+  "jel": "O33, O14, L96, O47, G20 — technological change and diffusion; industrialization and choice of technology; telecommunications; empirical studies of economic growth; financial inclusion and fintech",
+  "method": "Analytical synthesis of empirical development and digital-infrastructure economics (World Bank World Development Reports; ITU Facts and Figures 2024; GSMA State of Mobile Internet Connectivity 2024; Hjort & Poulsen 2019; Suri & Jack 2016; IMF/BIS research on Digital Public Infrastructure). Figure 1 plots global coverage versus active usage benchmarks from GSMA/ITU; Figure 2 is a deterministic cross-sector multiplier accounting model illustrating how affordability, DPI depth, and skills integration compound direct ICT gains into broader GDP and transaction-cost dividends; Figure 3 synthesizes empirical cost-compression benchmarks from World Bank, BIS, and GSMA evaluations. Interactive scenarios are illustrative analytical tools, not forecasts.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-01",
+  "updated": "2026-12-01",
+  "readingTime": 6,
+  "charts": true,
+  "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
+  "themeColor": "#0d9488",
+  "topics": [
+    "Technology",
+    "Infrastructure",
+    "Emerging Markets",
+    "Development Finance",
+    "Institutions & Governance"
+  ],
+  "keywords": [
+    "digital development economics",
+    "digital public infrastructure",
+    "broadband connectivity",
+    "fintech",
+    "usage gap",
+    "development multipliers",
+    "economic convergence",
+    "emerging markets",
+    "H Heuristics",
+    "Hunter Hughes"
+  ],
+  "sections": [
+    { "id": "stack", "label": "1. The Stack" },
+    { "id": "usage-gap", "label": "2. Access & Usage" },
+    { "id": "multipliers", "label": "3. Multiplier Lab" },
+    { "id": "compression", "label": "4. Cost Compression" },
+    { "id": "convergence", "label": "5. Convergence" },
+    { "id": "references", "label": "References" }
+  ],
+  "highlights": [
+    { "value": "3.1B+", "label": "People living within mobile broadband coverage who remain offline due to affordability and skills barriers (GSMA 2024)" },
+    { "value": "+1.4%–2.0%", "label": "Estimated GDP-per-capita boost associated with a 10 percentage-point increase in broadband penetration in developing economies" },
+    { "value": "6 Layers", "label": "Core stack—broadband, DPI, fintech, cloud, AI, and human/institutional integration—governing productive capacity" },
+    { "value": "3×–4×", "label": "Cross-sector development multiplier when digital rails pair with affordability and institutional integration" }
+  ]
+}
