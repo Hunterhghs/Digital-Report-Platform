@@ -1,0 +1,55 @@
+{
+  "number": "2026-96",
+  "title": "Development Multiplier Economics",
+  "subtitle": "A framework for understanding how investments in one sector generate compounding development benefits across economies and human development",
+  "strapline": "Development is not a collection of isolated improvements—the highest-return investments generate compounding secondary and tertiary benefits across productivity, institutions, and human flourishing.",
+  "dek": "Conventional project appraisal evaluates development spending through narrow, immediate outputs—missing the cross-sector cascades that drive lasting economic convergence. This report establishes Development Multiplier Economics, formalizing how catalytic investments in digital rails, clean energy, clean cooking, and water generate compounding 2nd- and 3rd-order returns over time.",
+  "abstract": [
+    "Development Multiplier Economics is the study of how investments, improvements, and advancements in one area of an economy generate additional, compounding development benefits across other sectors, institutions, and dimensions of human development. Rather than treating economic development as a collection of isolated, independent projects, the field examines how progress in one foundational domain triggers secondary and tertiary cascades throughout an interconnected economy.",
+    "Building on classical linkage and complementarity theory (Rosenstein-Rodan, 1943; Hirschman, 1958; Kremer, 1993) and modern growth diagnostics (Hausmann, Rodrik, & Velasco, 2005), this report formalizes four mechanisms through which catalytic investments compound over time: cross-sectoral complementarities, human-capital and time-poverty dividends, institutional and fiscal feedback loops, and technological spillovers. Concrete pathways—from digital infrastructure expanding education, finance, healthcare, and public services to clean cooking and decentralized clean energy lifting health and labor productivity—illustrate why immediate outputs capture only a fraction of true development value.",
+    "Paired with an interactive 15-year Development Multiplier & Sequencing Simulator, the paper demonstrates how portfolio coordination and absorptive capacity govern realized multiplier size, and outlines how finance ministries and development institutions can reallocate scarce capital toward high-multiplier investments that accelerate living-standard gains and Clean Economic Convergence while maintaining disciplined attribution standards."
+  ],
+  "jel": "O11, O21, O43, H54, I15 — macroeconomic analyses of economic development; development planning and policy; institutions and growth; public infrastructure; health, human capital, and development",
+  "method": "Conceptual formalization and analytical synthesis drawing on development-linkage, complementarity, and public-investment multiplier literature (Rosenstein-Rodan 1943; Hirschman 1958; Kremer 1993; Hausmann, Rodrik & Velasco 2005; IMF 2020; World Bank 2024). Table 1 maps multi-order spillover chains across four catalytic domains; Figure 1 presents an illustrative decomposition of immediate 1st-order outputs versus cumulative 2nd- and 3rd-order returns across five investment categories; Figure 2 is a deterministic 15-year accounting model illustrating how coordination and institutional absorption govern multiplier magnitude. All model figures are illustrative analytical tools, not econometric forecasts.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-01",
+  "updated": "2026-12-01",
+  "readingTime": 8,
+  "charts": true,
+  "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
+  "themeColor": "#b45309",
+  "topics": [
+    "Development Finance",
+    "Emerging Markets",
+    "Infrastructure",
+    "Human Capital",
+    "Institutions & Governance"
+  ],
+  "keywords": [
+    "development multiplier economics",
+    "compounding development benefits",
+    "second-order effects",
+    "complementarities",
+    "catalytic investment",
+    "growth diagnostics",
+    "clean economic convergence",
+    "H Heuristics",
+    "Hunter Hughes"
+  ],
+  "sections": [
+    { "id": "abstract", "label": "Abstract" },
+    { "id": "foundations", "label": "1. Foundations" },
+    { "id": "mechanics", "label": "2. Mechanics" },
+    { "id": "sequencing", "label": "3. Sequencing" },
+    { "id": "model", "label": "4. Multiplier Model" },
+    { "id": "policy", "label": "5. Allocation" },
+    { "id": "references", "label": "References" }
+  ],
+  "highlights": [
+    { "value": "1st → 4th Order", "label": "Evaluates investments across immediate outputs plus compounding economic, social, technological, and institutional cascades" },
+    { "value": "4 Channels", "label": "Complementarities, human-capital & time-poverty dividends, fiscal/institutional loops, and technological spillovers" },
+    { "value": "Portfolio Shift", "label": "Prioritizes catalytic investments—digital rails, clean energy, clean cooking, water—with the highest cumulative returns" },
+    { "value": "Sequencing Rule", "label": "Multipliers compound only when complementary bottlenecks and institutional absorptive capacity are aligned" }
+  ]
+}
