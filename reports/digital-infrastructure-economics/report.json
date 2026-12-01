@@ -1,0 +1,56 @@
+{
+  "number": "2026-95",
+  "title": "Digital Infrastructure Economics",
+  "subtitle": "The study of the economic role, development, deployment, and impacts of foundational digital infrastructure",
+  "strapline": "Just as transportation networks, electricity grids, and telecommunications enabled earlier eras of growth, foundational digital infrastructure powers modern economic participation, innovation diffusion, and intersectoral productivity.",
+  "dek": "Connectivity, digital identity, interoperable payment systems, and data infrastructure now function as general-purpose foundations of economic development. This report establishes Digital Infrastructure Economics—analyzing the market structure, deployment incentives, spillover channels, and governance guardrails that determine whether digital rails unlock broad-based growth.",
+  "abstract": [
+    "Digital Infrastructure Economics is the study of the economic role, development, deployment, and impacts of foundational digital infrastructure, including connectivity, digital identity, digital payment systems, and data infrastructure. Just as transportation networks, electricity grids, and telecommunications enabled previous stages of industrial and commercial expansion, foundational digital systems now underpin modern economic participation, institutional coordination, and productivity growth.",
+    "This report formalizes the analytical scope of Digital Infrastructure Economics by grounding it in infrastructure and general-purpose technology theory (Frischmann, 2012; Bresnahan & Trajtenberg, 1995). It examines how each of the four foundational pillars—connectivity, digital identity, payment rails, and data infrastructure—generates economic value far beyond the technology sector itself, driving measurable gains in financial inclusion, public service delivery, business formation, innovation diffusion, and intersectoral productivity.",
+    "Evaluating deployment economics, natural-monopoly bottlenecks, and open-protocol interoperability alongside an interactive 15-year Digital Infrastructure Spillover Model, the paper demonstrates why open, accessible, and well-governed digital foundations outperform siloed proprietary buildouts. It concludes with core institutional guardrails—privacy, cybersecurity, and offline inclusion—required to translate digital infrastructure into durable living-standard convergence."
+  ],
+  "jel": "H54, L96, O33, G20, L86 — public infrastructure; telecommunications; technological diffusion; payment systems and financial inclusion; information and internet services",
+  "method": "Conceptual formalization and analytical synthesis drawing on infrastructure economics and empirical evaluations of digital public and private rails (Frischmann 2012; Bresnahan & Trajtenberg 1995; D'Silva et al. 2019; Hjort & Poulsen 2019; IMF 2023; BIS 2023; World Bank 2024). Table 1 situates digital infrastructure within historical general-purpose infrastructure eras; Figure 1 synthesizes illustrative cross-pillar spillover intensity across four economic outcomes; Figure 2 is a deterministic 15-year accounting model comparing open, interoperable digital infrastructure against siloed proprietary deployment. Interactive scenarios are illustrative analytical tools, not econometric forecasts.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-01",
+  "updated": "2026-12-01",
+  "readingTime": 8,
+  "charts": true,
+  "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
+  "themeColor": "#6d28d9",
+  "topics": [
+    "Infrastructure",
+    "Technology",
+    "Institutions & Governance",
+    "Emerging Markets",
+    "Development Finance"
+  ],
+  "keywords": [
+    "digital infrastructure economics",
+    "connectivity",
+    "digital identity",
+    "digital payment systems",
+    "data infrastructure",
+    "interoperability",
+    "financial inclusion",
+    "general-purpose technology",
+    "H Heuristics",
+    "Hunter Hughes"
+  ],
+  "sections": [
+    { "id": "abstract", "label": "Abstract" },
+    { "id": "foundations", "label": "1. Foundations" },
+    { "id": "pillars", "label": "2. Four Pillars" },
+    { "id": "deployment", "label": "3. Deployment" },
+    { "id": "model", "label": "4. Spillover Model" },
+    { "id": "governance", "label": "5. Governance" },
+    { "id": "references", "label": "References" }
+  ],
+  "highlights": [
+    { "value": "4 Pillars", "label": "Connectivity, digital identity, digital payment systems, and data infrastructure forming the modern economic base" },
+    { "value": "5 Channels", "label": "Spillovers beyond tech: financial inclusion, public service delivery, business formation, innovation diffusion, productivity" },
+    { "value": "Open vs. Siloed", "label": "Interoperable open-protocol rails prevent rent extraction and multiply private-sector innovation on top of shared foundations" },
+    { "value": "GPT Role", "label": "Functions as a general-purpose foundation analogous to 19th-century railways and 20th-century electrification" }
+  ]
+}
