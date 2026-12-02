@@ -1,0 +1,57 @@
+{
+  "number": "2026-110",
+  "title": "Innovation Diffusion Economics in Emerging Economies",
+  "subtitle": "How S-curve dynamics, affordability financing, open standards, and local adaptation compress decades of technological catch-up into years",
+  "strapline": "In emerging economies, aggregate living-standard gains depend far more on how rapidly proven innovations diffuse across millions of firms and households than on frontier patent counts.",
+  "dek": "Technologies rarely raise national productivity at the moment of invention—they transform economies when they cross the diffusion chasm into mass adoption. This report applies Innovation Diffusion Economics to emerging markets, analyzing why S-curves stall or accelerate, benchmarking historical versus modern adoption speeds, and modeling how affordability, standards, and local adaptation unlock rapid convergence through 2050.",
+  "abstract": [
+    "Innovation Diffusion Economics—a proposed H Heuristics economic subfield formalized in the H Heuristics Economic Research Glossary (DOI: 10.5281/zenodo.24697506)—examines the economic incentives, network effects, financing structures, and institutional conditions that govern how new technologies, practices, and business models spread across markets and populations.",
+    "For emerging economies, diffusion is the decisive lever of economic convergence. Whereas historical physical infrastructure such as fixed landlines and centralized grids required three to four decades to move from early adoption to mass saturation, modular digital and clean technologies—including mobile payments, distributed solar, and electric two-wheelers—can achieve rapid S-curve acceleration in under a decade when upfront affordability, interoperable standards, and local trust networks align.",
+    "Synthesizing five structural bottlenecks and breakthrough mechanisms, benchmarking adoption speeds across technology generations (Comin & Hobijn, 2010; ITU, 2024), and pairing the analysis with an interactive 2025–2050 S-Curve Diffusion Simulator, this report outlines a practical policy blueprint for accelerating high-impact diffusion across emerging markets."
+  ],
+  "jel": "O33, O31, O14, L16, O47 — technological change and diffusion; innovation and invention; industrialization; industrial organization and standards; economic growth",
+  "method": "Applied theoretical and empirical synthesis anchored to the H Heuristics Economic Research Glossary (DOI 10.5281/zenodo.24697506) and drawing on Rogers (2003), Griliches (1957), Comin & Hobijn (2010) Cross-Country Historical Adoption of Technology (CHAT) dataset, Hall (2005), ITU (2024), and World Bank (2024). Table 1 maps five structural diffusion bottlenecks and breakthrough mechanisms in emerging economies; Figure 1 plots stylized historical and modern 10%-to-70% adoption timelines; Figure 2 is a deterministic logistic S-curve accounting simulator illustrating how PAYGO financing, open standards, and local adaptation shift adoption speed and saturation ceilings through 2050. Interactive outputs are analytical illustrations, not forecasts.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-01",
+  "updated": "2026-12-01",
+  "readingTime": 9,
+  "charts": true,
+  "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
+  "themeColor": "#9f1239",
+  "topics": [
+    "Innovation Diffusion",
+    "Emerging Markets",
+    "Technology",
+    "Economic Development",
+    "Digital Infrastructure"
+  ],
+  "keywords": [
+    "innovation diffusion economics",
+    "emerging economies",
+    "S-curve adoption",
+    "technology diffusion",
+    "PAYGO financing",
+    "interoperable standards",
+    "network externalities",
+    "economic convergence",
+    "H Heuristics",
+    "Hunter Hughes"
+  ],
+  "sections": [
+    { "id": "abstract", "label": "Abstract" },
+    { "id": "imperative", "label": "1. Diffusion" },
+    { "id": "scurves", "label": "2. S-Curves" },
+    { "id": "bottlenecks", "label": "3. Bottlenecks" },
+    { "id": "benchmarks", "label": "4. Speed" },
+    { "id": "model", "label": "5. Simulator" },
+    { "id": "policy", "label": "6. Blueprint" },
+    { "id": "references", "label": "References" }
+  ],
+  "highlights": [
+    { "value": "Diffusion First", "label": "Mass adoption of proven technologies drives far larger near-term GDP gains in emerging markets than frontier R&D" },
+    { "value": "6–11 Years", "label": "Modern modular digital and clean technologies compress historical 30+ year infrastructure diffusion curves" },
+    { "value": "5 Levers", "label": "PAYGO credit, peer trust networks, open standards, complementary power, and local frugal adaptation" },
+    { "value": "S-Curve Shift", "label": "Lowering upfront capex and interoperability friction flips stalled pilots into self-reinforcing mass adoption" }
+  ]
+}
