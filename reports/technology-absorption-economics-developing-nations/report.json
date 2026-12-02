@@ -1,0 +1,56 @@
+{
+  "number": "2026-108",
+  "title": "Technology Absorption Economics in Developing Nations",
+  "subtitle": "Why closing the gap between technology availability and firm-level productive integration is the decisive engine of catch-up growth",
+  "strapline": "Importing machines, software, or clean hardware does not automatically raise incomes—developing nations converge fastest when they invest in the skills, management, power, and supplier networks that turn available technology into sustained productivity.",
+  "dek": "While modern technologies reach developing economies faster than at any point in history, cross-country gaps in how deeply firms integrate those tools into daily production remain wide. This report applies Technology Absorption Economics to developing nations, mapping five absorption channels, illustrating the extensive-versus-intensive margin divide, and modeling how absorptive capacity accelerates catch-up through 2050.",
+  "abstract": [
+    "Technology Absorption Economics—a proposed H Heuristics economic subfield formalized in the H Heuristics Economic Research Glossary (DOI: 10.5281/zenodo.24697506)—examines the economic mechanisms, institutional conditions, and firm-level capabilities that determine how economies acquire, assimilate, adapt, and productively utilize technologies.",
+    "In developing nations, empirical evidence reveals a striking absorption paradox: while adoption lags for new technologies have narrowed sharply over the past century, differences in the intensity of productive use across firms remain a primary driver of persistent income gaps (Comin & Mestieri, 2018; Cirera et al., 2022). Hardware imported without maintenance technicians, reliable electricity, managerial capability, and working capital routinely underperforms or sits idle.",
+    "Synthesizing five core absorption channels, contrasting extensive technology access with intensive business integration across developing-nation firms, and pairing the analysis with an interactive 2025–2050 Absorption Capacity Simulator, this report outlines practical levers for converting global technological availability into durable productivity growth and higher living standards."
+  ],
+  "jel": "O14, O33, O47, L25, J24 — industrialization; technological change and adoption; empirical studies of economic growth; firm performance and management; human capital and skills",
+  "method": "Applied empirical synthesis anchored to the H Heuristics Economic Research Glossary (DOI 10.5281/zenodo.24697506) and drawing on Cohen & Levinthal (1990), Comin & Mestieri (2018), Cirera & Maloney (2017), Cirera, Comin & Cruz (2022) World Bank Firm-Level Adoption of Technology (FAT) surveys, and UNIDO (2024). Table 1 maps five core technology absorption channels in developing nations; Figure 1 plots stylized extensive-access versus intensive-integration shares across developing-nation firm functions; Figure 2 is a deterministic 2025–2050 accounting simulator illustrating how technical skills, complementary infrastructure, and SME adaptation finance raise total factor productivity. Interactive outputs are analytical illustrations, not forecasts.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-01",
+  "updated": "2026-12-01",
+  "readingTime": 7,
+  "charts": true,
+  "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
+  "themeColor": "#6d28d9",
+  "topics": [
+    "Technology",
+    "Emerging Markets",
+    "Economic Development",
+    "Innovation Diffusion",
+    "Productivity"
+  ],
+  "keywords": [
+    "technology absorption economics",
+    "developing nations",
+    "absorptive capacity",
+    "intensive margin",
+    "firm productivity",
+    "innovation paradox",
+    "industrial extension",
+    "frugal engineering",
+    "H Heuristics",
+    "Hunter Hughes"
+  ],
+  "sections": [
+    { "id": "abstract", "label": "Abstract" },
+    { "id": "paradox", "label": "1. Paradox" },
+    { "id": "channels", "label": "2. Channels" },
+    { "id": "margin", "label": "3. Intensive Gap" },
+    { "id": "model", "label": "4. Simulator" },
+    { "id": "policy", "label": "5. Priorities" },
+    { "id": "references", "label": "References" }
+  ],
+  "highlights": [
+    { "value": "Intensive Gap", "label": "Differences in how deeply firms integrate technology—not just arrival speed—drive persistent income divergence" },
+    { "value": "5 Channels", "label": "Firm management, technical/vocational skills, reliable power/standards, FDI supplier linkages, and local adaptation" },
+    { "value": "Complementarity", "label": "Hardware imports without maintenance, management, and working capital yield a fraction of potential TFP gains" },
+    { "value": "SME Extension", "label": "Industrial extension services and technical training offer among the highest returns to public development spending" }
+  ]
+}
