@@ -1,0 +1,56 @@
+{
+  "number": "2026-105",
+  "title": "Digital Development Economics in the Global South",
+  "subtitle": "The role of digital infrastructure, technological adoption, and digital innovation in accelerating economic development and global convergence",
+  "strapline": "How can developing economies use digital infrastructure and technological advancement to accelerate development, narrow global economic gaps, and improve long-term economic resilience?",
+  "dek": "Digital development gives economies across the Global South a historic opportunity to accelerate structural transformation and living-standard convergence without replicating every stage of legacy industrialization. This report analyzes five digital leapfrog channels, diagnoses the usage-gap and absorption bottleneck, and models how DPI, affordability, and digital skills unlock durable convergence.",
+  "abstract": [
+    "Digital Development Economics examines how digital technologies, infrastructure, platforms, and capabilities contribute to economic development, structural transformation, productivity growth, and improvements in living standards. In the Global South, this framework is particularly consequential because digital systems allow developing economies to accelerate economic convergence without having to replicate every physical and institutional stage historically followed by early industrializers.",
+    "Across Africa, South Asia, Southeast Asia, and Latin America, mobile money, interoperable Digital Public Infrastructure (DPI), cloud-enabled services, and frugal edge AI are compressing decades of financial, commercial, and administrative catch-up into years. Yet empirical evidence from the GSMA and ITU (2024) shows that physical signal coverage alone does not guarantee convergence: billions remain caught in the digital usage gap due to device costs, unreliable power, and scarce firm-level absorption capabilities.",
+    "Synthesizing five high-leverage digital leapfrog channels, mapping regional coverage-versus-usage asymmetries, and pairing the analysis with an interactive 2025–2050 Global South Digital Convergence Simulator, this report outlines how developing economies can convert digital infrastructure into broad-based productivity gains and long-term economic resilience."
+  ],
+  "jel": "O11, O14, O33, L86, G21 — macroeconomic analyses of economic development; structural transformation; technological change and adoption; information and internet services; digital financial inclusion",
+  "method": "Applied regional synthesis anchored to the H Heuristics Economic Research Glossary (DOI 10.5281/zenodo.24697506) and drawing on GSMA State of Mobile Internet Connectivity (2024), ITU Facts and Figures (2024), World Bank Digital Progress and Trends (2024), UNCTAD Digital Economy Report (2024), and Suri & Jack (2016). Table 1 synthesizes five Global South digital leapfrog channels; Figure 1 plots stylized regional mobile broadband adoption versus coverage and usage gaps; Figure 2 is a deterministic 2025–2050 accounting simulator illustrating how DPI penetration, usage-gap closure, and firm-level digital absorption shift productivity convergence. Interactive outputs are analytical illustrations, not forecasts.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-01",
+  "updated": "2026-12-01",
+  "readingTime": 7,
+  "charts": true,
+  "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
+  "themeColor": "#1d4ed8",
+  "topics": [
+    "Emerging Markets",
+    "Digital Infrastructure",
+    "Technology",
+    "Economic Development",
+    "Innovation Diffusion"
+  ],
+  "keywords": [
+    "digital development economics",
+    "Global South",
+    "digital public infrastructure",
+    "economic convergence",
+    "digital usage gap",
+    "mobile payments",
+    "frugal AI",
+    "structural transformation",
+    "H Heuristics",
+    "Hunter Hughes"
+  ],
+  "sections": [
+    { "id": "abstract", "label": "Abstract" },
+    { "id": "imperative", "label": "1. Imperative" },
+    { "id": "channels", "label": "2. Leapfrogs" },
+    { "id": "gap", "label": "3. Usage Gap" },
+    { "id": "model", "label": "4. Simulator" },
+    { "id": "policy", "label": "5. Priorities" },
+    { "id": "references", "label": "References" }
+  ],
+  "highlights": [
+    { "value": "5 Channels", "label": "DPI & fast payments, mobile connectivity & frugal AI, digital services, agritech logistics, and e-governance" },
+    { "value": "3.1B Usage Gap", "label": "People living within mobile broadband coverage who remain offline due to affordability and skills barriers (GSMA 2024)" },
+    { "value": "DPI Multiplier", "label": "Open digital identity and interoperable payments cut transaction costs and formalize informal SMEs at national scale" },
+    { "value": "Absorption Key", "label": "Connectivity alone stalls; pairing infrastructure with skills, power, and local firms drives durable convergence" }
+  ]
+}
