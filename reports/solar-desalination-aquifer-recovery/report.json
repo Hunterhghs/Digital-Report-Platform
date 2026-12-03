@@ -1,0 +1,58 @@
+{
+  "number": "2026-117",
+  "title": "Solar-Powered Desalination and Aquifer Recovery in Water-Stressed Economies",
+  "subtitle": "How sub-$0.03/kWh solar power, isobaric energy recovery, minimal-liquid brine management, and managed aquifer recharge reshape water security from coast to interior",
+  "strapline": "Cheap solar electricity has broken the plant-gate cost barrier of seawater desalination—making conveyance physics, brine stewardship, and aquifer governance the true determinants of water security.",
+  "dek": "As arid-region solar LCOE drops below $0.03/kWh and modern reverse osmosis reaches 2.5–3.5 kWh/m³, seawater desalination is shifting from a fossil-intensive luxury to a scalable water-security backstop at $0.40–$0.70/m³. This report evaluates brine management (MLD vs. ZLD), agricultural versus municipal cost thresholds, coastal-to-inland conveyance physics, and managed aquifer recharge (MAR), paired with an interactive Delivered Water Cost Simulator.",
+  "abstract": [
+    "For half a century, seawater desalination was tethered to cheap fossil fuels—economically viable mainly for hydrocarbon-rich Gulf states and energy-intensive thermal plants. By 2026, two converging engineering curves have overturned that constraint: utility-scale solar photovoltaic (PV) levelized costs have dropped below USD 0.03/kWh across arid regions, while modern seawater reverse osmosis (SWRO) paired with isobaric energy recovery devices (>95% efficient) has cut specific energy consumption by 60%–70%, from 7–12 kWh/m³ to 2.5–4.0 kWh/m³.",
+    "With electricity costs falling toward USD 0.08–0.11/m³, plant-gate solar SWRO levelized costs of water (LCOW) are converging on USD 0.40–0.70/m³—unlocking mainstream municipal and high-value drip-agriculture deployment across Morocco, MENA, Chile, and Southern Africa. Yet desalination is no universal panacea: conventional plants reject 50%–60% of feedwater as double-salinity brine requiring Minimal Liquid Discharge (MLD) or Zero Liquid Discharge (ZLD) mitigation, and water transport physics imposes roughly USD 0.05–0.06/m³ per 100 km of horizontal pipeline or 100 meters of vertical lift—pricing coastal seawater out of high-altitude continental interiors.",
+    "Evaluating brine management, end-use willingness-to-pay thresholds across municipal, industrial, and agricultural sectors, coastal-to-inland conveyance economics, and Managed Aquifer Recharge (MAR) as underground solar water storage, this report pairs verified techno-economic benchmarks with an interactive Delivered Water Cost & End-Use Viability Simulator."
+  ],
+  "jel": "Q25, Q42, Q55, O13, L95 — water resources; renewable energy; technological innovation; economic development and natural resources; water utilities",
+  "method": "Applied techno-economic and water-resource synthesis anchored to the H Heuristics Economic Research Glossary (DOI 10.5281/zenodo.24697506) and drawing on World Bank (2025, Fresh Perspectives: Emerging Issues and Opportunities for Desalination in MENA), Zhou & Tol (Evaluating the Costs of Desalination and Water Transport), IDA and 2026 SWRO/ERD cost tracking, Fanack Water & MDPI MENA Managed Aquifer Recharge (MAR) assessments (2023–2026), and 2026 MLD/ZLD brine-management reviews. Table 1 maps end-use cost thresholds and aquifer integration across five water-use tiers; Figure 1 benchmarks specific energy consumption across desalination generations; Figure 2 is a deterministic physics-and-cost simulator computing plant-gate and delivered LCOW ($/m³) across solar LCOE, inland distance, and vertical lift against municipal and agricultural thresholds. Interactive outputs are analytical illustrations, not engineering quotes.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-03",
+  "updated": "2026-12-03",
+  "readingTime": 9,
+  "charts": true,
+  "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
+  "themeColor": "#0369a1",
+  "topics": [
+    "Climate Adaptation",
+    "Energy Transition",
+    "Infrastructure",
+    "Emerging Markets",
+    "Environment & Biodiversity"
+  ],
+  "keywords": [
+    "solar desalination",
+    "SWRO",
+    "aquifer recovery",
+    "managed aquifer recharge",
+    "brine management",
+    "zero liquid discharge",
+    "water conveyance economics",
+    "levelized cost of water",
+    "water security",
+    "H Heuristics",
+    "Hunter Hughes"
+  ],
+  "sections": [
+    { "id": "abstract", "label": "Abstract" },
+    { "id": "inflection", "label": "1. Solar SWRO" },
+    { "id": "brine", "label": "2. Brine & Lift" },
+    { "id": "thresholds", "label": "3. Thresholds" },
+    { "id": "benchmarks", "label": "4. Energy" },
+    { "id": "model", "label": "5. Simulator" },
+    { "id": "policy", "label": "6. Blueprint" },
+    { "id": "references", "label": "References" }
+  ],
+  "highlights": [
+    { "value": "$0.40–$0.70/m³", "label": "Utility-scale solar SWRO plant-gate LCOW in arid regions as solar LCOE drops below $0.03/kWh" },
+    { "value": "60%–70% Cut", "label": "Isobaric energy recovery devices cut SWRO energy use from 7–12 kWh/m³ down to 2.5–3.5 kWh/m³" },
+    { "value": "100m = 100km", "label": "Every 100m of vertical elevation lift adds ~$0.05–$0.06/m³, matching 100km of horizontal pipeline" },
+    { "value": "10× MAR Scale", "label": "Injecting surplus solar-desalinated water into depleted aquifers turns groundwater into zero-evaporation storage" }
+  ]
+}
