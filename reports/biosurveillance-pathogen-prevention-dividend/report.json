@@ -1,0 +1,58 @@
+{
+  "number": "2026-120",
+  "title": "The Biosurveillance and Pathogen-Prevention Dividend: Economics of Early Detection",
+  "subtitle": "Quantifying the asymmetric macroeconomic return of wastewater genomic surveillance, regional vaccine manufacturing hubs, and antimicrobial-resistance containment",
+  "strapline": "Investing $1.30 per person per year in global pandemic preparedness prevents multitrillion-dollar output collapses—making biosurveillance the most asymmetric risk-reduction asset in development economics.",
+  "dek": "COVID-19 erased trillions in global output, pushed close to 100 million people into poverty, and drove low-income learning poverty from 57% to 70%. Drawing on World Bank, WHO, OECD (2026), RAND, Africa CDC, and EcoAMR benchmarks, this report quantifies the asymmetric dividend of wastewater surveillance, regional mRNA/vaccine hubs, and AMR containment—paired with an interactive 2025–2050 Biosecurity Dividend Simulator.",
+  "abstract": [
+    "Few macroeconomic asymmetries rival the gap between the cost of pathogen prevention and the cost of reactive pandemic response. Joint World Bank and WHO analysis estimates that closing the international Pandemic Preparedness and Response (PPR) financing gap requires just USD 10.5 billion per year—within a USD 31.1 billion total annual global system, or roughly USD 1.30 per person on Earth—compared with trillions in lost global output, nearly 100 million people pushed into poverty, and low-income learning poverty jumping from 57% to 70% during COVID-19.",
+    "Across three operational pillars, the preventive return is overwhelmingly positive. Permanent environmental and wastewater genomic surveillance delivering just a 5-day early-warning lead generates an estimated USD 1,450 per person in net monetary benefit during a severe pandemic year—remaining net-positive even for a once-per-century shock (RAND, 2024). Regional manufacturing hubs—anchored by the African Union’s target to lift local vaccine and health-product production from ~1% today to 60% by 2040 (Africa CDC PAVM/PHAHM, 2026)—insulate developing economies from export bans. Meanwhile, containing antimicrobial resistance (AMR), which otherwise threatens up to 3.8% of annual global GDP by 2050 and over 39 million human lives between 2025 and 2050, can add USD 960 billion to global GDP while saving USD 97 billion annually in health costs (World Bank; EcoAMR, 2024–2026).",
+    "Synthesizing these three pillars through H Heuristics’ Preventive Development Economics and Polycrisis Resilience frameworks—and pairing empirical benchmarks with an interactive 2025–2050 Biosecurity Dividend Simulator—this report outlines five institutional priorities for financing early detection as core economic infrastructure."
+  ],
+  "jel": "I18, H51, O15, Q54, F52 — public health policy; government health expenditure; human development; systemic risk; economic security",
+  "method": "Applied biosecurity and preventive-economics synthesis anchored to the H Heuristics Economic Research Glossary (DOI 10.5281/zenodo.24697506) and drawing on World Bank & WHO G20 PPR Financing Analysis (2022–2024), The Pandemic Fund Investment Case (2024), OECD The Economic Case for Pandemic Preparedness and Response (Sept 2026), RAND Environmental Surveillance Valuation (Dec 2024), Africa CDC PAVM/PHAHM Local Manufacturing Updates (Oct 2026), and World Bank / EcoAMR Antimicrobial Resistance Modeling (2024–2026). Table 1 compares asymmetric returns across four biosecurity pillars; Figure 1 plots verified preparedness, local-manufacturing, and AMR benchmarks; Figure 2 is a deterministic 2025–2050 accounting simulator comparing expected annualized pathogen and AMR GDP drag under active prevention versus reactive response. Interactive outputs are analytical illustrations, not epidemiological forecasts.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-03",
+  "updated": "2026-12-03",
+  "readingTime": 9,
+  "charts": true,
+  "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
+  "themeColor": "#0f766e",
+  "topics": [
+    "Public Health",
+    "Systemic Risk",
+    "Emerging Markets",
+    "Development Finance",
+    "Institutions & Governance"
+  ],
+  "keywords": [
+    "biosurveillance",
+    "pathogen prevention",
+    "wastewater surveillance",
+    "pandemic preparedness",
+    "regional vaccine manufacturing",
+    "mRNA hubs",
+    "antimicrobial resistance",
+    "AMR",
+    "preventive development economics",
+    "H Heuristics",
+    "Hunter Hughes"
+  ],
+  "sections": [
+    { "id": "abstract", "label": "Abstract" },
+    { "id": "asymmetry", "label": "1. Asymmetry" },
+    { "id": "pillars", "label": "2. Three Pillars" },
+    { "id": "matrix", "label": "3. Returns" },
+    { "id": "benchmarks", "label": "4. Benchmarks" },
+    { "id": "model", "label": "5. Simulator" },
+    { "id": "policy", "label": "6. Blueprint" },
+    { "id": "references", "label": "References" }
+  ],
+  "highlights": [
+    { "value": "$1.30 / Person", "label": "Closing the $10.5B/yr international PPR gap costs ~$1.30 per person globally vs. trillions in pandemic losses (WHO/WB)" },
+    { "value": "$1,450 / Capita", "label": "A 5-day wastewater early-warning lead yields $1,450/person net benefit in a severe pandemic year (RAND)" },
+    { "value": "1% → 60%", "label": "Africa CDC PAVM/PHAHM targets lifting local vaccine & health-product manufacturing from ~1% to 60% by 2040" },
+    { "value": "3.8% GDP Risk", "label": "Unchecked AMR could erase up to 3.8% of annual global GDP by 2050; containment adds $960B to GDP (World Bank/EcoAMR)" }
+  ]
+}
