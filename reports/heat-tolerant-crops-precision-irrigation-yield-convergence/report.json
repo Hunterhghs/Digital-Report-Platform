@@ -1,0 +1,58 @@
+{
+  "number": "2026-119",
+  "title": "Heat-Tolerant Crops, Precision Irrigation, and Yield Convergence Under +2°C Warming",
+  "subtitle": "Measuring the ROI of drought-tolerant seed diffusion, solar drip irrigation, and soil-moisture telemetry in closing the Sub-Saharan African and South Asian yield gap",
+  "strapline": "Above 30°C, tropical staple yields collapse nonlinearly—making stress-tolerant genetics, solar drip irrigation, and soil-moisture telemetry the decisive adaptation bundle for global food security.",
+  "dek": "Global food demand is projected to rise more than 70% by 2050 even as +2°C warming inflicts nonlinear heat stress on tropical maize, wheat, and rice. Drawing on CGIAR, CIMMYT, World Bank, IWMI, and Nature Climate Change evidence, this report quantifies the 12:1–17:1 ROI of stress-tolerant seeds, solar drip irrigation, and soil-moisture telemetry—paired with an interactive 2025–2050 Yield Convergence Simulator.",
+  "abstract": [
+    "Tropical staple agriculture faces a converging squeeze: global food demand is projected to expand by more than 70% by 2050 (World Bank), while warming toward +2°C pushes staple crops across nonlinear physiological heat thresholds. Empirical analysis of more than 20,000 African maize trials shows that each degree-day above 30°C reduces yield by 1.0% under optimal rainfed moisture and by 1.7% under drought (Lobell et al., Nature Climate Change), while South African dryland panel data confirm a nonlinear jump from -7.86% yield loss at +1°C to -17.31% at +2°C.",
+    "Yet the same regions facing the sharpest heat exposure also hold the world’s largest closable yield gaps. While irrigated land represents 20% of global farmland and produces 40% of global food—typically doubling yields—only 6% of Sub-Saharan African farmland is irrigated (World Bank), and average maize yields across 18 major African producers range from 0.6 to 3.7 t/ha against a 5.5 t/ha global average (FAOSTAT/CGIAR).",
+    "Evaluating a three-pillar adaptation bundle—drought- and heat-tolerant seed diffusion (12:1 to 17:1 R&D benefit-cost ratio; +20%–30% yield under drought via CGIAR/CIMMYT), solar-powered drip irrigation (IWMI SoLAR/FAO), and low-cost soil-moisture telemetry—and pairing empirical benchmarks with an interactive 2025–2050 Yield Convergence Simulator, this report outlines how Sub-Saharan Africa and South Asia can achieve durable yield convergence despite +2°C warming."
+  ],
+  "jel": "Q16, Q54, Q15, O13, Q25 — agricultural R&D and technology; climate economics; land and water management; economic development and agriculture; water resources",
+  "method": "Applied agronomy and adaptation-economics synthesis anchored to the H Heuristics Economic Research Glossary (DOI 10.5281/zenodo.24697506) and drawing on Lobell et al. (Nature Climate Change), South African dryland maize panel estimates (IDEAS/RePEc), PMC global crop temperature-threshold synthesis (2025), CGIAR/CIMMYT Drought Tolerant Maize for Africa (DTMA) ROI assessments, World Bank Water for Food, and IWMI SoLAR / FAO solar irrigation programs (2018–2026). Table 1 compares ROI, yield gain, and groundwater safeguards across four adaptation levers; Figure 1 plots verified yield-gap, irrigation-share, and heat-sensitivity benchmarks; Figure 2 is a deterministic 2025–2050 staple yield simulator under +2°C warming. Interactive outputs are analytical illustrations, not crop-model forecasts.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-03",
+  "updated": "2026-12-03",
+  "readingTime": 9,
+  "charts": true,
+  "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
+  "themeColor": "#4d7c0f",
+  "topics": [
+    "Climate Adaptation",
+    "Emerging Markets",
+    "Technology",
+    "Development Finance",
+    "Environment & Biodiversity"
+  ],
+  "keywords": [
+    "heat-tolerant crops",
+    "drought-tolerant maize",
+    "precision irrigation",
+    "solar drip irrigation",
+    "soil-moisture telemetry",
+    "yield convergence",
+    "Sub-Saharan Africa",
+    "South Asia",
+    "adaptation economics",
+    "H Heuristics",
+    "Hunter Hughes"
+  ],
+  "sections": [
+    { "id": "abstract", "label": "Abstract" },
+    { "id": "heat", "label": "1. Heat Stress" },
+    { "id": "gap", "label": "2. Yield Gap" },
+    { "id": "bundle", "label": "3. ROI Bundle" },
+    { "id": "benchmarks", "label": "4. Benchmarks" },
+    { "id": "model", "label": "5. Simulator" },
+    { "id": "policy", "label": "6. Blueprint" },
+    { "id": "references", "label": "References" }
+  ],
+  "highlights": [
+    { "value": "-17.3% at +2°C", "label": "Dryland maize faces nonlinear heat losses (-7.9% at +1°C jumping to -17.3% at +2°C), amplified 70% by drought" },
+    { "value": "6% Irrigated", "label": "Only 6% of Sub-Saharan African farmland is irrigated vs. 20% globally (which produces 40% of world food)" },
+    { "value": "12:1–17:1 ROI", "label": "CGIAR drought-tolerant maize breeding delivers 12:1–17:1 benefit-cost ratios and +20%–30% drought yields" },
+    { "value": "Moisture Shield", "label": "Solar drip + soil-moisture telemetry cuts the 30°C+ heat penalty while protecting South Asian aquifers" }
+  ]
+}
