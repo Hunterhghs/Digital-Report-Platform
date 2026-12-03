@@ -1,0 +1,58 @@
+{
+  "number": "2026-125",
+  "title": "Parametric Disaster Insurance and Pre-Positioned Catastrophe Finance",
+  "subtitle": "How satellite-triggered payouts, regional risk pools, contingent credit lines, and DPI cash rails compress post-disaster recovery from months to days",
+  "strapline": "After a cyclone, drought, or flood, liquidity arriving in 14 days prevents distress asset sales and child stunting—whereas humanitarian aid arriving six months later finances prolonged poverty.",
+  "dek": "Total global disaster costs now surpass $2 trillion annually including indirect cascades (UNDRR/World Bank, 2026), yet only 1.2% of donor crisis financing is pre-arranged and low-income countries receive less than 7% of global pre-arranged finance. Drawing on CCRIF SPC (82 payouts within 14 days), African Risk Capacity, World Bank Cat DDOs, and the Centre for Disaster Protection (2025), this report quantifies the economic return of rapid parametric liquidity—paired with an interactive 24-Month Post-Shock Recovery Simulator.",
+  "abstract": [
+    "Post-disaster finance in developing economies suffers from a severe timing failure. While annual direct global disaster losses exceed USD 180–200 billion—and total economic costs surpass USD 2 trillion when indirect cascades are included (UNDRR/World Bank, 2026)—the Centre for Disaster Protection’s State of Pre-Arranged Financing for Disasters 2025 shows that international pre-arranged financing (PAF) still represents only 1.2% of development partners’ total crisis financing. Even as total international PAF hit a record USD 9.4 billion and payouts more than doubled since 2023, low-income countries (LICs) and fragile settings receive less than 7% of global PAF.",
+    "Waiting four to nine months for ad-hoc humanitarian appeals forces storm- and drought-hit households into irreversible coping strategies—selling livestock and tools, pulling children from school, and cutting caloric intake—while forcing finance ministries into costly emergency borrowing. Satellite- and sensor-triggered parametric insurance breaks that trap by tying automatic payouts to objective hazard indices (wind speed, rainfall deficit, or ground acceleration) rather than slow damage audits. Since 2007, CCRIF SPC has expanded coverage to USD 1.8 billion across 39 sovereign and utility members and delivered all 82 payouts—totaling USD 483 million, including USD 91.9 million to Jamaica after Hurricane Melissa (2025) and USD 17.4 million to Panama after its October 2026 earthquake—within 14 days.",
+    "Evaluating layered catastrophe-finance architecture (contingency reserves, World Bank Cat DDOs, climate-resilient debt clauses, and regional parametric pools like CCRIF and ARC) alongside DPI household payout rails and an interactive 24-Month Post-Shock Recovery Simulator, this report outlines five priorities for closing the LIC pre-arranged finance gap."
+  ],
+  "jel": "G22, Q54, H84, O16, F34 — insurance; climate economics; disaster aid and fiscal resilience; financial markets in development; international lending",
+  "method": "Applied disaster-risk-financing synthesis anchored to the H Heuristics Economic Research Glossary (DOI 10.5281/zenodo.24697506) and drawing on Centre for Disaster Protection (The State of Pre-Arranged Financing for Disasters 2025, Dec 2025), CCRIF SPC 2025–2026 payout and coverage disclosures (Sept–Oct 2026), African Risk Capacity (ARC) 2025–2026 payout announcements, and World Bank IEG Cat DDO evaluation (June 2026). Table 1 maps a four-tier sovereign catastrophe-finance risk-layering stack; Figure 1 plots verified 2025–2026 pre-arranged finance and CCRIF benchmarks; Figure 2 is a deterministic 24-month post-disaster recovery simulator comparing rapid parametric-plus-DPI liquidity against slow ex-post aid. Interactive outputs are analytical illustrations, not actuarial quotes.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-03",
+  "updated": "2026-12-03",
+  "readingTime": 9,
+  "charts": true,
+  "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
+  "themeColor": "#3730a3",
+  "topics": [
+    "Systemic Risk",
+    "Climate Adaptation",
+    "Development Finance",
+    "Emerging Markets",
+    "Institutions & Governance"
+  ],
+  "keywords": [
+    "parametric disaster insurance",
+    "pre-positioned catastrophe finance",
+    "CCRIF SPC",
+    "African Risk Capacity",
+    "Cat DDO",
+    "climate-resilient debt clauses",
+    "basis risk",
+    "shock-responsive social protection",
+    "polycrisis resilience",
+    "H Heuristics",
+    "Hunter Hughes"
+  ],
+  "sections": [
+    { "id": "abstract", "label": "Abstract" },
+    { "id": "timing", "label": "1. Late Aid" },
+    { "id": "parametric", "label": "2. 14-Day Rule" },
+    { "id": "layering", "label": "3. Risk Stack" },
+    { "id": "benchmarks", "label": "4. Benchmarks" },
+    { "id": "model", "label": "5. Simulator" },
+    { "id": "policy", "label": "6. Blueprint" },
+    { "id": "references", "label": "References" }
+  ],
+  "highlights": [
+    { "value": "14 Days", "label": "All 82 CCRIF SPC parametric payouts ($483M total, incl. $91.9M to Jamaica) arrived within 14 days of impact" },
+    { "value": "1.2% Pre-Set", "label": "Only 1.2% of donor crisis financing is pre-arranged; 98.8% remains slow ex-post relief (Centre for Disaster Protection)" },
+    { "value": "<7% to LICs", "label": "Low-income and fragile nations receive under 7% of global pre-arranged finance despite highest exposure" },
+    { "value": "$2T+ Total", "label": "Global disaster costs surpass $2T/yr including indirect economic cascades (UNDRR/World Bank 2026)" }
+  ]
+}
