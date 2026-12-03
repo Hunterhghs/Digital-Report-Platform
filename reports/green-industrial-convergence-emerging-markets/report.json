@@ -1,0 +1,58 @@
+{
+  "number": "2026-113",
+  "title": "Green Industrial Convergence: Low-Carbon Steel, Cement, and Ammonia in Emerging Markets",
+  "subtitle": "How emerging economies can build cities, factories, and food security without locking in forty years of high-carbon industrial assets",
+  "strapline": "Because emerging markets will build most of the twenty-first century’s new steel mills, cement kilns, and fertilizer plants, industrial decarbonization is fundamentally a question of greenfield economics.",
+  "dek": "Steel, cement, and ammonia form the physical backbone of urban infrastructure and agricultural yields—and together represent the hardest-to-abate core of global industrial emissions. Drawing on 2025–2026 IEA, Climate Analytics, RMI, and Transition Asia benchmarks, this report maps the greenfield economics of H2-DRI steel, LC3 cement, and renewable ammonia across emerging markets, paired with an interactive 2025–2050 Green Industrial Convergence Simulator.",
+  "abstract": [
+    "Green Industrial Convergence—an applied pillar of H Heuristics’ Clean Economic Convergence framework—examines how emerging market and developing economies (EMDEs) can expand heavy-industrial output for urbanization, infrastructure, and food security while bypassing carbon-intensive legacy production routes. Unlike advanced economies retrofitting aging industrial fleets, emerging economies are commissioning greenfield capacity at massive scale: India alone accounts for 42% of all steelmaking capacity under development globally (357 Mtpa in the pipeline), while global cement demand stands near 3,950 Mt and faces continued growth across South Asia and Sub-Saharan Africa.",
+    "Across steel, cement, and ammonia, technological pathways are diverging sharply in near-term bankability. Limestone calcined clay cement (LC3) already cuts carbon intensity by up to 40% using abundant local materials and national standards such as India’s IS 18189; greenfield hydrogen-ready direct reduced iron (DRI-EAF) can narrow green steel cost premiums to 6%–13% under favorable renewable power and carbon-pricing regimes (Transition Asia & TERI, 2026); meanwhile, electrolytic ammonia still carries a roughly 3× global average cost multiple before policy support compared with a 30% premium for CCS-based routes (IEA, 2025), making targeted high-irradiance hubs and improved nitrogen use efficiency essential.",
+    "Synthesizing comparative technical-economic pathways across all three materials, plotting verified 2025–2026 decarbonization levers, and introducing an interactive 2025–2050 Green Industrial Convergence Simulator, this report details how blended finance, green public procurement, and trade-aligned standards turn emerging economies into low-carbon industrial hubs."
+  ],
+  "jel": "L61, L65, Q55, O14, F18 — metals and metal products; chemicals and fertilizers; technological innovation and environment; industrialization; trade and environment",
+  "method": "Applied industrial-economics synthesis anchored to the H Heuristics Economic Research Glossary (DOI 10.5281/zenodo.24697506) and drawing on IEA Energy Technology Perspectives (2026), IEA World Energy Outlook (2026), IEA Breakthrough Agenda Report: Fertilisers (2025), Climate Analytics Industrial Decarbonisation Benchmarks (2026), Transition Asia & TERI Green DRI Economics in India (2026), and RMI LC3 Cement Analysis. Table 1 compares technical-economic parameters across steel, cement, and ammonia; Figure 1 plots verified 2025–2026 industrial decarbonization and pipeline benchmarks; Figure 2 is a deterministic 2025–2050 accounting simulator illustrating how renewable power costs, green procurement/carbon pricing, and material circularity shift low-carbon industrial share and green premiums. Interactive outputs are analytical illustrations, not forecasts.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-03",
+  "updated": "2026-12-03",
+  "readingTime": 10,
+  "charts": true,
+  "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
+  "themeColor": "#1d4ed8",
+  "topics": [
+    "Energy Transition",
+    "Emerging Markets",
+    "Infrastructure",
+    "Development Finance",
+    "Technology"
+  ],
+  "keywords": [
+    "green industrial convergence",
+    "low-carbon steel",
+    "H2 DRI EAF",
+    "LC3 cement",
+    "clinker ratio",
+    "green ammonia",
+    "emerging markets",
+    "industrial decarbonization",
+    "CBAM",
+    "H Heuristics",
+    "Hunter Hughes"
+  ],
+  "sections": [
+    { "id": "abstract", "label": "Abstract" },
+    { "id": "imperative", "label": "1. Greenfield" },
+    { "id": "pathways", "label": "2. Pathways" },
+    { "id": "comparison", "label": "3. Economics" },
+    { "id": "benchmarks", "label": "4. Benchmarks" },
+    { "id": "model", "label": "5. Simulator" },
+    { "id": "policy", "label": "6. Blueprint" },
+    { "id": "references", "label": "References" }
+  ],
+  "highlights": [
+    { "value": "42% Pipeline", "label": "India alone accounts for 42% of global steelmaking capacity under development (357 Mtpa)" },
+    { "value": "Up to 40% Cut", "label": "Limestone calcined clay cement (LC3) cuts carbon intensity up to 40% using abundant local clays" },
+    { "value": "6%–13% Premium", "label": "Greenfield DRI-EAF steel premiums in India can narrow to 6%–13% with low-cost power and carbon pricing" },
+    { "value": "80% H2 Surge", "label": "Global low-emissions hydrogen investment rose 80% YoY to nearly $8B in 2025 (IEA ETP 2026)" }
+  ]
+}
