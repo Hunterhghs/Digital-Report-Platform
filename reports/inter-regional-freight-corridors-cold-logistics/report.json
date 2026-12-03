@@ -1,0 +1,58 @@
+{
+  "number": "2026-124",
+  "title": "Inter-Regional Freight Corridors and Cold Logistics in Africa and South Asia",
+  "subtitle": "How rail electrification, port digitization, customs harmonization, and solar cold chains collapse internal trade costs and curb post-harvest food inflation",
+  "strapline": "When internal trade costs are several times higher than in East Asia or Europe, farmers cannot reach nearby cities and manufacturers cannot achieve regional scale—making freight corridors and cold logistics core macroeconomic infrastructure.",
+  "dek": "Intra-African trade remains stuck near 15% of total commerce—versus 58% in Asia and over 70% in Europe—while 96% of Sub-Saharan African food loss occurs post-harvest before reaching retail. Drawing on World Bank AfCFTA and CPPI 2025 benchmarks, FAO (2026), and India’s Dedicated Freight Corridor milestones, this report evaluates electrified rail, digital ports, customs reform, and cold chains—paired with an interactive Corridor Cost & Cold-Logistics Simulator.",
+  "abstract": [
+    "High internal transport costs, border dwell times, and missing refrigeration silently fragment markets across Africa and South Asia. Intra-African commerce accounts for just 15%–16% of total continental trade—compared with 58%–60% in Asia and over 70% in Europe—trapping economies in raw-commodity exports while inflating domestic food prices. Simultaneously, FAO data (March 2026) show 526 million tonnes of food (~12% of global output) lost or wasted due to insufficient refrigeration, with 96% of Sub-Saharan African food loss and over 40% of Asian food loss occurring post-harvest along storage and transport corridors.",
+    "Empirical evidence shows that hard-and-soft corridor integration delivers massive convergence gains. World Bank modeling of the African Continental Free Trade Area (AfCFTA) estimates USD 450 billion in regional income gains (+7%) and an 81% surge in intra-continental trade by 2035—with 65% of the payoff (USD 292 billion) driven by customs harmonization and trade facilitation rather than tariff cuts alone. In South Asia, India’s electrified Dedicated Freight Corridors (DFC) reached a record 14,659 monthly freight trains in October 2026, with multimodal Trucks-on-Trains (ToT) slashing 636-km transit times by 60% from 30 hours by road to 12 hours by electrified rail.",
+    "Evaluating electrified rail corridors, port digitization (World Bank CPPI 2025), one-stop customs harmonization, and solar-powered cold chains—and pairing verified benchmarks with an interactive 2025–2040 Corridor Logistics Cost Simulator—this report details five priorities for turning fragmented regional markets into integrated, climate-resilient trade networks."
+  ],
+  "jel": "R41, F15, O18, Q13, L92 — transportation economics; economic integration; regional infrastructure; agricultural markets; railroads and freight",
+  "method": "Applied trade-logistics and infrastructure-economics synthesis anchored to the H Heuristics Economic Research Glossary (DOI 10.5281/zenodo.24697506) and drawing on World Bank AfCFTA Economic Impact Modeling, World Bank & S&P Global Container Port Performance Index (CPPI 2025, published June 2026), DFCCIL & PIB India Dedicated Freight Corridor 2026 operational disclosures, and FAO Cold-Chain & Post-Harvest Loss assessments (March 2026). Table 1 maps four corridor and cold-logistics levers; Figure 1 plots verified intra-regional trade, transit-time, and food-loss benchmarks; Figure 2 is a deterministic 2025–2040 Corridor Cost & Cold-Logistics Simulator. Interactive outputs are analytical illustrations, not trade-model forecasts.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-03",
+  "updated": "2026-12-03",
+  "readingTime": 9,
+  "charts": true,
+  "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
+  "themeColor": "#1e3a5f",
+  "topics": [
+    "Infrastructure",
+    "Emerging Markets",
+    "Energy Transition",
+    "Climate Adaptation",
+    "Institutions & Governance"
+  ],
+  "keywords": [
+    "inter-regional freight corridors",
+    "cold logistics",
+    "AfCFTA",
+    "Dedicated Freight Corridor",
+    "rail electrification",
+    "port digitization",
+    "customs harmonization",
+    "post-harvest food loss",
+    "Africa South Asia trade",
+    "H Heuristics",
+    "Hunter Hughes"
+  ],
+  "sections": [
+    { "id": "abstract", "label": "Abstract" },
+    { "id": "fragmentation", "label": "1. Fragmentation" },
+    { "id": "accelerators", "label": "2. Four Levers" },
+    { "id": "matrix", "label": "3. Economics" },
+    { "id": "benchmarks", "label": "4. Benchmarks" },
+    { "id": "model", "label": "5. Simulator" },
+    { "id": "policy", "label": "6. Blueprint" },
+    { "id": "references", "label": "References" }
+  ],
+  "highlights": [
+    { "value": "$292B / $450B", "label": "65% of AfCFTA’s $450B income gain comes from customs harmonization & red-tape reduction, not tariffs (World Bank)" },
+    { "value": "15% vs. 58%", "label": "Intra-African trade sits near 15% vs. 58% in Asia and >70% in Europe—with +81% upside under AfCFTA" },
+    { "value": "-60% Transit", "label": "India’s electrified Western DFC Trucks-on-Trains cut 636 km freight transit from ~30 hrs by road to 12 hrs" },
+    { "value": "96% Upstream", "label": "96% of Sub-Saharan African food loss occurs post-harvest; 526M tonnes globally are lost to missing refrigeration (FAO)" }
+  ]
+}
