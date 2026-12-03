@@ -1,0 +1,57 @@
+{
+  "number": "2026-116",
+  "title": "The Economics of Biological & Cognitive Capital: Clean Air, Nutrition, and Lead Elimination",
+  "subtitle": "Why protecting developing brains and bodies from PM2.5 pollution, undernutrition, and lead exposure delivers the highest economic returns in global development",
+  "strapline": "Schooling and technology cannot compound on top of damaged biological foundations; clean air, early nutrition, and lead elimination are core macroeconomic infrastructure.",
+  "dek": "Economic growth models routinely measure human capital by years of schooling while ignoring the biological substrate of learning and labor productivity. Drawing on World Bank, Lancet Planetary Health, and UNICEF Partnership for a Lead-Free Future evidence, this report quantifies the multitrillion-dollar drag of lead exposure ($6.0T), PM2.5 pollution ($8.1T), and undernutrition, and models how low-cost preventive interventions generate 23:1 to 40:1+ returns through 2050.",
+  "abstract": [
+    "Biological and cognitive capital—the physiological health, neurodevelopmental integrity, and sustained cognitive capacity of a population—forms the hidden foundation of long-run economic growth. Within H Heuristics’ Human Vulnerability Reduction Economics (HVRE) and Intersectoral Development Multipliers frameworks, preventing early-life neurotoxic, nutritional, and respiratory damage is among the highest-return macroeconomic investments available to emerging economies.",
+    "Recent global modeling reveals staggering hidden losses. Lead exposure costs an estimated USD 6.0 trillion globally (6.9% of global GDP, and over 10% of GDP in low- and middle-income countries), erasing 765 million IQ points in children under five—95.3% of them in LMICs—and cutting lifetime earnings by up to 12% (Larsen & Sánchez-Triana, Lancet Planetary Health, 2023; World Bank). Fine particulate air pollution (PM2.5) imposes USD 8.1 trillion in annual health damages (6.1% of global GDP; World Bank), while child undernutrition leaves 148 million children stunted and drives USD 21 trillion in decade-scale productivity losses (World Bank Investment Framework for Nutrition, 2024).",
+    "Crucially, these losses are overwhelmingly preventable at modest fiscal cost: scaling high-impact nutrition generates USD 2.4 trillion in economic benefits at a 23:1 benefit-cost ratio (40.3:1 for stunting), while UNICEF’s Partnership for a Lead-Free Future estimates that USD 1.6 billion over 15 years—roughly $2 per child—can end childhood lead poisoning as a public health threat by 2040. Pairing comparative benefit-cost benchmarks with an interactive 2025–2050 Biological & Cognitive Capital Simulator, this report sets out a five-point policy blueprint."
+  ],
+  "jel": "I15, Q53, O15, J24, H51 — health and economic development; air pollution and toxics; human resources and human development; human capital; public health expenditure",
+  "method": "Applied human-capital and environmental-economics synthesis anchored to the H Heuristics Economic Research Glossary (DOI 10.5281/zenodo.24697506) and drawing on Larsen & Sánchez-Triana (Lancet Planetary Health, 2023), World Bank (A World Without Lead; Investment Framework for Nutrition 2024; The Global Health Cost of PM2.5 Air Pollution), and UNICEF Partnership for a Lead-Free Future (2025–2026). Table 1 compares economic burdens, primary sources, and benefit-cost ratios across lead elimination, early nutrition, and clean air; Figure 1 plots verified World Bank and Lancet benefit-cost ratios and macroeconomic burden indicators; Figure 2 is a deterministic 2025–2050 accounting simulator illustrating how combined investments preserve childhood IQ, lift lifetime earnings, and compound national human capital. Interactive outputs are analytical illustrations, not forecasts.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-03",
+  "updated": "2026-12-03",
+  "readingTime": 9,
+  "charts": true,
+  "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
+  "themeColor": "#15803d",
+  "topics": [
+    "Human Capital",
+    "Public Health",
+    "Emerging Markets",
+    "Development Finance",
+    "Environment & Biodiversity"
+  ],
+  "keywords": [
+    "biological capital",
+    "cognitive capital",
+    "lead elimination",
+    "PM2.5 air pollution",
+    "early childhood nutrition",
+    "stunting",
+    "human capital economics",
+    "benefit-cost ratio",
+    "H Heuristics",
+    "Hunter Hughes"
+  ],
+  "sections": [
+    { "id": "abstract", "label": "Abstract" },
+    { "id": "foundation", "label": "1. Capital" },
+    { "id": "threats", "label": "2. Three Drags" },
+    { "id": "economics", "label": "3. Returns" },
+    { "id": "benchmarks", "label": "4. Benchmarks" },
+    { "id": "model", "label": "5. Simulator" },
+    { "id": "policy", "label": "6. Blueprint" },
+    { "id": "references", "label": "References" }
+  ],
+  "highlights": [
+    { "value": "$6.0T Lead", "label": "Global lead exposure costs $6.0T/yr (6.9% of GDP) and erases 765M IQ points in children under 5 (Lancet)" },
+    { "value": "$8.1T PM2.5", "label": "Fine particulate air pollution imposes $8.1T in annual health damages—6.1% of global GDP (World Bank)" },
+    { "value": "23:1 Return", "label": "Scaling high-impact nutrition generates $23 per $1 invested—and 40.3:1 for stunting reduction (World Bank 2024)" },
+    { "value": "$2 / Child", "label": "Investing $1.6B over 15 years (<15¢/child/yr) can end childhood lead poisoning in LMICs by 2040 (UNICEF PLF)" }
+  ]
+}
