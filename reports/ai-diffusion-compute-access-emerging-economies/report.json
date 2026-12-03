@@ -1,0 +1,58 @@
+{
+  "number": "2026-114",
+  "title": "AI Diffusion and Compute Access in Emerging Economies",
+  "subtitle": "How collapsing inference costs and open-weight models collide with extreme GPU concentration—and how shared compute pools, clean power, and vernacular SLMs unlock broad-based AI convergence",
+  "strapline": "Software intelligence is rapidly becoming abundant, yet the physical compute and clean megawatts that power AI remain among the most concentrated infrastructures on Earth.",
+  "dek": "Inference costs have fallen over 280-fold and open-weight models have nearly closed the frontier gap, yet hyperscaler capital expenditure exceeds $700 billion in 2026 and GPU cloud capacity remains heavily concentrated in North America, Europe, and East Asia. Drawing on 2025–2026 Stanford HAI, IEA, and UNCTAD benchmarks, this report analyzes the global compute divide and models how shared GPU infrastructure, localized small language models, and digital public rails unlock emerging-market AI diffusion through 2050.",
+  "abstract": [
+    "AI Diffusion and Compute Access in Emerging Economies applies H Heuristics’ Digital Development Economics and Innovation Diffusion Economics frameworks to the central technological paradox of the late 2020s: while algorithmic efficiency and open-weight models have dramatically lowered the cost of deploying AI, the physical compute layer—GPUs, AI factories, and reliable low-carbon power—is concentrating at historic speed.",
+    "According to the Stanford HAI AI Index (2025, 2026), inference costs for GPT-3.5-equivalent capability plunged over 280-fold between late 2022 and late 2024 while the performance gap between top closed-weight and open-weight models narrowed from 8.0% to 1.7%. Simultaneously, IEA tracking shows hyperscaler capital expenditure exceeding USD 400 billion in 2025 and rising past USD 700 billion in 2026, while Ameco Research estimates North America (41%), Asia-Pacific (28%), and Europe (23%) capture 92% of global GPU rental revenue—leaving the Middle East & Africa (5%) and Latin America (4%) at the margins.",
+    "Synthesizing five structural layers of emerging-market AI access, benchmarking regional compute shares and adoption readiness, and presenting an interactive 2025–2050 AI Diffusion & Compute Access Simulator, this report outlines how national shared GPU pools (modeled on India’s 45,000+ GPU IndiaAI Mission), clean-energy-backed data centers, and sub-7B vernacular small language models (SLMs) can prevent a permanent global compute divide."
+  ],
+  "jel": "O33, L86, O14, L96, Q41 — technological change and diffusion; information and internet services; industrialization; telecommunications and digital infrastructure; energy demand",
+  "method": "Applied digital-development synthesis anchored to the H Heuristics Economic Research Glossary (DOI 10.5281/zenodo.24697506) and drawing on Stanford HAI AI Index Reports (2025, 2026), IEA Powering Artificial Intelligence (2026), IEA Key Questions on Energy and AI (2026), UNCTAD Technology and Innovation Report (2025), and 2025–2026 GPUaaS and IndiaAI Mission infrastructure tracking. Table 1 maps five structural layers of emerging-market AI access; Figure 1 plots verified 2025–2026 global GPU rental revenue shares and emerging-market AI adoption benchmarks; Figure 2 is a deterministic 2025–2050 logistic diffusion simulator illustrating how shared compute pools, open-weight SLMs, and digital public infrastructure shift adoption and productivity outcomes. Interactive outputs are analytical illustrations, not forecasts.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-03",
+  "updated": "2026-12-03",
+  "readingTime": 9,
+  "charts": true,
+  "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
+  "themeColor": "#6d28d9",
+  "topics": [
+    "Technology",
+    "Emerging Markets",
+    "Digital Infrastructure",
+    "Innovation Diffusion",
+    "Energy Transition"
+  ],
+  "keywords": [
+    "AI diffusion",
+    "compute access",
+    "emerging economies",
+    "GPU infrastructure",
+    "open-weight models",
+    "small language models",
+    "digital development economics",
+    "IndiaAI Mission",
+    "data center power",
+    "H Heuristics",
+    "Hunter Hughes"
+  ],
+  "sections": [
+    { "id": "abstract", "label": "Abstract" },
+    { "id": "paradox", "label": "1. Paradox" },
+    { "id": "divide", "label": "2. Compute" },
+    { "id": "layers", "label": "3. Stack" },
+    { "id": "benchmarks", "label": "4. Benchmarks" },
+    { "id": "model", "label": "5. Simulator" },
+    { "id": "policy", "label": "6. Blueprint" },
+    { "id": "references", "label": "References" }
+  ],
+  "highlights": [
+    { "value": "280× Drop", "label": "Inference costs for GPT-3.5-equivalent capability fell over 280-fold in under two years (Stanford HAI)" },
+    { "value": "$700B+ CapEx", "label": "Global hyperscaler capital expenditure exceeds $700B in 2026, straining power grids worldwide (IEA)" },
+    { "value": "92% Share", "label": "North America (41%), Asia-Pacific (28%), and Europe (23%) capture 92% of global GPU rental revenue" },
+    { "value": "45,000+ GPUs", "label": "India’s shared national IndiaAI compute pool offers a scalable public-private blueprint for emerging markets" }
+  ]
+}
