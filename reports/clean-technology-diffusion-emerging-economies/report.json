@@ -1,0 +1,58 @@
+{
+  "number": "2026-112",
+  "title": "Clean Technology Diffusion in Emerging Economies",
+  "subtitle": "How falling solar, battery, and e-mobility costs collide with high capital costs—and how de-risked finance, grid storage, and modular business models unlock rapid leapfrogging",
+  "strapline": "Clean technology is no longer constrained by hardware economics in emerging markets; it is constrained by financing costs, grid bottlenecks, and distribution friction.",
+  "dek": "Solar PV, battery storage, and electric two- and three-wheelers have crossed decisive cost-competitiveness thresholds, yet diffusion across emerging economies remains sharply uneven. Drawing on 2025–2026 IEA, IRENA, and Ember benchmarks, this report analyzes the capital-cost penalty, maps five structural diffusion channels, and models how WACC compression, grid storage, and PAYGO finance accelerate clean-tech adoption through 2050.",
+  "abstract": [
+    "Clean technology diffusion in emerging market and developing economies (EMDEs) has entered a new economic phase. Utility-scale solar photovoltaic (PV) and onshore wind now undercut new fossil-fuel generation in more than 90% of newly commissioned projects globally (IRENA, 2026), utility-scale battery storage costs have fallen 93% since 2010, and clean electricity met virtually all global power demand growth in 2025 as renewables overtook coal for the first time in the modern era (Ember, 2026).",
+    "Despite favorable hardware economics, clean-tech adoption across emerging economies is sharply bifurcated. Manufacturing scale and competitive supply chains have propelled rapid uptake across China, India, Southeast Asia, and Latin America—where electric two- and three-wheelers, rooftop solar, and utility-scale renewables are scaling on steep S-curves—while Sub-Saharan Africa, home to roughly 20% of the world’s population, still attracts only about 3% of global energy investment and faces persistent clean-cooking and reliability deficits (IEA, 2026).",
+    "Synthesizing five structural bottlenecks—the cost-of-capital (WACC) penalty, grid and storage readiness, upfront household capex, local servicing ecosystems, and trade friction—and pairing empirical 2025–2026 benchmarks with an interactive 2025–2050 Clean-Tech Diffusion Simulator, this report outlines a practical institutional blueprint for converting low-cost clean hardware into broad-based Clean Economic Convergence."
+  ],
+  "jel": "Q42, Q55, O33, O13, G23 — alternative energy sources; technological innovation and environment; technology diffusion; economic development and energy; development finance",
+  "method": "Applied empirical and policy synthesis anchored to the H Heuristics Economic Research Glossary (DOI 10.5281/zenodo.24697506) and drawing on IRENA Renewable Power Generation Costs (2024, 2025), Ember Global Electricity Review (2026), IEA World Energy Investment (2025, 2026), IEA Global EV Outlook (2026), IEA Clean Cooking in Africa (2026), and the IEA Cost of Capital Observatory (2025). Table 1 maps five structural channels governing clean-tech diffusion in emerging economies; Figure 1 plots verified 2025–2026 global and emerging-market clean-tech penetration and capital-allocation benchmarks; Figure 2 is a deterministic 2025–2050 logistic diffusion simulator illustrating how WACC compression, grid storage, and PAYGO finance alter adoption trajectories and avoided fossil-fuel import exposure. Interactive outputs are analytical illustrations, not forecasts.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-03",
+  "updated": "2026-12-03",
+  "readingTime": 9,
+  "charts": true,
+  "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
+  "themeColor": "#047857",
+  "topics": [
+    "Energy Transition",
+    "Emerging Markets",
+    "Development Finance",
+    "Technology",
+    "Infrastructure"
+  ],
+  "keywords": [
+    "clean technology diffusion",
+    "emerging economies",
+    "clean economic convergence",
+    "cost of capital",
+    "WACC",
+    "solar PV",
+    "battery energy storage",
+    "electric mobility",
+    "clean cooking",
+    "H Heuristics",
+    "Hunter Hughes"
+  ],
+  "sections": [
+    { "id": "abstract", "label": "Abstract" },
+    { "id": "inflection", "label": "1. Inflection" },
+    { "id": "divergence", "label": "2. Divergence" },
+    { "id": "economics", "label": "3. Channels" },
+    { "id": "benchmarks", "label": "4. Benchmarks" },
+    { "id": "model", "label": "5. Simulator" },
+    { "id": "policy", "label": "6. Blueprint" },
+    { "id": "references", "label": "References" }
+  ],
+  "highlights": [
+    { "value": ">90% Cheaper", "label": "Over 90% of utility-scale renewables commissioned in 2025 undercut the cheapest new fossil-fuel plants (IRENA)" },
+    { "value": "93% BESS Drop", "label": "Utility-scale battery storage installed costs fell from $2,571/kWh in 2010 to $192/kWh by 2024 (IRENA)" },
+    { "value": "20% vs. 3%", "label": "Africa holds ~20% of global population yet receives only ~3% of global energy investment (IEA 2026)" },
+    { "value": "WACC Lever", "label": "Financing costs represent 20–50% of solar PV LCOE; compressing WACC unlocks rapid emerging-market scale" }
+  ]
+}
