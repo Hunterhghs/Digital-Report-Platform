@@ -1,0 +1,58 @@
+{
+  "number": "2026-121",
+  "title": "Solving the Green-Transition Skilled-Labor Bottleneck: Technical and Vocational Capacity",
+  "subtitle": "How modular vocational training, adjacent-trade cross-skilling, and portable certifications unlock physical deployment velocity for solar, grids, storage, and heat pumps",
+  "strapline": "Solar panels and LFP batteries can be shipped in weeks, but certified electricians, grid line workers, and HVAC installers take years to train—making vocational capacity the binding constraint of the clean transition.",
+  "dek": "Hardware costs for solar PV, battery storage, and heat pumps have plunged, yet physical deployment increasingly stalls in installation backlogs and grid-connection queues. Drawing on IEA World Energy Employment (2025), IRENA–ILO (2026), and LinkedIn Global Green Skills Report (2026) benchmarks, this report maps the six binding skilled trades and models how modular TVET and cross-skilling accelerate deployment velocity through 2040.",
+  "abstract": [
+    "For the first two decades of the clean energy transition, capital costs and hardware learning curves were the primary constraints on deployment. By 2025–2026, those constraints have shifted decisively to human execution capacity. According to the IEA’s World Energy Employment 2025—surveying more than 700 energy firms, trade unions, and educators—skilled trade roles represent roughly 25% of global energy employment yet face the most acute shortages across the entire sector, led by six occupations: electricians, grid line workers, solar PV installers, pipe and gas fitters, welders, and HVAC/heat-pump installers.",
+    "Labour-market data confirm a widening structural imbalance. Clean-energy infrastructure employs roughly 50% more construction-related workers than the broader energy industry average, competing directly with housing, industrial, and AI data-center buildouts (IEA, 2025). Meanwhile, LinkedIn’s October 2026 Global Green Skills Report shows green hiring growing 25% year-on-year—nearly twice the 13% growth in green talent supply—while 62% of workers express willingness to take on green work yet only 15% receive employer training. With global renewable energy jobs reaching at least 16.6 million alongside 582 GW of annual additions (IRENA & ILO, 2026), legacy 3- to 4-year vocational pipelines cannot keep pace.",
+    "Evaluating modular competency-based TVET, rapid cross-skilling bridges for adjacent trades, dual industry apprenticeships, and portable digital credentials—and pairing verified benchmarks with an interactive 2025–2040 Deployment Velocity Simulator—this report outlines how emerging and advanced economies alike can break the skilled-labor bottleneck."
+  ],
+  "jel": "J24, I25, Q42, O15, J21 — human capital and skills; education and economic development; renewable energy; human resources; labor force",
+  "method": "Applied labor-market and workforce-development synthesis anchored to the H Heuristics Economic Research Glossary (DOI 10.5281/zenodo.24697506) and drawing on IEA World Energy Employment (2024, 2025), IRENA & ILO Renewable Energy and Jobs: Annual Review 2025 (published Jan 2026), LinkedIn Global Green Skills Report (Oct 2026), ILO Skills for a Greener Future (July 2026), and World Bank/ILO/UNESCO Building Better Formal TVET Systems. Table 1 maps five modular TVET and workforce-scaling mechanisms; Figure 1 plots verified 2025–2026 green-skills demand, supply, and training-gap benchmarks; Figure 2 is a deterministic 2025–2040 Deployment Velocity Simulator illustrating how modular training compression, employer upskilling, and broader workforce inclusion expand certified technician throughput. Interactive outputs are analytical illustrations, not labor forecasts.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-03",
+  "updated": "2026-12-03",
+  "readingTime": 9,
+  "charts": true,
+  "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
+  "themeColor": "#1e40af",
+  "topics": [
+    "Human Capital",
+    "Energy Transition",
+    "Infrastructure",
+    "Emerging Markets",
+    "Institutions & Governance"
+  ],
+  "keywords": [
+    "green-transition skilled labor",
+    "TVET",
+    "vocational training",
+    "electricians shortage",
+    "HVAC technicians",
+    "grid engineers",
+    "modular micro-credentials",
+    "green skills gap",
+    "clean energy jobs",
+    "H Heuristics",
+    "Hunter Hughes"
+  ],
+  "sections": [
+    { "id": "abstract", "label": "Abstract" },
+    { "id": "bottleneck", "label": "1. Bottleneck" },
+    { "id": "trades", "label": "2. Six Trades" },
+    { "id": "tvet", "label": "3. Modular TVET" },
+    { "id": "benchmarks", "label": "4. Benchmarks" },
+    { "id": "model", "label": "5. Simulator" },
+    { "id": "policy", "label": "6. Blueprint" },
+    { "id": "references", "label": "References" }
+  ],
+  "highlights": [
+    { "value": "2× Demand Gap", "label": "Green hiring grew +25% YoY in 2026 vs. just +13% growth in green talent supply (LinkedIn 2026)" },
+    { "value": "62% vs. 15%", "label": "62% of workers want more green work, yet only 15% receive employer-sponsored training (LinkedIn 2026)" },
+    { "value": "6 Core Trades", "label": "Electricians, line workers, solar installers, HVAC techs, welders & pipefitters top global energy shortages (IEA)" },
+    { "value": "16.6M+ Jobs", "label": "Global renewable energy employment hit at least 16.6M alongside a record 582 GW added (IRENA–ILO 2026)" }
+  ]
+}
