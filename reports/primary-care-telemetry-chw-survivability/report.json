@@ -1,0 +1,58 @@
+{
+  "number": "2026-122",
+  "title": "Primary Care Telemetry and Community Health Workers as a Survivability Multiplier",
+  "subtitle": "How low-cost point-of-care diagnostics, professionalized community health workers, and AI clinical copilots turn late-detection mortality into high-ROI healthspan gains",
+  "strapline": "Most preventable mortality in low-income nations is not caused by incurable diseases—it is caused by detecting treatable hypertension, sepsis, and obstetric emergencies hours or years too late.",
+  "dek": "An estimated 1.4 billion adults live with hypertension—two-thirds in LMICs, with only 23% under control—while sepsis and obstetric emergencies remain leading drivers of avoidable loss of life. Drawing on WHO (2025), Financing Alliance for Health (10:1 CHW ROI), and the 40,000-visit Nairobi AI clinical-decision-support trial, this report models how primary-care telemetry and AI-assisted community health workers act as a Human Survivability Multiplier through 2050.",
+  "abstract": [
+    "In low- and middle-income countries (LMICs), the overwhelming share of avoidable mortality and disability arises not from exotic untreatable conditions, but from the late detection of routine, inexpensive-to-treat illnesses: uncontrolled hypertension, pediatric and maternal sepsis, and obstetric complications. According to the World Health Organization (September 2025), 1.4 billion adults aged 30–79 live with hypertension—two-thirds in LMICs—yet 44% (600 million) are completely unaware of their condition and only 23% achieve blood-pressure control, even though high blood pressure claims roughly 10 million lives annually.",
+    "Building hospital beds alone cannot close this gap under acute physician shortages. Instead, pairing professionalized, salaried community health workers (CHWs)—which deliver an estimated 10:1 economic return on investment and could save 3 million additional lives annually if Africa’s $4.4 billion community-health financing gap is closed (Financing Alliance for Health; Last Mile Health)—with low-cost point-of-care telemetry (automated blood pressure cuffs, pulse oximeters, rapid diagnostic tests, and handheld AI-guided ultrasound) and asynchronous AI clinical copilots transforms last-mile triage. In a 40,000-visit randomized primary-care study in Nairobi, Kenya (2025), clinicians using an LLM-based clinical decision-support tool cut diagnostic errors by 16%, treatment errors by 13%, and history-taking omissions by 32% with 75% clinician adoption.",
+    "Framing frontline telemetry and AI-assisted CHWs through H Heuristics’ Human Survivability Dividend and Intersectoral Development Multipliers frameworks—and pairing empirical benchmarks with an interactive 2025–2050 Survivability Simulator—this report outlines five institutional priorities for scaling integrated primary-care meshes."
+  ],
+  "jel": "I15, I18, O15, O33, H51 — health and economic development; public health policy; human development; technological diffusion; health expenditure",
+  "method": "Applied health-economics and digital-health synthesis anchored to the H Heuristics Economic Research Glossary (DOI 10.5281/zenodo.24697506) and drawing on WHO Hypertension Fact Sheet (Sept 2025) & Global Report on Hypertension, Financing Alliance for Health / Last Mile Health / Africa Frontline First CHW ROI assessments, Penda Health / Nairobi 40,000-visit AI Consult primary-care clinical trial (2025), Médecins Sans Frontières (MSF) POCUS field reports (June 2026), and Think Global Health maternity-care audits (July 2026). Table 1 maps five frontline telemetry and AI-CHW levers; Figure 1 plots verified WHO and Nairobi AI-trial benchmarks; Figure 2 is a deterministic 2025–2050 Survivability & Healthspan Simulator. Interactive outputs are analytical illustrations, not epidemiological forecasts.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-03",
+  "updated": "2026-12-03",
+  "readingTime": 9,
+  "charts": true,
+  "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
+  "themeColor": "#be185d",
+  "topics": [
+    "Public Health",
+    "Human Capital",
+    "Technology",
+    "Emerging Markets",
+    "Development Finance"
+  ],
+  "keywords": [
+    "primary care telemetry",
+    "community health workers",
+    "CHW ROI",
+    "AI clinical decision support",
+    "hypertension control",
+    "obstetric ultrasound",
+    "POCUS",
+    "sepsis detection",
+    "human survivability dividend",
+    "H Heuristics",
+    "Hunter Hughes"
+  ],
+  "sections": [
+    { "id": "abstract", "label": "Abstract" },
+    { "id": "paradox", "label": "1. Late Detection" },
+    { "id": "clinical", "label": "2. Three Gaps" },
+    { "id": "stack", "label": "3. Telemetry Stack" },
+    { "id": "benchmarks", "label": "4. Benchmarks" },
+    { "id": "model", "label": "5. Simulator" },
+    { "id": "policy", "label": "6. Blueprint" },
+    { "id": "references", "label": "References" }
+  ],
+  "highlights": [
+    { "value": "10:1 CHW ROI", "label": "Salaried, equipped community health workers deliver 10:1 returns and can save 3M+ lives/yr (Financing Alliance)" },
+    { "value": "23% Controlled", "label": "Of 1.4B adults with hypertension globally (two-thirds in LMICs), 44% are unaware and only 23% are controlled (WHO 2025)" },
+    { "value": "-16% Errors", "label": "A 40,000-visit Nairobi primary-care trial cut diagnostic errors 16% and history omissions 32% via AI decision support" },
+    { "value": "$4.4B Gap", "label": "Closing Africa’s entire $4.4B/yr community-health funding gap unlocks population-scale frontline triage" }
+  ]
+}
