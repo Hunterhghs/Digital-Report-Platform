@@ -1,0 +1,58 @@
+{
+  "number": "2026-115",
+  "title": "Digital Public Infrastructure (DPI) as an Intersectoral Development Multiplier",
+  "subtitle": "How open digital ID, instant payment rails, and consent-based data exchange compound returns across finance, clean energy, climate resilience, health, and governance",
+  "strapline": "Digital Public Infrastructure is not a single-sector IT upgrade—it is a shared public rail that lowers transaction friction across every sector of a developing economy simultaneously.",
+  "dek": "When emerging economies build open, interoperable digital ID, real-time payment rails, and consent-based data exchange as public utilities rather than walled gardens, every downstream sector—from MSME credit and PAYGO solar to emergency climate transfers and healthcare—scales faster at a fraction of the cost. Drawing on 2025–2026 UNDP, World Bank, IMF, NPCI, and Central Bank of Brazil benchmarks, this report analyzes DPI through H Heuristics’ Intersectoral Development Multipliers framework and models its compounding 2025–2050 impact.",
+  "abstract": [
+    "Digital Public Infrastructure (DPI)—comprising verifiable digital identity, interoperable fast payment systems, and consent-based data exchange—functions as an Intersectoral Development Multiplier in H Heuristics’ macroeconomic architecture. Unlike siloed e-government portals or proprietary private platforms, open public digital rails reduce identity verification, payment settlement, and information friction across multiple sectors simultaneously, turning isolated sectoral investments into mutually reinforcing economic systems.",
+    "Empirical evidence from the past decade confirms this compounding dynamic. India’s Unified Payments Interface (UPI) reached 241.6 billion annual transactions in FY2025–26—representing 85% of India’s digital payments and nearly 49% of global real-time payment volume (NPCI/PIB, 2026)—while Brazil’s Pix surpassed 170 million users (roughly 70% of the population) and 7.1 billion monthly transactions in September 2026 with zero fees for individuals and microentrepreneurs (Central Bank of Brazil, 2026). Across low- and middle-income countries (LMICs), UNDP and Dalberg estimate that financial DPI alone can accelerate economic growth by up to 33%, add USD 200–280 billion in GDP by 2030, and close credit gaps for 16–19 million MSMEs.",
+    "Mapping DPI spillovers across five core development sectors, benchmarking verified 2025–2026 population-scale indicators, and pairing the analysis with an interactive 2025–2050 DPI Intersectoral Multiplier Simulator, this report outlines five governance principles—open standards, privacy safeguards, mandated bank interoperability, offline-first inclusion, and public-private innovation layers—required to maximize DPI’s development dividend."
+  ],
+  "jel": "O33, O14, G21, H41, L86 — technological change and diffusion; industrialization; financial infrastructure; public goods; digital services",
+  "method": "Applied cross-sector synthesis anchored to the H Heuristics Economic Research Glossary (DOI 10.5281/zenodo.24697506) and Intersectoral Development Multipliers (DOI 10.5281/zenodo.24703699), drawing on UNDP & Dalberg (The Human and Economic Impact of DPI), World Bank (2025–2026 Regional DPI Assessments), IMF (2025), NPCI/PIB UPI 10-Year Statistics (2026), and Central Bank of Brazil / Princeton CITP Pix evaluations (2026). Table 1 maps DPI spillovers across five development sectors; Figure 1 plots verified 2025–2026 DPI adoption and economic-impact benchmarks; Figure 2 is a deterministic 2025–2050 accounting simulator illustrating how digital ID, fast payments, and open data exchange compound intersectoral productivity and formalization. Interactive outputs are analytical illustrations, not forecasts.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-03",
+  "updated": "2026-12-03",
+  "readingTime": 9,
+  "charts": true,
+  "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
+  "themeColor": "#b45309",
+  "topics": [
+    "Digital Infrastructure",
+    "Emerging Markets",
+    "Development Finance",
+    "Institutions & Governance",
+    "Innovation Diffusion"
+  ],
+  "keywords": [
+    "digital public infrastructure",
+    "DPI",
+    "intersectoral development multiplier",
+    "digital development economics",
+    "UPI",
+    "Pix",
+    "digital ID",
+    "fast payment systems",
+    "financial inclusion",
+    "H Heuristics",
+    "Hunter Hughes"
+  ],
+  "sections": [
+    { "id": "abstract", "label": "Abstract" },
+    { "id": "multiplier", "label": "1. Multiplier" },
+    { "id": "architecture", "label": "2. Three Rails" },
+    { "id": "spillovers", "label": "3. Five Sectors" },
+    { "id": "benchmarks", "label": "4. Benchmarks" },
+    { "id": "model", "label": "5. Simulator" },
+    { "id": "governance", "label": "6. Governance" },
+    { "id": "references", "label": "References" }
+  ],
+  "highlights": [
+    { "value": "Up to 33%", "label": "Financial DPI can accelerate LMIC economic growth by up to 33% and add $200–$280B in GDP by 2030 (UNDP)" },
+    { "value": "49% Global", "label": "India’s UPI processes 241.6B annual transactions (~49% of global real-time payment volume in 2025–26)" },
+    { "value": "170M+ Users", "label": "Brazil’s Pix reaches ~70% of the population with zero fees for individuals and microentrepreneurs" },
+    { "value": "5-Sector Lift", "label": "Shared ID, payment, and data rails compound returns across finance, clean energy, climate relief, health, and justice" }
+  ]
+}
