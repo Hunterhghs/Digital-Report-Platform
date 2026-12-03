@@ -1,0 +1,58 @@
+{
+  "number": "2026-118",
+  "title": "Grid-Scale Storage and the Phase-Out of Diesel Peaking Power in Emerging Markets",
+  "subtitle": "Quantifying the unsubsidized cash-flow crossover where hybrid solar-plus-LFP battery storage undercuts imported diesel generators and utility peaking turbines",
+  "strapline": "Emerging economies burn $30–$50 billion a year on diesel backup and peaking fuel—a foreign-exchange drain that $125/kWh LFP battery storage now undercuts on pure unsubsidized cash flow.",
+  "dek": "Across the developing world, 20–30 million backup generators and utility diesel peakers drain tens of billions in hard currency while delivering power at $0.30–$0.50+/kWh. With all-in utility LFP storage falling to $125/kWh ($65/MWh LCOS) and dispatchable solar-plus-storage reaching $0.076–$0.11/kWh, this report quantifies the exact cash-flow crossover point across utility, commercial, and remote grids—paired with an interactive 7-Year Cash-Flow Crossover Simulator.",
+  "abstract": [
+    "Developing economies carry a massive, largely hidden energy tax: the International Finance Corporation (IFC) estimates that 20 to 30 million backup diesel and petrol generators—representing 350 to 500 GW of installed capacity, over 75% of them on unreliable national grids—burn 40 to 70 billion liters of fuel annually at a cost of USD 30 to 50 billion per year. Across Africa, generator fuel alone absorbs 24% of total electricity spending while delivering just 7% of electricity service, at USD 0.30/kWh for fuel alone and USD 0.40+/kWh all-in.",
+    "By 2025–2026, lithium iron phosphate (LFP) battery energy storage systems (BESS) have crossed a decisive unsubsidized economic threshold. Ember’s global auction analysis places all-in utility-scale BESS CapEx outside China and the United States at USD 125/kWh—translating into a Levelized Cost of Storage (LCOS) of USD 65/MWh and dispatchable solar-plus-storage electricity at USD 76/MWh ($0.076/kWh) when shifting half of daily solar output overnight (or ~$0.107/kWh for 100% battery-discharged peak power). Even after a 5% stationary-demand price uptick in BloombergNEF’s December 2026 Battery Price Survey, LFP remains the lowest-cost chemistry at $88/kWh pack and $89/kWh stationary rack prices.",
+    "Evaluating the unsubsidized crossover across utility OCGT peaking turbines (such as South Africa’s Eskom fleet), commercial-industrial (C&I) factory backup, and remote island grids—and pairing verified benchmarks with an interactive 7-Year Solar+LFP vs. Diesel Cash-Flow Crossover Simulator—this report shows why financing structure, not hardware cost, is the sole remaining barrier to phasing out diesel peaking power."
+  ],
+  "jel": "Q42, Q41, L94, O13, G23 — renewable energy; energy demand and supply; electric utilities; economic development and energy; development finance",
+  "method": "Applied power-systems and project-finance synthesis anchored to the H Heuristics Economic Research Glossary (DOI 10.5281/zenodo.24697506) and drawing on IFC (The Dirty Footprint of the Broken Grid), Ember (How Cheap Is Battery Storage?, Dec 2025), BloombergNEF (2026 Battery Price Survey, Dec 2026), Eskom FY25–FY26 OCGT diesel procurement disclosures, and 2026 Lagos/Nigeria C&I diesel-vs-solar empirical cost studies (InfraSol; ENERGAIA). Table 1 maps unsubsidized crossover economics across five diesel-dependent segments; Figure 1 benchmarks unsubsidized $/kWh generation costs; Figure 2 is a deterministic 7-year cumulative cash-flow crossover simulator across diesel price, BESS CapEx, and financing WACC. Interactive outputs are analytical illustrations, not engineering quotes.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-03",
+  "updated": "2026-12-03",
+  "readingTime": 9,
+  "charts": true,
+  "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
+  "themeColor": "#c2410c",
+  "topics": [
+    "Energy Transition",
+    "Infrastructure",
+    "Emerging Markets",
+    "Development Finance",
+    "Systemic Risk"
+  ],
+  "keywords": [
+    "grid-scale storage",
+    "LFP battery storage",
+    "BESS",
+    "diesel peaking power",
+    "backup generators",
+    "LCOS",
+    "solar plus storage",
+    "emerging markets",
+    "energy as a service",
+    "H Heuristics",
+    "Hunter Hughes"
+  ],
+  "sections": [
+    { "id": "abstract", "label": "Abstract" },
+    { "id": "diesel", "label": "1. Diesel Tax" },
+    { "id": "lfp", "label": "2. LFP Drop" },
+    { "id": "segments", "label": "3. Crossover" },
+    { "id": "benchmarks", "label": "4. Benchmarks" },
+    { "id": "model", "label": "5. Simulator" },
+    { "id": "policy", "label": "6. Blueprint" },
+    { "id": "references", "label": "References" }
+  ],
+  "highlights": [
+    { "value": "$30–$50B/yr", "label": "Developing countries spend $30–$50B annually burning 40–70B liters of backup generator fuel (IFC)" },
+    { "value": "$125 / kWh", "label": "All-in utility-scale LFP BESS CapEx outside China/US yields $65/MWh LCOS and $76/MWh dispatchable solar (Ember)" },
+    { "value": "1.5–3.5 Yrs", "label": "Unsubsidized C&I solar-plus-LFP payback against diesel backup in weak-grid emerging markets" },
+    { "value": "88% Fuel", "label": "Diesel’s lifecycle cost is ~88% recurring fuel, whereas solar+BESS is upfront CapEx—making finance the key unlock" }
+  ]
+}
