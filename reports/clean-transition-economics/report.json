@@ -1,0 +1,57 @@
+{
+  "number": "2026-154",
+  "title": "Clean Transition Economics: Formalizing the Subfield, Core Mechanisms, and Global Capital Pathways",
+  "subtitle": "Establishing an integrative economic subfield studying the processes, investment mechanisms, technological learning curves, and institutional transformations underpinning the global shift toward cleaner, resource-efficient economic systems",
+  "strapline": "With $2.2 trillion flowing to clean energy in 2026, >90% of new renewables beating fossil power, and electrification slashing primary-to-useful energy waste, the clean transition has shifted from environmental compliance to macroeconomic transformation.",
+  "dek": "Establishing Clean Transition Economics as a dedicated subfield within the H Heuristics research architecture, this digital report sets out its formal definition, eight-sector scope beyond decarbonization, six core analytical mechanisms, 2025–2026 IEA/IRENA/BloombergNEF empirical inflection points, and an interactive 2026–2040 Clean Transition Economics Simulator.",
+  "abstract": [
+    "Clean Transition Economics is an emerging field of economic analysis focused on the economic mechanisms, incentives, investments, and development pathways underpinning the global transition toward cleaner, more sustainable, and resource-efficient economic systems. Formally defined here as the study of the economic processes, policies, investment mechanisms, technological developments, institutional arrangements, and market transformations that facilitate the shift from carbon-intensive, resource-intensive, and environmentally harmful systems toward cleaner, more sustainable, efficient, and resilient alternatives, the subfield extends well beyond power-sector decarbonization to encompass energy, industry, transportation, agriculture, construction, digital infrastructure, resource management, and technological innovation.",
+    "Where traditional environmental economics centers on pricing negative externalities and energy economics analyzes commodity fuel markets, Clean Transition Economics examines how economies achieve environmental improvement while maintaining or accelerating growth, expanding development opportunities, improving living standards, and reducing systemic vulnerabilities. Anchored in 2025–2026 empirical milestones—IEA World Energy Investment 2026 ($2.2 trillion in clean energy investment, nearly double fossil-fuel supply spending), IRENA 2026 (>90% of new utility-scale renewables beating the cheapest fossil alternative and avoiding $480 billion in 2025 fuel costs), BloombergNEF December 2026 ($117/kWh global battery pack prices; $88/kWh in China), and IEA’s useful-energy accounting (670 EJ primary energy yielding only 275 EJ of useful energy in 2025)—the report formalizes the subfield’s six analytical pillars.",
+    "Diagnosing the persistent regional capital divide (where China, the United States, and the European Union account for nearly $2.0 trillion of 2026 energy investment while Africa and Southeast Asia receive $110 billion and $105 billion respectively), this report connects Clean Transition Economics directly to H Heuristics’ The Clean Transition and Clean Economic Convergence frameworks and provides an interactive 2026–2040 Clean Transition Economics Simulator."
+  ],
+  "jel": "O44, Q42, Q55, O11, O33 — environment and growth; alternative energy sources; clean technological innovation; macroeconomic development; technological diffusion",
+  "method": "Subfield-establishment framework building on Hunter Hughes (2026), The Clean Transition (H Heuristics Zenodo DOIs 10.5281/zenodo.24697905, 10.5281/zenodo.24742996, and 10.5281/zenodo.24744597) and synthesizing verified 2025–2026 empirical benchmarks from IEA World Energy Investment 2026, IEA Electrification (Sept 2026), IEA Useful Energy Commentary (Nov 2026), IRENA Renewable Power Generation Costs in 2025 (July 2026), and BloombergNEF Lithium-Ion Battery Pack Price Survey (Dec 2026). Table 1 maps the six core analytical mechanisms of Clean Transition Economics; Figure 1 plots verified 2026 regional energy investment totals (IEA, USD Billions); Figure 2 is a deterministic 2026–2040 Clean Transition Economics Simulator illustrating avoided fuel-bill trajectories and useful-energy efficiency gains.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-04",
+  "updated": "2026-12-04",
+  "readingTime": 10,
+  "charts": true,
+  "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
+  "themeColor": "#065f46",
+  "topics": [
+    "Clean Transition Economics",
+    "Energy Transition",
+    "Clean Economic Convergence",
+    "Industrial Modernization",
+    "Development Economics"
+  ],
+  "keywords": [
+    "Clean Transition Economics",
+    "The Clean Transition",
+    "useful energy efficiency",
+    "clean energy investment",
+    "renewable LCOE",
+    "battery pack learning curve",
+    "Clean Economic Convergence",
+    "electrification economics",
+    "Hunter Hughes",
+    "H Heuristics"
+  ],
+  "sections": [
+    { "id": "abstract", "label": "Abstract" },
+    { "id": "definition", "label": "1. Definition" },
+    { "id": "pillars", "label": "2. Six Mechanisms" },
+    { "id": "evidence", "label": "3. Capital & Costs" },
+    { "id": "efficiency", "label": "4. Useful Energy" },
+    { "id": "simulator", "label": "5. Simulator" },
+    { "id": "agenda", "label": "6. Research Agenda" },
+    { "id": "references", "label": "References" }
+  ],
+  "highlights": [
+    { "value": "$2.2T Clean", "label": "Clean energy investment reaches $2.2T in 2026—nearly double fossil-fuel supply spending (IEA World Energy Investment 2026)" },
+    { "value": "$480B Saved", "label": "Renewables avoided ~$480B in fossil-fuel costs and 8.4 Gt CO₂ in 2025, with >90% of new projects beating fossil power (IRENA)" },
+    { "value": "670 → 275 EJ", "label": "Over half of global primary energy is lost before becoming useful work; electrification (EVs 2–4× more efficient) cuts that waste" },
+    { "value": "8-Sector Scope", "label": "Extends beyond power to energy, industry, transport, agriculture, construction, digital infrastructure, resources, and innovation" }
+  ]
+}
