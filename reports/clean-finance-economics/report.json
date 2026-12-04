@@ -1,0 +1,57 @@
+{
+  "number": "2026-162",
+  "title": "Clean Finance Economics: Formalizing the Subfield, Financing Constraints, and Capital Reallocation",
+  "subtitle": "Establishing a proposed H Heuristics economic subfield examining how financial systems, capital allocation, and pricing mechanisms determine the direction, distribution, and speed of the clean transition",
+  "strapline": "Finance is not simply a passive pool of funding—because cleaner equipment requires larger upfront down payments, financial frictions actively lock constrained firms into older, dirtier capital unless financial systems are redesigned.",
+  "dek": "Formally establishing Clean Finance Economics within the H Heuristics architecture, this digital report sets out its proposed formal definition, synthesizes Lanteri & Rampini’s (2025) financing-constraints theory, Climate Bonds Initiative’s $7T GSS+ and $4T green bond milestones, Coalition for Green Capital’s $25B+ green-bank network, and NGFS macro-financial scenarios, paired with an interactive Clean Capital Reallocation Simulator.",
+  "abstract": [
+    "Clean Finance Economics is a proposed H Heuristics economic subfield examining how financial systems, capital allocation, financial instruments, and investment mechanisms accelerate the transition toward cleaner, more sustainable, resource-efficient, and economically inclusive development. Formally defined as the branch of economics examining the role, allocation, distribution, and mobilization of financial resources in facilitating clean economic development, accelerating sustainable technological adoption, expanding access to clean infrastructure, and supporting the global transition toward more sustainable and economically convergent development pathways, its central idea is that finance determines the direction, distribution, and speed of economic transformation.",
+    "Distinguishing macro-financial architecture and credit-market frictions from project-level development finance, the report synthesizes four empirical and theoretical pillars: Lanteri and Rampini’s (2025, NBER w33545) equilibrium proof that financially constrained firms have an induced preference for older, dirtier capital because cleaner equipment requires larger upfront down payments; Climate Bonds Initiative data showing aligned GSS+ debt surpassed $7 trillion and cumulative green bonds exceeded $4 trillion by mid-2026 ($653.5 billion in 2025 alone) within a ~$13–$15 trillion sustainable finance market; Coalition for Green Capital’s 40+ green banks mobilizing over $25 billion; and the Network for Greening the Financial System (NGFS) macro-financial scenario framework.",
+    "Connecting financial-system development directly to H Heuristics’ Clean Economic Convergence, Clean Development Economics, Clean Development Finance, and The Clean Transition, this report maps five core financial-system mechanisms and provides an interactive Clean Capital Reallocation & Financing-Constraints Simulator."
+  ],
+  "jel": "G10, G20, Q54, E44, O16 — general financial markets; financial institutions; climate economics; financial markets and the macroeconomy; financial markets and economic development",
+  "method": "Subfield-establishment framework anchored to H Heuristics’ proposed formal definition of Clean Finance Economics and cross-referenced with Clean Development Finance (Digital Report 2026-161), Clean Development Economics (2026-155), and Clean Transition Economics (2026-154). Theoretical and empirical anchors draw on Lanteri & Rampini (2025, NBER Working Paper 33545), Climate Bonds Initiative 2026 market tracking (GSS+ >$7T, cumulative green bonds >$4T, 2025 green bonds $653.5B), Coalition for Green Capital ($25B+ mobilized across 40+ U.S. green banks), and NGFS Climate Scenarios & 2025 Guide for Central Banks and Supervisors. Table 1 maps five financial-system mechanisms; Figure 1 plots verified 2025–2026 global sustainable and green debt market tiers ($ Trillions); Figure 2 is a deterministic Financing-Constraints & Orderly Reallocation Simulator.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-04",
+  "updated": "2026-12-04",
+  "readingTime": 10,
+  "charts": true,
+  "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
+  "themeColor": "#14532d",
+  "topics": [
+    "Clean Finance Economics",
+    "Sustainable Finance",
+    "Green Bonds",
+    "Financial Frictions",
+    "Clean Economic Convergence"
+  ],
+  "keywords": [
+    "Clean Finance Economics",
+    "financing constraints",
+    "Lanteri and Rampini",
+    "green bonds",
+    "GSS+ debt",
+    "green banks",
+    "NGFS climate scenarios",
+    "capital reallocation",
+    "Hunter Hughes",
+    "H Heuristics"
+  ],
+  "sections": [
+    { "id": "abstract", "label": "Abstract" },
+    { "id": "idea", "label": "1. Core Idea" },
+    { "id": "mechanisms", "label": "2. Five Mechanisms" },
+    { "id": "markets", "label": "3. $15T Market" },
+    { "id": "frictions", "label": "4. Credit & Risk" },
+    { "id": "simulator", "label": "5. Simulator" },
+    { "id": "architecture", "label": "6. H Heuristics Fit" },
+    { "id": "references", "label": "References" }
+  ],
+  "highlights": [
+    { "value": "$7T GSS+ / $4T", "label": "Aligned GSS+ debt surpassed $7T and cumulative green bonds passed $4T by mid-2026 ($653.5B in 2025, CBI)" },
+    { "value": "q_C > q_D Trap", "label": "Lanteri & Rampini (2025) prove larger clean down payments induce constrained firms to hold older, dirtier capital" },
+    { "value": "$25B+ Banks", "label": "Coalition for Green Capital’s 40+ green banks mobilized over $25B in public-private clean capital since 2011" },
+    { "value": "NGFS Scenarios", "label": "Central banks price transition vs. physical risk across Orderly, Disorderly, Hot House, and Too Little Too Late paths" }
+  ]
+}
