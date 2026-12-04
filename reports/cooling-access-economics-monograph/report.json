@@ -1,0 +1,58 @@
+{
+  "number": "2026-152",
+  "title": "Cooling Access Economics: Thermal Equity, Passive-First Decoupling, and Blended-Finance Capital Stacks",
+  "subtitle": "Inside H Heuristics’ 19-page foundational monograph (HH-2026-126) formalizing the Cooling Access Frontier, Thermal Affordability Ratio, Levelized Cost of Cooling, and UNEP Tier 0–5 access architecture",
+  "strapline": "With 1.05 billion people at high risk by 2030 and $2.4 trillion/year in projected heat-stress GDP losses, sequencing passive bioclimatic design ahead of high-efficiency inverters and Cooling-as-a-Service turns a $2,520 First-Cost Trap into $17 trillion in sustainable-path savings.",
+  "dek": "Anchored to H Heuristics’ foundational monograph Cooling Access Economics (HH-2026-126, 19 pp., November 30, 2026; Zenodo DOI: 10.5281/zenodo.24702734; polycrisisresilience.hheuristics.com/reports/cooling-access-economics-monograph/), this digital report synthesizes the nine-section monograph architecture, WBGT labor-capacity thresholds, UNEP Tier 0–5 framework, CAI and SRCI metrics, and an interactive 10-Year First-Cost Trap vs. CaaS Simulator.",
+  "abstract": [
+    "Published on November 30, 2026 as a 19-page foundational monograph (H Heuristics Research Report No. HH-2026-126; Zenodo DOI: 10.5281/zenodo.24702734; CC BY 4.0) and featured in the Polycrisis Resilience Series, Cooling Access Economics: The Study of the Economic, Infrastructural, and Developmental Dimensions of Expanding Affordable and Reliable Cooling Access establishes Cooling Access Economics (CAE) as an integrative economic sub-discipline.",
+    "Across nine structured sections, the monograph synthesizes global baselines from SEforALL (1.05 billion people at high risk by 2030), ILO ($2.4 trillion/year in projected heat-stress GDP losses), UNEP ($17 trillion in cumulative 2025–2050 sustainable-path savings), IFC ($8.0 trillion developing-economy market opportunity), and IEA (6,200 TWh projected 2050 space-cooling demand, with 2,800 TWh/yr and $2.9 trillion in power-sector CapEx avoidable via efficiency and passive design). It formalizes four core constructs—the Cooling Access Frontier, Thermal Affordability Ratio (TAR), Levelized Cost of Cooling (LCOC), and Cold Crunch Feedback Loop—alongside UNEP’s Tier 0–5 framework, the Cooling Access Index (CAI), and Social Return on Cooling Investment (SRCI).",
+    "Diagnosing the First-Cost Trap ($2,520 10-year total cost for low-efficiency room air conditioners versus $1,450 for best-available inverters) and non-linear physiological labor decay above 28°C Wet-Bulb Globe Temperature (WBGT), this report pairs the monograph’s nine-section synthesis with a WBGT labor-capacity chart and an interactive 10-Year TCO, Passive-First & CaaS Simulator."
+  ],
+  "jel": "O13, O18, Q41, Q54, I15 — energy and development; urban/rural infrastructure; energy demand and efficiency; climate adaptation; health and economic development",
+  "method": "Foundational monograph synthesis anchored to Cooling Access Economics (H Heuristics Report No. HH-2026-126, 19 pp., Nov 30, 2026; Zenodo DOI: 10.5281/zenodo.24702734; polycrisisresilience.hheuristics.com/reports/cooling-access-economics-monograph/), paired with Cooling Access Economics: Research Brief (5 pp., Dec 1, 2026; DOI: 10.5281/zenodo.24708570), The Economics of Universal Cooling Access (Report No. 66, DOI: 10.5281/zenodo.24705544), The H Heuristics Economic Architecture (DOI: 10.5281/zenodo.24732466), and institutional baselines from SEforALL (2025), ILO (2019, 2026), UNEP (2024, 2025), IEA (2018, 2025), and IFC (2024). Table 1 maps the monograph’s four core constructs and operational metrics; Figure 1 plots non-linear WBGT labor-capacity decay (24–34°C WBGT); Figure 2 is a deterministic 10-Year Household TCO & CaaS Simulator.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-04",
+  "updated": "2026-12-04",
+  "readingTime": 10,
+  "charts": true,
+  "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
+  "themeColor": "#0e7490",
+  "topics": [
+    "Cooling Access Economics",
+    "Thermal Equity",
+    "Passive Cooling",
+    "Cooling-as-a-Service",
+    "Cold Chains"
+  ],
+  "keywords": [
+    "Cooling Access Economics",
+    "HH-2026-126",
+    "Cooling Access Frontier",
+    "Thermal Affordability Ratio",
+    "Levelized Cost of Cooling",
+    "Cold Crunch Feedback Loop",
+    "Cooling-as-a-Service",
+    "WBGT labor capacity",
+    "First-Cost Trap",
+    "Hunter Hughes",
+    "H Heuristics"
+  ],
+  "sections": [
+    { "id": "abstract", "label": "Abstract" },
+    { "id": "dual-challenge", "label": "1. Dual Challenge" },
+    { "id": "constructs", "label": "2. Core Constructs" },
+    { "id": "wbgt", "label": "3. WBGT & Health" },
+    { "id": "stack", "label": "4. Four-Layer Stack" },
+    { "id": "simulator", "label": "5. TCO Simulator" },
+    { "id": "policy", "label": "6. Policy & Agenda" },
+    { "id": "references", "label": "References" }
+  ],
+  "highlights": [
+    { "value": "1.05B / $2.4T", "label": "1.05B people at high cooling risk by 2030 (SEforALL) and $2.4T/yr in projected heat-stress GDP loss (ILO)" },
+    { "value": "$2,520 → $1,450", "label": "Best-available inverters cut 10-year room-AC TCO by 42%; passive design cuts AC loads 50%–70%" },
+    { "value": "$17T / $8.0T", "label": "Sustainable cooling path saves $17T (2025–2050, UNEP) while unlocking an $8.0T EMDE market (IFC)" },
+    { "value": "38.6% Deaths", "label": "Accounts for 38.6% of prevented deaths and 33.4% of DALYs preserved in H Heuristics’ century impact model" }
+  ]
+}
