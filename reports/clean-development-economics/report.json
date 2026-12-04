@@ -1,0 +1,58 @@
+{
+  "number": "2026-155",
+  "title": "Clean Development Economics: Formalizing the Subfield, Structural Transformation, and Inclusive Growth Pathways",
+  "subtitle": "Establishing an H Heuristics proposed economic subfield examining how economies achieve sustained growth, poverty reduction, and structural transformation through cleaner, resource-efficient systems",
+  "strapline": "Economic development and environmental sustainability are not competing objectives: with 655 million people lacking electricity and 2 billion lacking clean cooking, clean technologies and green industrialization can drive inclusive advancement.",
+  "dek": "Establishing Clean Development Economics as a foundational H Heuristics research area, this digital report sets out the formal definition, distinguishes the subfield from Kyoto-era carbon offsets and Clean Transition Economics, synthesizes 2026 IEA/IRENA/ILO/UNFCCC/UNIDO benchmarks, and provides an interactive 2026–2040 Clean Development & Structural Transformation Simulator.",
+  "abstract": [
+    "Clean Development Economics is a proposed H Heuristics economic subfield studying how economies achieve sustained economic growth, structural transformation, poverty reduction, and improvements in human development while transitioning toward cleaner, more resource-efficient, environmentally sustainable systems. Its central proposition rejects the false trade-off between prosperity and environmental stewardship: clean technologies, resilient infrastructure, modern energy systems, green industrial development, and technological innovation can operate directly as engines of economic advancement.",
+    "Formally defined as an economic field examining the processes, policies, technologies, investments, and institutional conditions through which economies achieve inclusive economic development and structural transformation while reducing environmental degradation, resource inefficiency, and carbon intensity, Clean Development Economics moves beyond historical carbon-offset arbitrage—such as the Kyoto Protocol’s Clean Development Mechanism (CDM), now transitioning into the Paris Agreement Crediting Mechanism (Article 6.4)—toward full-economy productivity, backward and forward supply-chain linkages, and universal energy access.",
+    "Grounded in 2026 empirical baselines—Tracking SDG 7 (655 million people without electricity and 2.0 billion without clean cooking, heavily concentrated in Sub-Saharan Africa, alongside just $24.6 billion in international public clean-energy flows), IRENA/ILO (16.6 million global renewable-energy jobs, more than double 2012’s 7.3 million), and UNIDO’s green industrialization agenda—this report links Clean Development Economics directly to Clean Transition Economics and Clean Economic Convergence, paired with an interactive 2026–2040 simulator."
+  ],
+  "jel": "O11, O13, O44, Q01, Q56 — macroeconomic development; energy and development; environment and growth; sustainable development; environment and trade/development",
+  "method": "Subfield-establishment framework anchored to H Heuristics’ proposed definition of Clean Development Economics and linked to Clean Transition Economics (Digital Report 2026-154) and Clean Economic Convergence (Digital Report 2026-128). Empirical benchmarks draw on Tracking SDG 7: The Energy Progress Report 2026 (IEA/IRENA/UNSD/World Bank/WHO, June 2026), IRENA & ILO Renewable Energy and Jobs: Annual Review 2025 (Jan 2026), UNFCCC Article 6.4 PACM CDM Transition framework (2026), and UNIDO COP31 Green Industrialization / IDR 2026. Table 1 maps the five core mechanisms of Clean Development Economics; Figure 1 plots verified 2026 global vs. Sub-Saharan Africa energy-access deficits (Millions); Figure 2 is a deterministic 2026–2040 Clean Development & Structural Transformation Simulator.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-04",
+  "updated": "2026-12-04",
+  "readingTime": 10,
+  "charts": true,
+  "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
+  "themeColor": "#0f766e",
+  "topics": [
+    "Clean Development Economics",
+    "Development Economics",
+    "Energy Access",
+    "Green Industrialization",
+    "Clean Economic Convergence"
+  ],
+  "keywords": [
+    "Clean Development Economics",
+    "structural transformation",
+    "poverty reduction",
+    "universal energy access",
+    "SDG 7",
+    "green industrialization",
+    "Paris Agreement Article 6.4",
+    "Clean Development Mechanism",
+    "renewable energy jobs",
+    "Hunter Hughes",
+    "H Heuristics"
+  ],
+  "sections": [
+    { "id": "abstract", "label": "Abstract" },
+    { "id": "definition", "label": "1. Core Thesis" },
+    { "id": "mechanisms", "label": "2. Five Mechanisms" },
+    { "id": "access", "label": "3. Access Gaps" },
+    { "id": "linkages", "label": "4. Jobs & Industry" },
+    { "id": "simulator", "label": "5. Simulator" },
+    { "id": "architecture", "label": "6. H Heuristics Fit" },
+    { "id": "references", "label": "References" }
+  ],
+  "highlights": [
+    { "value": "655M / 2.0B", "label": "655M lack electricity (560M in Sub-Saharan Africa) and 2.0B lack clean cooking (970M in SSA) per Tracking SDG 7 (2026)" },
+    { "value": "16.6M Jobs", "label": "Global renewable-energy employment reached 16.6M in IRENA/ILO’s 2025 review—more than double 2012’s 7.3M" },
+    { "value": "$24.6B ODA", "label": "International public clean-energy flows to developing nations sit at just $24.6B, underscoring the need for blended capital" },
+    { "value": "CDM → Art. 6.4", "label": "Evolution from Kyoto offsets to Paris Agreement Crediting Mechanism (PACM) with mandatory sustainable-development safeguards" }
+  ]
+}
