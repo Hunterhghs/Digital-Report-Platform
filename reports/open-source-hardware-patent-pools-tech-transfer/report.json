@@ -1,0 +1,58 @@
+{
+  "number": "2026-126",
+  "title": "Open-Source Hardware, Patent Pools, and Rapid Technology Transfer for Essential Infrastructure",
+  "subtitle": "How voluntary patent pools, advance market commitments, and open-hardware standards collapse decade-long Global South diffusion lags in climate, medical, and agricultural technologies",
+  "strapline": "When essential climate, medical, and agricultural hardware remains locked behind fragmented patent thickets, Global South adoption lags by up to 15 years—erasing trillions in preventable convergence losses.",
+  "dek": "The top five patent origins account for roughly 90% of global green-technology filings (WIPO, 2026), creating steep licensing bottlenecks for emerging-market manufacturers. Drawing on the Medicines Patent Pool (62.14 billion doses across 148 LMICs; $2.6B saved), Gavi’s $1.5B Pneumococcal AMC (215M+ children immunized; 49% Gavi coverage vs. 48% global average), and CERN-OHL v2 open-hardware standards, this report models IP architecture as an Innovation Diffusion multiplier—paired with an interactive 2025–2040 Essential-Tech Diffusion Simulator.",
+  "abstract": [
+    "Essential physical infrastructure across climate adaptation, public health, and resilient agriculture increasingly depends on proprietary hardware, specialized formulations, and stacked component patents. According to WIPO’s World Intellectual Property Indicators 2026 and Green Technology Innovation Statistics, roughly 90% of all green-technology patent filings worldwide originate from just five economies. When licensing remains bilateral and fragmented, low- and middle-income countries (LMICs) routinely experience 10- to 15-year diffusion lags—paying monopoly markups or waiting for patent expiry while climate and health damages compound.",
+    "Empirical evidence proves that market-compatible IP sharing can collapse those lags without undermining R&D incentives. By May 2026, the Medicines Patent Pool (MPP) had facilitated 62.14 billion treatment doses across 148 LMICs through 44 licensed products with 22 innovators—saving USD 2.6 billion directly, averting 1.4 million DALYs, and training 13 LMIC manufacturers in mRNA technology transfer. In parallel, Gavi’s USD 1.5 billion Pneumococcal Advance Market Commitment (AMC) guaranteed a USD 3.50/dose tail-price cap for 10 years, eliminating the historical 15-year vaccine lag, immunizing more than 215 million children across 60 countries, and raising Gavi-country PCV coverage to 49%—above the 48% global average.",
+    "Extending these proven mechanisms to clean-grid electronics, solar-irrigation telemetry, and diagnostic devices through standardized open-hardware licenses (such as CERN-OHL v2’s permissive, weakly reciprocal, and strongly reciprocal variants) turns static intellectual property into a scalable convergence engine. An interactive 2025–2040 Essential-Tech Diffusion Simulator illustrates how combining voluntary patent pools, AMC pull finance, and open-hardware standards compresses adoption lags and unit hardware costs across emerging markets."
+  ],
+  "jel": "O34, O33, O31, I18, Q55 — intellectual property; technological diffusion; innovation incentives; public health; green technological change",
+  "method": "Applied innovation-diffusion and IP-economics synthesis anchored to the H Heuristics Economic Research Glossary (DOI 10.5281/zenodo.24697506) and drawing on WIPO World Intellectual Property Indicators 2026 (Nov 2026) and WIPO-GTIS (Aug 2026), Medicines Patent Pool 2025 Annual Report (May 2026) and 2024 Annual Report, Gavi Pneumococcal AMC official portfolio and mechanism data (June–Oct 2026), and CERN Open Hardware Licence v2 (SPDX CERN-OHL-S/W/P-2.0) specifications. Table 1 compares four technology-transfer institutional architectures; Figure 1 plots verified 2025–2026 IP concentration and diffusion benchmarks; Figure 2 is a deterministic 2025–2040 LMIC essential-technology adoption simulator. Interactive outputs are analytical illustrations, not econometric forecasts.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-03",
+  "updated": "2026-12-03",
+  "readingTime": 9,
+  "charts": true,
+  "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
+  "themeColor": "#0e7490",
+  "topics": [
+    "Innovation & Technology",
+    "Emerging Markets",
+    "Clean Energy",
+    "Global Health",
+    "Institutions & Governance"
+  ],
+  "keywords": [
+    "open-source hardware",
+    "voluntary patent pools",
+    "advance market commitments",
+    "technology transfer",
+    "Medicines Patent Pool",
+    "CERN-OHL",
+    "WIPO green technology patents",
+    "innovation diffusion economics",
+    "clean economic convergence",
+    "H Heuristics",
+    "Hunter Hughes"
+  ],
+  "sections": [
+    { "id": "abstract", "label": "Abstract" },
+    { "id": "thickets", "label": "1. IP Bottleneck" },
+    { "id": "mechanisms", "label": "2. Pools & AMCs" },
+    { "id": "architecture", "label": "3. Transfer Stack" },
+    { "id": "benchmarks", "label": "4. Benchmarks" },
+    { "id": "model", "label": "5. Simulator" },
+    { "id": "policy", "label": "6. Blueprint" },
+    { "id": "references", "label": "References" }
+  ],
+  "highlights": [
+    { "value": "~90% Top 5", "label": "Roughly 90% of global green-technology patent filings originate from just five economies (WIPO 2026)" },
+    { "value": "62.14B Doses", "label": "Medicines Patent Pool licensees supplied 62.14B doses to 148 LMICs, saving $2.6B directly (MPP 2026)" },
+    { "value": "15 Yr → 0 Yr", "label": "Gavi's $1.5B Pneumococcal AMC erased the historical 15-year vaccine lag, reaching 49% Gavi coverage" },
+    { "value": "CERN-OHL v2", "label": "Three SPDX-standard open-hardware tiers (S, W, P) cut local manufacturing licensing friction to near zero" }
+  ]
+}
