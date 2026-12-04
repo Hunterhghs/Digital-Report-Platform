@@ -1,0 +1,57 @@
+{
+  "number": "2026-143",
+  "title": "The Economics of Universal Cooling Access: The 203-Fold Infrastructure Divide, Four Market Failures, and Passive-First Pathways to 2035",
+  "subtitle": "How turning $400B–$800B in upfront cooling investment into $7.4T in avoided electricity and generation costs protects $2.4T/yr in output and 80M jobs",
+  "strapline": "With per-capita electricity headroom spanning a 203-fold divide (64 kWh in Niger vs. 13,064 kWh in the U.S.), passive-first, solar-coupled universal cooling cuts 2035 peak grid loads by 48% and heat-induced working-hour losses by 58%.",
+  "dek": "Anchored to H Heuristics Research Report No. 66, The Economics of Universal Cooling Access: What Are the Development Implications of Expanding Affordable Cooling? (30 pp., November 26, 2026; Zenodo DOI: 10.5281/zenodo.24705544), this digital report documents the 24-economy Universal Cooling Access Index (UCAI), the four cooling market failures, the 25-year $7.4T savings ledger, and an interactive 2026–2035 Passive-First Cooling Simulator.",
+  "abstract": [
+    "Published on November 26, 2026 as a 30-page research monograph spanning eleven structured sections (Report No. 66; Zenodo DOI: 10.5281/zenodo.24705544; CC BY 4.0), The Economics of Universal Cooling Access quantifies the global cooling infrastructure divide across 24 live World Bank WDI economies. Exposing a 203-fold per-capita electricity headroom gap—from 64 kWh in Niger and 141 kWh in Nigeria to 11,808 kWh in Saudi Arabia and 13,064 kWh in the United States—the monograph introduces the Universal Cooling Access Index (UCAI) and evaluates affordable cooling as essential economic infrastructure.",
+    "Diagnosing four structural market failures behind the cooling poverty trap—upfront-capital versus lifecycle-cost asymmetry (where efficient units pay back in 18–30 months via 40%–60% lower bills), landlord-tenant split incentives, hub-and-spoke cold-chain coordination failures, and unpriced grid-peak and HFC refrigerant externalities—H Heuristics demonstrates that universal cooling prevents up to US$2.4 trillion in annual output losses (80 million full-time jobs by 2030) while turning US$400–800 billion in upfront investment into US$7.4 trillion in avoided electricity bills ($5.6T) and generation capacity ($1.8T) over 25 years.",
+    "Mapping a passive-first, solar-coupled deployment architecture uniting cool roofs, vernacular thermal design, solar-DC agricultural and vaccine cold chains, Minimum Energy Performance Standards (MEPS), Kigali-aligned low-GWP refrigerants, and Cooling-as-a-Service (CaaS), the report documents how coordinated deployment cuts 2035 peak cooling grid loads by 48% and heat-induced working-hour losses by 58%, paired with an interactive 2026–2035 Passive-First Cooling Simulator."
+  ],
+  "jel": "O13, Q41, Q54, O18, I15 — energy and development; energy demand and efficiency; climate adaptation; urban and rural infrastructure; health and economic development",
+  "method": "Empirical cooling infrastructure synthesis anchored to H Heuristics Research Report No. 66, The Economics of Universal Cooling Access: What Are the Development Implications of Expanding Affordable Cooling? (30 pp., November 26, 2026; DOI: 10.5281/zenodo.24705544), alongside Cooling Access Economics (HH-2026-126, DOI: 10.5281/zenodo.24702734), Cooling Access Economics: Research Brief (DOI: 10.5281/zenodo.24708570), The Economics of Human Vulnerability Reduction (DOI: 10.5281/zenodo.24705538), and The Economics of Universal Basic Infrastructure (DOI: 10.5281/zenodo.24705431). Table 1 maps the four cooling market failures and policy instruments; Figure 1 plots the verified 25-year macroeconomic investment-versus-savings ledger ($ Trillions); Figure 2 is an illustrative deterministic 2026–2035 Passive-First Cooling Simulator.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-03",
+  "updated": "2026-12-03",
+  "readingTime": 9,
+  "charts": true,
+  "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
+  "themeColor": "#0369a1",
+  "topics": [
+    "Universal Cooling Access",
+    "Energy Infrastructure",
+    "Cold Chains",
+    "Climate Adaptation",
+    "Development Economics"
+  ],
+  "keywords": [
+    "The Economics of Universal Cooling Access",
+    "Universal Cooling Access Index",
+    "UCAI",
+    "Hunter Hughes",
+    "H Heuristics",
+    "203-fold electricity divide",
+    "passive-first cooling",
+    "solar-DC cold chains",
+    "Cooling-as-a-Service",
+    "Kigali Amendment"
+  ],
+  "sections": [
+    { "id": "abstract", "label": "Abstract" },
+    { "id": "divide", "label": "1. 203-Fold Divide" },
+    { "id": "failures", "label": "2. Market Failures" },
+    { "id": "architecture", "label": "3. Passive-First Stack" },
+    { "id": "ledger", "label": "4. 25-Year Ledger" },
+    { "id": "model", "label": "5. 2035 Simulator" },
+    { "id": "roadmap", "label": "6. 2035 Roadmap" },
+    { "id": "references", "label": "References" }
+  ],
+  "highlights": [
+    { "value": "203x Divide", "label": "Per-capita electricity headroom spans 64 kWh in Niger and 141 kWh in Nigeria vs. 11,808 kWh in Saudi Arabia and 13,064 kWh in the U.S." },
+    { "value": "$400B → $7.4T", "label": "Upfront investment of $400B–$800B yields $7.4T in 25-year savings ($5.6T electricity bills + $1.8T avoided generation CapEx)" },
+    { "value": "−48% Peak Load", "label": "Passive-first, solar-coupled deployment cuts 2035 peak cooling grid loads by 48% and heat-induced working-hour losses by 58%" },
+    { "value": "$2.4T / 80M Jobs", "label": "Universal cooling access protects up to $2.4 trillion in annual output losses and 80 million full-time jobs by 2030" }
+  ]
+}
