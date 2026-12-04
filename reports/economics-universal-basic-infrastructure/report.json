@@ -1,0 +1,57 @@
+{
+  "number": "2026-142",
+  "title": "The Economics of Universal Basic Infrastructure: Four-Pillar Returns, Complementarity Premiums, and the 2026–2050 Investment Ledger",
+  "subtitle": "How co-locating electricity, clean water, transport, and broadband turns $14.5T–$18.0T in foundational CapEx into $68T–$95T in productive economic capacity",
+  "strapline": "Foundational infrastructure is productive capital formation, not social welfare—co-locating all four pillars triggers a 35%–55% super-additive complementarity premium lifting benefit-cost ratios from 2.8x–7.0x standalone to 6.5x–9.4x bundled.",
+  "dek": "Anchored to H Heuristics’ 30-page monograph The Economics of Universal Basic Infrastructure: Quantifying the Returns to Electricity, Water, Transport, and Connectivity (November 27, 2026; Zenodo DOI: 10.5281/zenodo.24705431), this digital report documents the 14-indicator UBI Composite Score, 2024–2025 Sub-Saharan Africa deficits, standalone vs. bundled BCRs, and the 2026–2050 global investment ledger alongside an interactive UBI Complementarity Simulator.",
+  "abstract": [
+    "Universal access to foundational infrastructure—reliable electricity, safely managed water and sanitation, all-weather transport and trade logistics, and high-bandwidth digital connectivity—is routinely misclassified in fiscal accounting as a social welfare expenditure rather than a core investment in productive economic capacity. Published on November 27, 2026 as a 30-page research monograph (Zenodo DOI: 10.5281/zenodo.24705431; CC BY 4.0), The Economics of Universal Basic Infrastructure establishes a quantitative operational framework anchored to 14 live World Bank World Development Indicators across 24 economies and regional aggregates (7,317 observations) and a reproducible 0–100 Universal Basic Infrastructure (UBI) Composite Score.",
+    "Diagnosing 2024–2025 global access deficits—where OECD economies exceed 99% electricity and basic water coverage while Sub-Saharan Africa averages 55.1% electricity access (35.7% rural), 32.4% safely managed drinking water, 37.1% basic sanitation, 2.39/5.0 on transport-logistics quality, and 1.12 fixed broadband subscriptions per 100 people—the monograph synthesizes quasi-experimental and macroeconomic evidence across all four pillars. Standalone projects yield strong benefit-cost ratios (3.8x–6.2x electricity, 4.3x–7.0x water/sanitation, 2.8x–5.1x transport, and 3.5x–6.0x broadband), whereas co-locating all four pillars unlocks a 35%–55% super-additive complementarity premium (6.5x–9.4x bundled BCR).",
+    "Modeling the 2026–2050 global universal-access investment ledger, closing the UBI gap across low- and middle-income economies requires USD 14.5 trillion to USD 18.0 trillion (central: USD 16.2T) in cumulative CapEx—yet unlocks USD 68 trillion to USD 95 trillion in cumulative productive economic capacity and living-standards gains (4.7x–5.3x macro return), explored here alongside an interactive 2026–2050 UBI Investment & Complementarity Simulator."
+  ],
+  "jel": "H54, O18, O11, Q43, L96 — public infrastructure; urban, rural, and regional transport and utilities; macroeconomic development; energy and growth; telecommunications and broadband",
+  "method": "Empirical infrastructure synthesis anchored to H Heuristics Research Monograph The Economics of Universal Basic Infrastructure: Quantifying the Returns to Electricity, Water, Transport, and Connectivity (30 pp., November 27, 2026; DOI: 10.5281/zenodo.24705431), constructed from 14 live World Bank WDI series (2000–2025; 7,317 observations across 24 economies and regional aggregates), alongside The H Heuristics Economic Architecture (DOI: 10.5281/zenodo.24732466), Intersectoral Development Multipliers (DOI: 10.5281/zenodo.24703699), and The Economics of Human Vulnerability Reduction (DOI: 10.5281/zenodo.24705538). Table 1 maps the four pillars, Sub-Saharan Africa deficits, and bundled synergies; Figure 1 plots verified standalone vs. bundled BCR midpoints; Figure 2 is an illustrative deterministic 2026–2050 UBI Investment & Complementarity Simulator.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-03",
+  "updated": "2026-12-03",
+  "readingTime": 9,
+  "charts": true,
+  "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
+  "themeColor": "#9a3412",
+  "topics": [
+    "Universal Basic Infrastructure",
+    "Public Capital",
+    "Development Economics",
+    "Infrastructure Finance",
+    "Sustainable Convergence"
+  ],
+  "keywords": [
+    "Universal Basic Infrastructure",
+    "The Economics of Universal Basic Infrastructure",
+    "UBI Composite Score",
+    "Hunter Hughes",
+    "H Heuristics",
+    "four-pillar complementarity premium",
+    "benefit-cost ratio",
+    "rural electrification",
+    "water and sanitation economics",
+    "broadband connectivity"
+  ],
+  "sections": [
+    { "id": "abstract", "label": "Abstract" },
+    { "id": "thesis", "label": "1. Productive Capital" },
+    { "id": "baseline", "label": "2. 2024–25 Deficits" },
+    { "id": "pillars", "label": "3. Four Pillars & Synergies" },
+    { "id": "bcrs", "label": "4. Verified BCRs" },
+    { "id": "model", "label": "5. 2050 Ledger Simulator" },
+    { "id": "delivery", "label": "6. Financing & Guardrails" },
+    { "id": "references", "label": "References" }
+  ],
+  "highlights": [
+    { "value": "$14.5T → $95T", "label": "Closing the 2026–2050 global UBI gap requires $14.5T–$18.0T CapEx (central $16.2T) and unlocks $68T–$95T in economic capacity (4.7x–5.3x)" },
+    { "value": "6.5x–9.4x BCR", "label": "Co-locating electricity, water, transport, and broadband triggers a 35%–55% super-additive complementarity premium over standalone pillars" },
+    { "value": "14 WDI Series", "label": "Reproducible 0–100 UBI Composite Score built from 7,317 World Bank observations across 24 developing and benchmark economies" },
+    { "value": "55.1% Power", "label": "Sub-Saharan Africa averages 55.1% electricity (35.7% rural), 32.4% safely managed water, 37.1% sanitation, and 1.12 fixed broadband/100" }
+  ]
+}
