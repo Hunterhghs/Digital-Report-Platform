@@ -405,7 +405,7 @@ section > h4 {
 .chart-container .chart-caption a { color: var(--text-muted); }
 .chart-pair {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   gap: 1.2rem;
   margin: 1.8rem 0;
 }
@@ -725,7 +725,7 @@ section > h4 {
 
 @media (max-width: 760px) {
   :root { --gutter: 1.25rem; }
-  .chart-pair { grid-template-columns: 1fr; }
+  .chart-pair { grid-template-columns: minmax(0, 1fr); }
   .masthead { padding-top: 2.2rem; padding-bottom: 2.2rem; }
   .masthead .meta-row { gap: 1rem 2rem; }
   .chart-frame { height: 300px; }
@@ -755,4 +755,24 @@ section > h4 {
     break-inside: avoid; page-break-inside: avoid;
   }
   a { color: #000; text-decoration: underline; }
+}
+
+/* --- Visual & Grid Overflow Guard --- */
+.chart-container,
+.chart-frame,
+.chart-pair > * {
+  min-width: 0;
+  max-width: 100%;
+}
+.chart-container,
+.chart-frame {
+  overflow: hidden;
+}
+.chart-frame {
+  width: 100%;
+}
+.chart-container canvas,
+.chart-frame canvas {
+  display: block;
+  max-width: 100% !important;
 }

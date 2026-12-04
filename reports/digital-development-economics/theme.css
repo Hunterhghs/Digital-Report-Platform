@@ -789,3 +789,36 @@ a:hover { text-decoration: underline; }
   .hh-hero { padding: 2rem 1.15rem 2.2rem; }
   .hh-main { padding: 1.8rem 1.15rem 3.5rem; gap: 2.8rem; }
 }
+
+/* --- Visual & Grid Overflow Guard --- */
+.hh-figure,
+.hh-studio,
+.hh-studio__chart {
+  max-width: 100%;
+  min-width: 0;
+  overflow: hidden;
+}
+.hh-studio__grid,
+.hh-studio__controls,
+.hh-studio__kpis,
+.hh-slider,
+.hh-skpi,
+.hh-canvas-wrap {
+  min-width: 0;
+  max-width: 100%;
+}
+.hh-canvas-wrap {
+  width: 100%;
+  overflow: hidden;
+}
+.hh-canvas-wrap canvas {
+  display: block;
+  max-width: 100% !important;
+}
+.hh-topbar__chapters {
+  min-width: 0;
+  max-width: 100%;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+.hh-topbar__chapters::-webkit-scrollbar { display: none; }
