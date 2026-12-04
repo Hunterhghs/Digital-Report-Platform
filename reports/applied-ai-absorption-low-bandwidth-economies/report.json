@@ -1,0 +1,58 @@
+{
+  "number": "2026-153",
+  "title": "Applied AI Absorption in Low-Bandwidth Economies: Open-Weight Models, Local Workflow Adaptation, and Public-Service Extension",
+  "subtitle": "Moving beyond macro AI leapfrogging to intensive-margin deployment across agricultural extension, primary healthcare triage, vernacular education, and SME operations where power and connectivity are constrained",
+  "strapline": "With 3.4 billion people still outside mobile internet use and 38% of humanity trapped in the connectivity usage gap, AI development dividends depend less on frontier cloud models than on quantized open-weight SLMs adapted to local workflows.",
+  "dek": "Building directly on H Heuristics’ Technology Absorption Economics (DOI: 10.5281/zenodo.24712419), this report examines how open-weight small language models, voice-first messaging rails, and institutional workflow integration drive intensive-margin AI absorption across four constrained public-service and enterprise domains—paired with an interactive 2026–2035 Low-Bandwidth Absorption Simulator.",
+  "abstract": [
+    "Macroeconomic narratives of AI leapfrogging frequently conflate border arrival (extensive-margin access to cloud APIs) with productive institutional mastery (intensive-margin utilization). Building directly on H Heuristics’ Technology Absorption Economics (DOI: 10.5281/zenodo.24712419)—which documents a 54 percentage-point intensive utilization lag, a 7.5x management productivity spread, and a 2x five-year uptime advantage for locally adapted technologies (82%–91% vs. 29%–44% for raw imports)—this report shifts the analytical lens to applied AI deployment where grid power, handset affordability, and broadband bandwidth are binding constraints.",
+    "Synthesizing 2025–2026 empirical evidence across four frontline domains, the report evaluates: (1) agricultural extension (Digital Green’s Farmer.Chat compressing advisory costs roughly 100-fold from $35 to $0.35 per farmer across 15,000+ smallholders with >75% query resolution), (2) primary healthcare triage (Jacaranda Health’s PROMPTS achieving 85% RCT uptake at $0.74 per mother and 82% high-risk referral completion, contrasted with Penda Health’s AI Consult where 16% fewer diagnostic errors did not automatically cut 14-day treatment failure without downstream care integration), (3) vernacular education (World Bank’s Edo, Nigeria RCT delivering 2.7x learning gains in six weeks when teacher-guided and locally contextualized), and (4) SME operations (where IFC/World Bank 2026 data show 40% frontier-firm adoption driven by prior digital capability rather than capital alone).",
+    "Grounded in GSMA’s 2026 connectivity findings (3.4 billion people offline; 38% global usage gap amid rising handset memory costs) and quantized 1B–8B open-weight small language models, the report formalizes a four-layer Low-Bandwidth AI Absorption Stack and provides an interactive 2026–2035 Intensive-Margin Absorption Simulator."
+  ],
+  "jel": "O33, O14, I15, I25, Q16 — technological diffusion; industrialization and digital development; health and economic development; education and economic development; agricultural R&D and extension",
+  "method": "Applied empirical synthesis building directly on Hunter Hughes (2026), Technology Absorption Economics (H Heuristics, DOI: 10.5281/zenodo.24712419) and AI Diffusion and Compute Access in Emerging Economies (Digital Report 2026-114), integrating 2024–2026 field trials and institutional datasets from GSMA State of Mobile Internet Connectivity (2026), Digital Green Farmer.Chat evaluations, World Bank Nigeria AI Tutoring RCT (2025) and Africa EdTech brief (2026), Jacaranda Health PROMPTS PLOS Medicine RCT & 2025 reporting, Penda Health AI Consult clinical studies (2025–2026), and World Bank/IFC Frontier Firms AI Adoption Survey (2026). Table 1 maps the four-domain intensive-margin absorption matrix; Figure 1 plots verified field-deployment benchmarks (%); Figure 2 is a deterministic 2026–2035 Low-Bandwidth Absorption Simulator calibrated to Technology Absorption Economics utilization ranges.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-04",
+  "updated": "2026-12-04",
+  "readingTime": 10,
+  "charts": true,
+  "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
+  "themeColor": "#3730a3",
+  "topics": [
+    "Technology Absorption",
+    "Applied AI",
+    "Digital Infrastructure",
+    "Public Services",
+    "Emerging Markets"
+  ],
+  "keywords": [
+    "Applied AI Absorption",
+    "Low-Bandwidth Economies",
+    "Technology Absorption Economics",
+    "open-weight small language models",
+    "quantized edge AI",
+    "agricultural extension AI",
+    "primary healthcare triage",
+    "vernacular education",
+    "SME Small AI",
+    "Hunter Hughes",
+    "H Heuristics"
+  ],
+  "sections": [
+    { "id": "abstract", "label": "Abstract" },
+    { "id": "constraint", "label": "1. Bandwidth Reality" },
+    { "id": "open-weight", "label": "2. Open-Weight Edge" },
+    { "id": "domains", "label": "3. Four Domains" },
+    { "id": "evidence", "label": "4. Field Evidence" },
+    { "id": "simulator", "label": "5. Simulator" },
+    { "id": "blueprint", "label": "6. Policy Stack" },
+    { "id": "references", "label": "References" }
+  ],
+  "highlights": [
+    { "value": "3.4B Offline", "label": "38% of humanity lives within mobile broadband coverage but cannot use it (GSMA 2026), making low-bandwidth AI essential" },
+    { "value": "100× Cost Cut", "label": "Digital Green’s Farmer.Chat cuts agricultural extension from $35 to $0.35/farmer; Jacaranda PROMPTS costs $0.74/mother" },
+    { "value": "2.7× Learning", "label": "World Bank’s Edo, Nigeria RCT delivered 2.7× faster learning in 6 weeks when AI tutoring paired with teacher workflow" },
+    { "value": "82%–91% Uptime", "label": "Local workflow and power adaptation more than doubles 5-year sustained utilization vs. 29%–44% for raw imports" }
+  ]
+}
