@@ -1,0 +1,58 @@
+{
+  "number": "2026-163",
+  "title": "Digital Finance Economics: Formalizing the Subfield, Instant Rails, and Active Financial Inclusion",
+  "subtitle": "Establishing a proposed H Heuristics economic subfield examining how digital technologies, fast payment rails, mobile money, and tokenized finance transform transaction costs, capital allocation, and economic development",
+  "strapline": "Mobile money doubled to over $2 trillion in annual volume in just four years and global account ownership reached 79%—yet 1.3 billion adults remain unbanked and traditional bank remittances still average 14.99%.",
+  "dek": "Formally establishing Digital Finance Economics within the H Heuristics architecture, this digital report sets out its foundational definition, maps five core digital-finance mechanisms, synthesizes 2025–2026 World Bank Global Findex, Remittance Prices Worldwide, GSMA Mobile Money, IMF, and BIS fast-payment evidence, and provides an interactive Digital Financial Infrastructure & Active-Usage Simulator.",
+  "abstract": [
+    "Digital Finance Economics is a proposed H Heuristics economic subfield studying how digital technologies, financial infrastructure, platforms, and digitally enabled financial services transform economic activity, financial accessibility, capital allocation, productivity, and economic development. Formally defined as examining the economic implications of integrating digital technologies into financial systems—including how digital financial infrastructure expands financial inclusion, facilitates investment, reduces transaction costs, improves capital allocation, and accelerates economic development—its central premise is that the digital transformation of finance is a powerful engine for expanding economic participation, particularly in emerging and developing economies.",
+    "Synthesizing 2025–2026 empirical milestones—the World Bank’s Global Findex Database 2025 (79% global adult account ownership and 40% formal saving in developing economies, alongside 1.3 billion unbanked adults and 300 million idle accounts), GSMA’s State of the Industry Report on Mobile Money 2026 (over $2 trillion in 2025 volume across 2.3 billion registered accounts, with $155 billion in merchant payments and a 25.7% 30-day activity rate), World Bank Remittance Prices Worldwide Issue 54 (6.36% global average vs. 14.99% for banks and 3.54% for digital-only MTOs), and BIS/IMF fast-payment tracking (100+ jurisdictions; India’s UPI nearing 20 billion monthly transactions)—this report delineates the subfield’s analytical boundaries.",
+    "Addressing both efficiency dividends (lower settlement friction, data-driven SME credit, asset tokenization) and systemic guardrails (platform concentration, dormant accounts, asset backing, and cross-border oversight), the report connects Digital Finance Economics to Clean Finance Economics and Digital Development Economics, paired with an interactive Active-Usage Simulator."
+  ],
+  "jel": "G20, O16, E42, O33, L86 — financial institutions and services; financial markets and economic development; payment systems and digital money; technological diffusion; digital platforms",
+  "method": "Subfield-establishment framework anchored to H Heuristics’ proposed definition of Digital Finance Economics and cross-referenced with Clean Finance Economics (Digital Report 2026-162), Clean Development Finance (2026-161), and Applied AI Absorption (2026-153). Empirical anchors draw on World Bank Global Findex Database 2025 (and CGAP Feb 2026), World Bank Remittance Prices Worldwide Issue 54 (Q3 2025), GSMA State of the Industry Report on Mobile Money 2026 (March 2026), IMF Rewiring of the Global System of Money (Nov 2025), and BIS Paper 152 on Fast Payment Systems (Dec 2024). Table 1 maps five core digital-finance mechanisms and risk guardrails; Figure 1 plots verified Q3 2025 remittance costs by channel (% of $200 sent); Figure 2 is a deterministic Digital Financial Infrastructure & Active-Usage Simulator.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-04",
+  "updated": "2026-12-04",
+  "readingTime": 10,
+  "charts": true,
+  "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
+  "themeColor": "#0369a1",
+  "topics": [
+    "Digital Finance Economics",
+    "Financial Inclusion",
+    "Fast Payment Systems",
+    "Mobile Money",
+    "Digital Public Infrastructure"
+  ],
+  "keywords": [
+    "Digital Finance Economics",
+    "Global Findex 2025",
+    "mobile money",
+    "fast payment systems",
+    "UPI and Pix",
+    "remittance transaction costs",
+    "asset tokenization",
+    "stablecoins",
+    "financial inclusion",
+    "Hunter Hughes",
+    "H Heuristics"
+  ],
+  "sections": [
+    { "id": "abstract", "label": "Abstract" },
+    { "id": "premise", "label": "1. Core Premise" },
+    { "id": "mechanisms", "label": "2. Five Pillars" },
+    { "id": "costs", "label": "3. Payment Costs" },
+    { "id": "scale", "label": "4. Scale & Risks" },
+    { "id": "simulator", "label": "5. Simulator" },
+    { "id": "architecture", "label": "6. H Heuristics Fit" },
+    { "id": "references", "label": "References" }
+  ],
+  "highlights": [
+    { "value": "79% / $2T", "label": "79% of global adults hold an account (Findex 2025) and mobile money crossed $2T in 2025 volume across 2.3B accounts (GSMA)" },
+    { "value": "14.99% → 3.54%", "label": "Traditional bank remittances average 14.99% vs. 3.54% for digital-only MTOs against the 3.0% SDG target (World Bank RPW)" },
+    { "value": "20B / Month", "label": "Over 100 jurisdictions operate Fast Payment Systems, with India’s UPI nearing 20B monthly transactions (IMF / BIS)" },
+    { "value": "1.3B Unbanked", "label": "Despite digital gains, 1.3B adults remain unbanked, 300M accounts sit idle, and 30-day mobile money activity is 25.7%" }
+  ]
+}
