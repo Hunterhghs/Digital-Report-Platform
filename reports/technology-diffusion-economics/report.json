@@ -1,0 +1,57 @@
+{
+  "number": "2026-156",
+  "title": "Technology Diffusion Economics: Formalizing the Subfield, Two-Margin Dynamics, and Global Spread",
+  "subtitle": "Establishing an H Heuristics proposed economic subfield examining how technologies move from invention and early adoption to widespread implementation, economic integration, and productive use",
+  "strapline": "The developmental value of technological innovation depends not only on what humanity invents, but on how effectively those innovations are distributed, integrated, and utilized across firms, industries, and countries.",
+  "dek": "Formally establishing Technology Diffusion Economics within the H Heuristics research architecture, this digital report sets out its canonical definition, six core determinants of diffusion speed and equity, empirical evidence from Comin & Hobijn (166 countries, 45-year average lag, ≥25% of income disparities), Comin & Mestieri (80% of the Great Divergence), OECD frontier–laggard studies, and UNCTAD (2025), paired with an interactive Two-Margin Diffusion Simulator.",
+  "abstract": [
+    "Technology Diffusion Economics is a proposed H Heuristics economic subfield studying the economic processes, mechanisms, incentives, institutions, and conditions that determine how technologies spread throughout economies, industries, societies, and geographic regions. Its central proposition is that the developmental value of technological innovation depends not only on what humanity invents, but also on how effectively those innovations are distributed and utilized across populations, businesses, and countries at different stages of development.",
+    "Synthesizing landmark empirical evidence—Comin and Hobijn’s (2010) American Economic Review study of 15 technologies across 166 countries (finding an average post-invention adoption lag of 45 years and showing that adoption timing alone accounts for at least 25% of global per capita income disparities), Comin and Mestieri’s two-margin decomposition across 132 countries (accounting for 80% of the Great Income Divergence since 1820 as extensive arrival lags converged while intensive penetration diverged), OECD research on global frontier versus laggard firms, and UNCTAD’s Technology and Innovation Report 2025 (40% of global jobs affected by AI)—the report maps the analytical boundaries of the subfield.",
+    "Positioning Technology Diffusion Economics alongside H Heuristics’ Innovation Diffusion Economics and Technology Absorption Economics, this report details the six structural determinants of diffusion (infrastructure, capital availability, education, institutional capacity, market structures, and technological readiness), examines General-Purpose Technologies (GPTs), and provides an interactive Two-Margin Technology Diffusion Simulator."
+  ],
+  "jel": "O33, O41, O47, O14, L16 — technological change and diffusion; growth models; aggregate productivity and convergence; industrialization; industrial organization",
+  "method": "Subfield-establishment framework anchored to H Heuristics’ proposed definition of Technology Diffusion Economics and cross-referenced with Innovation Diffusion Economics (Digital Report 2026-134) and Technology Absorption Economics (Digital Report 2026-132). Empirical benchmarks draw on Comin & Hobijn (2010, American Economic Review 100(5): 2031–2059), Comin & Mestieri (2014/2018, CHAT 132-country dataset), OECD Frontier Firms, Technology Diffusion and Public Policy, and UNCTAD Technology and Innovation Report 2025. Table 1 maps six structural diffusion determinants; Figure 1 illustrates S-shaped logistic diffusion across historical lag, extensive arrival, and constrained-penetration regimes; Figure 2 is a deterministic Two-Margin Diffusion Simulator.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-04",
+  "updated": "2026-12-04",
+  "readingTime": 10,
+  "charts": true,
+  "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
+  "themeColor": "#1d4ed8",
+  "topics": [
+    "Technology Diffusion Economics",
+    "Innovation & Technology",
+    "Productivity Convergence",
+    "General-Purpose Technologies",
+    "Development Economics"
+  ],
+  "keywords": [
+    "Technology Diffusion Economics",
+    "adoption lags",
+    "S-shaped logistic curve",
+    "extensive and intensive margins",
+    "Comin and Hobijn",
+    "frontier vs laggard firms",
+    "general-purpose technologies",
+    "GPTs",
+    "Hunter Hughes",
+    "H Heuristics"
+  ],
+  "sections": [
+    { "id": "abstract", "label": "Abstract" },
+    { "id": "definition", "label": "1. Core Thesis" },
+    { "id": "determinants", "label": "2. Six Determinants" },
+    { "id": "empirical", "label": "3. Lags & Margins" },
+    { "id": "firms-gpts", "label": "4. Firms & GPTs" },
+    { "id": "simulator", "label": "5. Simulator" },
+    { "id": "architecture", "label": "6. H Heuristics Fit" },
+    { "id": "references", "label": "References" }
+  ],
+  "highlights": [
+    { "value": "45-Yr Avg Lag", "label": "Across 166 countries and 15 technologies, adoption lags averaged 45 years post-invention (Comin & Hobijn, AER 2010)" },
+    { "value": "≥25% → 80%", "label": "Adoption timing explains ≥25% of income disparities; extensive + intensive diffusion explains ~80% of the Great Divergence" },
+    { "value": "6 Determinants", "label": "Infrastructure, capital availability, education, institutional capacity, market structures, and technological readiness" },
+    { "value": "40% AI Reach", "label": "UNCTAD (2025) estimates AI could affect 40% of global jobs, making inclusive GPT diffusion a top development priority" }
+  ]
+}
