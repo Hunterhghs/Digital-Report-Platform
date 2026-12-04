@@ -1,0 +1,57 @@
+{
+  "number": "2026-158",
+  "title": "Knowledge Diffusion Economics: Formalizing the Subfield, Non-Rival Spillovers, and Tacit Know-How Networks",
+  "subtitle": "Establishing a proposed H Heuristics economic subfield studying how knowledge is generated, transmitted, distributed, adopted, and applied across economies—and why reducing knowledge disparities accelerates convergence",
+  "strapline": "Knowledge is non-rival yet deeply sticky: while $1 of R&D can yield $13.3 in social benefit (67% IRR), a 20-year diffusion delay cuts that return to 11%—making open access, tacit know-how networks, and absorptive capacity decisive.",
+  "dek": "Formally establishing Knowledge Diffusion Economics within the H Heuristics architecture, this digital report sets out its foundational definition, distinguishes codified versus tacit knowledge transmission, synthesizes landmark evidence from Jaffe–Trajtenberg–Henderson (1993), Coscia–Neffke–Hausmann (Harvard Growth Lab, 2020), Jones & Summers (NBER 2020), and WIPO GII 2026, and introduces an interactive Knowledge Diffusion & Social-Return Simulator.",
+  "abstract": [
+    "Knowledge Diffusion Economics is a proposed H Heuristics economic subfield studying how knowledge is generated, transmitted, distributed, adopted, and applied across individuals, organizations, industries, economies, and societies, and how these processes influence economic development, productivity, innovation, technological advancement, and global economic convergence. Its central premise is that knowledge is an economic resource whose distribution and accessibility shape the developmental trajectory of individuals, institutions, and entire economies.",
+    "Formally defined as examining the economic mechanisms, institutions, infrastructure, and incentives that determine how knowledge moves through economic and social systems, the subfield resolves a central paradox of modern growth theory: although ideas are non-rival in principle, empirical knowledge is geographically localized and operationally sticky. Classic patent-citation evidence (Jaffe, Trajtenberg & Henderson, 1993) shows spillovers cluster tightly at the metropolitan level and fade slowly; Harvard Growth Lab research (Coscia, Neffke & Hausmann, 2020) shows tacit know-how transmitted via international business travel drives destination-country industry growth more strongly than trade, FDI, or migration alone; and Jones & Summers (2020) demonstrate that while baseline R&D yields $13.3 in social value per dollar (67% internal social rate of return), a 20-year diffusion delay collapses that return to 11%.",
+    "Connecting non-rivalry, geographic stickiness, absorptive capacity, knowledge hoarding, open-access publishing, and WIPO Global Innovation Index 2026 overperformers (such as India, Rwanda, Moldova, and Costa Rica), this report positions Knowledge Diffusion Economics alongside Technology Diffusion Economics and Technology Absorption Economics, paired with an interactive Knowledge Diffusion & Social-Return Simulator."
+  ],
+  "jel": "O33, O31, O34, O47, R11 — technological and knowledge diffusion; innovation and R&D; intellectual property and open knowledge; productivity convergence; regional economic activity",
+  "method": "Subfield-establishment framework anchored to H Heuristics’ proposed definition of Knowledge Diffusion Economics and cross-referenced with Technology Diffusion Economics (Digital Report 2026-156), Innovation Diffusion Economics (Digital Report 2026-134), and Technology Absorption Economics (Digital Report 2026-132). Empirical anchors draw on Jaffe, Trajtenberg & Henderson (1993, QJE / NBER w3993), Coscia, Neffke & Hausmann (2020, Nature Human Behaviour / Harvard Growth Lab), Jones & Summers (2020, NBER w27863), and WIPO Global Innovation Index 2026. Table 1 maps the five core properties and frictions of knowledge diffusion; Figure 1 plots the compression of social internal rate of return across diffusion delays (Jones & Summers, 2020); Figure 2 is a deterministic Knowledge Diffusion & Social-Return Simulator.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-04",
+  "updated": "2026-12-04",
+  "readingTime": 10,
+  "charts": true,
+  "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
+  "themeColor": "#881337",
+  "topics": [
+    "Knowledge Diffusion Economics",
+    "Innovation & Technology",
+    "Open Science",
+    "Absorptive Capacity",
+    "Economic Convergence"
+  ],
+  "keywords": [
+    "Knowledge Diffusion Economics",
+    "non-rival ideas",
+    "knowledge spillovers",
+    "tacit know-how",
+    "absorptive capacity",
+    "knowledge hoarding",
+    "social returns to R&D",
+    "open access",
+    "Hunter Hughes",
+    "H Heuristics"
+  ],
+  "sections": [
+    { "id": "abstract", "label": "Abstract" },
+    { "id": "premise", "label": "1. Core Premise" },
+    { "id": "properties", "label": "2. Five Frictions" },
+    { "id": "empirical", "label": "3. Spillovers & Returns" },
+    { "id": "tacit", "label": "4. Tacit & Open" },
+    { "id": "simulator", "label": "5. Simulator" },
+    { "id": "architecture", "label": "6. H Heuristics Fit" },
+    { "id": "references", "label": "References" }
+  ],
+  "highlights": [
+    { "value": "$13.3 / $1", "label": "Baseline R&D yields $13.3 in social benefit per $1 (67% IRR), but a 20-year diffusion delay cuts IRR to 11% (Jones & Summers)" },
+    { "value": "Sticky Ideas", "label": "Patent-citation spillovers cluster tightly at the local metropolitan level and fade only slowly (Jaffe, Trajtenberg & Henderson)" },
+    { "value": "+0.6% Growth", "label": "A 10% rise in specialized incoming business travel raises destination industry growth by 0.6% via tacit know-how (Harvard Growth Lab)" },
+    { "value": "139 Economies", "label": "WIPO GII 2026 shows income-group leaders (Switzerland, China, India, Rwanda) leveraging digital knowledge ecosystems" }
+  ]
+}
