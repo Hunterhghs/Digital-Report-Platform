@@ -1,0 +1,57 @@
+{
+  "number": "2026-159",
+  "title": "Innovation Adoption Economics: Formalizing the Subfield, Micro-Determinants, and Adoption S-Curves",
+  "subtitle": "Establishing a proposed H Heuristics economic subfield concerned with understanding, measuring, and optimizing how innovations move from invention into widespread, economically meaningful adoption",
+  "strapline": "Invention creates potential value, but only adoption realizes it—governed by expected net returns, affordability, social learning, supply accessibility, and institutional readiness across every stage of the S-curve.",
+  "dek": "Formally establishing Innovation Adoption Economics within H Heuristics’ Optimizing Humanity’s Trajectory research agenda, this digital report sets out its proposed formal definition, maps eight core microeconomic determinants, synthesizes Griliches (1957), Rogers’ adopter groups, Foster & Rosenzweig (2010), Suri (2011), and the World Bank FAT survey (2022), and provides an interactive Griliches–S-Curve Adoption Simulator.",
+  "abstract": [
+    "Innovation Adoption Economics is a proposed H Heuristics field of economic inquiry examining the processes, incentives, institutions, capabilities, and conditions that determine how innovations are adopted across economies, industries, organizations, and populations. Formally defined as the branch of economics concerned with understanding, measuring, and optimizing the economic processes through which innovations are adopted, implemented, distributed, and integrated across economic and social systems, its central concern is not simply the creation of innovations, but the conditions under which innovations achieve widespread and economically meaningful adoption.",
+    "Distinguishing micro-level adoption decisions from macro-level cross-border spread, the report synthesizes the foundational empirical pillars of adoption economics: Zvi Griliches’ (1957) logistic decomposition of origin, slope, and ceiling driven by expected profitability; Everett Rogers’ five adopter cohorts (Innovators 2.5%, Early Adopters 13.5%, Early Majority 34%, Late Majority 34%, and Laggards 16%); Foster and Rosenzweig’s (2010) microeconomic synthesis of credit constraints, social learning, and incomplete insurance; Tavneet Suri’s (2011) demonstration that heterogeneous net returns and supply-chain distance explain persistent non-adoption; and the World Bank’s Firm-level Adoption of Technology (FAT) survey opening the black box of enterprise uptake.",
+    "Mapping eight structural adoption determinants—affordability, accessibility, institutional capacity, infrastructure, knowledge availability, technological readiness, incentives, and expected economic returns—this report positions Innovation Adoption Economics alongside H Heuristics’ Innovation Diffusion Economics, Technology Diffusion Economics, and Knowledge Diffusion Economics, paired with an interactive Adoption S-Curve Simulator."
+  ],
+  "jel": "O33, D22, O12, Q16, L25 — technological change and adoption; firm behavior; microeconomic analyses of economic development; agricultural innovation; firm performance",
+  "method": "Subfield-establishment framework anchored to H Heuristics’ proposed formal definition of Innovation Adoption Economics and cross-referenced with Innovation Diffusion Economics (Digital Report 2026-134), Technology Diffusion Economics (Digital Report 2026-156), and Knowledge Diffusion Economics (Digital Report 2026-158). Empirical anchors draw on Griliches (1957, Econometrica 25(4): 501–522), Rogers’ Diffusion of Innovations adopter distribution, Foster & Rosenzweig (2010, Annual Review of Economics 2: 395–424), Suri (2011, Econometrica 79(1): 159–209), and Cirera, Comin & Cruz (2022, World Bank Firm-level Adoption of Technology survey). Table 1 maps eight microeconomic determinants of adoption; Figure 1 plots Rogers’ five adopter cohorts alongside the cumulative S-curve; Figure 2 is a deterministic Griliches–Foster–Rosenzweig Adoption Simulator.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-04",
+  "updated": "2026-12-04",
+  "readingTime": 10,
+  "charts": true,
+  "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
+  "themeColor": "#9a3412",
+  "topics": [
+    "Innovation Adoption Economics",
+    "Innovation & Technology",
+    "Microeconomics of Development",
+    "Productivity Convergence",
+    "Firm Capabilities"
+  ],
+  "keywords": [
+    "Innovation Adoption Economics",
+    "adoption S-curve",
+    "Everett Rogers adopter groups",
+    "Zvi Griliches",
+    "social learning",
+    "expected economic returns",
+    "credit constraints",
+    "firm-level technology adoption",
+    "Hunter Hughes",
+    "H Heuristics"
+  ],
+  "sections": [
+    { "id": "abstract", "label": "Abstract" },
+    { "id": "definition", "label": "1. Core Thesis" },
+    { "id": "determinants", "label": "2. Determinants" },
+    { "id": "curve", "label": "3. Adopter Curve" },
+    { "id": "micro", "label": "4. Micro Evidence" },
+    { "id": "simulator", "label": "5. Simulator" },
+    { "id": "architecture", "label": "6. H Heuristics Fit" },
+    { "id": "references", "label": "References" }
+  ],
+  "highlights": [
+    { "value": "8 Determinants", "label": "Affordability, accessibility, institutional capacity, infrastructure, knowledge, readiness, incentives, and expected returns" },
+    { "value": "5 Adopter Groups", "label": "Innovators (2.5%), Early Adopters (13.5%), Early Majority (34%), Late Majority (34%), and Laggards (16%)" },
+    { "value": "Origin · Slope · K", "label": "Griliches (1957) decomposed adoption into supply origin (10% mark), acceptance slope, and equilibrium ceiling K" },
+    { "value": "Net Returns", "label": "Suri (2011) & Foster–Rosenzweig (2010) show heterogeneous net returns, credit, and supply distance govern real-world uptake" }
+  ]
+}
