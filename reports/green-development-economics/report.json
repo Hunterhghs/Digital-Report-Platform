@@ -1,0 +1,58 @@
+{
+  "number": "2026-164",
+  "title": "Green Development Economics: Formalizing the Subfield, Natural Capital, and Resource Decoupling",
+  "subtitle": "Establishing an applied H Heuristics subfield examining how countries and regions achieve sustained economic and human development while reducing environmental impacts, improving resource efficiency, and strengthening ecological sustainability",
+  "strapline": "Conventional GDP hides a 20%+ per-capita decline in renewable natural capital—and nearly 50% in low-income countries—while global material extraction exceeds 100 billion tonnes at just 6.9% circularity.",
+  "dek": "Formally establishing Green Development Economics within the H Heuristics architecture, this digital report sets out its proposed formal definition, maps four core mechanisms (decoupling, Beyond-GDP natural capital accounting, carbon/environmental pricing, and just transition), synthesizes 2024–2026 World Bank CWON, Economic Case for Nature, Circularity Gap, and Carbon Pricing evidence, and provides an interactive Decoupling & Circularity Simulator.",
+  "abstract": [
+    "Green Development Economics is an applied subfield of economics examining how economies can achieve sustained economic development while reducing environmental degradation, improving resource efficiency, expanding access to clean technologies, and strengthening long-term ecological sustainability. Formally defined as the study of economic strategies, mechanisms, policies, investments, and technological transformations that enable countries and regions to achieve sustained economic and human development while reducing environmental impacts, improving resource efficiency, and strengthening ecological sustainability, it treats natural capital as a core economic asset rather than a free externality.",
+    "Synthesizing 2024–2026 empirical benchmarks—World Bank Changing Wealth of Nations 2024 (showing global renewable natural capital per capita fell over 20% in 25 years and nearly half in low-income countries), World Bank Economic Case for Nature ($2.7 trillion/year global GDP loss from partial ecosystem collapse by 2030, hitting −9.7% in Sub-Saharan Africa and −6.5% in South Asia), the Circularity Gap Report 2025 and UNEP Global Resources Outlook 2024 (>100 billion tonnes of annual material extraction projected to grow 60% by 2060 while circularity slipped to 6.9%), and World Bank State and Trends of Carbon Pricing 2026 ($107 billion in 2025 public revenues across 87 policies covering >29% of global emissions)—this report delineates the subfield’s analytical boundaries.",
+    "Connecting development economics, environmental economics, clean technology diffusion, and global economic convergence, this report distinguishes Green Development Economics from Clean Development Economics and Clean Transition Economics and provides an interactive 2026–2050 Decoupling & Circularity Simulator."
+  ],
+  "jel": "Q01, Q56, O44, Q57, H23 — sustainable development; environment and development; environment and growth; ecological economics and natural capital; environmental taxes and carbon pricing",
+  "method": "Subfield-establishment framework anchored to H Heuristics’ proposed formal definition of Green Development Economics and cross-referenced with Clean Development Economics (Digital Report 2026-155), Clean Transition Economics (2026-154), and Climate Adaptation Economics (2026-160). Empirical anchors draw on World Bank Changing Wealth of Nations 2024, World Bank Global Program on Sustainability & Economic Case for Nature, Circularity Gap Report 2025 & UNEP IRP Global Resources Outlook 2024, and World Bank State and Trends of Carbon Pricing 2026 (May 2026). Table 1 maps four core pillars of Green Development Economics; Figure 1 plots verified natural-capital erosion and 2030 ecosystem-collapse GDP losses (%); Figure 2 is a deterministic 2026–2050 Material Decoupling & Circularity Simulator.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-05",
+  "updated": "2026-12-05",
+  "readingTime": 10,
+  "charts": true,
+  "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
+  "themeColor": "#15803d",
+  "topics": [
+    "Green Development Economics",
+    "Natural Capital",
+    "Circular Economy",
+    "Carbon Pricing",
+    "Sustainable Development"
+  ],
+  "keywords": [
+    "Green Development Economics",
+    "natural capital accounting",
+    "Beyond GDP",
+    "resource decoupling",
+    "circular economy",
+    "Circularity Gap",
+    "carbon pricing",
+    "ecosystem services",
+    "just transition",
+    "Hunter Hughes",
+    "H Heuristics"
+  ],
+  "sections": [
+    { "id": "abstract", "label": "Abstract" },
+    { "id": "definition", "label": "1. Core Scope" },
+    { "id": "pillars", "label": "2. Four Pillars" },
+    { "id": "natural-capital", "label": "3. Natural Capital" },
+    { "id": "circularity", "label": "4. Circularity & Pricing" },
+    { "id": "simulator", "label": "5. Simulator" },
+    { "id": "architecture", "label": "6. H Heuristics Fit" },
+    { "id": "references", "label": "References" }
+  ],
+  "highlights": [
+    { "value": "$2.7T / yr", "label": "Partial ecosystem collapse would cut 2030 global GDP by $2.7T/yr (−2.3%), hitting −9.7% in Sub-Saharan Africa (World Bank)" },
+    { "value": "100 Gt · 6.9%", "label": "Global material extraction topped 100B tonnes/yr (+60% by 2060 on trend) while circularity fell to 6.9% (CGR 2025)" },
+    { "value": "$107B Pricing", "label": "Direct carbon pricing raised >$107B in 2025 across 87 policies covering >29% of global emissions at ~$21/tCO₂e (World Bank 2026)" },
+    { "value": "Beyond GDP", "label": "Renewable natural capital per capita fell >20% globally and nearly 50% in low-income nations over 25 years (CWON 2024)" }
+  ]
+}
