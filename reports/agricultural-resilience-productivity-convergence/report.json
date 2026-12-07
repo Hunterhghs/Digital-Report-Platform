@@ -1,0 +1,57 @@
+{
+  "number": "2026-174",
+  "title": "Agricultural Resilience and Productivity Convergence",
+  "subtitle": "Advancing Global Agricultural Productivity, Climate Adaptation, and Food-System Resilience Across Economies",
+  "strapline": "Global farm TFP growth slowed to 0.63%/yr (2015–2024)—just 30% of the 2.10%/yr needed through 2050—while agricultural R&D returns $10 per $1 invested yet receives only 1.7% of global climate finance.",
+  "dek": "Connecting agricultural productivity convergence, climate resilience, and sustainable resource efficiency, this H Heuristics report synthesizes the 2026 Global Agricultural Productivity (GAP) Report (0.63% vs. 2.10% TFP target), FAO SOFI 2026 (645M hungry, 2.7B unable to afford healthy diets), OECD–FAO Agricultural Outlook 2026–2035, and CGIAR 10:1 R&D returns—paired with an interactive Agricultural Convergence Simulator.",
+  "abstract": [
+    "Agricultural Resilience and Productivity Convergence examines how countries can simultaneously increase agricultural total factor productivity (TFP), strengthen food-system resilience against climate and economic shocks, and narrow long-standing productivity disparities between advanced, emerging, and developing economies. Its central premise is that global agricultural development must not only expand food production, but also elevate the capacity of farming systems to withstand climate change, resource constraints, environmental degradation, and market disruptions.",
+    "Synthesizing late-2026 empirical benchmarks, the report highlights a widening productivity gap beneath modest recent hunger declines. While global hunger fell for a third consecutive year to 645 million people (7.8% of the world) in 2025, 2.1 billion still face moderate or severe food insecurity and healthy diets remain unaffordable for 2.7 billion people (FAO SOFI, July 2026). Meanwhile, global agricultural TFP growth slowed to 0.63% annually over 2015–2024 (and 0.32% in 2024)—the weakest pace since the 1970s and just 30% of the 2.10% annual rate required through 2050, with Sub-Saharan Africa averaging 0.39% versus 1.79% in Northeast Asia (2026 GAP Report / IIASA). Although the OECD–FAO Agricultural Outlook 2026–2035 projects 13% production growth alongside 6% direct emissions growth and a 9% rise in income per farm worker, agriculture still receives just 1.7% of climate finance despite international agricultural R&D delivering a $10 return per $1 invested (CGIAR).",
+    "Connecting H Heuristics’ global water security, clean development multipliers, and sustainable technological convergence research, this report formalizes a three-objective agricultural convergence framework and provides an interactive 21st-Century Agricultural Resilience & Productivity Simulator."
+  ],
+  "jel": "Q16, Q18, O13, Q54, Q01 — agricultural R&D and technology; agricultural policy and food security; agriculture and economic development; climate adaptation; sustainable development",
+  "method": "Cross-country agricultural productivity and climate-resilience synthesis anchored to H Heuristics’ Agricultural Resilience and Productivity Convergence premise and cross-linked with Global Water Security and Development Economics (2026-173), The Economics of Sustainable Technological Convergence (2026-172), Clean Development Multipliers (2026-167), and Heat-Tolerant Crops & Precision Irrigation (2026-119). Empirical benchmarks draw on the 2026 Global Agricultural Productivity (GAP) Report (Virginia Tech / IIASA, Sept/Oct 2026), FAO/IFAD/UNICEF/WFP/WHO SOFI 2026 (July 2026), OECD–FAO Agricultural Outlook 2026–2035 (June 2026), and CGIAR R&D ROI tracking (Nov 2025). Figure 1 plots verified annual agricultural TFP growth rates against the 2.10% 2050 hurdle; Figure 2 is a deterministic five-dimension Agricultural Convergence Simulator.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-07",
+  "updated": "2026-12-07",
+  "readingTime": 10,
+  "charts": true,
+  "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
+  "themeColor": "#3f6212",
+  "topics": [
+    "Agricultural Productivity Convergence",
+    "Food-System Resilience",
+    "Total Factor Productivity (TFP)",
+    "Climate-Resilient Agriculture",
+    "Agricultural R&D Economics"
+  ],
+  "keywords": [
+    "Agricultural Resilience",
+    "Productivity Convergence",
+    "2026 GAP Report",
+    "agricultural TFP growth",
+    "FAO SOFI 2026",
+    "OECD-FAO Agricultural Outlook 2026-2035",
+    "CGIAR R&D ROI",
+    "regenerative agriculture",
+    "Hunter Hughes",
+    "H Heuristics"
+  ],
+  "sections": [
+    { "id": "abstract", "label": "Abstract" },
+    { "id": "premise", "label": "1. Premise" },
+    { "id": "objectives", "label": "2. Three Objectives" },
+    { "id": "tfp", "label": "3. TFP Slowdown" },
+    { "id": "food", "label": "4. Hunger & R&D" },
+    { "id": "simulator", "label": "5. Simulator" },
+    { "id": "policy", "label": "6. Policy" },
+    { "id": "references", "label": "References" }
+  ],
+  "highlights": [
+    { "value": "0.63% vs. 2.10%", "label": "Global farm TFP growth slowed to 0.63%/yr (2015–2024), just 30% of the 2.10%/yr needed through 2050 (2026 GAP Report)" },
+    { "value": "645M / 2.7B", "label": "645M faced hunger in 2025 (down 43M from 2022), yet 2.1B face food insecurity and 2.7B cannot afford healthy diets (SOFI 2026)" },
+    { "value": "+13% / +6% GHG", "label": "OECD–FAO (2026–2035) projects 13% production growth, 6% direct GHG growth, and +9% farm-worker income by 2035" },
+    { "value": "$10 ROI / 1.7%", "label": "CGIAR agricultural R&D yields $10 per $1 invested, yet agriculture receives just 1.7% of global climate finance" }
+  ]
+}
