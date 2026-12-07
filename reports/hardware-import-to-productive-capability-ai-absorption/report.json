@@ -1,0 +1,57 @@
+{
+  "number": "2026-183",
+  "title": "From Hardware Import to Productive Capability: AI Diffusion Through the Lens of Technology Absorption",
+  "subtitle": "Why Emerging Markets Import Compute, Cloud, and AI Tools Rapidly Yet Lag in Total Factor Productivity—and a 20-Market Diagnostic Absorption Bottleneck Matrix",
+  "strapline": "While global organizational AI adoption has surged to 88% and hardware costs fall 30% annually, emerging markets average just 0.46 on the IMF AI Preparedness Index (vs. 0.68 in advanced economies)—proving that imported compute cannot generate TFP without clearing grid, language, SME, and vocational bottlenecks.",
+  "dek": "Anchored in H Heuristics’ AI Diffusion Economics (#6), Digital Development Economics (#10), and Technology Absorption Economics (#11), this report synthesizes World Bank Digital Progress and Trends 2025 (4Cs), IMF AIPI, and Stanford HAI AI Index 2026 evidence—delivering a 20-Emerging-Market Diagnostic Absorption Bottleneck Matrix and an interactive TFP Absorption Simulator.",
+  "abstract": [
+    "From Hardware Import to Productive Capability investigates a central paradox of twenty-first century economic convergence: emerging markets are importing GPUs, cloud subscriptions, open-weight models, and AI software tools faster than any prior general-purpose technology, yet aggregate total factor productivity (TFP) gains remain muted. While Stanford HAI’s AI Index 2026 documents global organizational adoption reaching 88% alongside 30% annual hardware cost declines and 14%–26% task-level productivity gains in controlled settings, cross-country macroeconomic evaluations across 42 emerging economies (2023–2025) find real GDP growth virtually unchanged from pre-pandemic baselines (3.16% vs. 3.18%) and only a weak link (r = 0.16) to AI readiness.",
+    "Drawing on H Heuristics’ AI Diffusion Economics (#6), Digital Development Economics (#10), and Technology Absorption Economics (#11), alongside the World Bank’s Digital Progress and Trends Report 2025 (“4Cs”: Connectivity, Compute, Context, Competency) and the IMF’s AI Preparedness Index (emerging-market mean 0.46 vs. advanced-economy mean 0.68), this report demonstrates that AI operates as an O-ring complementary technology. Importing frontier hardware fails to raise national TFP whenever four binding domestic constraints remain unresolved: (1) electricity grid reliability, (2) local-language and domain datasets, (3) SME workflow and digital public infrastructure integration, and (4) vocational and AI-TVET workforce competency.",
+    "The report delivers a Diagnostic Absorption Bottleneck Matrix across 20 major emerging markets spanning Asia-Pacific, Latin America, Sub-Saharan Africa, and MENA, paired with an interactive Technology Absorption & TFP Simulator demonstrating why clearing the single tightest domestic bottleneck yields far larger productivity returns than subsidizing raw compute imports alone."
+  ],
+  "jel": "O33, O47, L86, J24, O14 — technological change and absorption; total factor productivity; information and AI services; human capital and vocational skills; industrialization",
+  "method": "Cross-country technology-absorption diagnostic anchored to H Heuristics’ AI Diffusion Economics (#6), Digital Development Economics (#10), and Technology Absorption Economics (#11). Empirical baselines draw on Stanford HAI AI Index 2026 & 2025 (88% organizational adoption, 30%/yr hardware cost drop, 40%/yr energy efficiency gain, 14%–26% task productivity lift, $285.9B US private AI investment), IMF AI Preparedness Index (174 countries; EM mean 0.46 vs. AE mean 0.68; 42-EM 2023–2025 growth comparison 3.16% vs. 3.18%), World Bank Digital Progress and Trends Report 2025 (4Cs: Connectivity, Compute, Context, Competency; +16% UMIC and +11% LMIC AI job postings vs. +2% HIC), and Stanford HAI Mind the (Language) Gap (April 2025). Table 1 maps binding absorption constraints across 20 emerging markets; Figure 1 visualizes the Hardware vs. Absorption Gap; Figure 2 models weakest-link O-ring TFP capture.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-07",
+  "updated": "2026-12-07",
+  "readingTime": 12,
+  "charts": true,
+  "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
+  "themeColor": "#4338ca",
+  "topics": [
+    "AI Diffusion Economics",
+    "Technology Absorption",
+    "Total Factor Productivity",
+    "20-Market Diagnostic Matrix",
+    "Emerging Markets"
+  ],
+  "keywords": [
+    "Hardware Import to Productive Capability",
+    "AI Diffusion Economics",
+    "Technology Absorption Economics",
+    "Total Factor Productivity lag",
+    "IMF AI Preparedness Index",
+    "World Bank 4Cs AI Foundations",
+    "Stanford HAI AI Index 2026",
+    "low-resource language datasets",
+    "SME workflow integration",
+    "Hunter Hughes",
+    "H Heuristics"
+  ],
+  "sections": [
+    { "id": "abstract", "label": "Abstract" },
+    { "id": "paradox", "label": "1. The TFP Paradox" },
+    { "id": "constraints", "label": "2. Four Bottlenecks" },
+    { "id": "matrix", "label": "3. 20-Market Matrix" },
+    { "id": "simulator", "label": "4. TFP Simulator" },
+    { "id": "policy", "label": "5. Policy Agenda" },
+    { "id": "references", "label": "References" }
+  ],
+  "highlights": [
+    { "value": "88% vs. 0.46", "label": "Global organizational AI adoption hit 88% (Stanford HAI 2026), yet emerging markets average 0.46 on the IMF AI Preparedness Index (vs. 0.68 in advanced economies)" },
+    { "value": "3.16% vs. 3.18%", "label": "Across 42 emerging economies, 2023–2025 real GDP growth matched pre-pandemic baselines, showing raw tool imports have not yet triggered broad TFP catch-up" },
+    { "value": "4Cs Bottlenecks", "label": "World Bank 2025 identifies Connectivity, Compute, Context (local language data), and Competency as the four binding foundations of productive AI absorption" },
+    { "value": "20-Market Matrix", "label": "Diagnoses primary and secondary absorption bottlenecks across 20 major emerging markets in Asia-Pacific, Latin America, Sub-Saharan Africa, and MENA" }
+  ]
+}
