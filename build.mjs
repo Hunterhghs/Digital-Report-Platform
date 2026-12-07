@@ -363,18 +363,28 @@ function buildHome(reports) {
 
 const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
 
-// Small progressive enhancement for /reports/: a covers/list view switch and
-// a text filter. Without JavaScript the page is the full covers grid.
+// Progressive enhancement for /reports/: a covers/list view switch, live text
+// filter across all reports, and 25-report windowed sections with top & bottom
+// section navigation. Without JavaScript the page remains readable.
 const REPORTS_SCRIPT = `<script>
 (function () {
+  var PAGE_SIZE = 25;
   var main = document.getElementById('main');
   var input = document.getElementById('fp-filter');
   var out = document.getElementById('fp-filter-count');
   var none = document.getElementById('fp-none');
+  var pagers = [].slice.call(document.querySelectorAll('[data-pager]'));
   var cards = [].slice.call(main.querySelectorAll('.fp-card'));
   var bands = [].slice.call(main.querySelectorAll('[data-band]'));
   var view = 'covers';
+  var currentSection = 1;
   try { view = localStorage.getItem('hh-reports-view') || 'covers'; } catch (e) {}
+  try {
+    var qs = new URLSearchParams(window.location.search);
+    var p = parseInt(qs.get('section') || qs.get('page') || '1', 10);
+    if (p > 0) currentSection = p;
+  } catch (e) {}
+
   function setView(v) {
     view = v === 'list' ? 'list' : 'covers';
     main.classList.toggle('fp--list', view === 'list');
@@ -383,28 +393,106 @@ const REPORTS_SCRIPT = `<script>
     });
     try { localStorage.setItem('hh-reports-view', view); } catch (e) {}
   }
-  function filter() {
+
+  function syncUrl(sec, totalSections) {
+    try {
+      var url = new URL(window.location.href);
+      if (sec <= 1 || totalSections <= 1) {
+        url.searchParams.delete('section');
+        url.searchParams.delete('page');
+      } else {
+        url.searchParams.set('section', String(sec));
+        url.searchParams.delete('page');
+      }
+      window.history.replaceState(null, '', url.pathname + url.search + url.hash);
+    } catch (e) {}
+  }
+
+  function renderPagers(total, totalSections, startIdx, endIdx) {
+    pagers.forEach(function (nav) {
+      if (totalSections <= 1) {
+        nav.hidden = true;
+        nav.innerHTML = '';
+        return;
+      }
+      nav.hidden = false;
+      var rangeText = 'Showing ' + (startIdx + 1) + '–' + endIdx + ' of ' + total + ' reports · Section ' + currentSection + ' of ' + totalSections;
+      var html = '<div class="fp-pager__meta">' + rangeText + '</div><div class="fp-pager__btns">';
+      html += '<button type="button" class="fp-pager__btn" data-go="' + (currentSection - 1) + '"' + (currentSection <= 1 ? ' disabled' : '') + '>← Prev</button>';
+      for (var i = 1; i <= totalSections; i++) {
+        var rStart = (i - 1) * PAGE_SIZE + 1;
+        var rEnd = Math.min(total, i * PAGE_SIZE);
+        html += '<button type="button" class="fp-pager__btn' + (i === currentSection ? ' is-current' : '') + '" data-go="' + i + '" aria-label="Section ' + i + ' (reports ' + rStart + ' to ' + rEnd + ')"' + (i === currentSection ? ' aria-current="page"' : '') + '>Section ' + i + ' <small>' + rStart + '–' + rEnd + '</small></button>';
+      }
+      html += '<button type="button" class="fp-pager__btn" data-go="' + (currentSection + 1) + '"' + (currentSection >= totalSections ? ' disabled' : '') + '>Next →</button>';
+      html += '</div>';
+      nav.innerHTML = html;
+      [].forEach.call(nav.querySelectorAll('[data-go]'), function (btn) {
+        btn.addEventListener('click', function () {
+          var target = parseInt(btn.getAttribute('data-go'), 10);
+          if (target >= 1 && target <= totalSections && target !== currentSection) {
+            currentSection = target;
+            render(true);
+          }
+        });
+      });
+    });
+  }
+
+  function render(shouldScroll) {
     var terms = input.value.toLowerCase().trim().split(/\\s+/).filter(Boolean);
-    var shown = 0;
+    var matched = [];
     cards.forEach(function (c) {
       var q = c.getAttribute('data-q');
       var ok = terms.every(function (t) { return q.indexOf(t) !== -1; });
-      c.hidden = !ok; if (ok) shown++;
+      if (ok) matched.push(c);
+      c.hidden = true;
     });
+
+    var total = matched.length;
+    var totalSections = Math.max(1, Math.ceil(total / PAGE_SIZE));
+    if (currentSection > totalSections) currentSection = totalSections;
+    if (currentSection < 1) currentSection = 1;
+
+    var startIdx = (currentSection - 1) * PAGE_SIZE;
+    var endIdx = Math.min(total, startIdx + PAGE_SIZE);
+    for (var i = startIdx; i < endIdx; i++) {
+      matched[i].hidden = false;
+    }
+
     bands.forEach(function (b) {
       var n = b.querySelectorAll('.fp-card:not([hidden])').length;
       b.hidden = n === 0;
       b.querySelector('.fp-band__count').textContent = n + (n === 1 ? ' report' : ' reports');
     });
-    out.textContent = terms.length ? shown + ' of ' + cards.length + ' reports' : cards.length + ' reports';
-    none.hidden = shown !== 0;
+
+    if (terms.length) {
+      out.textContent = total + ' matching of ' + cards.length + ' reports';
+    } else {
+      out.textContent = (total ? (startIdx + 1) + '–' + endIdx + ' of ' : '') + cards.length + ' reports';
+    }
+    none.hidden = total !== 0;
+    renderPagers(total, totalSections, startIdx, endIdx);
+    syncUrl(currentSection, totalSections);
+
+    if (shouldScroll) {
+      var tools = document.querySelector('.fp-tools');
+      if (tools && tools.scrollIntoView) {
+        tools.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    }
   }
+
   document.querySelector('.fp-tools').hidden = false;
   [].forEach.call(document.querySelectorAll('[data-view]'), function (b) {
     b.addEventListener('click', function () { setView(b.getAttribute('data-view')); });
   });
-  input.addEventListener('input', filter);
-  setView(view); filter();
+  input.addEventListener('input', function () {
+    currentSection = 1;
+    render(false);
+  });
+  setView(view);
+  render(false);
 })();
 </script>`;
 
@@ -431,7 +519,7 @@ function buildReportIndex(reports) {
   const body = `${fpNameplate({
     section: 'The series',
     title: 'Reports',
-    strap: 'Every digital report published to date, newest first — each in the colour of its own masthead.',
+    strap: 'Every digital report published to date, newest first — 25 reports per section, each in the colour of its own masthead.',
     stats: seriesStats(reports, topics),
   })}
 <main class="fp" id="main">
@@ -443,8 +531,10 @@ function buildReportIndex(reports) {
       <button type="button" data-view="list" aria-pressed="false">List</button>
     </div>
   </div>
+  <nav class="fp-pager fp-pager--top" data-pager aria-label="Report sections" hidden></nav>
   ${bands || '<div class="empty">No reports published yet.</div>'}
   <p class="fp-none" id="fp-none" hidden>No reports match that filter.</p>
+  <nav class="fp-pager fp-pager--bottom" data-pager aria-label="Report sections" hidden></nav>
 </main>`;
 
   write('reports/index.html', page({

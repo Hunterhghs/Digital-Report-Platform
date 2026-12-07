@@ -498,7 +498,65 @@ body:has(.fp) .sitebar__inner { max-width: 1200px; }
   font-size: 1.2rem;
   color: var(--text-muted);
 }
-.fp-card[hidden], .fp-band[hidden] { display: none; }
+.fp-card[hidden], .fp-band[hidden], .fp-pager[hidden] { display: none; }
+
+/* reports: 25-per-window section pagination */
+.fp-pager {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  padding: 1.4rem 0 0;
+}
+.fp-pager--bottom {
+  margin-top: 2.6rem;
+  padding-top: 1.6rem;
+  border-top: 2px solid var(--text);
+}
+.fp-pager__meta {
+  font-family: var(--mono);
+  font-size: 0.64rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+.fp-pager__btns {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+.fp-pager__btn {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.35rem;
+  font-family: var(--mono);
+  font-size: 0.64rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding: 0.48rem 0.78rem;
+  border: 1px solid var(--text);
+  background: transparent;
+  color: var(--text);
+  cursor: pointer;
+  transition: background 120ms ease, color 120ms ease, border-color 120ms ease;
+}
+.fp-pager__btn small {
+  font-size: 0.56rem;
+  opacity: 0.7;
+  letter-spacing: 0.04em;
+}
+.fp-pager__btn:hover:not(:disabled):not(.is-current) {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+.fp-pager__btn.is-current {
+  background: var(--text);
+  color: var(--bg);
+}
+.fp-pager__btn.is-current small { opacity: 0.8; }
+.fp-pager__btn:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
 
 /* reports: list view — covers collapse to a colour strip beside the text */
 .fp--list .fp-grid { grid-template-columns: 1fr; gap: 0; }
