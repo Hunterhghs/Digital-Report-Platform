@@ -1,0 +1,56 @@
+{
+  "number": "2026-184",
+  "title": "The Human Capital Dividend of Clean Household Infrastructure",
+  "subtitle": "Quantifying Second- and Third-Order Cognitive, Educational, and Lifetime-Earnings Gains from E-Cooking and Solar Water Treatment Through a Longitudinal DALY-to-GDP Conversion Model",
+  "strapline": "Dirty cooking fuels (95M DALYs/yr, $2.4T annual externalities) and unsafe WASH (74M DALYs/yr, 37M in under-5s) silently tax developing economies’ future workforces—while a one-time household e-cooking and solar water subsidy compounds into a 10×–18× lifetime-earnings dividend.",
+  "dek": "Anchored in H Heuristics’ Clean Cooking Economics (#18), Water Security Economics (#20), and Biological & Cognitive Capital Economics (#25), this report synthesizes WHO 2025, World Bank ESMAP/MECS, and World Bank WPS 8536 evidence—delivering a Longitudinal DALY-to-GDP Conversion Model linking household clean-tech subsidies directly to lifetime earnings.",
+  "abstract": [
+    "The Human Capital Dividend of Clean Household Infrastructure reframes electric cooking (e-cooking) and decentralized solar water desalination and treatment from charitable welfare outlays into high-yield human-capital infrastructure. Conventional project appraisals value clean stoves and safe water almost exclusively through avoided clinic bills or carbon credits—missing the far larger second- and third-order economic dividend that accrues across an entire working lifetime when children grow up free from indoor fine-particulate neurotoxicity and chronic waterborne enteropathy.",
+    "Empirical 2025–2026 baselines reveal the staggering scale of biological capital erosion. According to the World Health Organization (December 2025), 2.1 billion people still cook with polluting fuels, generating 2.9 million premature deaths (including over 309,000 children under five) and 95 million disability-adjusted life years (DALYs) annually, alongside $2.4 trillion in annual health, gender-productivity, and climate externalities (World Bank ESMAP / MECS). Simultaneously, unsafe water, sanitation, and hygiene (WASH) cause 1.4 million preventable deaths and 74 million DALYs annually—half of them (37 million DALYs) borne by children under five—driving recurrent diarrheal stunting that World Bank development accounting (Galasso & Wagstaff, WPS 8536) links to an average 7% national per capita GDP penalty.",
+    "Anchored in H Heuristics’ Clean Cooking Economics (#18), Water Security Economics (#20), and Biological & Cognitive Capital Economics (#25), this report builds a Longitudinal DALY-to-GDP Conversion Model tracing how a targeted $350–$450 household clean-tech subsidy translates into cognitive preservation, additional years of schooling, female time reallocation, and compounded lifetime earnings from ages 18 to 65."
+  ],
+  "jel": "I15, J24, Q53, Q25, O15 — health and economic development; human capital and cognitive skills; indoor air pollution; water security; household infrastructure",
+  "method": "Longitudinal human-capital and DALY-to-GDP economic synthesis anchored in H Heuristics’ Clean Cooking Economics (#18), Water Security Economics (#20), and Biological & Cognitive Capital Economics (#25). Empirical baselines draw on WHO Household Air Pollution Fact Sheet (Dec 16, 2025: 2.1B unserved, 2.9M deaths, 309K under-5 deaths, 95M DALYs), WHO WASH Burden of Disease & NCBI 2025 (1.4M deaths, 74M DALYs, 37M under-5 DALYs, 52% risk reduction from safe water, $4.30–$7.00 return per $1 invested), World Bank ESMAP / MECS Cost of Inaction ($2.4T/yr: $1.4T health, $0.8T women’s productivity, $0.2T climate), and World Bank WPS 8536 (7% average per capita GDP penalty from childhood stunting; 17% IRR, 15:1 BCR). Table 1 maps 1st-, 2nd-, and 3rd-order transmission channels; Figure 1 plots global DALY burdens; Figure 2 provides an interactive Longitudinal DALY-to-GDP & Lifetime Earnings Conversion Model.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-07",
+  "updated": "2026-12-07",
+  "readingTime": 11,
+  "charts": true,
+  "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
+  "themeColor": "#15803d",
+  "topics": [
+    "Human Capital Dividend",
+    "Clean Household Infrastructure",
+    "E-Cooking & Solar WASH",
+    "DALY-to-GDP Model",
+    "Biological & Cognitive Capital"
+  ],
+  "keywords": [
+    "Human Capital Dividend",
+    "Clean Household Infrastructure",
+    "e-cooking economics",
+    "solar desalination water treatment",
+    "DALY to GDP conversion model",
+    "WHO household air pollution 95 million DALYs",
+    "WHO unsafe WASH 74 million DALYs",
+    "Biological and Cognitive Capital Economics",
+    "childhood stunting lifetime earnings",
+    "Hunter Hughes",
+    "H Heuristics"
+  ],
+  "sections": [
+    { "id": "abstract", "label": "Abstract" },
+    { "id": "burden", "label": "1. Biological Tax" },
+    { "id": "channels", "label": "2. 2nd & 3rd Order" },
+    { "id": "model", "label": "3. DALY-to-GDP Model" },
+    { "id": "finance", "label": "4. Subsidy Architecture" },
+    { "id": "references", "label": "References" }
+  ],
+  "highlights": [
+    { "value": "169M DALYs / yr", "label": "Household air pollution (95M DALYs, WHO Dec 2025) and unsafe WASH (74M DALYs, 37M in under-5s) destroy 169M healthy life-years annually" },
+    { "value": "$2.4T / yr Loss", "label": "World Bank ESMAP / MECS estimates lack of clean cooking costs $2.4T/yr ($1.4T health, $0.8T women’s lost productivity, $0.2T climate)" },
+    { "value": "7% GDP Penalty", "label": "Childhood stunting driven by enteric disease and early-life pollution imposes an average 7% per capita income penalty (World Bank WPS 8536)" },
+    { "value": "4.3:1 to 15:1 BCR", "label": "Safe water/sanitation returns $4.30–$7.00 per $1 invested (WHO), while early-life biological-capital packages reach 15:1 benefit-cost ratios" }
+  ]
+}
