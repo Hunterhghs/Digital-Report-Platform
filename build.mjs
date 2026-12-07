@@ -447,6 +447,7 @@ const REPORTS_SCRIPT = `<script>
       var ok = terms.every(function (t) { return q.indexOf(t) !== -1; });
       if (ok) matched.push(c);
       c.hidden = true;
+      c.style.display = 'none';
     });
 
     var total = matched.length;
@@ -458,11 +459,13 @@ const REPORTS_SCRIPT = `<script>
     var endIdx = Math.min(total, startIdx + PAGE_SIZE);
     for (var i = startIdx; i < endIdx; i++) {
       matched[i].hidden = false;
+      matched[i].style.display = '';
     }
 
     bands.forEach(function (b) {
       var n = b.querySelectorAll('.fp-card:not([hidden])').length;
       b.hidden = n === 0;
+      b.style.display = n === 0 ? 'none' : '';
       b.querySelector('.fp-band__count').textContent = n + (n === 1 ? ' report' : ' reports');
     });
 
