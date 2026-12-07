@@ -1,0 +1,57 @@
+{
+  "number": "2026-182",
+  "title": "The Thermal-Grid Nexus: Co-Designing Clean Electrification and Cooling-as-a-Service for Extreme Heat",
+  "subtitle": "Peak-Shaving Grid Architecture, Passive Bioclimatic Retrofits, High-SEER Cooling-as-a-Service, and a Municipal Procurement Playbook for South Asia and Sub-Saharan Africa",
+  "strapline": "As each +1°C rise in Indian summer temperatures drives >7 GW (rising past 11 GW by 2027) of peak grid demand, co-designing passive bioclimatic retrofits with high-SEER Cooling-as-a-Service cuts 10-year cooling TCO by ~54% and prevents cascading heatwave blackouts.",
+  "dek": "Anchored in H Heuristics’ Cooling Access Economics (#7), Climate Survivability Economics (#14), and Clean Electrification Economics (#17), this report models how passive cool roofs, high-SEER CaaS, and solar-storage co-design shave wet-bulb peak grid loads across South Asia and Sub-Saharan Africa—paired with a 24-hour Peak-Shaving Grid Simulator and a 5-phase Municipal Procurement Playbook.",
+  "abstract": [
+    "The Thermal-Grid Nexus examines the acute operational coupling between extreme wet-bulb heat events and urban electricity grids across South Asia and Sub-Saharan Africa. When ambient heat surges, simultaneous air-conditioning demand spikes precisely as thermal power plants derate, transmission lines sag, and distribution transformers overheat—creating a positive feedback loop that triggers cascading load shedding and life-threatening blackouts.",
+    "Empirical 2025–2026 baselines underscore the urgency of co-design. The International Energy Agency (Electricity 2025 & 2026) documents that each +1°C rise in daily average temperature pushed India’s daily peak power demand up by more than 7 GW in 2024—double the 2019 sensitivity and projected to exceed 11 GW per degree by 2027. Meanwhile, UNEP’s Global Cooling Watch 2025 projects global cooling demand to more than triple by 2050, yet shows that a Sustainable Cooling Pathway combining passive design (-24% demand growth) and high-efficiency equipment can shave 1.5–2 TW of global peak power capacity and avoid $4–5 trillion in grid capital expenditure. Because cooling equipment sold today averages less than half the efficiency of shelf-ready technology (BASE / IEA), business-as-usual retail purchasing locks cities into avoidable grid collapse.",
+    "This report models how pairing passive bioclimatic retrofits (such as $0.20/sq ft cool roofs cutting indoor heat by 2–4.3°C) with high-SEER Cooling-as-a-Service (CaaS)—which removes upfront CapEx and cuts 10-year cooling Total Cost of Ownership (TCO) by ~54%—stabilizes urban feeders during wet-bulb emergencies. It delivers an interactive 24-Hour Wet-Bulb Peak-Shaving Grid Simulator and a five-phase Municipal Procurement Playbook."
+  ],
+  "jel": "Q41, Q54, L94, O18, H57 — energy demand and peak load; climate survivability; electric utilities; urban infrastructure; municipal procurement",
+  "method": "Cross-disciplinary thermal-grid systems synthesis anchored in H Heuristics’ Cooling Access Economics (#7), Climate Survivability Economics (#14), and Clean Electrification Economics (#17). Empirical baselines draw on IEA Electricity 2025 & Electricity 2026 (India >7 GW/°C in 2024 → >11 GW/°C by 2027; global electricity growing 2.5× faster than total energy 2026–2030), UNEP Global Cooling Watch 2025 & Cool Coalition (1.5–2 TW peak shaving, $4–5T avoided grid CapEx, 24% passive cooling reduction), BASE CaaS Initiative & CPI Africa (10% global electricity share, <50% average vs. shelf-ready efficiency, ColdHubs Nigeria), and NRDC Ahmedabad / Telangana Cool Roofs ($0.20/sq ft, 2–4.3°C indoor cooling). Table 1 maps the 4-layer Thermal-Grid Stack; Table 2 details the 5-Phase Municipal Procurement Playbook; Figure 1 models the ~54% 10-year TCO reduction; Figure 2 is a deterministic 24-hour Wet-Bulb Peak-Shaving Grid Simulator.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-07",
+  "updated": "2026-12-07",
+  "readingTime": 11,
+  "charts": true,
+  "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
+  "themeColor": "#c2410c",
+  "topics": [
+    "Thermal-Grid Nexus",
+    "Cooling-as-a-Service (CaaS)",
+    "Clean Electrification",
+    "Peak-Shaving Simulation",
+    "Municipal Procurement"
+  ],
+  "keywords": [
+    "The Thermal-Grid Nexus",
+    "Cooling-as-a-Service CaaS",
+    "passive bioclimatic retrofits",
+    "wet-bulb heatwave blackout",
+    "peak shaving grid simulation",
+    "IEA Electricity 2026 India",
+    "UNEP Global Cooling Watch 2025",
+    "municipal procurement playbook",
+    "South Asia Sub-Saharan Africa",
+    "Hunter Hughes",
+    "H Heuristics"
+  ],
+  "sections": [
+    { "id": "abstract", "label": "Abstract" },
+    { "id": "nexus", "label": "1. The Nexus" },
+    { "id": "stack", "label": "2. Co-Design Stack" },
+    { "id": "tco", "label": "3. 54% TCO Model" },
+    { "id": "simulator", "label": "4. Grid Simulator" },
+    { "id": "playbook", "label": "5. Municipal Playbook" },
+    { "id": "references", "label": "References" }
+  ],
+  "highlights": [
+    { "value": ">11 GW / °C", "label": "Each +1°C rise in India’s summer temperature added >7 GW of peak demand in 2024 and is projected to exceed 11 GW/°C by 2027 (IEA)" },
+    { "value": "~54% TCO Cut", "label": "Pairing passive bioclimatic retrofits with high-SEER Cooling-as-a-Service cuts 10-year cooling Total Cost of Ownership by ~54%" },
+    { "value": "1.5–2 TW Shaved", "label": "UNEP’s Sustainable Cooling Pathway shaves 1.5–2 TW of global peak power needs by 2050 and avoids $4–5 trillion in grid CapEx" },
+    { "value": "2–4.3°C Cooler", "label": "Low-cost cool roofs (~$0.20/sq ft in Ahmedabad & Telangana) reduce indoor heat by 2–4.3°C and cut afternoon feeder overload" }
+  ]
+}
