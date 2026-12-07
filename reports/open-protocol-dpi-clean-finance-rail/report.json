@@ -1,0 +1,57 @@
+{
+  "number": "2026-187",
+  "title": "Open-Protocol Digital Public Infrastructure as a Clean Finance Rail",
+  "subtitle": "How Instant Payments, Digital IDs, and Smart-Meter Telemetry Collapse Transaction and Verification Costs for PAYGo Solar, CaaS, and E-Cooking Micro-Leases",
+  "strapline": "As PAYGo solar surges 48% to 5.11M units (GOGLA 2026) and open-protocol rails like UPI (18.3B txns/mo), Pix (0.22% fee), and Mojaloop scale, routing micro-clean finance over DPI cuts servicing friction by ~80% vs. traditional microfinance.",
+  "dek": "Anchored in H Heuristics’ Digital Finance Economics (#27), Digital Infrastructure Economics (#28), and Universal Basic Infrastructure (#29), this report synthesizes World Bank WDR 2025, GOGLA/ESMAP 2026, Mojaloop Nov 2026, and ORF America 2026 evidence—delivering a Unit-Economics Comparison of Traditional Microfinance vs. DPI-Enabled Utility-Bill Financing and an interactive Clean-Finance Rail Simulator.",
+  "abstract": [
+    "Open-Protocol Digital Public Infrastructure as a Clean Finance Rail examines why micro-scale clean technologies—pay-as-you-go (PAYGo) solar kits, electric cooking (e-cooking) micro-leases, and residential Cooling-as-a-Service (CaaS)—have historically struggled to scale beyond donor-subsidized enclaves. The binding obstacle is rarely hardware cost; it is the fixed transaction, onboarding, cash-collection, and verification overhead of traditional microfinance, which can add 25%–40% in effective financing friction to a $180–$450 household asset.",
+    "Empirical 2025–2026 milestones demonstrate that open-protocol Digital Public Infrastructure (DPI) fundamentally rewrites micro-clean unit economics. India’s Aadhaar (1.419 billion IDs, 2.7 trillion annual authentications) and UPI (18.30 billion monthly transactions valued at ~$286 billion across 668 institutions), Brazil’s Pix (0.22% merchant fee, 74% adoption in 18 months), and Mojaloop open-source payment switches across Africa (Rwanda’s eKash surging from 2.03M to 10.3M accounts in one year) have pushed digital KYC and real-time settlement toward near-zero marginal cost. Simultaneously, GOGLA’s June 2026 Global Off-Grid Solar Market Report documents record sales of 10.2 million solar energy kits in 2025—with PAYGo sales jumping 48% to 5.11 million units while cash sales fell 12%.",
+    "Anchored in H Heuristics’ Digital Finance Economics (#27), Digital Infrastructure Economics (#28), and Universal Basic Infrastructure (#29), this report delivers a line-by-line Unit-Economics Comparison of Traditional Microfinance versus DPI-Enabled Utility-Bill Financing, paired with an interactive simulator showing how combining digital IDs, open-protocol instant payments, and smart-meter dMRV telemetry cuts borrower APRs in half and unlocks bankable universal access."
+  ],
+  "jel": "G21, O33, Q48, L86, O16 — microfinance and digital banking; digital public infrastructure; clean energy finance; payment protocols and telemetry; financial inclusion",
+  "method": "Micro-clean unit-economics and protocol architecture synthesis anchored in H Heuristics’ Digital Finance Economics (#27), Digital Infrastructure Economics (#28), and Universal Basic Infrastructure (#29). Empirical baselines draw on World Bank WDR 2025 DPI Hourglass Model (Sep 2025: 1.419B Aadhaar IDs, 2.7T annual authentications, 18.30B monthly UPI txns / $286B, 552M Jan Dhan accounts, 74% Pix adoption), ORF America (Jan 2026: Pix 0.22% merchant fee, UPI 123Pay feature-phone access), Mojaloop (Nov 17, 2026: Rwanda eKash 2.03M→10.3M accounts, Tanzania/Zambia/Gambia/Liberia switches), GOGLA & ESMAP Off-Grid Solar Market Trends Report 2026 (June 2026: 10.2M kits sold, PAYGo +48% to 5.11M units, 149M served, $974M WBG FY25–26 commitments), and AFI Africa microfinance transaction-cost benchmarks ($1.21 branch vs. $0.50 mobile agent). Table 1 compares Traditional Microfinance vs. DPI-Enabled Utility-Bill Financing; Figure 1 plots lifecycle servicing cost stacks; Figure 2 provides an interactive DPI Clean-Finance Unit-Economics Simulator.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-07",
+  "updated": "2026-12-07",
+  "readingTime": 11,
+  "charts": true,
+  "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
+  "themeColor": "#1d4ed8",
+  "topics": [
+    "Digital Public Infrastructure",
+    "Clean Finance Rails",
+    "PAYGo & E-Cooking",
+    "Utility-Bill Financing",
+    "Smart-Meter dMRV"
+  ],
+  "keywords": [
+    "Open-Protocol Digital Public Infrastructure",
+    "Clean Finance Rail",
+    "UPI Pix Mojaloop clean energy",
+    "PAYGo solar GOGLA 2026",
+    "e-cooking micro-leases",
+    "Cooling-as-a-Service CaaS",
+    "smart-meter telemetry dMRV",
+    "traditional microfinance vs utility-bill financing",
+    "Digital Finance Economics",
+    "Hunter Hughes",
+    "H Heuristics"
+  ],
+  "sections": [
+    { "id": "abstract", "label": "Abstract" },
+    { "id": "rail", "label": "1. The DPI Rail" },
+    { "id": "telemetry", "label": "2. Telemetry & dMRV" },
+    { "id": "economics", "label": "3. Unit Economics" },
+    { "id": "simulator", "label": "4. Rail Simulator" },
+    { "id": "blueprint", "label": "5. Open Stack" },
+    { "id": "references", "label": "References" }
+  ],
+  "highlights": [
+    { "value": "+48% PAYGo Surge", "label": "GOGLA 2026 reports record 10.2M off-grid solar kits in 2025, with PAYGo jumping 48% to 5.11M units while cash sales fell 12%" },
+    { "value": "18.3B Txns / 0.22%", "label": "India’s UPI (18.3B txns/mo, $286B) and Brazil’s Pix (0.22% fee) prove open-protocol payments collapse micro-repayment friction" },
+    { "value": "-81% Servicing Cost", "label": "Routing a $300 clean-tech lease over DPI + utility on-bill rails cuts lifecycle servicing friction from ~$126 (traditional MFI) to ~$24" },
+    { "value": "5× Account Scale", "label": "Rwanda’s Mojaloop-based eKash switch expanded from 2.03M to 10.3M active accounts in one year, creating instant clean-finance rails" }
+  ]
+}
