@@ -1,0 +1,57 @@
+{
+  "number": "2026-168",
+  "title": "The Economics of Long-Term Human Exposure Reduction",
+  "subtitle": "Development Pathways for Reducing Systemic Vulnerability Across the 21st Century",
+  "strapline": "Human exposure is a development variable, not a fixed hazard: 99% breathe unsafe air ($8.1T/yr cost), 2.1B lack safe water, 1B+ face high-risk heat without cooling, and immunization alone returns $20–$54 per dollar.",
+  "dek": "Examining how clean air, safe water, universal cooling, disease prevention, and resilient infrastructure reduce human exposure to systemic threats across the 21st century, this H Heuristics report synthesizes WHO, World Bank, UNICEF JMP, SEforALL, and Gavi/IVAC evidence—paired with an interactive 21st-Century Exposure Reduction Simulator.",
+  "abstract": [
+    "The Economics of Long-Term Human Exposure Reduction examines how sustained investments in economic development—specifically clean air, safe water and sanitation, sustainable cooling, primary disease prevention, and resilient infrastructure—reduce the number of people exposed to systemic threats, decrease the intensity and duration of exposure, and strengthen society’s capacity to prevent and withstand adverse conditions. Its central proposition is that human exposure reduction should be understood as a long-term economic development objective, rather than solely as a public-health, environmental, or disaster-management objective.",
+    "Synthesizing authoritative 2025–2026 global baselines, the report quantifies the macroeconomic scale of preventable human exposure: 99% of humanity breathes air exceeding WHO limits (with 2.1 billion exposed to household cooking smoke, 7 million premature deaths annually, and $8.1 trillion or 6.1% of global GDP in PM2.5 health costs); 2.1 billion people still lack safely managed drinking water and 3.4 billion lack safely managed sanitation (WHO/UNICEF JMP 2025); over 1.0 billion people face high-risk heat exposure without cooling and 2.83 billion face medium risk (SEforALL 2025); while preventive investments yield extraordinary economic returns—from $20–$21 per dollar (cost-of-illness) and $52–$54 per dollar (VSL) for routine immunization across 94–98 LMICs (Gavi/IVAC) to a 4:1 benefit-cost ratio ($4.2 trillion net benefit) for resilient infrastructure (World Bank Lifelines).",
+    "Connecting H Heuristics’ human-exposure, cooling-access, polycrisis-resilience, and clean-development-multiplier research, this report formalizes a five-pillar exposure-reduction framework and provides an interactive 21st-Century Human Exposure Reduction Simulator."
+  ],
+  "jel": "I15, O18, Q53, Q54, H51 — health and economic development; infrastructure and regional development; air and water pollution; climate and natural disasters; public health expenditure",
+  "method": "Long-horizon development economics synthesis anchored to H Heuristics’ Economics of Long-Term Human Exposure Reduction research concept and cross-linked with Human Exposure Economics (2026-99), Human Exposure & Risk Protection 2100 (2026-68), Cooling Access Economics (2026-152), and Clean Development Multipliers (2026-167). Empirical baselines draw on WHO Air Pollution (Nov 2026), World Bank PM2.5 Global Health Cost ($8.1T / 6.1% GDP), WHO/UNICEF JMP 2025 (2000–2024 household WASH data), SEforALL Chilling Prospects 2025 (77 countries), Johns Hopkins IVAC / Gavi Decade of Vaccine Economics (94–98 LMICs), and World Bank Lifelines (PRWP 8896). Figure 1 plots verified 2025–2026 global exposure populations (billions); Figure 2 is a deterministic five-pillar 21st-Century Exposure Reduction Simulator.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-07",
+  "updated": "2026-12-07",
+  "readingTime": 10,
+  "charts": true,
+  "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
+  "themeColor": "#0369a1",
+  "topics": [
+    "Human Exposure Reduction",
+    "Systemic Vulnerability",
+    "Clean Air & Safe Water",
+    "Cooling & Disease Prevention",
+    "Resilient Infrastructure"
+  ],
+  "keywords": [
+    "Long-Term Human Exposure Reduction",
+    "systemic vulnerability",
+    "PM2.5 air pollution cost",
+    "WHO UNICEF JMP WASH",
+    "SEforALL Chilling Prospects",
+    "cooling access",
+    "immunization ROI",
+    "resilient infrastructure",
+    "Hunter Hughes",
+    "H Heuristics"
+  ],
+  "sections": [
+    { "id": "abstract", "label": "Abstract" },
+    { "id": "premise", "label": "1. Premise" },
+    { "id": "mechanisms", "label": "2. Five Mechanisms" },
+    { "id": "baselines", "label": "3. Global Exposure" },
+    { "id": "economics", "label": "4. Prevention ROI" },
+    { "id": "simulator", "label": "5. Simulator" },
+    { "id": "pathways", "label": "6. Pathways" },
+    { "id": "references", "label": "References" }
+  ],
+  "highlights": [
+    { "value": "$8.1T / 6.1% GDP", "label": "PM2.5 air pollution costs $8.1T/yr in global health damages; 99% breathe air exceeding WHO limits (World Bank / WHO)" },
+    { "value": "2.1B & 3.4B", "label": "2.1B people still lack safely managed drinking water and 3.4B lack safely managed sanitation globally (WHO/UNICEF JMP 2025)" },
+    { "value": "1.0B+ High-Risk", "label": "Over 1B people face high-risk heat without cooling (projected 1.05B by 2030), plus 2.83B at medium risk (SEforALL 2025)" },
+    { "value": "$20–$54 ROI", "label": "Immunization across 94–98 LMICs returns $20–$21 per $1 in avoided illness costs and $52–$54 in VSL benefits (Gavi/IVAC)" }
+  ]
+}
