@@ -1,0 +1,58 @@
+{
+  "number": "2026-166",
+  "title": "The Economics of Global Innovation Diffusion",
+  "subtitle": "Accelerating the Adoption of Productivity-Enhancing Technologies Across Economies",
+  "strapline": "Technological advancement alone does not determine global productivity gains: while 5 million industrial robots operate worldwide and G7 AI preparedness reaches 0.72, low-income readiness sits at 0.32.",
+  "dek": "Examining how AI, industrial automation, financial technology, and advanced manufacturing diffuse across countries and sectors, this H Heuristics report synthesizes IFR World Robotics 2026 (5M operational robots, 603,000 installations), the IMF 174-country AI Preparedness Index, WEF Global Lighthouse Network (238 4IR sites), and digital-finance diffusion benchmarks—paired with an interactive Multi-Sector Global Diffusion Simulator.",
+  "abstract": [
+    "The Economics of Global Innovation Diffusion investigates how the international diffusion of productivity-enhancing technologies—artificial intelligence, industrial automation, financial technology, and advanced manufacturing—can be accelerated, why adoption differs sharply across countries and sectors, and how broader diffusion generates sustained improvements in global economic productivity and convergence. Its central proposition is that technological advancement alone does not determine global productivity gains: the distribution, accessibility, affordability, and effective adoption of innovations are equally important.",
+    "Synthesizing late-2026 empirical benchmarks across four flagship technology waves, the report documents stark cross-sector asymmetries: industrial robotics reached a record 5 million operational units and 603,000 annual installations in 2025 (IFR World Robotics 2026), yet Asia captured 76% of deployments (China 59%) and robot density spans from 1,220 per 10,000 workers in South Korea to 132 globally; AI preparedness across 174 countries averages 0.72 in the G7 and 0.68 in advanced economies versus 0.46 in emerging markets and 0.32 in low-income countries (IMF AIPI); advanced manufacturing Lighthouses (238 WEF sites, 23% GenAI use cases) deliver +43% labor productivity and −35% defects; while mobile financial technology scales rapidly across developing economies.",
+    "Mapping why asset-light digital innovations (fintech, open-weight AI) diffuse faster across borders than capital-intensive hardware (robotics, 4IR factories), this report connects H Heuristics’ diffusion, absorption, and convergence research and provides an interactive Multi-Sector Global Innovation Diffusion Simulator."
+  ],
+  "jel": "O33, O14, O47, F63, L60 — technological diffusion; industrialization; aggregate productivity and convergence; economic development and globalization; manufacturing",
+  "method": "Cross-country, multi-sector empirical synthesis anchored to H Heuristics’ proposed Economics of Global Innovation Diffusion research framework and cross-linked with Innovation Diffusion Economics (2026-134), Technology Diffusion Economics (2026-156), Innovation Adoption Economics (2026-159), and Digital Infrastructure as a Global Development Multiplier (2026-165). Empirical benchmarks draw on IFR World Robotics 2026 (Sept 2026), IMF AI Preparedness Index (174 countries), WEF Global Lighthouse Network (June/July 2026, 238 sites), and World Bank/GSMA fintech adoption benchmarks. Table 1 compares diffusion velocity, bottlenecks, and 2025–2026 benchmarks across four technology waves; Figure 1 plots verified IMF AIPI scores across eight global country groups; Figure 2 is a deterministic Multi-Sector Diffusion Simulator.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-07",
+  "updated": "2026-12-07",
+  "readingTime": 10,
+  "charts": true,
+  "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
+  "themeColor": "#4f46e5",
+  "topics": [
+    "Global Innovation Diffusion",
+    "AI & Automation",
+    "Advanced Manufacturing",
+    "Financial Technology",
+    "Economic Convergence"
+  ],
+  "keywords": [
+    "Global Innovation Diffusion",
+    "productivity-enhancing technologies",
+    "industrial robotics",
+    "IFR World Robotics 2026",
+    "IMF AI Preparedness Index",
+    "Global Lighthouse Network",
+    "advanced manufacturing",
+    "fintech diffusion",
+    "Robots-as-a-Service",
+    "Hunter Hughes",
+    "H Heuristics"
+  ],
+  "sections": [
+    { "id": "abstract", "label": "Abstract" },
+    { "id": "objective", "label": "1. Objective" },
+    { "id": "sectors", "label": "2. Four Waves" },
+    { "id": "aipi", "label": "3. Readiness Gap" },
+    { "id": "robotics", "label": "4. Factories & AI" },
+    { "id": "simulator", "label": "5. Simulator" },
+    { "id": "policy", "label": "6. Accelerators" },
+    { "id": "references", "label": "References" }
+  ],
+  "highlights": [
+    { "value": "5M Robots", "label": "Global operational industrial robots hit 5M in 2025 with 603,000 new installs; Asia captured 76% (China 59%) (IFR 2026)" },
+    { "value": "0.72 vs. 0.32", "label": "IMF AI Preparedness Index spans 0.72 in G7 and 0.60 in ASEAN-5 down to 0.46 in EMDEs and 0.32 in low-income nations" },
+    { "value": "238 Lighthouses", "label": "WEF’s 238 4IR factories embed GenAI in 23% of top solutions, lifting output/person-hour +43% and cutting defects 35%" },
+    { "value": "27% India CAGR", "label": "Emerging hubs are accelerating: India’s robot installs grew 27%/yr (2020–2025) and Brazil jumped +38% in 2025" }
+  ]
+}
