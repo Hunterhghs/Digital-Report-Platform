@@ -1,0 +1,56 @@
+{
+  "number": "2026-189",
+  "title": "Compound Shock Stress-Testing: Modeling 4th-Order Cascades in Polycrisis Scenarios",
+  "subtitle": "Adversarial Tri-Shock Modeling (El Niño Drought + Sovereign FX Spike + Grid Heatwave), Tier II Resilience Performance, an Open-Access Monte Carlo Cascade Simulator, and a Minimum Viable Resilience Floor",
+  "strapline": "UNDRR GAR 2025 reveals true disaster costs exceed $2.3 trillion/yr—10× direct losses ($202B)—because simultaneous shocks trigger non-linear 4th-order cascades that only a co-designed Minimum Viable Resilience Floor can arrest.",
+  "dek": "Anchored in H Heuristics’ Polycrisis Resilience (#2), Development Multiplier Economics (#13), and Water Security Economics (#20), this report synthesizes UNDRR GAR 2025, NGFS July 2026 stress-testing guidance, Southern Africa’s Kariba El Niño crisis, and Callahan & Mankin (Science)—delivering an open-access 1,000-trial Monte Carlo Cascade Simulator and Minimum Viable Resilience Floor specification.",
+  "abstract": [
+    "Compound Shock Stress-Testing: Modeling 4th-Order Cascades in Polycrisis Scenarios addresses a critical blind spot in conventional macroeconomic and infrastructure risk modeling: testing hazards one at a time. When an emerging economy is struck simultaneously by an El Niño drought, a sovereign FX/interest-rate spike, and an extreme wet-bulb grid heatwave, losses do not add linearly—they multiply across coupled water, power, food, banking, and fiscal networks into 4th-order systemic cascades.",
+    "Empirical 2025–2026 baselines quantify this non-linearity. The UN Office for Disaster Risk Reduction’s Global Assessment Report (GAR) 2025 documents that while direct disaster losses average ~$202 billion annually, true economic costs exceed $2.3 trillion per year once cascading and ecosystem impacts are included. In Southern Africa during 2024–2025, El Niño drought dropped Lake Kariba below 2% usable water capacity, triggering up to 20-hour daily blackouts across hydropower-dependent Zambia (>80% hydro) and Zimbabwe (~50% hydro) alongside food-import inflation and sovereign debt stress—validating Callahan & Mankin’s Science finding that single El Niño cycles inflict $4.1T–$5.7T in persistent multi-year income losses.",
+    "Anchored in H Heuristics’ Polycrisis Resilience (#2), Development Multiplier Economics (#13), and Water Security Economics (#20), this report evaluates which Tier II infrastructure and financial interventions survive simultaneous tri-shock failure—delivering an open-access, in-browser 1,000-trial Monte Carlo Cascade Simulator and an exact Minimum Viable Resilience Floor (MVRF) specification."
+  ],
+  "jel": "Q54, C15, E44, G32, O18 — compound climate risk; Monte Carlo stress testing; macro-financial cascades; systemic risk management; resilient infrastructure",
+  "method": "Adversarial multi-shock Monte Carlo cascade modeling anchored in H Heuristics’ Polycrisis Resilience (#2), Development Multiplier Economics (#13), and Water Security Economics (#20). Empirical baselines draw on UNDRR Global Assessment Report (GAR) 2025 & Nov 2026 Progress Report ($202B direct vs. >$2.3T cascading annual disaster losses), NGFS 2026 Monetary Policy Strategy Report (July 2026) & 2026 Guide for Supervisors (Sep 2026: acute physical stagflation and upstream centrality), Callahan & Mankin (Science, 2023: $4.1T–$5.7T historical El Niño persistent GDP losses, $84T 21st-century projection), and 2024–2026 Southern Africa El Niño/Kariba Dam hydropower cascade baselines (<2% usable capacity, 20-hour outages). Table 1 maps 1st- to 4th-order cascades; Table 2 specifies the Minimum Viable Resilience Floor (MVRF); Figure 1 compares Tier II intervention survival scores; Figure 2 executes a live 1,000-trial Monte Carlo cascade histogram in-browser.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-07",
+  "updated": "2026-12-07",
+  "readingTime": 12,
+  "charts": true,
+  "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
+  "themeColor": "#dc2626",
+  "topics": [
+    "Compound Shock Stress-Testing",
+    "4th-Order Cascades",
+    "Monte Carlo Simulator",
+    "Polycrisis Resilience",
+    "Minimum Viable Resilience Floor"
+  ],
+  "keywords": [
+    "Compound Shock Stress-Testing",
+    "4th-Order Cascades",
+    "Polycrisis Scenarios",
+    "Monte Carlo cascade simulator",
+    "Minimum Viable Resilience Floor",
+    "UNDRR GAR 2025 2.3 trillion",
+    "El Nino drought FX spike heatwave",
+    "NGFS 2026 stress testing",
+    "Lake Kariba hydropower cascade",
+    "Hunter Hughes",
+    "H Heuristics"
+  ],
+  "sections": [
+    { "id": "abstract", "label": "Abstract" },
+    { "id": "cascades", "label": "1. 4th-Order Cascades" },
+    { "id": "tier2", "label": "2. Tier II Survival" },
+    { "id": "montecarlo", "label": "3. Monte Carlo Sim" },
+    { "id": "mvrf", "label": "4. Resilience Floor" },
+    { "id": "references", "label": "References" }
+  ],
+  "highlights": [
+    { "value": "$2.3T vs. $202B", "label": "UNDRR GAR 2025 shows cascading disaster costs exceed $2.3T/yr—nearly 10× reported direct losses ($202B)" },
+    { "value": "<2% Kariba Water", "label": "2024–2025 El Niño dropped Lake Kariba below 2% usable capacity, triggering 20-hour blackouts across hydropower-dependent Southern Africa" },
+    { "value": "$4.1T–$5.7T ENSO", "label": "Callahan & Mankin (Science) document persistent multi-year GDP scarring from single El Niño shocks ($84T projected this century)" },
+    { "value": "1,000-Trial MC", "label": "Live in-browser Monte Carlo cascade simulator testing tri-shock VaR95 tail losses against the Minimum Viable Resilience Floor" }
+  ]
+}
