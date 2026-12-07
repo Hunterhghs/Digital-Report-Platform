@@ -1,0 +1,58 @@
+{
+  "number": "2026-165",
+  "title": "Digital Infrastructure as a Global Development Multiplier",
+  "subtitle": "Economic Spillovers of Connectivity, Computing, AI, and Digital Public Infrastructure",
+  "strapline": "Digital infrastructure is not simply an enabling layer of the modern economy—it is a global development multiplier whose impact depends on how effectively connectivity, compute, AI, and DPI are adopted and integrated.",
+  "dek": "Establishing an H Heuristics research framework on 21st-century development, this report investigates how broadband connectivity, cloud computing, AI foundations, and Digital Public Infrastructure (DPI) raise cross-sector productivity, expand access to essential services, accelerate technology diffusion, and narrow global income disparities.",
+  "abstract": [
+    "Digital infrastructure is not simply an enabling layer of the modern economy; it is a global development multiplier—an interconnected foundation that increases the productivity, accessibility, efficiency, and innovation potential of other economic sectors. Investment in broadband connectivity, mobile networks, cloud computing, artificial intelligence (AI), data infrastructure, and Digital Public Infrastructure (DPI) generates economic spillovers extending well beyond the technology sector.",
+    "Synthesizing 2024–2026 empirical benchmarks from the UN/ITU (showing a 10% rise in mobile broadband penetration raises GDP per capita by 2.5%–2.8% and fixed broadband by 2.0%–2.3% in LDCs, LLDCs, and SIDS), the World Bank Global DPI Program (supporting 80+ countries while 2.9 billion people still lack digital IDs and only 8% of lower-middle-income countries operate fast payment systems), UNDP DPI estimates (20%–33% potential growth acceleration by 2030 and $66 billion in fiscal savings from India’s Aadhaar), World Bank DPTR 2025 (4Cs: Connectivity, Compute, Context, Competency), and OECD 2026 firm-diffusion tracking (cloud >50% of all firms vs. AI at 20% overall and 52% in large firms), this report maps six cross-sector multiplier channels.",
+    "Developing the key proposition that the development impact of digital infrastructure depends not only on physical deployment but on how effectively it is adopted, distributed, integrated, and converted into productive economic activity, the report pairs a four-layer infrastructure architecture with an interactive 4Cs Digital Multiplier Simulator."
+  ],
+  "jel": "O33, O14, L86, H41, O47 — technological diffusion; industrialization and digital development; information and internet services; digital public goods; productivity convergence",
+  "method": "Cross-sector multiplier framework anchored to H Heuristics’ proposed Digital Infrastructure as a Global Development Multiplier thesis and cross-linked with Digital Development Multiplier (Digital Report 2026-146), Technology Absorption Economics (2026-132), and Digital Finance Economics (2026-163). Empirical benchmarks draw on UN OHRLLS / ITU Empirical Broadband Studies, ITU GEMS Economic Contribution data, World Bank Global DPI Program (May 2026), DCO / UNDP DPI Policy Paper (June 2025), World Bank Digital Progress and Trends Report 2025, and OECD Digital Economy and Society Outlook 2026 (Nov 2026). Table 1 maps the four-layer digital infrastructure multiplier stack; Figure 1 plots verified GDP and GDP-per-capita multipliers per +10% broadband/digitization expansion (%); Figure 2 is a deterministic 4Cs Cross-Sector Multiplier Simulator.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-07",
+  "updated": "2026-12-07",
+  "readingTime": 10,
+  "charts": true,
+  "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
+  "themeColor": "#0284c7",
+  "topics": [
+    "Digital Infrastructure",
+    "Global Development Multiplier",
+    "Digital Public Infrastructure",
+    "AI & Compute Access",
+    "Economic Convergence"
+  ],
+  "keywords": [
+    "digital infrastructure",
+    "global development multiplier",
+    "economic spillovers",
+    "broadband GDP multiplier",
+    "digital public infrastructure",
+    "cloud computing",
+    "AI 4Cs framework",
+    "connectivity usage gap",
+    "economic convergence",
+    "Hunter Hughes",
+    "H Heuristics"
+  ],
+  "sections": [
+    { "id": "abstract", "label": "Abstract" },
+    { "id": "thesis", "label": "1. Central Thesis" },
+    { "id": "stack", "label": "2. Four Layers" },
+    { "id": "broadband", "label": "3. GDP Multipliers" },
+    { "id": "dpi-ai", "label": "4. DPI & AI 4Cs" },
+    { "id": "simulator", "label": "5. Simulator" },
+    { "id": "proposition", "label": "6. Conversion Rule" },
+    { "id": "references", "label": "References" }
+  ],
+  "highlights": [
+    { "value": "+2.5%–2.8%", "label": "A 10% rise in mobile broadband penetration lifts GDP per capita by 2.5%–2.8% in LDCs, LLDCs, and SIDS (UN / ITU)" },
+    { "value": "20%–33% DPI", "label": "Financial DPI could accelerate 2030 growth by 20%–33% (UNDP), yet 2.9B people still lack digital IDs (World Bank 2026)" },
+    { "value": "4Cs AI Stack", "label": "World Bank DPTR 2025 benchmarks AI readiness across Connectivity, Compute, Context, and Competency" },
+    { "value": "50% vs. 20%", "label": "Across the OECD in 2025, >50% of firms used cloud computing while only 20% adopted AI (52% among large firms)" }
+  ]
+}
