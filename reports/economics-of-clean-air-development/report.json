@@ -1,0 +1,57 @@
+{
+  "number": "2026-176",
+  "title": "The Economics of Clean Air Development",
+  "subtitle": "Economic Pathways for Reducing Air Pollution, Improving Human Health, and Accelerating Sustainable Development Across the 21st Century",
+  "strapline": "Clean air is productive economic infrastructure: outdoor air pollution alone costs nearly 5% of global GDP, halving severe PM2.5 exposure by 2040 unlocks $1.9T–$2.4T in benefits, yet less than 1% of international development finance explicitly targets clean air.",
+  "dek": "Positioning air-quality improvement as a core engine of human capital, labor productivity, and agricultural output, this H Heuristics report synthesizes the World Bank’s Accelerating Access to Clean Air for a Livable Planet (2025–2026), Clean Air Fund’s State of Global Air Quality Funding 2026, EPIC’s Air Quality Life Index, and CCAC ozone crop-loss data—paired with an interactive Clean Air Development Simulator.",
+  "abstract": [
+    "The Economics of Clean Air Development examines how investments in air-quality management generate compounding economic, social, technological, and developmental returns across the twenty-first century. Rather than treating air pollution solely as an environmental externality or public-health crisis, its central proposition is that clean air is productive economic infrastructure: reducing particulate and ozone pollution directly strengthens human capital, childhood cognitive development, labor productivity, agricultural yields, healthcare efficiency, and macroeconomic resilience.",
+    "Synthesizing 2025–2026 global evidence, the report exposes a profound investment paradox. Ambient outdoor air pollution kills roughly 5.7 million people annually and imposes economic damages equal to nearly 5% of global GDP—with every 1 µg/m³ increase in PM2.5 linked to a 0.27-point drop in children’s full-scale IQ (World Bank, 2025–2026)—while particulate pollution strips roughly 2 years off average global life expectancy (EPIC AQLI) and surface ozone threatens 5.4%–26% wheat and 15%–19% soybean yield losses worth $17B–$35B/yr by 2030 (CCAC). Halving severe PM2.5 exposure by 2040 is feasible and would deliver $1.9 trillion to $2.4 trillion in averted mortality benefits (World Bank), yet Clean Air Fund’s State of Global Air Quality Funding 2026 reveals that less than 1% (0.9%, or $4.7B in 2024) of international development finance explicitly targets outdoor air quality, 89% of air-related funding arrives as debt loans, and super pollutants receive just 0.4%.",
+    "Connecting H Heuristics’ human-exposure, clean-electrification, affordable-cooling, and agricultural-resilience research, this report formalizes a five-channel clean-air development framework and provides an interactive 21st-Century Clean Air Development Simulator."
+  ],
+  "jel": "Q53, I15, O18, Q54, H51 — air pollution; health and economic development; urban and regional infrastructure; climate and environment; public health expenditure",
+  "method": "Cross-sector macroeconomic, human-capital, and air-quality financing synthesis anchored to H Heuristics’ Economics of Clean Air Development research direction and cross-linked with The Economics of Affordable Cooling Access (2026-175), Agricultural Resilience and Productivity Convergence (2026-174), The Economics of Clean Electrification (2026-170), and The Economics of Long-Term Human Exposure Reduction (2026-168). Empirical benchmarks draw on World Bank Accelerating Access to Clean Air for a Livable Planet (2025–2026), Clean Air Fund & CPI State of Global Air Quality Funding 2026 (Oct 2026), University of Chicago EPIC Air Quality Life Index (2025), and CCAC/UNEP tropospheric ozone crop-loss assessments. Figure 1 plots verified clean-air funding and exposure benchmarks (%); Figure 2 is a deterministic five-channel Clean Air Development Simulator.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-07",
+  "updated": "2026-12-07",
+  "readingTime": 10,
+  "charts": true,
+  "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
+  "themeColor": "#0369a1",
+  "topics": [
+    "Clean Air Development",
+    "Productive Infrastructure",
+    "PM2.5 & Human Capital",
+    "Air Quality Finance",
+    "Ozone & Agricultural Yields"
+  ],
+  "keywords": [
+    "Economics of Clean Air Development",
+    "World Bank Accelerating Access to Clean Air",
+    "Clean Air Fund 2026",
+    "EPIC AQLI",
+    "PM2.5 IQ human capital",
+    "tropospheric ozone crop loss",
+    "super pollutants",
+    "productive economic infrastructure",
+    "Hunter Hughes",
+    "H Heuristics"
+  ],
+  "sections": [
+    { "id": "abstract", "label": "Abstract" },
+    { "id": "proposition", "label": "1. Proposition" },
+    { "id": "channels", "label": "2. Five Channels" },
+    { "id": "funding", "label": "3. Finance Gap" },
+    { "id": "dividends", "label": "4. 2040 Dividends" },
+    { "id": "simulator", "label": "5. Simulator" },
+    { "id": "pathways", "label": "6. Pathways" },
+    { "id": "references", "label": "References" }
+  ],
+  "highlights": [
+    { "value": "~5% Global GDP", "label": "Outdoor air pollution kills 5.7M people/yr and costs nearly 5% of global GDP, cutting children’s IQ by 0.27 pts per µg/m³ PM2.5 (World Bank)" },
+    { "value": "$1.9T–$2.4T", "label": "Integrated clean-air policies cut severe PM2.5 exposure (>35 µg/m³) from 2.3B to 0.9B by 2040, delivering $1.9T–$2.4T in benefits (World Bank)" },
+    { "value": "<1% Dev Finance", "label": "Just 0.9% ($4.7B in 2024) of international development finance explicitly targets outdoor air quality, and 89% comes as loans (CAF 2026)" },
+    { "value": "2 Yrs Lifespan", "label": "Particulate pollution cuts ~2 years off global life expectancy; China’s clean-air war since 2014 added 1.8 years to residents’ lives (EPIC AQLI)" }
+  ]
+}
