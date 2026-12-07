@@ -1,0 +1,57 @@
+{
+  "number": "2026-181",
+  "title": "East and Southeast Asia: Population and Developed-World Living Standards — A Multi-Century Outlook",
+  "subtitle": "Demographic Contraction, Economic Convergence, and the Share of Regional Residents Achieving Developed-World Benchmarks Through 2050, 2100, 2150, and Beyond",
+  "strapline": "Even as East and Southeast Asia's population contracts from ~2.35 billion today toward 1.15 billion by 2150 in the central scenario, the share living at developed-world standards can climb from ~16% today to 85% (978 million people)—and exceed 94% by 2200.",
+  "dek": "A multi-century demographic and economic convergence assessment of East and Southeast Asia grounded in UN World Population Prospects 2024, World Bank 2025 PPP income benchmarks, and IFR World Robotics 2026—featuring an interactive 2026–2250 Population and Living-Standard Benchmark Explorer.",
+  "abstract": [
+    "East and Southeast Asia: Population and Developed-World Living Standards — A Multi-Century Outlook examines how rapid demographic transformation and sustained economic convergence interact across the world's most populous region from 2026 through 2050, 2100, 2150, 2200, and beyond. Rather than treating population decline and human prosperity as synonymous, the analysis separates headcount dynamics from living-standard attainment—estimating both the percentage and absolute number of residents living above and below a consistent developed-world benchmark across alternative multi-century pathways.",
+    "Empirical baselines reveal sharp intra-regional dispersion alongside unprecedented demographic speed. According to World Bank 2025 PPP data, frontier economies including Singapore ($163,354), Hong Kong SAR ($80,423), the Republic of Korea ($63,125), Japan ($55,422), and Malaysia ($41,498) already sit at or above high-income living standards, while China ($29,333), Mongolia ($20,798), Viet Nam ($18,089), Indonesia ($17,660), the Philippines ($12,577), Lao PDR ($10,383), and Myanmar ($6,012) occupy distinct stages of convergence. Simultaneously, UN World Population Prospects 2024 projects Eastern Asia's population to contract to roughly 47% of its 2020 size by 2100—with China declining from 1.42 billion in 2024 to 633–639 million by 2100—while Southeast Asia stabilizes near its 2020 scale before gradual late-century decline.",
+    "Under H Heuristics' Central 2150 scenario, total East and Southeast Asian population reaches 1.15 billion, yet 978 million people (85%) achieve developed-world living standards while 173 million (15%) remain below the threshold—demonstrating how automation (led by East Asia's 59%+ share of global industrial robot installations, IFR 2026), clean infrastructure, and institutional convergence can convert demographic contraction into broad-based human prosperity."
+  ],
+  "jel": "J11, O47, O53, O33, I31 — demographic trends and forecasts; convergence and growth; East and Southeast Asian economies; technological change and automation; general welfare and living standards",
+  "method": "Multi-century demographic and living-standard convergence synthesis anchored to H Heuristics' Optimizing Humanity's Trajectory and Clean Economic Convergence frameworks. Empirical baselines draw on UN DESA World Population Prospects 2024 (regional shares, ultra-low fertility <0.75 in South Korea/Hong Kong SAR, China 1.42B→1.26B→633–639M, Eastern Asia 47% of 2020 by 2100, South-Eastern Asia TFR 1.69 and life expectancy 82.8 in 2100), World Bank Open Data 2025 GDP per capita PPP (current international $, NY.GDP.PCAP.PP.CD across 12 regional economies), and International Federation of Robotics World Robotics 2026 (Sep 24, 2026: 5M global stock, China 354,000 installations / 59% global share). Table 1 profiles 12 East and Southeast Asian economies; Figure 1 plots verified 2025 PPP income against the developed-world benchmark; Figure 2 provides an interactive 2026–2250 Scenario Explorer anchored to the Central 2150 benchmark (1.15B total: 978m above / 85%, 173m below / 15%).",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-07",
+  "updated": "2026-12-07",
+  "readingTime": 11,
+  "charts": true,
+  "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
+  "themeColor": "#15803d",
+  "topics": [
+    "East & Southeast Asia",
+    "Multi-Century Demographics",
+    "Living-Standard Convergence",
+    "Population & Prosperity",
+    "Automation & Aging"
+  ],
+  "keywords": [
+    "East and Southeast Asia population",
+    "developed-world living standards",
+    "multi-century outlook 2150",
+    "UN World Population Prospects 2024",
+    "World Bank GDP per capita PPP 2025",
+    "economic convergence Asia",
+    "demographic aging automation IFR 2026",
+    "Clean Economic Convergence",
+    "Hunter Hughes",
+    "H Heuristics"
+  ],
+  "sections": [
+    { "id": "abstract", "label": "Abstract" },
+    { "id": "overview", "label": "1. Overview" },
+    { "id": "demographics", "label": "2. Demographics" },
+    { "id": "benchmarks", "label": "3. Benchmarks" },
+    { "id": "economies", "label": "4. Country Matrix" },
+    { "id": "automation", "label": "5. Automation" },
+    { "id": "simulator", "label": "6. 2150 Explorer" },
+    { "id": "references", "label": "References" }
+  ],
+  "highlights": [
+    { "value": "1.15B in 2150", "label": "Central 2150 scenario projects 1.15 billion residents across East & Southeast Asia: 978m (85%) above and 173m (15%) below developed-world benchmarks" },
+    { "value": "47% of 2020", "label": "UN WPP 2024 projects Eastern Asia to contract to ~47% of its 2020 population by 2100 (China 1.42B → 633–639M), while Southeast Asia stabilizes near 2020 scale" },
+    { "value": "$6K–$163K PPP", "label": "2025 World Bank PPP income spans 27× from Myanmar ($6,012) and Philippines ($12,577) to China ($29,333), Malaysia ($41,498), Japan ($55,422), Korea ($63,125), and Singapore ($163,354)" },
+    { "value": "59% Global Robots", "label": "China installed 354,000 industrial robots in 2025 (59% of global deployments, IFR 2026), offsetting shrinking working-age cohorts alongside Japan and South Korea" }
+  ]
+}
