@@ -671,6 +671,92 @@ function buildTopics(reports) {
   }
 }
 
+const ABOUT_SCRIPT = `<script>
+(function () {
+  var PAGE_SIZE = 25;
+  var list = document.getElementById('about-idx');
+  if (!list) return;
+  var rows = [].slice.call(list.querySelectorAll('li'));
+  var pagers = [].slice.call(document.querySelectorAll('[data-about-pager]'));
+  var countEl = document.getElementById('about-idx-count');
+  var sectionBand = document.getElementById('published-so-far');
+  var total = rows.length;
+  var totalSections = Math.max(1, Math.ceil(total / PAGE_SIZE));
+  var currentSection = 1;
+
+  try {
+    var qs = new URLSearchParams(window.location.search);
+    var p = parseInt(qs.get('section') || qs.get('page') || '1', 10);
+    if (p >= 1 && p <= totalSections) currentSection = p;
+  } catch (e) {}
+
+  function syncUrl(sec) {
+    try {
+      var url = new URL(window.location.href);
+      if (sec <= 1 || totalSections <= 1) {
+        url.searchParams.delete('section');
+        url.searchParams.delete('page');
+      } else {
+        url.searchParams.set('section', String(sec));
+        url.searchParams.delete('page');
+      }
+      window.history.replaceState(null, '', url.pathname + url.search + url.hash);
+    } catch (e) {}
+  }
+
+  function renderPagers(startIdx, endIdx) {
+    pagers.forEach(function (nav) {
+      if (totalSections <= 1) {
+        nav.hidden = true;
+        nav.innerHTML = '';
+        return;
+      }
+      nav.hidden = false;
+      var rangeText = 'Showing ' + (startIdx + 1) + '–' + endIdx + ' of ' + total + ' reports · Section ' + currentSection + ' of ' + totalSections;
+      var html = '<div class="fp-pager__meta">' + rangeText + '</div><div class="fp-pager__btns">';
+      html += '<button type="button" class="fp-pager__btn" data-go="' + (currentSection - 1) + '"' + (currentSection <= 1 ? ' disabled' : '') + '>← Prev</button>';
+      for (var i = 1; i <= totalSections; i++) {
+        var rStart = (i - 1) * PAGE_SIZE + 1;
+        var rEnd = Math.min(total, i * PAGE_SIZE);
+        html += '<button type="button" class="fp-pager__btn' + (i === currentSection ? ' is-current' : '') + '" data-go="' + i + '" aria-label="Section ' + i + ' (reports ' + rStart + ' to ' + rEnd + ')"' + (i === currentSection ? ' aria-current="page"' : '') + '>Section ' + i + ' <small>' + rStart + '–' + rEnd + '</small></button>';
+      }
+      html += '<button type="button" class="fp-pager__btn" data-go="' + (currentSection + 1) + '"' + (currentSection >= totalSections ? ' disabled' : '') + '>Next →</button>';
+      html += '</div>';
+      nav.innerHTML = html;
+      [].forEach.call(nav.querySelectorAll('[data-go]'), function (btn) {
+        btn.addEventListener('click', function () {
+          var target = parseInt(btn.getAttribute('data-go'), 10);
+          if (target >= 1 && target <= totalSections && target !== currentSection) {
+            currentSection = target;
+            render(true);
+          }
+        });
+      });
+    });
+  }
+
+  function render(shouldScroll) {
+    var startIdx = (currentSection - 1) * PAGE_SIZE;
+    var endIdx = Math.min(total, startIdx + PAGE_SIZE);
+    for (var i = 0; i < total; i++) {
+      var show = i >= startIdx && i < endIdx;
+      rows[i].hidden = !show;
+      rows[i].style.display = show ? '' : 'none';
+    }
+    if (countEl) {
+      countEl.textContent = (startIdx + 1) + '–' + endIdx + ' of ' + total + ' reports, newest first';
+    }
+    renderPagers(startIdx, endIdx);
+    syncUrl(currentSection);
+    if (shouldScroll && sectionBand && sectionBand.scrollIntoView) {
+      sectionBand.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  }
+
+  render(false);
+})();
+</script>`;
+
 function buildAbout(reports) {
   const topics = topicIndex(reports);
   const principles = [
@@ -720,20 +806,25 @@ function buildAbout(reports) {
 
   ${
     reports.length
-      ? `<section class="fp-band">
-    <h2 class="fp-band__title"><span>Published so far</span><span class="fp-band__count">${plural(reports.length, 'report')}, newest first</span></h2>
-    <ol class="fp-idx">${reports.map(fpIndexRow).join('\n')}</ol>
+      ? `<section class="fp-band" id="published-so-far">
+    <h2 class="fp-band__title"><span>Published so far</span><span class="fp-band__count" id="about-idx-count">${plural(reports.length, 'report')}, newest first</span></h2>
+    <nav class="fp-pager fp-pager--top" data-about-pager aria-label="Published report sections" hidden></nav>
+    <ol class="fp-idx" id="about-idx">${reports.map(fpIndexRow).join('\n')}</ol>
+    <nav class="fp-pager fp-pager--bottom" data-about-pager aria-label="Published report sections" hidden></nav>
   </section>`
       : ''
   }
 </main>`;
 
-  write('about/index.html', libraryPage({
-    title: 'About',
-    desc: 'About the H Heuristics digital report series — method, citation and licence.',
-    pathname: '/about/',
-    current: '/about/',
-    body,
+  write('about/index.html', page({
+    ...libraryPageParts({
+      title: 'About',
+      desc: 'About the H Heuristics digital report series — method, citation and licence.',
+      pathname: '/about/',
+      current: '/about/',
+      body,
+    }),
+    scripts: [ABOUT_SCRIPT],
   }));
 }
 

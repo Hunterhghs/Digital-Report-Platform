@@ -500,6 +500,7 @@ body:has(.fp) .sitebar__inner { max-width: 1200px; }
 }
 .fp-card[hidden],
 .fp--list .fp-card[hidden],
+.fp-idx li[hidden],
 .fp-band[hidden],
 .fp-pager[hidden] { display: none !important; }
 
