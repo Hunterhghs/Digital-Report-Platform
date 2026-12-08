@@ -578,9 +578,16 @@ function topicIndex(reports) {
 
 function buildTopics(reports) {
   const topics = topicIndex(reports);
-  const PREVIEW = 4;
+  const byPopularity = [...topics].sort(
+    (a, b) => b[1].length - a[1].length || a[0].localeCompare(b[0]),
+  );
+  const popularTopics = byPopularity.slice(0, 20);
+  const remainingTopics = byPopularity.slice(20);
+  const FEATURED_THEMES = 5;
+  const PREVIEW = 2; // 1 lead card + 2 compact rows = 3 reports per theme (15 total)
 
-  const sections = topics
+  const sections = popularTopics
+    .slice(0, FEATURED_THEMES)
     .map(([t, list]) => {
       const [latest, ...others] = list;
       const more = list.length - 1 - PREVIEW;
@@ -608,15 +615,23 @@ function buildTopics(reports) {
     body: `${fpNameplate({
       section: 'The series',
       title: 'Topics',
-      strap: 'The research themes running through the series. Most reports sit in more than one, so the themes overlap by design.',
+      strap: 'The core research themes running through the series. Most reports sit in more than one, so the themes overlap by design.',
       stats: [['Topics', topics.length], ['Reports', reports.length]],
     })}
 <main class="fp" id="main">
   ${
     topics.length
       ? `<section class="fp-band">
-    <h2 class="fp-band__title"><span>All topics</span><span class="fp-band__count">Reports per theme</span></h2>
-    <div class="fp-topics">${topics.map(topicTile).join('')}</div>
+    <h2 class="fp-band__title"><span>Popular topics</span><span class="fp-band__count">Top ${popularTopics.length} of ${topics.length} themes</span></h2>
+    <div class="fp-topics">${popularTopics.map(topicTile).join('')}</div>
+    ${
+      remainingTopics.length
+        ? `<details class="fp-details">
+      <summary>Browse remaining ${remainingTopics.length} topics (${topics.length} total)</summary>
+      <div class="fp-topics">${remainingTopics.map(topicTile).join('')}</div>
+    </details>`
+        : ''
+    }
   </section>
   ${sections}`
       : '<div class="empty">No topics yet.</div>'
@@ -626,7 +641,7 @@ function buildTopics(reports) {
 
   for (const [topic, list] of topics) {
     const href = topicHref(topic);
-    const others = topics.filter(([t]) => t !== topic);
+    const others = byPopularity.filter(([t]) => t !== topic).slice(0, 20);
     write(`${href.slice(1)}index.html`, libraryPage({
       title: topic,
       desc: `H Heuristics digital reports on ${topic.toLowerCase()}.`,
@@ -646,7 +661,7 @@ function buildTopics(reports) {
   ${
     others.length
       ? `<section class="fp-band">
-    <h2 class="fp-band__title"><span>Other topics</span></h2>
+    <h2 class="fp-band__title"><span>Popular topics</span><a href="/topics/">All ${topics.length} topics →</a></h2>
     <div class="fp-topics">${others.map(topicTile).join('')}</div>
   </section>`
       : ''

@@ -597,6 +597,31 @@ body:has(.fp) .sitebar__inner { max-width: 1200px; }
 }
 .fp-more a { color: var(--accent); text-decoration: none; }
 .fp-more a:hover { text-decoration: underline; }
+.fp-details {
+  margin-top: 1.2rem;
+}
+.fp-details summary {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-family: var(--mono);
+  font-size: 0.64rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent);
+  cursor: pointer;
+  padding: 0.45rem 0.8rem;
+  border: 1px solid var(--rule);
+  background: var(--bg-card);
+  user-select: none;
+}
+.fp-details summary:hover {
+  border-color: var(--accent);
+  background: var(--bg-accent);
+}
+.fp-details .fp-topics {
+  margin-top: 1rem;
+}
 
 /* about */
 .fp-about__cols--lead p {
