@@ -288,9 +288,13 @@ function buildHome(reports) {
   const [lead, ...rest] = reports;
   const featured = rest.slice(0, site.homeFeatured);
   const topics = topicIndex(reports);
+  const popularTopics = [...topics]
+    .sort((a, b) => b[1].length - a[1].length || a[0].localeCompare(b[0]))
+    .slice(0, 20);
+  const recentIndex = reports.slice(0, 15);
   const firstYear = reports.length ? reports[reports.length - 1].published.slice(0, 4) : '';
 
-  const tiles = topics.map(topicTile).join('');
+  const tiles = popularTopics.map(topicTile).join('');
 
   const body = `<header class="fp-head">
   <div class="fp-wrap">
@@ -326,19 +330,20 @@ function buildHome(reports) {
   }
 
   ${
-    topics.length
+    popularTopics.length
       ? `<section class="fp-band">
-    <h2 class="fp-band__title"><span>Browse by topic</span><a href="/topics/">All topics →</a></h2>
+    <h2 class="fp-band__title"><span>Popular topics</span><a href="/topics/">All ${topics.length} topics →</a></h2>
     <div class="fp-topics">${tiles}</div>
   </section>`
       : ''
   }
 
   ${
-    reports.length
+    recentIndex.length
       ? `<section class="fp-band">
-    <h2 class="fp-band__title"><span>The full index</span><span class="fp-band__count">${reports.length} reports, newest first</span></h2>
-    <ol class="fp-idx">${reports.map(fpIndexRow).join('\n')}</ol>
+    <h2 class="fp-band__title"><span>Latest ${recentIndex.length} reports</span><a href="/reports/">Browse all ${reports.length} reports →</a></h2>
+    <ol class="fp-idx">${recentIndex.map(fpIndexRow).join('\n')}</ol>
+    ${reports.length > recentIndex.length ? `<p class="fp-more"><a href="/reports/">View all ${reports.length} reports (25 per section) →</a></p>` : ''}
   </section>`
       : ''
   }
