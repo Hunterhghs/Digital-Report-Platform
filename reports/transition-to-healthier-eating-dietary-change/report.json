@@ -1,0 +1,56 @@
+{
+  "number": "2026-190",
+  "title": "The Transition to Healthier Eating: Understanding the Behavioral, Economic, Nutritional, and Environmental Factors That Influence Long-Term Dietary Change",
+  "subtitle": "A Four-Pillar Systems Analysis of Food Affordability, Ultra-Processed Food Environments, Habit Architecture, and Planetary Health Diets",
+  "strapline": "With 2.69 billion people unable to afford a $4.28/day healthy diet (SOFI 2026) and shifting diets capable of preventing up to 15 million premature deaths/yr while halving food-system emissions (EAT-Lancet 2025), durable dietary change requires redesigning economic and behavioral environments—not relying on willpower alone.",
+  "dek": "Synthesizing FAO/WHO SOFI 2026 ($4.28 PPP/day healthy diet cost; 2.69B unable to afford), the 2025 EAT-Lancet Commission (15M preventable deaths/yr; 30% global GHG share), GBD 2023 & ICO 2026 ultra-processed food research, and Mexico front-of-package warning label evaluations—paired with an interactive Four-Pillar Dietary Transition Simulator.",
+  "abstract": [
+    "The Transition to Healthier Eating investigates why individual dietary advice and short-term willpower interventions routinely fail over multi-year horizons—and how aligning behavioral, economic, nutritional, and environmental drivers enables durable, population-scale dietary change. Rather than framing nutrition solely as a matter of personal discipline, the report evaluates eating patterns as the emergent outcome of relative food prices, culinary time constraints, ultra-processed food (UPF) hyper-palatability, default retail environments, and agricultural supply chains.",
+    "Authoritative 2025–2026 baselines underscore both the urgency and the payoff of structural transition. According to the UN’s State of Food Security and Nutrition in the World 2026 (SOFI 2026), the global average cost of a healthy diet climbed to $4.28 PPP per person per day in 2025 (roughly 40% above the $3 extreme poverty line), leaving 2.69 billion people (32.7% of humanity—including 66.6% in Africa, 28.9% in Asia, and 25.7% in Latin America and the Caribbean) unable to afford one, while adult obesity hit a record 16.2%. Simultaneously, the 2025 EAT-Lancet Commission demonstrates that food systems generate roughly 30% of global greenhouse gas emissions and breach five planetary boundaries, yet shifting toward flexible, plant-rich Planetary Health Diets could prevent up to 15 million premature deaths annually (~27% of global mortality) and cut food-system emissions by more than half.",
+    "Bridging behavioral economics, clinical nutrition, and food-system sustainability, this report maps the four-pillar determinants of long-term adherence, evaluates real-world fiscal and labeling reforms (such as Mexico’s front-of-package warning labels), and provides an interactive Four-Pillar Dietary Transition Simulator."
+  ],
+  "jel": "I12, D91, Q18, Q54, I18 — health and nutrition economics; behavioral economics and habits; agricultural and food policy; environmental sustainability; public health policy",
+  "method": "Four-pillar interdisciplinary synthesis across behavioral economics, clinical nutrition, food affordability, and planetary-boundary science. Empirical baselines draw on FAO/IFAD/UNICEF/WFP/WHO The State of Food Security and Nutrition in the World 2026 (July 2026: $4.28 PPP/day CoHD in 2025, 2.69B / 32.7% unable to afford globally, 66.6% Africa, 28.9% Asia, 25.7% LAC, 16.2% adult obesity), 2025 EAT-Lancet Commission Report on Healthy, Sustainable, and Just Food Systems (Oct 2025: 15M preventable deaths/yr, ~30% global GHG emissions, >50% cut potential, <1% in safe-and-just space, wealthiest 30% driving >70% of impacts), GBD 2023 US cardiometabolic burden (>300,000 deaths, ~8M DALYs), World Obesity Federation / ICO 2026 (23%–38% of CVD deaths attributable to UPFs in high-income cohorts), and PMC Mexico vs. US front-of-package warning label evaluation (aOR 0.88). Table 1 maps the four-pillar determinants; Figure 1 plots SOFI 2026 regional healthy-diet unaffordability; Figure 2 models 10-year dietary adherence and health/climate co-benefits.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-08",
+  "updated": "2026-12-08",
+  "readingTime": 12,
+  "charts": true,
+  "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
+  "themeColor": "#2f6f4e",
+  "topics": [
+    "Public Health",
+    "Human Capital",
+    "Environment & Biodiversity",
+    "Dietary Change",
+    "Food Systems"
+  ],
+  "keywords": [
+    "Transition to Healthier Eating",
+    "Long-Term Dietary Change",
+    "SOFI 2026 cost of a healthy diet",
+    "EAT-Lancet Commission 2025 Planetary Health Diet",
+    "ultra-processed foods cardiovascular risk",
+    "behavioral nutrition habit architecture",
+    "front-of-package warning labels",
+    "food affordability 2.69 billion",
+    "Hunter Hughes",
+    "H Heuristics"
+  ],
+  "sections": [
+    { "id": "abstract", "label": "Abstract" },
+    { "id": "economic", "label": "1. Economic Reality" },
+    { "id": "nutritional", "label": "2. Nutrition & UPFs" },
+    { "id": "behavioral", "label": "3. Behavioral Drivers" },
+    { "id": "environmental", "label": "4. Planetary Health" },
+    { "id": "simulator", "label": "5. 10-Yr Simulator" },
+    { "id": "references", "label": "References" }
+  ],
+  "highlights": [
+    { "value": "$4.28 / 2.69B", "label": "SOFI 2026 shows a healthy diet cost $4.28 PPP/day in 2025, placing it out of reach for 2.69B people (32.7% globally; 66.6% in Africa)" },
+    { "value": "15M Lives / yr", "label": "The 2025 EAT-Lancet Commission finds shifting to Planetary Health Diets could prevent up to 15 million premature deaths annually (~27% of mortality)" },
+    { "value": "23%–38% CVD", "label": "Research presented at ICO 2026 links 23%–38% of cardiovascular deaths in high-income cohorts to ultra-processed food (UPF) consumption" },
+    { "value": ">50% GHG Cut", "label": "Food systems drive ~30% of global GHG emissions and breach five planetary boundaries, yet dietary and waste shifts can halve emissions" }
+  ]
+}
