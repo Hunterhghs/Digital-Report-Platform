@@ -476,32 +476,33 @@ def build_page_html(slug, rj, p, abstract_html, findings_html):
 </footer>
 """
 
-for slug, pal in PALETTES.items():
-    rdir = os.path.join(BASE, slug)
-    rj_path = os.path.join(rdir, "report.json")
-    body_path = os.path.join(rdir, "body.html")
-    rj = json.load(open(rj_path))
-    body_html = open(body_path).read() if os.path.exists(body_path) else ""
+if __name__ == "__main__":
+    for slug, pal in PALETTES.items():
+        rdir = os.path.join(BASE, slug)
+        rj_path = os.path.join(rdir, "report.json")
+        body_path = os.path.join(rdir, "body.html")
+        rj = json.load(open(rj_path))
+        body_html = open(body_path).read() if os.path.exists(body_path) else ""
 
-    abstract_html, findings_html = extract_sections(body_html, rj.get("dek", ""))
+        abstract_html, findings_html = extract_sections(body_html, rj.get("dek", ""))
 
-    # Ensure report.json has abstract array and themeColor
-    if not rj.get("abstract"):
-        plain_abs = re.sub(r'<[^>]+>', ' ', abstract_html)
-        plain_abs = re.sub(r'\s+', ' ', plain_abs).strip()
-        rj["abstract"] = [rj.get("dek") or plain_abs]
-    rj["themeColor"] = pal["bg900"]
-    with open(rj_path, "w") as f:
-        json.dump(rj, f, indent=2, ensure_ascii=False)
-        f.write("\n")
+        # Ensure report.json has abstract array and themeColor
+        if not rj.get("abstract"):
+            plain_abs = re.sub(r'<[^>]+>', ' ', abstract_html)
+            plain_abs = re.sub(r'\s+', ' ', plain_abs).strip()
+            rj["abstract"] = [rj.get("dek") or plain_abs]
+        rj["themeColor"] = pal["bg900"]
+        with open(rj_path, "w") as f:
+            json.dump(rj, f, indent=2, ensure_ascii=False)
+            f.write("\n")
 
-    with open(os.path.join(rdir, "theme.css"), "w") as f:
-        f.write(make_theme_css(pal))
+        with open(os.path.join(rdir, "theme.css"), "w") as f:
+            f.write(make_theme_css(pal))
 
-    with open(os.path.join(rdir, "page.html"), "w") as f:
-        f.write(build_page_html(slug, rj, pal, abstract_html, findings_html))
+        with open(os.path.join(rdir, "page.html"), "w") as f:
+            f.write(build_page_html(slug, rj, pal, abstract_html, findings_html))
 
-    if os.path.exists(body_path):
-        os.remove(body_path)
+        if os.path.exists(body_path):
+            os.remove(body_path)
 
-    print(f"Upgraded {rj.get('number')} ({slug}) -> {pal['name']}")
+        print(f"Upgraded {rj.get('number')} ({slug}) -> {pal['name']}")
