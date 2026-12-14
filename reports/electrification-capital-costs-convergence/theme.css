@@ -368,6 +368,54 @@ a:hover {
   word-break: break-word;
 }
 
+.hh-pdf-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  margin-top: 1rem;
+  padding-top: 0.95rem;
+  border-top: 1px solid var(--ecc-border);
+}
+
+.hh-btn-pdf {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.48rem;
+  padding: 0.56rem 0.92rem;
+  border-radius: var(--radius-sm);
+  font-family: var(--font-sans);
+  font-size: 0.8rem;
+  font-weight: 600;
+  line-height: 1.25;
+  text-align: center;
+  transition: background 0.16s ease, border-color 0.16s ease, color 0.16s ease;
+}
+
+.hh-btn-pdf--primary {
+  background: var(--ecc-moss-900);
+  color: #fdf4e6;
+  border: 1px solid var(--ecc-moss-900);
+}
+
+.hh-btn-pdf--primary:hover {
+  background: var(--ecc-amber-600);
+  border-color: var(--ecc-amber-600);
+  color: #ffffff;
+}
+
+.hh-btn-pdf--secondary {
+  background: var(--ecc-surface);
+  color: var(--ecc-ceru-700);
+  border: 1px solid var(--ecc-ceru-600);
+}
+
+.hh-btn-pdf--secondary:hover {
+  background: var(--ecc-ceru-100);
+  border-color: var(--ecc-ceru-700);
+  color: var(--ecc-moss-950);
+}
+
 .hh-kpi-card {
   background: var(--ecc-surface);
   border: 1px solid var(--ecc-border);
@@ -436,11 +484,21 @@ a:hover {
 .hh-jumpbar {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.5rem;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
   margin-bottom: 2rem;
 }
 
-.hh-jumpbar a {
+.hh-jumpbar__nav,
+.hh-jumpbar__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.hh-jumpbar__nav a {
   display: inline-flex;
   align-items: center;
   padding: 0.42rem 0.96rem;
@@ -453,10 +511,45 @@ a:hover {
   box-shadow: 0 1px 2px rgba(26, 34, 29, 0.04);
 }
 
-.hh-jumpbar a:hover {
+.hh-jumpbar__nav a:hover {
   background: var(--ecc-moss-900);
   color: var(--ecc-amber-400);
   border-color: var(--ecc-moss-900);
+}
+
+.hh-jumpbar__pdf {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.42rem;
+  padding: 0.44rem 0.92rem;
+  border-radius: var(--radius-sm);
+  font-size: 0.82rem;
+  font-weight: 600;
+  transition: background 0.16s ease, border-color 0.16s ease, color 0.16s ease;
+}
+
+.hh-jumpbar__pdf.is-primary {
+  background: var(--ecc-moss-900);
+  color: #fdf4e6;
+  border: 1px solid var(--ecc-moss-900);
+}
+
+.hh-jumpbar__pdf.is-primary:hover {
+  background: var(--ecc-amber-600);
+  border-color: var(--ecc-amber-600);
+  color: #ffffff;
+}
+
+.hh-jumpbar__pdf.is-secondary {
+  background: var(--ecc-surface);
+  color: var(--ecc-ceru-700);
+  border: 1px solid var(--ecc-ceru-600);
+}
+
+.hh-jumpbar__pdf.is-secondary:hover {
+  background: var(--ecc-ceru-100);
+  border-color: var(--ecc-ceru-700);
+  color: var(--ecc-moss-950);
 }
 
 .hh-section {
