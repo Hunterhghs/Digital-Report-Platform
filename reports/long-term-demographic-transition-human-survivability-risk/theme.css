@@ -1,0 +1,343 @@
+/* ===========================================================================
+   Theme — Report 2026-239: The Long-Term Global Demographic Transition and
+   the Persistence of Human Survivability Risk
+   Bespoke v4 Aesthetic: "Deep-Time Archival Monograph"
+   Warm Vellum Parchment, Deep Forest Pine Masthead Band, Oxblood & Antique Brass Palette
+   =========================================================================== */
+
+:root {
+  --bg: #f6f4ee;
+  --bg-card: #fdfcf9;
+  --bg-accent: #eae6db;
+  --bg-dark: #133429;
+  --bg-dark-2: #0c231b;
+
+  --text: #17201c;
+  --text-secondary: #394741;
+  --text-muted: #63706a;
+  --text-inverse: #f6f4ee;
+
+  --primary: #133429;
+  --primary-light: #1f5f6e;
+  --accent: #7c1d2e;
+  --accent-light: #c85a6a;
+
+  --border: #d5cfc1;
+  --border-light: #e5e0d4;
+  --rule: #9fa8a3;
+
+  /* Archival Pine, Oxblood, Brass & Slate-Teal Palette */
+  --chart-blue: #1f5f6e;
+  --chart-blue-light: #7fb4c0;
+  --chart-gold: #9a6b16;
+  --chart-red: #7c1d2e;
+  --chart-teal: #1d634b;
+  --chart-gray: #63706a;
+  --chart-orange: #b54d1b;
+  --chart-purple: #543d6b;
+
+  --serif: "Newsreader", Georgia, "Times New Roman", serif;
+  --sans: "Source Sans 3", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --v3-kicker-color: var(--accent);
+
+  /* Bespoke inline SVG: logarithmic deep-time horizon & demographic wave contours */
+  --deeptime-motif: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='660' height='340' viewBox='0 0 660 340'%3E%3Cg fill='none' stroke='%23133429' stroke-opacity='0.11'%3E%3Cline x1='380' y1='40' x2='380' y2='310' stroke-dasharray='3 5'/%3E%3Cline x1='465' y1='40' x2='465' y2='310' stroke-dasharray='3 5'/%3E%3Cline x1='550' y1='40' x2='550' y2='310' stroke-dasharray='3 5'/%3E%3Cline x1='635' y1='40' x2='635' y2='310' stroke-dasharray='3 5'/%3E%3C/g%3E%3Cpath d='M320 270 C 400 250, 450 185, 535 125 T 660 72' fill='none' stroke='%237c1d2e' stroke-width='2' stroke-opacity='0.28'/%3E%3Cpath d='M320 130 C 405 145, 465 200, 555 235 T 660 255' fill='none' stroke='%23133429' stroke-width='1.8' stroke-dasharray='6 4' stroke-opacity='0.24'/%3E%3Cpath d='M320 295 C 430 288, 520 220, 660 155' fill='none' stroke='%239a6b16' stroke-width='1.4' stroke-opacity='0.25'/%3E%3C/svg%3E");
+}
+
+/* Deep Pine to Oxblood Reading Progress Bar */
+.progress__bar {
+  background: linear-gradient(90deg, var(--primary) 0%, var(--chart-gold) 52%, var(--accent) 100%);
+}
+
+/* Warm Vellum Archival Masthead with Deep Pine Top Band */
+.masthead {
+  position: relative;
+  background:
+    var(--deeptime-motif) right bottom / 640px auto no-repeat,
+    linear-gradient(180deg, #faf8f2 0%, #f1ede2 100%);
+  color: var(--text);
+  border-top: 10px solid var(--primary);
+  border-bottom: 3px double var(--primary);
+  padding: 3.2rem var(--gutter) 2.9rem;
+}
+
+.masthead .overline {
+  font-family: var(--mono);
+  font-size: 0.74rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.masthead h1 {
+  font-family: var(--serif);
+  font-weight: 700;
+  font-size: clamp(2.3rem, 4.9vw, 3.65rem);
+  line-height: 1.06;
+  letter-spacing: -0.02em;
+  max-width: 24ch;
+  color: var(--primary);
+}
+
+.masthead .subtitle {
+  font-family: var(--sans);
+  font-size: clamp(1.06rem, 1.9vw, 1.22rem);
+  color: var(--text-secondary);
+  max-width: 64ch;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+.masthead .strapline {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 1.02rem;
+  line-height: 1.56;
+  color: var(--text-secondary);
+  border-left: 3px solid var(--accent);
+  background: rgba(255, 255, 255, 0.72);
+  padding: 0.78rem 1.05rem;
+  max-width: 66ch;
+}
+
+.masthead .meta-row {
+  border-top: 1px solid var(--border);
+  color: var(--text-muted);
+}
+
+.masthead .meta-row strong {
+  color: var(--primary);
+}
+
+/* Light-Surface Citation Bar Overrides */
+.masthead .cite-bar {
+  border-top: 1px solid var(--border);
+}
+
+.masthead .cite-bar__label {
+  color: var(--text-muted);
+}
+
+.masthead .cite-btn {
+  background: #ffffff;
+  color: var(--primary);
+  border: 1px solid var(--border);
+}
+
+.masthead .cite-btn:hover {
+  background: var(--primary);
+  color: #f6f4ee;
+  border-color: var(--primary);
+}
+
+/* Sticky nav */
+.sticky-nav {
+  background: rgba(246, 244, 238, 0.96);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--border);
+}
+
+.nav-inner a {
+  font-family: var(--mono);
+  font-size: 0.74rem;
+}
+
+/* Section Heading Signature: Double Archival Rule + Oxblood Marker */
+section > h2 {
+  font-family: var(--serif);
+  font-size: clamp(1.7rem, 3vw, 2.25rem);
+  font-weight: 700;
+  letter-spacing: -0.015em;
+  color: var(--primary);
+  border-top: 2px solid var(--primary);
+  border-bottom: 1px solid var(--border);
+  padding: 0.68rem 0 0.48rem;
+  margin-bottom: 0.85rem;
+}
+
+/* Deep-Pine Readout & Archival Pull-Quote */
+.readout {
+  background: linear-gradient(145deg, #133429 0%, #0c231b 100%);
+  border: 1px solid rgba(200, 90, 106, 0.35);
+  border-left: 4px solid var(--accent-light);
+}
+
+.v4-quote {
+  background: #ffffff;
+  border-left: 4px solid var(--accent);
+  border-top: 1px solid var(--border-light);
+  border-right: 1px solid var(--border-light);
+  border-bottom: 1px solid var(--border-light);
+}
+
+/* Three Distinctions Cards */
+.triad-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(235px, 1fr));
+  gap: 1rem;
+  margin: 1.45rem 0;
+}
+
+.triad-card {
+  background: #ffffff;
+  border: 1px solid var(--border);
+  border-top: 4px solid var(--primary);
+  border-radius: 7px;
+  padding: 1.15rem 1.2rem;
+}
+
+.triad-card.card-vuln { border-top-color: var(--chart-gold); }
+.triad-card.card-surv { border-top-color: var(--accent); }
+
+.triad-card .triad-tag {
+  font-family: var(--mono);
+  font-size: 0.68rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-muted);
+  display: block;
+  margin-bottom: 0.35rem;
+}
+
+.triad-card h3 {
+  font-family: var(--serif);
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--primary);
+  margin: 0 0 0.45rem;
+}
+
+.triad-card p {
+  font-size: 0.92rem;
+  line-height: 1.52;
+  color: var(--text-secondary);
+  margin: 0;
+}
+
+/* Interactive Equilibrium Simulator */
+.sim-panel {
+  background: #133429;
+  color: #f6f4ee;
+  border-radius: 10px;
+  padding: 1.5rem 1.6rem;
+  border: 1px solid rgba(200, 90, 106, 0.35);
+  box-shadow: 0 12px 28px rgba(12, 35, 27, 0.16);
+}
+
+.sim-presets {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1.25rem;
+}
+
+.sim-preset {
+  font-family: var(--mono);
+  font-size: 0.74rem;
+  font-weight: 600;
+  padding: 0.45rem 0.8rem;
+  border-radius: 6px;
+  border: 1px solid rgba(246, 244, 238, 0.22);
+  background: rgba(255, 255, 255, 0.05);
+  color: #dbe3df;
+  cursor: pointer;
+  transition: all 0.16s ease;
+}
+
+.sim-preset:hover {
+  border-color: #e5b869;
+  color: #ffffff;
+}
+
+.sim-preset.active {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #ffffff;
+}
+
+.sim-controls {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(215px, 1fr));
+  gap: 1.15rem;
+  margin-bottom: 1.35rem;
+}
+
+.sim-control label {
+  display: flex;
+  justify-content: space-between;
+  font-family: var(--mono);
+  font-size: 0.74rem;
+  color: #dbe3df;
+  margin-bottom: 0.4rem;
+}
+
+.sim-control label strong {
+  color: #f3c978;
+}
+
+.sim-control input[type="range"] {
+  width: 100%;
+  accent-color: #e5b869;
+}
+
+.sim-readouts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(165px, 1fr));
+  gap: 0.85rem;
+  margin-bottom: 1.25rem;
+}
+
+.sim-stat {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-top: 2px solid #e5b869;
+  border-radius: 7px;
+  padding: 0.8rem 0.9rem;
+}
+
+.sim-stat.stat-ox { border-top-color: #f08a9a; }
+
+.sim-stat .k {
+  display: block;
+  font-family: var(--mono);
+  font-size: 0.67rem;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  color: #b4c4bc;
+  margin-bottom: 0.25rem;
+}
+
+.sim-stat .v {
+  font-family: var(--serif);
+  font-size: 1.55rem;
+  font-weight: 700;
+  color: #ffffff;
+  line-height: 1.15;
+}
+
+.sim-stat .s {
+  display: block;
+  font-size: 0.74rem;
+  color: #dbe3df;
+  margin-top: 0.25rem;
+}
+
+/* Horizon Predictability Badges */
+.hz-badge {
+  display: inline-block;
+  font-family: var(--mono);
+  font-size: 0.68rem;
+  font-weight: 600;
+  padding: 0.18rem 0.5rem;
+  border-radius: 999px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.hz-high { background: rgba(29, 99, 75, 0.14); color: #133429; border: 1px solid rgba(29, 99, 75, 0.3); }
+.hz-med { background: rgba(154, 107, 22, 0.15); color: #855a0e; border: 1px solid rgba(154, 107, 22, 0.32); }
+.hz-spec { background: rgba(124, 29, 46, 0.13); color: #7c1d2e; border: 1px solid rgba(124, 29, 46, 0.3); }
