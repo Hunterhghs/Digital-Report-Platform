@@ -127,7 +127,14 @@
     Chart.defaults.font.family = sans;
     Chart.defaults.font.size = 11;
     Chart.defaults.color = PALETTE.muted;
-    Chart.defaults.animation = reduceMotion ? false : { duration: 600, easing: 'easeOutQuart' };
+    if (reduceMotion) {
+      Chart.defaults.animation = false;
+    } else if (Chart.defaults.animation && typeof Chart.defaults.animation === 'object') {
+      Chart.defaults.animation.duration = 600;
+      Chart.defaults.animation.easing = 'easeOutQuart';
+    } else {
+      Chart.defaults.animation = { duration: 600, easing: 'easeOutQuart' };
+    }
     Chart.defaults.maintainAspectRatio = false;
     Chart.defaults.responsive = true;
 
