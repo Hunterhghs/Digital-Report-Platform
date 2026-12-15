@@ -1,0 +1,91 @@
+{
+  "number": "2026-238",
+  "designVersion": 4,
+  "archetype": "particulate-dossier",
+  "title": "Human Exposure to Air Pollution Throughout the Twenty-First Century",
+  "subtitle": "Demographic Redistribution, Overlapping Outdoor and Household Hazards, Climate-Amplified Smoke, and the Clean-Air Convergence Imperative Through 2100",
+  "strapline": "Air pollution already claims 8.1 million lives and $8.1 trillion (6.1% of global GDP) every year, while 99% of humanity breathes air exceeding World Health Organization guidelines. Yet the populations facing the steepest exposure are not those with the greatest resources to reduce it — making clean-air diffusion one of the defining development challenges of the twenty-first century.",
+  "dek": "Global population-weighted PM2.5 sits at 24.1 µg/m³ — nearly five times the WHO 5 µg/m³ guideline — cutting average global life expectancy by 1.9 years. Empirical breakthroughs, from China's 37% PM2.5 drop since 2013 to a 53% fall in child air-pollution deaths since 2000, prove rapid abatement is achievable when clean energy, clean cooking, and transparent regulation converge.",
+  "abstract": [
+    "Human exposure to air pollution is likely to remain one of the most consequential global development, environmental health, and human vulnerability challenges throughout the twenty-first century. Although air quality improvements are demonstrably achievable through clean energy transitions, industrial modernization, clean cooking diffusion, stronger regulation, and urban planning, exposure will not decline uniformly. A central structural tension defines the outlook: the populations experiencing the greatest air pollution exposure are not necessarily those with the greatest economic and institutional resources to reduce it.",
+    "Empirical baselines confirm the vast scale of current harm. According to the Health Effects Institute and UNICEF State of Global Air 2024 report, air pollution accounted for 8.1 million deaths globally in 2021 — making it the second-leading risk factor for death worldwide, including more than 700,000 deaths among children under age five (500,000 linked to household air pollution from dirty cooking fuels). Over 90% of deaths (7.8 million) stem from fine particulate matter (PM2.5), split across ambient PM2.5 (58%), household air pollution (38%), and ozone (6%). Low- and middle-income countries absorb nearly 90% of premature deaths and face up to four times higher ambient PM2.5 concentrations than high-income economies, generating an estimated US$8.1 trillion in annual health damages — equivalent to 6.1% of global GDP (World Bank).",
+    "Meanwhile, the University of Chicago's Air Quality Life Index (AQLI) 2025 Annual Update documents that global population-weighted PM2.5 ticked up to 24.1 µg/m³ in 2023 — nearly five times the WHO guideline of 5 µg/m³ — trimming 1.9 years off average global life expectancy, with South Asia and Central and West Africa bearing the heaviest losses. Simultaneously, climate change is adding a third, compounding layer of exposure: hotter, drier conditions drove a record 154,000 wildfire-smoke PM2.5 deaths in 2024 (Lancet Countdown 2025) and pushed particulate levels to decade highs in North America, while heatwaves accelerate photochemical ozone formation.",
+    "This report evaluates century-scale air pollution exposure across seven structural dimensions — headcount, duration and intensity, geographic expansion, demographic growth, compounding systemic vulnerabilities, institutional capacity, and technological prevention. Drawing on proven abatement benchmarks — including China's 37% PM2.5 reduction since 2013 and a 53% global drop in under-five air pollution mortality since 2000 — it maps how clean electrification, universal clean cooking, real-time public monitoring, and concessional finance can decouple economic growth from toxic air through 2100 and beyond."
+  ],
+  "jel": "Q53, I15, O13, Q48, R11 — air pollution; health and economic development; economic development and environment; energy policy; regional economic activity",
+  "method": "Mortality and disease-burden baselines draw on the Health Effects Institute (HEI) & UNICEF State of Global Air 2024 (Global Burden of Disease 2021 dataset across 200+ countries). Particulate concentrations, life-expectancy losses, and China/transparency abatement benchmarks synthesize the EPIC Air Quality Life Index (AQLI) 2025 Annual Update. Macroeconomic health-damage costs ($8.1 trillion / 6.1% of global GDP) and clean-cooking projections (2.1 billion in cooking poverty by 2030) reference World Bank air-quality assessments, while wildfire PM2.5 mortality (154,000 in 2024) draws on the Lancet Countdown 2025. Section 6 provides an illustrative 2026–2100 clean-air convergence simulator parameterized to empirical PM2.5 abatement elasticities.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-15",
+  "updated": "2026-12-15",
+  "readingTime": 17,
+  "charts": true,
+  "fontsUrl": "https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Albert+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500;600&display=swap",
+  "themeColor": "#121626",
+  "topics": [
+    "Human Capital",
+    "Systemic Risk",
+    "Climate Adaptation",
+    "Energy Transition",
+    "Emerging Markets",
+    "Institutions & Governance"
+  ],
+  "keywords": [
+    "human exposure to air pollution",
+    "PM2.5 mortality",
+    "State of Global Air",
+    "Air Quality Life Index 2025",
+    "household air pollution",
+    "clean cooking transition",
+    "wildfire smoke PM2.5",
+    "environmental health inequality",
+    "World Bank air pollution GDP cost",
+    "clean air convergence",
+    "H Heuristics",
+    "Hunter Hughes"
+  ],
+  "sections": [
+    { "id": "overview", "label": "Overview" },
+    { "id": "paradox", "label": "1. Exposure Inequality" },
+    { "id": "dimensions", "label": "2. Seven Dimensions" },
+    { "id": "double-burden", "label": "3. Triple Hazard" },
+    { "id": "abatement", "label": "4. Proven Gains" },
+    { "id": "airsheds", "label": "5. Airshed Ledger" },
+    { "id": "simulator", "label": "6. Clean-Air Sim" },
+    { "id": "roadmap", "label": "7. 2100 Roadmap" },
+    { "id": "faq", "label": "Key Questions" },
+    { "id": "references", "label": "Sources" }
+  ],
+  "highlights": [
+    { "value": "8.1 million", "label": "Annual global deaths attributable to air pollution — 2nd leading risk factor worldwide (HEI & UNICEF)" },
+    { "value": "$8.1 tn", "label": "Estimated annual global health cost of PM2.5 air pollution — 6.1% of global GDP (World Bank)" },
+    { "value": "24.1 µg/m³", "label": "Global average PM2.5 (~5× WHO 5 µg/m³ guideline), cutting average life expectancy by 1.9 years (AQLI 2025)" },
+    { "value": "-37% / -53%", "label": "China PM2.5 drop since 2013 and global under-5 air-pollution death decline since 2000 — proving abatement works" }
+  ],
+  "faq": [
+    {
+      "q": "How many deaths and economic losses does air pollution cause globally today?",
+      "a": "According to the Health Effects Institute and UNICEF State of Global Air 2024 report, air pollution accounted for 8.1 million deaths globally (2021), including over 700,000 children under age five, making it the second-leading risk factor for death worldwide. The World Bank estimates the global health cost of PM2.5 air pollution at US$8.1 trillion per year — equivalent to 6.1% of global GDP."
+    },
+    {
+      "q": "Why will human exposure to air pollution not decline uniformly through 2100?",
+      "a": "Because demographic growth, rapid urbanization, and industrial expansion are concentrated in low- and middle-income economies that currently experience up to four times higher ambient PM2.5 levels and account for nearly 90% of premature deaths. Populations facing the greatest exposure often lack the fiscal, regulatory, and clean-energy resources to reduce it quickly without targeted technological diffusion."
+    },
+    {
+      "q": "How does climate change amplify air pollution exposure?",
+      "a": "Rising temperatures interact directly with atmospheric chemistry and ecosystems. Heatwaves accelerate photochemical ground-level ozone formation, drought intensifies windblown mineral dust, and hotter, drier forests fuel extreme wildfires — which caused a record 154,000 PM2.5-attributable deaths in 2024 (+36% above the 2003–2012 average, Lancet Countdown 2025) and pushed North American particulate levels to decade highs."
+    },
+    {
+      "q": "What is the 'double burden' of household and outdoor air pollution?",
+      "a": "In many developing economies across Sub-Saharan Africa and South Asia, families face overlapping exposure: indoors from cooking with wood, charcoal, or biomass (which still drives 38% of global air pollution deaths and 500,000 child deaths per year, with 2.1 billion projected in cooking poverty by 2030), and outdoors from rapidly growing traffic, coal power, waste burning, and industrial emissions."
+    },
+    {
+      "q": "What evidence proves that rapid, large-scale air quality improvements are achievable?",
+      "a": "Two major empirical benchmarks stand out: China cut particulate pollution by 37% between 2013 and 2023 — the fastest sustained drop recorded globally since 1998 — with real-time industrial emissions transparency driving an additional 12% decline (AQLI 2025). Globally, air pollution deaths among children under five fell 53% between 2000 and 2021 as clean cooking and healthcare expanded."
+    },
+    {
+      "q": "How much life expectancy would meeting WHO air quality guidelines add globally?",
+      "a": "According to the University of Chicago's Air Quality Life Index (AQLI) 2025 Annual Update, global population-weighted PM2.5 averaged 24.1 µg/m³ in 2023 — nearly five times the WHO annual guideline of 5 µg/m³. Permanently reducing global PM2.5 to meet the WHO guideline would add an estimated 1.9 years to average global life expectancy, with gains exceeding 3.5 to 5 years in South Asia's most polluted airsheds."
+    }
+  ]
+}

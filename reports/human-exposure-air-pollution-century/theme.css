@@ -1,0 +1,320 @@
+/* ===========================================================================
+   Theme — Report 2026-238: Human Exposure to Air Pollution Throughout the Twenty-First Century
+   Bespoke v4 Aesthetic: "Atmospheric Particulate Dossier"
+   Nocturnal Smog-Indigo Masthead, Cool Mist Editorial Surface, Violet-Haze vs. Clean-Sky Cyan Palette
+   =========================================================================== */
+
+:root {
+  --bg: #f3f5f9;
+  --bg-card: #ffffff;
+  --bg-accent: #e6ebf4;
+  --bg-dark: #121626;
+  --bg-dark-2: #0a0d18;
+
+  --text: #14192b;
+  --text-secondary: #394159;
+  --text-muted: #646e87;
+  --text-inverse: #f1f5fb;
+
+  --primary: #14192b;
+  --primary-light: #0284c7;
+  --accent: #6d28d9;
+  --accent-light: #a78bfa;
+
+  --border: #d4dce8;
+  --border-light: #e4eaf3;
+  --rule: #9aa7bd;
+
+  /* Diagnostic AQI-Inspired Palette: Particulate Violet/Crimson vs. Clean-Air Cyan/Emerald */
+  --chart-blue: #0284c7;
+  --chart-blue-light: #7dd3fc;
+  --chart-gold: #d97706;
+  --chart-red: #be123c;
+  --chart-teal: #059669;
+  --chart-gray: #64748b;
+  --chart-orange: #ea580c;
+  --chart-purple: #6d28d9;
+
+  --serif: "Sora", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --sans: "Albert Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --v3-kicker-color: var(--accent);
+
+  /* Bespoke inline SVG: suspended PM2.5 particulate cloud clearing into laminar clean-air streamlines */
+  --particulate-motif: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='920' height='360' viewBox='0 0 920 360'%3E%3Cg fill='%23a78bfa' fill-opacity='0.28'%3E%3Ccircle cx='520' cy='90' r='3'/%3E%3Ccircle cx='555' cy='140' r='5'/%3E%3Ccircle cx='585' cy='72' r='4'/%3E%3Ccircle cx='610' cy='180' r='6'/%3E%3Ccircle cx='640' cy='120' r='3.5'/%3E%3Ccircle cx='675' cy='210' r='4.5'/%3E%3Ccircle cx='540' cy='230' r='4'/%3E%3Ccircle cx='595' cy='265' r='5.5'/%3E%3Ccircle cx='655' cy='275' r='3'/%3E%3Ccircle cx='705' cy='155' r='4'/%3E%3C/g%3E%3Cg fill='%23f59e0b' fill-opacity='0.22'%3E%3Ccircle cx='570' cy='195' r='3.5'/%3E%3Ccircle cx='628' cy='85' r='4.5'/%3E%3Ccircle cx='690' cy='240' r='3'/%3E%3C/g%3E%3Cg fill='none' stroke='%2338bdf8' stroke-opacity='0.34' stroke-width='1.5'%3E%3Cpath d='M460 310 C 600 285, 720 210, 920 120'/%3E%3Cpath d='M480 340 C 630 310, 750 235, 920 155' stroke-dasharray='5 5'/%3E%3Cpath d='M520 280 C 660 250, 770 175, 920 85' stroke='%2334d399' stroke-opacity='0.38'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+/* Violet-Haze to Clean-Sky Reading Progress Bar */
+.progress__bar {
+  background: linear-gradient(90deg, #6d28d9 0%, #d97706 38%, #0284c7 72%, #059669 100%);
+}
+
+/* Nocturnal Smog-Indigo Masthead */
+.masthead {
+  position: relative;
+  background:
+    linear-gradient(95deg, rgba(10, 13, 24, 0.96) 0%, rgba(18, 22, 38, 0.88) 54%, rgba(30, 36, 61, 0.56) 100%),
+    var(--particulate-motif) right bottom / 920px auto no-repeat,
+    radial-gradient(ellipse at 82% 15%, rgba(109, 40, 217, 0.34), transparent 58%),
+    linear-gradient(180deg, #121626, #0a0d18);
+  color: var(--text-inverse);
+  border-bottom: 4px solid var(--accent-light);
+  padding: 3.4rem var(--gutter) 3.2rem;
+}
+
+.masthead .overline {
+  font-family: var(--mono);
+  font-size: 0.74rem;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+  color: #38bdf8;
+  font-weight: 600;
+}
+
+.masthead h1 {
+  font-family: var(--serif);
+  font-weight: 800;
+  font-size: clamp(2.25rem, 4.9vw, 3.6rem);
+  line-height: 1.07;
+  letter-spacing: -0.03em;
+  max-width: 22ch;
+  color: #ffffff;
+}
+
+.masthead .subtitle {
+  font-family: var(--sans);
+  font-size: clamp(1.04rem, 1.9vw, 1.2rem);
+  color: #cbd5e1;
+  max-width: 64ch;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+.masthead .strapline {
+  font-family: var(--sans);
+  font-style: normal;
+  font-size: 0.96rem;
+  line-height: 1.58;
+  color: #e2e8f0;
+  border-left: 3px solid #38bdf8;
+  background: rgba(10, 13, 24, 0.6);
+  padding: 0.78rem 1.05rem;
+  max-width: 68ch;
+}
+
+.masthead .meta-row {
+  border-top: 1px solid rgba(241, 245, 251, 0.16);
+  color: #94a3b8;
+}
+
+.masthead .meta-row strong {
+  color: #ffffff;
+}
+
+/* Sticky nav */
+.sticky-nav {
+  background: rgba(243, 245, 249, 0.96);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--border);
+}
+
+.nav-inner a {
+  font-family: var(--mono);
+  font-size: 0.74rem;
+}
+
+/* Section Heading Signature: Telemetry Violet Bracket + Clean-Air Underline */
+section > h2 {
+  font-family: var(--serif);
+  font-size: clamp(1.65rem, 2.9vw, 2.15rem);
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  color: var(--primary);
+  border-left: 5px solid var(--accent);
+  border-bottom: 1px solid var(--border);
+  padding: 0.25rem 0 0.5rem 0.95rem;
+  margin-bottom: 0.85rem;
+}
+
+/* Readout & Pull-Quote */
+.readout {
+  background: linear-gradient(145deg, #121626 0%, #1c223b 100%);
+  border: 1px solid rgba(167, 139, 250, 0.32);
+  border-left: 4px solid #38bdf8;
+}
+
+.v4-quote {
+  background: #ffffff;
+  border-left: 4px solid var(--accent);
+  border-top: 1px solid var(--border-light);
+  border-right: 1px solid var(--border-light);
+  border-bottom: 1px solid var(--border-light);
+}
+
+/* Seven Dimensions Compact Grid */
+.dim-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(225px, 1fr));
+  gap: 0.85rem;
+  margin: 1.4rem 0;
+}
+
+.dim-card {
+  background: #ffffff;
+  border: 1px solid var(--border);
+  border-top: 3px solid var(--accent);
+  border-radius: 8px;
+  padding: 1rem 1.05rem;
+}
+
+.dim-card .dim-idx {
+  font-family: var(--mono);
+  font-size: 0.68rem;
+  font-weight: 700;
+  color: var(--primary-light);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  display: block;
+  margin-bottom: 0.3rem;
+}
+
+.dim-card h3 {
+  font-family: var(--serif);
+  font-size: 1.02rem;
+  font-weight: 700;
+  color: var(--primary);
+  margin: 0 0 0.35rem;
+}
+
+.dim-card p {
+  font-size: 0.87rem;
+  line-height: 1.48;
+  color: var(--text-secondary);
+  margin: 0;
+}
+
+/* Interactive Clean-Air Simulator Panel */
+.sim-panel {
+  background: #121626;
+  color: #f1f5fb;
+  border-radius: 10px;
+  padding: 1.5rem 1.6rem;
+  border: 1px solid rgba(56, 189, 248, 0.32);
+  box-shadow: 0 12px 28px rgba(10, 13, 24, 0.16);
+}
+
+.sim-presets {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1.25rem;
+}
+
+.sim-preset {
+  font-family: var(--mono);
+  font-size: 0.74rem;
+  font-weight: 600;
+  padding: 0.45rem 0.8rem;
+  border-radius: 6px;
+  border: 1px solid rgba(241, 245, 251, 0.2);
+  background: rgba(255, 255, 255, 0.05);
+  color: #cbd5e1;
+  cursor: pointer;
+  transition: all 0.16s ease;
+}
+
+.sim-preset:hover {
+  border-color: #38bdf8;
+  color: #ffffff;
+}
+
+.sim-preset.active {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #ffffff;
+}
+
+.sim-controls {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(215px, 1fr));
+  gap: 1.15rem;
+  margin-bottom: 1.35rem;
+}
+
+.sim-control label {
+  display: flex;
+  justify-content: space-between;
+  font-family: var(--mono);
+  font-size: 0.74rem;
+  color: #cbd5e1;
+  margin-bottom: 0.4rem;
+}
+
+.sim-control label strong {
+  color: #38bdf8;
+}
+
+.sim-control input[type="range"] {
+  width: 100%;
+  accent-color: #38bdf8;
+}
+
+.sim-readouts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(165px, 1fr));
+  gap: 0.85rem;
+  margin-bottom: 1.25rem;
+}
+
+.sim-stat {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.11);
+  border-top: 2px solid var(--accent-light);
+  border-radius: 7px;
+  padding: 0.8rem 0.9rem;
+}
+
+.sim-stat.stat-sky { border-top-color: #38bdf8; }
+.sim-stat.stat-emerald { border-top-color: #34d399; }
+
+.sim-stat .k {
+  display: block;
+  font-family: var(--mono);
+  font-size: 0.68rem;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  color: #94a3b8;
+  margin-bottom: 0.25rem;
+}
+
+.sim-stat .v {
+  font-family: var(--serif);
+  font-size: 1.6rem;
+  font-weight: 800;
+  color: #ffffff;
+  line-height: 1.12;
+}
+
+.sim-stat .s {
+  display: block;
+  font-size: 0.74rem;
+  color: #cbd5e1;
+  margin-top: 0.25rem;
+}
+
+/* Airshed Status Badges */
+.air-badge {
+  display: inline-block;
+  font-family: var(--mono);
+  font-size: 0.69rem;
+  font-weight: 600;
+  padding: 0.18rem 0.5rem;
+  border-radius: 999px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.air-double { background: rgba(190, 18, 60, 0.13); color: #be123c; border: 1px solid rgba(190, 18, 60, 0.3); }
+.air-trans { background: rgba(109, 40, 217, 0.12); color: #6d28d9; border: 1px solid rgba(109, 40, 217, 0.28); }
+.air-wildfire { background: rgba(217, 119, 6, 0.14); color: #b45309; border: 1px solid rgba(217, 119, 6, 0.32); }
