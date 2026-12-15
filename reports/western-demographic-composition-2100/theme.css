@@ -1,0 +1,166 @@
+/* ===========================================================================
+   Theme — Report 2026-233: "The Changing Ethnic and Demographic Composition
+   of the Western World Through 2100"
+   Archetype: Cobalt Long-Horizon Dispatch (bespoke Cohort Arc Masthead)
+   =========================================================================== */
+
+:root {
+  --bg: #f6f7fb;
+  --bg-card: #ffffff;
+  --bg-accent: #ebedf7;
+  --bg-dark: #161b33;
+  --bg-dark-2: #0e1224;
+
+  --text: #161b33;
+  --text-secondary: #3b4260;
+  --text-muted: #68708f;
+  --text-inverse: #f4f6fc;
+
+  --primary: #161b33;
+  --primary-light: #3730a3;
+  --accent: #c2591a;
+  --accent-light: #f59e0b;
+
+  --border: #d5daec;
+  --border-light: #e7eaf5;
+  --rule: #bcc3dc;
+
+  --chart-blue: #3730a3;
+  --chart-blue-light: #818cf8;
+  --chart-gold: #c2591a;
+  --chart-red: #be123c;
+  --chart-teal: #1e6b7b;
+  --chart-gray: #68708f;
+  --chart-orange: #d97706;
+  --chart-purple: #6d28d9;
+
+  --serif: "Sora", -apple-system, BlinkMacSystemFont, sans-serif;
+  --sans: "Albert Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, Menlo, monospace;
+
+  --v3-kicker-color: var(--primary-light);
+
+  /* Bespoke inline SVG masthead art: diverging single-category vs. any-ancestry
+     century trajectories (2000–2100) across a midnight indigo grid */
+  --cohort-arc: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='860' height='320' viewBox='0 0 860 320'%3E%3Cdefs%3E%3ClinearGradient id='arcFill' x1='0' y1='0' x2='1' y2='0'%3E%3Cstop offset='0%25' stop-color='%23818cf8' stop-opacity='0.32'/%3E%3Cstop offset='100%25' stop-color='%23f59e0b' stop-opacity='0.28'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cline x1='0' y1='175' x2='860' y2='175' stroke='%2394a3b8' stroke-width='1.2' stroke-dasharray='5 5' stroke-opacity='0.45'/%3E%3Ctext x='850' y='168' fill='%23cbd5e1' font-family='monospace' font-size='10' text-anchor='end'%3E50%25 plurality threshold%3C/text%3E%3Cpath d='M30 84 C210 92 420 120 830 146 L830 236 C440 202 220 142 30 98 Z' fill='url(%23arcFill)'/%3E%3Cpath d='M30 84 C210 92 420 120 830 146' fill='none' stroke='%23818cf8' stroke-width='2.6'/%3E%3Cpath d='M30 98 C220 142 440 202 830 236' fill='none' stroke='%23f59e0b' stroke-width='2.6' stroke-dasharray='6 3'/%3E%3Ctext x='848' y='138' fill='%23c7d2fe' font-family='monospace' font-size='10' text-anchor='end'%3EAny European ancestry (blending)%3C/text%3E%3Ctext x='848' y='252' fill='%23fcd34d' font-family='monospace' font-size='10' text-anchor='end'%3ESingle-category share (2025–2100)%3C/text%3E%3Cline x1='0' y1='298' x2='860' y2='298' stroke='%23818cf8' stroke-opacity='0.25'/%3E%3C/svg%3E");
+}
+
+.progress__bar {
+  background: linear-gradient(90deg, var(--primary-light), var(--chart-teal), var(--accent));
+}
+
+.masthead {
+  position: relative;
+  background:
+    linear-gradient(92deg, rgba(14, 18, 36, 0.96) 0% 44%, rgba(22, 27, 51, 0.72) 66%, rgba(22, 27, 51, 0.25) 100%),
+    var(--cohort-arc) right bottom / 840px auto no-repeat,
+    radial-gradient(ellipse at 88% 8%, rgba(55, 48, 163, 0.35), transparent 58%),
+    linear-gradient(180deg, #161b33, #0e1224);
+  color: var(--text-inverse);
+  border-bottom: 0;
+  padding: 3.4rem var(--gutter) 3.7rem;
+}
+
+.masthead::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 5px;
+  background: linear-gradient(90deg, var(--primary-light) 0 42%, var(--chart-teal) 42% 72%, var(--accent) 72% 100%);
+}
+
+.masthead .overline {
+  font-family: var(--mono);
+  font-size: 0.73rem;
+  letter-spacing: 0.14em;
+  color: var(--accent-light);
+}
+
+.masthead h1 {
+  font-family: var(--serif);
+  font-weight: 800;
+  font-size: clamp(2.15rem, 4.6vw, 3.35rem);
+  line-height: 1.08;
+  letter-spacing: -0.03em;
+  max-width: 24ch;
+  color: #ffffff;
+}
+
+.masthead .subtitle {
+  font-size: clamp(1.04rem, 1.9vw, 1.2rem);
+  font-weight: 400;
+  color: #d7dcf0;
+  max-width: 60ch;
+}
+
+.masthead .strapline {
+  font-family: var(--sans);
+  font-style: normal;
+  font-size: 0.96rem;
+  line-height: 1.62;
+  color: #eef1fb;
+  border-left: 4px solid var(--accent-light);
+  background: rgba(14, 18, 36, 0.68);
+  padding: 0.8rem 1.05rem;
+  max-width: 68ch;
+}
+
+.masthead .meta-row {
+  border-top: 1px solid rgba(244, 246, 252, 0.16);
+  color: #b7c0de;
+  font-family: var(--mono);
+  font-size: 0.78rem;
+}
+
+.masthead .meta-row strong {
+  color: var(--accent-light);
+  font-family: var(--mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.1em;
+}
+
+.sticky-nav {
+  background: rgba(246, 247, 251, 0.96);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--border);
+}
+
+.nav-inner a {
+  font-family: var(--mono);
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+.nav-inner a.is-active {
+  color: var(--primary-light);
+  border-bottom-color: var(--accent);
+}
+
+section > h2 {
+  font-family: var(--serif);
+  font-size: clamp(1.6rem, 2.9vw, 2.1rem);
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  color: var(--text);
+  border-bottom: 2px solid var(--primary-light);
+  padding-bottom: 0.4rem;
+  margin-bottom: 0.6rem;
+}
+
+.sim-note {
+  font-size: 0.85rem;
+  line-height: 1.56;
+  color: var(--text-secondary);
+  background: var(--v3-surface-tint);
+  border: 1px solid var(--border-light);
+  border-left: 3px solid var(--primary-light);
+  border-radius: var(--v3-radius);
+  padding: 0.9rem 1.1rem;
+  margin-top: 1rem;
+}
+
+.sim-note strong {
+  color: var(--text);
+}
