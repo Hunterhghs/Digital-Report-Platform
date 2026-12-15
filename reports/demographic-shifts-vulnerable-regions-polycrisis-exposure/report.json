@@ -1,0 +1,91 @@
+{
+  "number": "2026-235",
+  "designVersion": 4,
+  "archetype": "cartographic-ledger",
+  "title": "Demographic Shifts Into Vulnerable Regions Throughout the Century",
+  "subtitle": "Population Redistribution, Urbanization, and the Long-Term Expansion of Human Exposure to Polycrisis Through 2100 and Beyond",
+  "strapline": "While global population is projected to peak near 10.3 billion in the mid-2080s, humanity's center of gravity is moving rapidly into the planet's most climatically, environmentally, and infrastructurally exposed belts. The defining risk of the twenty-first century — and across a millennium-scale horizon — is not headcount alone, but the compounding expansion of exposure across number, distribution, duration, and intensity.",
+  "dek": "Between 2024 and 2100, 63 countries representing 28% of humanity are already shrinking while 126 nations — led by Sub-Saharan Africa and South Asia — drive almost all net growth. At 2.7 °C of warming, 2.0 to 3.7 billion people could sit outside the historical human climate niche alongside 1.81 billion exposed to 1-in-100-year floods and 1.16 billion in informal settlements, turning settlement adaptation into a multi-century civilizational test.",
+  "abstract": [
+    "Humanity's changing demographic and geographic distribution will increasingly intersect with regions experiencing overlapping environmental, climatic, economic, infrastructural, and geopolitical vulnerabilities. As populations grow, migrate, urbanize, and establish economic activity in exposed areas, the number of people subject to multiple simultaneous and interacting stressors — a condition defined by H Heuristics as Polycrisis Exposure — could expand substantially throughout the twenty-first century and beyond.",
+    "Empirical demographic and spatial baselines demonstrate a stark global bifurcation. According to the United Nations World Population Prospects 2024, global population is projected to rise from 8.2 billion (2024) to a peak of approximately 10.3 billion in the mid-2080s before edging to 10.2 billion in 2100. Yet 63 countries and areas (28% of global population, including China, Japan, and Germany) have already peaked, while 126 countries — led by India, Nigeria, the Democratic Republic of the Congo, Pakistan, Ethiopia, Tanzania, Egypt, and Indonesia — will continue growing through mid-century and often beyond 2100. Sub-Saharan Africa alone is projected to reach 2.6 to 3.8 billion people by 2100 (IIASA, IHME, and UN medium ranges), accounting for roughly half of global births by century's end.",
+    "Simultaneously, physical hazard zones are expanding over the exact same latitudes. Climate-niche modeling (Xu et al., 2020; Lenton et al., 2023) finds that every +0.1 °C of warming above 1.2 °C pushes roughly 140 million additional people outside the historical human climate niche (mean annual temperature > 29 °C), leaving 2.0 to 3.7 billion people (22%–39% of humanity) exposed under 2.7 °C current-policy warming. These thermal pressures overlap with 1.81 billion people (23% of world population) already directly exposed to 1-in-100-year floods (Rentschler et al., 2022) and 1.16 billion living in informal settlements (UN-Habitat World Cities Report 2026), with future slum growth concentrating in rapidly expanding secondary cities.",
+    "This report evaluates human exposure across four structural dimensions — number, geographic distribution, temporal duration, and multi-hazard intensity — tracing how climate change, pollution, resource constraints, demographic aging, infrastructure lock-in, and geopolitical instability interact through cumulative feedback loops. Over a millennium-scale horizon, the challenge extends far beyond managing individual crises: it concerns humanity's capacity to continually adapt settlement patterns, development pathways, resilient infrastructure, institutions, and technological capabilities to changing planetary conditions."
+  ],
+  "jel": "J11, Q54, R11, O18, F50 — demographic trends and forecasts; climate and global warming; regional economic activity; urban and regional analysis; international relations and systemic risk",
+  "method": "Demographic baselines draw on UNDESA World Population Prospects 2024 (medium variant and regional cohort projections) alongside IHME and IIASA educational-attainment fertility scenarios for Sub-Saharan Africa. Spatial hazard overlays synthesize Lenton et al. (Nature Sustainability, 2023) and Xu et al. (PNAS, 2020) human climate niche projections (MAT > 29 °C), Rentschler et al. (Nature Communications, 2022) global 1-in-100-year flood exposure estimates across 188 countries, and UN-Habitat World Cities Report 2026 informal-settlement and urban-employment statistics. The Section 5 simulator is an illustrative multi-factor exposure model parameterized to published climate-niche elasticities (~140M per +0.1 °C) and resilient-infrastructure vulnerability-reduction ranges.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-15",
+  "updated": "2026-12-15",
+  "readingTime": 17,
+  "charts": true,
+  "fontsUrl": "https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500;600;700&display=swap",
+  "themeColor": "#162447",
+  "topics": [
+    "Systemic Risk",
+    "Climate Adaptation",
+    "Emerging Markets",
+    "Infrastructure",
+    "Human Capital",
+    "Institutions & Governance"
+  ],
+  "keywords": [
+    "demographic shifts",
+    "vulnerable regions",
+    "human exposure economics",
+    "polycrisis exposure",
+    "human climate niche",
+    "World Population Prospects 2024",
+    "urbanization",
+    "informal settlements",
+    "flood exposure",
+    "millennium horizon adaptation",
+    "Polycrisis Resilience",
+    "H Heuristics",
+    "Hunter Hughes"
+  ],
+  "sections": [
+    { "id": "overview", "label": "Overview" },
+    { "id": "bifurcation", "label": "1. Demographic Shift" },
+    { "id": "niche", "label": "2. Climate Niche & Cities" },
+    { "id": "dimensions", "label": "3. Four Dimensions" },
+    { "id": "corridors", "label": "4. Exposure Corridors" },
+    { "id": "simulator", "label": "5. Century Simulator" },
+    { "id": "millennium", "label": "6. Millennium Horizon" },
+    { "id": "faq", "label": "Key Questions" },
+    { "id": "references", "label": "Sources" }
+  ],
+  "highlights": [
+    { "value": "10.3 bn", "label": "Projected global population peak in the mid-2080s (UN WPP 2024), while 63 countries (28%) have already peaked" },
+    { "value": "2.0–3.7 bn", "label": "People projected outside the historical human climate niche (MAT > 29 °C) by 2080–2100 under 2.7 °C warming" },
+    { "value": "1.81 bn", "label": "People (23% of world population) already directly exposed to 1-in-100-year floods, overwhelmingly in LMICs" },
+    { "value": "1.16 bn", "label": "Urban residents living in informal settlements in 2024 (up from 895M in 2000), expanding fastest in secondary cities" }
+  ],
+  "faq": [
+    {
+      "q": "Why does human exposure to polycrisis expand even as global population nears a peak?",
+      "a": "Although global population is projected to peak near 10.3 billion in the mid-2080s (UN WPP 2024), growth is overwhelmingly concentrated in tropical and subtropical developing regions — especially Sub-Saharan Africa and South Asia — where extreme heat, flood risk, air pollution, and infrastructure deficits overlap most severely. Meanwhile, temperate high-income and East Asian nations are shrinking and aging."
+    },
+    {
+      "q": "How many people could be pushed outside the human climate niche by 2100?",
+      "a": "Climate-niche studies (Xu et al., 2020; Lenton et al., 2023) show that every +0.1 °C of global warming above 1.2 °C pushes roughly 140 million additional people outside the historical climate niche (mean annual temperature > 29 °C). Under 2.7 °C current-policy warming, 2.0 to 3.7 billion people (22%–39% of humanity) could be exposed by 2080–2100; limiting warming to 1.5 °C cuts that exposure roughly fivefold."
+    },
+    {
+      "q": "Which countries drive most of global population growth through 2050 and 2100?",
+      "a": "According to UN World Population Prospects 2024, eight countries — India, Nigeria, the Democratic Republic of the Congo, Pakistan, Ethiopia, Tanzania, Egypt, and Indonesia — account for roughly half of all projected global population growth between 2024 and 2050. By 2100, Sub-Saharan Africa is projected to reach 2.6–3.8 billion people and account for roughly half of all global births."
+    },
+    {
+      "q": "How do informal settlements and secondary cities amplify polycrisis risk?",
+      "a": "UN-Habitat's World Cities Report 2026 reports 1.16 billion people living in informal settlements in 2024 (up from 895 million in 2000), with 72% of urban employment in Africa informal. Future slum growth is concentrating in fast-growing secondary cities that lack drainage, cooling grids, clean water, and municipal borrowing capacity — locking in multi-decade vulnerability to floods, heatwaves, and economic shocks."
+    },
+    {
+      "q": "What are the four dimensions of long-term human exposure to polycrisis?",
+      "a": "Evaluating long-term systemic risk requires tracking four interacting dimensions: (1) Number (headcount in hazard belts), (2) Distribution (geographic concentration in coastal deltas, arid basins, and informal urban zones), (3) Duration (chronic multi-decade or multi-century persistence of elevated heat and resource stress), and (4) Intensity (simultaneous overlapping shocks such as heat + pollution + flood + fiscal strain)."
+    },
+    {
+      "q": "What does a millennium-scale perspective mean for 21st-century settlement planning?",
+      "a": "Urban street grids, coastal ports, power corridors, and water basins built between 2026 and 2060 will shape human geography for centuries. Over a millennium-scale horizon, resilience depends not on defending every static shoreline, but on building adaptive settlement capacity: climate-resilient secondary cities, modular cooling and clean-energy infrastructure, portable social protection, and institutions able to relocate and reconfigure populations over generations."
+    }
+  ]
+}
