@@ -1,0 +1,91 @@
+{
+  "number": "2026-236",
+  "designVersion": 4,
+  "archetype": "thermal-observatory",
+  "title": "Global Warming and Rising Temperatures Throughout the Century",
+  "subtitle": "Thermal Acceleration, Systemic Pressure Multipliers, Climate Tipping Thresholds, and the Long-Term Implications for Earth and Humanity Through 2100 and Beyond",
+  "strapline": "Global warming is no longer a distant projection — 2024 reached 1.55 °C above pre-industrial levels and land surfaces have crossed 2.0 °C for three consecutive years. Rising temperatures act as a systemic pressure multiplier across food, water, labor, grids, ecosystems, and planetary tipping points, shaping humanity's development trajectory across the twenty-first century and beyond.",
+  "dek": "With global greenhouse gas emissions hitting a record 57.7 GtCO₂e in 2024 and current policies tracking toward 2.8 °C of warming this century (UNEP 2025), persistent warming will interact with demographic concentration, infrastructure vulnerabilities, and Earth-system tipping thresholds to generate reinforcing second- and third-order feedback loops.",
+  "abstract": [
+    "Global warming represents one of the most consequential long-term transformations affecting Earth's environmental and socioeconomic systems. Empirical observations confirm a sharp acceleration in planetary heat accumulation: the World Meteorological Organization (WMO) reports that 2024 was the warmest year in the 175-year observational record at 1.55 °C ± 0.13 °C above the 1850–1900 pre-industrial baseline, capping the ten warmest years on record (2015–2024). Independent land-ocean records from Berkeley Earth confirm that even with La Niña cooling in 2025, global land-surface temperatures reached 2.03 °C above pre-industrial levels — the third consecutive year exceeding 2.0 °C over land — while ocean heat content set a new record, warming more than twice as fast during 2005–2024 as during 1960–2005.",
+    "Despite a decade of Paris Agreement commitments, the policy-physics gap remains wide. The United Nations Environment Programme (UNEP) Emissions Gap Report 2025 documents that global greenhouse gas emissions rose 2.3% in 2024 to a record 57.7 GtCO₂e — nearly four times the 2010s average annual growth rate — with G20 economies accounting for 77% of global emissions. Current policies place the planet on track for approximately 2.8 °C of warming this century (2.3–2.5 °C even under full implementation of updated 2035 NDCs), making a temporary multi-decadal overshoot of 1.5 °C virtually unavoidable within the next decade.",
+    "Crucially, rising temperatures do not operate as an isolated climatic variable; they act as a systemic pressure multiplier. Under IPCC AR6 physical scaling, land surfaces warm 1.4 to 1.7 times faster than oceans, hottest days in semi-arid and mid-latitude regions warm 1.5 to 2 times faster than the global mean, and extreme daily precipitation intensifies by roughly 7% per +1 °C of warming. These physical shifts cascade directly into agricultural yields, hydrological reliability, cooling-driven electricity demand, infrastructure failure rates, biodiversity loss, and outdoor labor productivity — where the International Labour Organization projects heat stress could erase 2.2% of total global working hours (equivalent to 80 million full-time jobs) by 2030 alone.",
+    "This report evaluates the long-term trajectory of planetary warming across five IPCC AR6 Shared Socioeconomic Pathways (SSP1-1.9 through SSP5-8.5), maps the 16 climate tipping elements reassessed by Armstrong McKay et al. (Science, 2022) — four of which are already likely to be triggered near 1.5 °C — and models how thermal acceleration interacts with demographic exposure, institutional capacity, and technological adaptation. Over the century and beyond, humanity's trajectory depends on pairing rapid emissions cuts with structural thermal adaptation across grids, cities, agriculture, and governance."
+  ],
+  "jel": "Q54, Q51, Q43, O44, I15 — climate and global warming; valuation of environmental effects; energy and the macroeconomy; environment and growth; health and economic development",
+  "method": "Observed climate baselines synthesize the WMO State of the Global Climate 2024 (six-dataset ensemble, 1850–1900 baseline) and Berkeley Earth Global Temperature Report 2025 (land and ocean surface anomalies). Policy and emissions trajectories draw on the UNEP Emissions Gap Report 2025 (57.7 GtCO₂e 2024 baseline; current-policy, NDC, and net-zero warming projections) and IPCC AR6 Working Group I Shared Socioeconomic Pathways (SSP1-1.9 through SSP5-8.5). Tipping-point thresholds follow Armstrong McKay et al. (Science, 2022) across global core and regional impact elements, while labor-productivity impacts reference International Labour Organization heat-stress projections. Section 5 provides an illustrative 2026–2100 thermal-impact simulator parameterized to IPCC AR6 equilibrium warming responses and land-amplification factors (1.55×).",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-15",
+  "updated": "2026-12-15",
+  "readingTime": 17,
+  "charts": true,
+  "fontsUrl": "https://fonts.googleapis.com/css2?family=Antonio:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
+  "themeColor": "#0d1117",
+  "topics": [
+    "Climate Adaptation",
+    "Systemic Risk",
+    "Energy Transition",
+    "Infrastructure",
+    "Human Capital",
+    "Emerging Markets"
+  ],
+  "keywords": [
+    "global warming",
+    "rising temperatures",
+    "climate change 2100",
+    "WMO State of the Global Climate",
+    "UNEP Emissions Gap Report 2025",
+    "IPCC AR6 SSP scenarios",
+    "climate tipping points",
+    "systemic pressure multiplier",
+    "ocean heat content",
+    "heat stress labor productivity",
+    "planetary resilience",
+    "H Heuristics",
+    "Hunter Hughes"
+  ],
+  "sections": [
+    { "id": "overview", "label": "Overview" },
+    { "id": "acceleration", "label": "1. Thermal Acceleration" },
+    { "id": "gap", "label": "2. Emissions Gap" },
+    { "id": "multiplier", "label": "3. Pressure Multiplier" },
+    { "id": "tipping", "label": "4. Tipping Points" },
+    { "id": "simulator", "label": "5. Warming Simulator" },
+    { "id": "resilience", "label": "6. Planetary Resilience" },
+    { "id": "faq", "label": "Key Questions" },
+    { "id": "references", "label": "Sources" }
+  ],
+  "highlights": [
+    { "value": "1.55 °C", "label": "2024 global mean temperature anomaly above 1850–1900 (WMO) — warmest year in the 175-year record" },
+    { "value": "2.8 °C", "label": "Projected 21st-century warming under current policies (UNEP Emissions Gap Report 2025)" },
+    { "value": "57.7 Gt", "label": "Record 2024 global GHG emissions (GtCO₂e, +2.3% YoY), nearly 4× the 2010s annual growth rate" },
+    { "value": "4 of 16", "label": "Major climate tipping elements likely to cross self-perpetuating thresholds at ~1.5 °C warming" }
+  ],
+  "faq": [
+    {
+      "q": "How fast is global warming accelerating based on 2024–2025 observations?",
+      "a": "The World Meteorological Organization confirmed 2024 as the warmest year in the 175-year record at 1.55 °C ± 0.13 °C above the 1850–1900 baseline, capping the ten warmest years on record (2015–2024). Berkeley Earth data show global land temperatures reached 2.03 °C above pre-industrial levels in 2025 — the third consecutive year above 2.0 °C over land — while ocean warming between 2005 and 2024 proceeded at more than double the 1960–2005 rate."
+    },
+    {
+      "q": "What level of warming is the world currently on track for this century?",
+      "a": "According to the UNEP Emissions Gap Report 2025, current policies put the planet on track for approximately 2.8 °C of warming this century. Full implementation of all updated 2035 Nationally Determined Contributions (NDCs) narrows that projection only to 2.3–2.5 °C, while full on-time delivery of all net-zero pledges would still land near 1.9 °C."
+    },
+    {
+      "q": "Why does rising temperature act as a systemic pressure multiplier?",
+      "a": "Warming does not affect sectors in isolation. Land surfaces warm 1.4 to 1.7 times faster than oceans, extreme daily precipitation intensifies by roughly 7% per +1 °C, and hottest-day extremes rise 1.5 to 2 times faster than global averages in semi-arid regions. These shifts simultaneously hit crop yields, water basins, power grids, cooling demand, infrastructure reliability, ecosystems, and outdoor labor — creating compounding second- and third-order economic and fiscal pressures."
+    },
+    {
+      "q": "Which climate tipping points are closest to being triggered?",
+      "a": "A landmark reassessment in Science (Armstrong McKay et al., 2022) identified 16 major tipping elements (9 global core and 7 regional impact). Four are estimated as likely to cross thresholds near 1.5 °C: Greenland Ice Sheet collapse, West Antarctic Ice Sheet collapse, low-latitude warm-water coral reef die-off (70–90% loss at 1.5 °C), and abrupt boreal permafrost thaw. Approaching 2.0 °C puts Barents Sea ice loss and Labrador Sea subpolar gyre collapse at high risk."
+    },
+    {
+      "q": "Why is overshooting 1.5 °C so difficult to reverse later in the century?",
+      "a": "UNEP's Emissions Gap Report 2025 notes that the multi-decadal average will very likely exceed 1.5 °C within the next decade. Reversing each 0.1 °C of temperature overshoot via carbon dioxide removal requires permanently capturing and storing roughly five years of current global annual CO₂ emissions — and even if surface temperatures are later brought down, ocean warming, glacier loss, and sea-level rise remain irreversible on centennial to millennial timescales."
+    },
+    {
+      "q": "What determines whether societies remain resilient as temperatures rise?",
+      "a": "Long-term outcomes depend on the interaction between physical warming trajectories and human adaptive capacity. Minimizing peak warming through rapid clean-energy deployment must be paired with structural thermal adaptation: universal access to efficient cooling, heat-hardened grids, early-warning climate services, drought- and heat-tolerant agriculture, urban passive cooling, and concessional finance for high-exposure developing regions."
+    }
+  ]
+}

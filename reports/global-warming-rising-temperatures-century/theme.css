@@ -1,0 +1,290 @@
+/* ===========================================================================
+   Theme — Report 2026-236: Global Warming and Rising Temperatures Throughout the Century
+   Bespoke v4 Aesthetic: "Thermal Observatory & Planetary Telemetry"
+   Volcanic Obsidian Masthead, Mineral Slate Editorial Surface, Spectral Infrared Accents
+   =========================================================================== */
+
+:root {
+  --bg: #f4f5f7;
+  --bg-card: #ffffff;
+  --bg-accent: #e8ecf1;
+  --bg-dark: #0d1117;
+  --bg-dark-2: #070a0e;
+
+  --text: #111827;
+  --text-secondary: #334155;
+  --text-muted: #5b6779;
+  --text-inverse: #f1f5f9;
+
+  --primary: #0d1117;
+  --primary-light: #0c5a7a;
+  --accent: #d6361c;
+  --accent-light: #fb923c;
+
+  --border: #d0d7e2;
+  --border-light: #e3e8ef;
+  --rule: #94a3b8;
+
+  /* Spectral Thermal Chart Palette */
+  --chart-blue: #0c5a7a;
+  --chart-blue-light: #67b2cf;
+  --chart-gold: #d97706;
+  --chart-red: #9f1239;
+  --chart-teal: #0f766e;
+  --chart-gray: #64748b;
+  --chart-orange: #d6361c;
+  --chart-purple: #6d28d9;
+
+  --serif: "Antonio", "Arial Narrow", -apple-system, BlinkMacSystemFont, sans-serif;
+  --sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --v3-kicker-color: var(--accent);
+
+  /* Bespoke inline SVG: warming stripes + planetary isotherm contours */
+  --thermal-motif: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='960' height='360' viewBox='0 0 960 360'%3E%3Cdefs%3E%3ClinearGradient id='tg' x1='0' y1='1' x2='1' y2='0'%3E%3Cstop offset='0%25' stop-color='%230c5a7a' stop-opacity='0.35'/%3E%3Cstop offset='45%25' stop-color='%23d97706' stop-opacity='0.45'/%3E%3Cstop offset='100%25' stop-color='%23d6361c' stop-opacity='0.72'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cg opacity='0.18'%3E%3Crect x='540' y='0' width='18' height='360' fill='%230c5a7a'/%3E%3Crect x='564' y='0' width='18' height='360' fill='%230f766e'/%3E%3Crect x='588' y='0' width='18' height='360' fill='%231e6b7b'/%3E%3Crect x='612' y='0' width='18' height='360' fill='%2364748b'/%3E%3Crect x='636' y='0' width='18' height='360' fill='%23b45309'/%3E%3Crect x='660' y='0' width='18' height='360' fill='%23d97706'/%3E%3Crect x='684' y='0' width='18' height='360' fill='%23ea580c'/%3E%3Crect x='708' y='0' width='18' height='360' fill='%23d6361c'/%3E%3Crect x='732' y='0' width='18' height='360' fill='%23be123c'/%3E%3Crect x='756' y='0' width='18' height='360' fill='%239f1239'/%3E%3Crect x='780' y='0' width='18' height='360' fill='%23881337'/%3E%3Crect x='804' y='0' width='22' height='360' fill='%237f1d1d'/%3E%3Crect x='832' y='0' width='26' height='360' fill='%23d6361c'/%3E%3Crect x='864' y='0' width='30' height='360' fill='%239f1239'/%3E%3Crect x='900' y='0' width='60' height='360' fill='%237f1d1d'/%3E%3C/g%3E%3Cpath d='M0 315 Q240 295 450 235 T760 115 T960 32 L960 360 L0 360 Z' fill='url(%23tg)' opacity='0.28'/%3E%3Cpath d='M0 285 Q250 268 470 210 T780 90 T960 22' fill='none' stroke='%23fb923c' stroke-width='2' stroke-opacity='0.65'/%3E%3Cpath d='M0 322 Q280 308 510 258 T810 155 T960 92' fill='none' stroke='%2367b2cf' stroke-width='1.4' stroke-dasharray='5 5' stroke-opacity='0.55'/%3E%3Cline x1='0' y1='140' x2='960' y2='140' stroke='%23f1f5f9' stroke-opacity='0.1' stroke-dasharray='3 7'/%3E%3Cline x1='0' y1='235' x2='960' y2='235' stroke='%23f1f5f9' stroke-opacity='0.1' stroke-dasharray='3 7'/%3E%3C/svg%3E");
+}
+
+/* Hawkins-inspired thermal spectrum reading progress bar */
+.progress__bar {
+  background: linear-gradient(90deg, #0c5a7a 0%, #0f766e 25%, #d97706 55%, #d6361c 80%, #9f1239 100%);
+}
+
+/* Dark Volcanic Observatory Masthead */
+.masthead {
+  position: relative;
+  background:
+    linear-gradient(95deg, rgba(7, 10, 14, 0.96) 0%, rgba(13, 17, 23, 0.88) 56%, rgba(31, 14, 13, 0.52) 100%),
+    var(--thermal-motif) right bottom / 960px auto no-repeat,
+    radial-gradient(ellipse at 88% 10%, rgba(214, 54, 28, 0.28), transparent 55%),
+    linear-gradient(180deg, #0d1117, #070a0e);
+  color: var(--text-inverse);
+  border-bottom: 4px solid var(--accent);
+  padding: 3.5rem var(--gutter) 3.3rem;
+}
+
+.masthead .overline {
+  font-family: var(--mono);
+  font-size: 0.74rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--accent-light);
+  font-weight: 600;
+}
+
+.masthead h1 {
+  font-family: var(--serif);
+  font-weight: 700;
+  font-size: clamp(2.55rem, 5.4vw, 4.1rem);
+  line-height: 1.03;
+  letter-spacing: 0.005em;
+  text-transform: uppercase;
+  max-width: 22ch;
+  color: #ffffff;
+}
+
+.masthead .subtitle {
+  font-family: var(--sans);
+  font-size: clamp(1.04rem, 1.9vw, 1.2rem);
+  color: #cbd5e1;
+  max-width: 64ch;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+.masthead .strapline {
+  font-family: var(--sans);
+  font-style: normal;
+  font-size: 0.96rem;
+  line-height: 1.58;
+  color: #e2e8f0;
+  border-left: 3px solid var(--accent);
+  background: rgba(7, 10, 14, 0.62);
+  padding: 0.78rem 1.05rem;
+  max-width: 68ch;
+}
+
+.masthead .meta-row {
+  border-top: 1px solid rgba(241, 245, 249, 0.16);
+  color: #94a3b8;
+}
+
+.masthead .meta-row strong {
+  color: #ffffff;
+}
+
+/* Sticky nav */
+.sticky-nav {
+  background: rgba(244, 245, 247, 0.95);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--border);
+}
+
+.nav-inner a {
+  font-family: var(--mono);
+  font-size: 0.74rem;
+  letter-spacing: 0.03em;
+}
+
+/* Section Heading Signature: Thermal Index Bar */
+section > h2 {
+  font-family: var(--serif);
+  font-size: clamp(1.85rem, 3.2vw, 2.45rem);
+  font-weight: 700;
+  letter-spacing: 0.015em;
+  text-transform: uppercase;
+  color: var(--primary);
+  border-top: 2px solid var(--primary);
+  border-bottom: 1px solid var(--border);
+  padding: 0.7rem 0 0.5rem 0.95rem;
+  position: relative;
+  margin-bottom: 0.8rem;
+}
+
+section > h2::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.65rem;
+  bottom: 0.5rem;
+  width: 5px;
+  border-radius: 2px;
+  background: linear-gradient(180deg, var(--accent), var(--chart-gold));
+}
+
+/* Observatory Readout & Pull-Quote */
+.readout {
+  background: linear-gradient(145deg, #0d1117 0%, #151b26 100%);
+  border: 1px solid rgba(251, 146, 60, 0.28);
+  border-left: 4px solid var(--accent);
+}
+
+.v4-quote {
+  background: #ffffff;
+  border-left: 4px solid var(--accent);
+  border-top: 1px solid var(--border-light);
+  border-right: 1px solid var(--border-light);
+  border-bottom: 1px solid var(--border-light);
+}
+
+/* Interactive Simulator Telemetry Grid */
+.sim-panel {
+  background: #0d1117;
+  color: #f1f5f9;
+  border-radius: 10px;
+  padding: 1.5rem 1.6rem;
+  border: 1px solid rgba(214, 54, 28, 0.35);
+  box-shadow: 0 12px 30px rgba(7, 10, 14, 0.14);
+}
+
+.sim-presets {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1.25rem;
+}
+
+.sim-preset {
+  font-family: var(--mono);
+  font-size: 0.74rem;
+  font-weight: 600;
+  padding: 0.45rem 0.8rem;
+  border-radius: 6px;
+  border: 1px solid rgba(241, 245, 249, 0.2);
+  background: rgba(255, 255, 255, 0.05);
+  color: #cbd5e1;
+  cursor: pointer;
+  transition: all 0.16s ease;
+}
+
+.sim-preset:hover {
+  border-color: var(--accent-light);
+  color: #ffffff;
+}
+
+.sim-preset.active {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #ffffff;
+}
+
+.sim-controls {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 1.15rem;
+  margin-bottom: 1.35rem;
+}
+
+.sim-control label {
+  display: flex;
+  justify-content: space-between;
+  font-family: var(--mono);
+  font-size: 0.74rem;
+  color: #cbd5e1;
+  margin-bottom: 0.4rem;
+}
+
+.sim-control label strong {
+  color: var(--accent-light);
+}
+
+.sim-control input[type="range"] {
+  width: 100%;
+  accent-color: var(--accent);
+}
+
+.sim-readouts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(165px, 1fr));
+  gap: 0.85rem;
+  margin-bottom: 1.25rem;
+}
+
+.sim-stat {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-top: 2px solid var(--accent-light);
+  border-radius: 7px;
+  padding: 0.8rem 0.9rem;
+}
+
+.sim-stat .k {
+  display: block;
+  font-family: var(--mono);
+  font-size: 0.68rem;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  color: #94a3b8;
+  margin-bottom: 0.25rem;
+}
+
+.sim-stat .v {
+  font-family: var(--serif);
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: #ffffff;
+  line-height: 1.1;
+}
+
+.sim-stat .s {
+  display: block;
+  font-size: 0.75rem;
+  color: #94a3b8;
+  margin-top: 0.25rem;
+}
+
+/* Severity Badges for Tipping Ledger */
+.risk-badge {
+  display: inline-block;
+  font-family: var(--mono);
+  font-size: 0.7rem;
+  font-weight: 600;
+  padding: 0.18rem 0.5rem;
+  border-radius: 999px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.risk-critical { background: rgba(159, 18, 57, 0.14); color: #9f1239; border: 1px solid rgba(159, 18, 57, 0.3); }
+.risk-high { background: rgba(214, 54, 28, 0.14); color: #b91c1c; border: 1px solid rgba(214, 54, 28, 0.3); }
+.risk-elevated { background: rgba(217, 119, 6, 0.14); color: #b45309; border: 1px solid rgba(217, 119, 6, 0.3); }
