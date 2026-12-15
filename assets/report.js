@@ -255,11 +255,114 @@
     reduceMotion: reduceMotion,
   };
 
+  /* --- v4 interactive helpers: citation copy + sortable/filterable tables -- */
+
+  function initCiteButtons() {
+    var btns = Array.prototype.slice.call(document.querySelectorAll('[data-cite-copy]'));
+    btns.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var text = btn.getAttribute('data-cite-copy') || '';
+        if (!text) return;
+        var orig = btn.textContent;
+        var done = function () {
+          btn.classList.add('is-copied');
+          btn.textContent = 'Copied ✓';
+          window.setTimeout(function () {
+            btn.classList.remove('is-copied');
+            btn.textContent = orig;
+          }, 1800);
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(done).catch(function () {});
+        } else {
+          var ta = document.createElement('textarea');
+          ta.value = text;
+          ta.style.position = 'fixed';
+          ta.style.opacity = '0';
+          document.body.appendChild(ta);
+          ta.select();
+          try { document.execCommand('copy'); done(); } catch (e) {}
+          document.body.removeChild(ta);
+        }
+      });
+    });
+  }
+
+  function initInteractiveTables() {
+    var wraps = Array.prototype.slice.call(document.querySelectorAll('[data-table-explorer]'));
+    wraps.forEach(function (wrap) {
+      var table = wrap.querySelector('table');
+      if (!table || !table.tBodies[0]) return;
+      var tbody = table.tBodies[0];
+      var rows = Array.prototype.slice.call(tbody.rows);
+      var searchInput = wrap.querySelector('[data-table-search]');
+      var filterBtns = Array.prototype.slice.call(wrap.querySelectorAll('[data-table-filter]'));
+      var countEl = wrap.querySelector('[data-table-count]');
+      var headers = Array.prototype.slice.call(table.querySelectorAll('th[data-sort]'));
+      var activeFilter = 'all';
+
+      function applyFilter() {
+        var q = searchInput ? searchInput.value.toLowerCase().trim() : '';
+        var shown = 0;
+        rows.forEach(function (row) {
+          var text = row.textContent.toLowerCase();
+          var cat = (row.getAttribute('data-tier') || '').toLowerCase();
+          var okQ = !q || text.indexOf(q) !== -1;
+          var okF = activeFilter === 'all' || cat === activeFilter;
+          var visible = okQ && okF;
+          row.hidden = !visible;
+          row.style.display = visible ? '' : 'none';
+          if (visible) shown++;
+        });
+        if (countEl) countEl.textContent = shown + ' of ' + rows.length + ' regions';
+      }
+
+      if (searchInput) searchInput.addEventListener('input', applyFilter);
+
+      filterBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          activeFilter = btn.getAttribute('data-table-filter') || 'all';
+          filterBtns.forEach(function (b) { b.classList.toggle('is-on', b === btn); });
+          applyFilter();
+        });
+      });
+
+      headers.forEach(function (th) {
+        th.addEventListener('click', function () {
+          var sortType = th.getAttribute('data-sort') || 'text';
+          var current = th.getAttribute('aria-sort');
+          var asc = current !== 'ascending';
+          headers.forEach(function (h) { h.removeAttribute('aria-sort'); });
+          th.setAttribute('aria-sort', asc ? 'ascending' : 'descending');
+
+          var cellIdx = th.cellIndex;
+          rows.sort(function (a, b) {
+            var ca = a.cells[cellIdx];
+            var cb = b.cells[cellIdx];
+            var va = (ca && (ca.getAttribute('data-val') || ca.textContent)) || '';
+            var vb = (cb && (cb.getAttribute('data-val') || cb.textContent)) || '';
+            if (sortType === 'num') {
+              var na = parseFloat(String(va).replace(/[^0-9.-]/g, '')) || 0;
+              var nb = parseFloat(String(vb).replace(/[^0-9.-]/g, '')) || 0;
+              return asc ? na - nb : nb - na;
+            }
+            return asc ? va.localeCompare(vb) : vb.localeCompare(va);
+          });
+          rows.forEach(function (r) { tbody.appendChild(r); });
+        });
+      });
+
+      applyFilter();
+    });
+  }
+
   /* --- boot ------------------------------------------------------------------ */
 
   function boot() {
     initNav();
     initCharts();
+    initCiteButtons();
+    initInteractiveTables();
     window.HH.isReady = true;
     document.dispatchEvent(new CustomEvent('hh:ready'));
   }

@@ -951,6 +951,26 @@ ${urls
   );
 
   write(
+    'llms.txt',
+    `# ${site.name} ${site.property}\n\n` +
+      `> ${site.description}\n\n` +
+      `- Canonical Site: ${site.siteUrl}/\n` +
+      `- Author & Founder: ${site.author} (${site.publisher})\n` +
+      `- Machine-Readable Index: ${site.siteUrl}/reports.json\n` +
+      `- RSS Feed: ${site.siteUrl}/feed.xml\n` +
+      `- Total Published Reports: ${reports.length}\n\n` +
+      `## Flagship & Recent Digital Reports\n\n` +
+      reports
+        .slice(0, 60)
+        .map(
+          (r) =>
+            `- [${r.title} (${r.number})](${site.siteUrl}/reports/${r.slug}/): ${r.dek}`,
+        )
+        .join('\n') +
+      `\n`,
+  );
+
+  write(
     'robots.txt',
     isProduction
       ? `User-agent: *\nAllow: /\n\nSitemap: ${site.siteUrl}/sitemap.xml\n`
@@ -970,6 +990,10 @@ ${urls
   Cache-Control: public, max-age=0, must-revalidate
 
 /reports.json
+  Access-Control-Allow-Origin: *
+  Cache-Control: public, max-age=3600
+
+/llms.txt
   Access-Control-Allow-Origin: *
   Cache-Control: public, max-age=3600
 
