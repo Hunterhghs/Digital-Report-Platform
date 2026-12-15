@@ -1,0 +1,355 @@
+/* ===========================================================================
+   Theme — Report 2026-237: Human Exposure to Rising Temperatures Throughout the 21st Century
+   Bespoke v4 Aesthetic: "Heliograph & Vulnerability Atlas"
+   Sun-Bleached Alabaster Masthead, Terracotta Exposure vs. Sage-Teal Adaptation Palette
+   =========================================================================== */
+
+:root {
+  --bg: #f9f5ee;
+  --bg-card: #ffffff;
+  --bg-accent: #f1e9dc;
+  --bg-dark: #162032;
+  --bg-dark-2: #0e1624;
+
+  --text: #162032;
+  --text-secondary: #3b4658;
+  --text-muted: #667085;
+  --text-inverse: #f9f5ee;
+
+  --primary: #162032;
+  --primary-light: #0d6e6e;
+  --accent: #b84a14;
+  --accent-light: #e8834a;
+
+  --border: #dfd5c5;
+  --border-light: #ece4d7;
+  --rule: #b8ab96;
+
+  /* Dual-Axis Palette: Exposure (Terracotta/Ochre/Crimson) vs. Adaptation (Sage-Teal/Cobalt) */
+  --chart-blue: #1e4e79;
+  --chart-blue-light: #76a5cc;
+  --chart-gold: #c47d17;
+  --chart-red: #9f1d2c;
+  --chart-teal: #0d6e6e;
+  --chart-gray: #667085;
+  --chart-orange: #b84a14;
+  --chart-purple: #5b4376;
+
+  --serif: "Bricolage Grotesque", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --v3-kicker-color: var(--accent);
+
+  /* Bespoke inline SVG: solar latitude arcs + population dot-density heliograph */
+  --helio-motif: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='680' height='360' viewBox='0 0 680 360'%3E%3Cg fill='none' stroke='%23b84a14' stroke-opacity='0.14'%3E%3Ccircle cx='540' cy='180' r='70' stroke-width='1.5'/%3E%3Ccircle cx='540' cy='180' r='125' stroke-width='1.2' stroke-dasharray='5 5'/%3E%3Ccircle cx='540' cy='180' r='185' stroke-width='1'/%3E%3Ccircle cx='540' cy='180' r='250' stroke-width='1' stroke-dasharray='3 7'/%3E%3C/g%3E%3Cg fill='%23b84a14' fill-opacity='0.22'%3E%3Ccircle cx='540' cy='180' r='18'/%3E%3Ccircle cx='492' cy='142' r='5'/%3E%3Ccircle cx='590' cy='130' r='4'/%3E%3Ccircle cx='465' cy='218' r='6'/%3E%3Ccircle cx='612' cy='228' r='5'/%3E%3Ccircle cx='418' cy='168' r='4.5'/%3E%3Ccircle cx='445' cy='96' r='3.5'/%3E%3Ccircle cx='518' cy='265' r='5'/%3E%3C/g%3E%3Cg fill='%230d6e6e' fill-opacity='0.25'%3E%3Ccircle cx='380' cy='115' r='4'/%3E%3Ccircle cx='365' cy='235' r='4.5'/%3E%3Ccircle cx='638' cy='172' r='4'/%3E%3Ccircle cx='485' cy='62' r='3.5'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+/* Terracotta-to-Sage Reading Progress Bar */
+.progress__bar {
+  background: linear-gradient(90deg, var(--accent) 0%, var(--chart-gold) 45%, var(--chart-teal) 100%);
+}
+
+/* Light-Surface Sun-Bleached Alabaster Masthead */
+.masthead {
+  position: relative;
+  background:
+    var(--helio-motif) right center / 620px auto no-repeat,
+    linear-gradient(180deg, #fcfaf5 0%, #f5efe3 100%);
+  color: var(--text);
+  border-top: 10px solid var(--accent);
+  border-bottom: 2px solid var(--primary);
+  padding: 3.2rem var(--gutter) 2.9rem;
+}
+
+.masthead .overline {
+  font-family: var(--mono);
+  font-size: 0.74rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent);
+  font-weight: 700;
+}
+
+.masthead h1 {
+  font-family: var(--serif);
+  font-weight: 800;
+  font-size: clamp(2.35rem, 5vw, 3.65rem);
+  line-height: 1.05;
+  letter-spacing: -0.03em;
+  max-width: 22ch;
+  color: var(--primary);
+}
+
+.masthead .subtitle {
+  font-family: var(--sans);
+  font-size: clamp(1.04rem, 1.9vw, 1.2rem);
+  color: var(--text-secondary);
+  max-width: 62ch;
+  font-weight: 500;
+  line-height: 1.5;
+}
+
+.masthead .strapline {
+  font-family: var(--sans);
+  font-style: normal;
+  font-size: 0.96rem;
+  line-height: 1.58;
+  color: var(--text-secondary);
+  border-left: 4px solid var(--chart-teal);
+  background: rgba(255, 255, 255, 0.78);
+  padding: 0.78rem 1.05rem;
+  max-width: 66ch;
+  border-radius: 0 6px 6px 0;
+}
+
+.masthead .meta-row {
+  border-top: 1px solid var(--border);
+  color: var(--text-muted);
+}
+
+.masthead .meta-row strong {
+  color: var(--primary);
+}
+
+/* Light-Surface Citation Bar Overrides */
+.masthead .cite-bar {
+  border-top: 1px solid var(--border);
+}
+
+.masthead .cite-bar__label {
+  color: var(--text-muted);
+}
+
+.masthead .cite-btn {
+  background: #ffffff;
+  color: var(--primary);
+  border: 1px solid var(--border);
+}
+
+.masthead .cite-btn:hover {
+  background: var(--primary);
+  color: #ffffff;
+  border-color: var(--primary);
+}
+
+/* Sticky nav */
+.sticky-nav {
+  background: rgba(249, 245, 238, 0.96);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--border);
+}
+
+.nav-inner a {
+  font-family: var(--mono);
+  font-size: 0.74rem;
+}
+
+/* Section Heading Signature: Terracotta Top Cap + Editorial Rule */
+section > h2 {
+  font-family: var(--serif);
+  font-size: clamp(1.7rem, 3vw, 2.25rem);
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  color: var(--primary);
+  border-bottom: 2px solid var(--border);
+  padding-top: 0.65rem;
+  padding-bottom: 0.45rem;
+  position: relative;
+  margin-bottom: 0.85rem;
+}
+
+section > h2::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 56px;
+  height: 4px;
+  border-radius: 2px;
+  background: linear-gradient(90deg, var(--accent), var(--chart-teal));
+}
+
+/* Readout & Pull-Quote */
+.readout {
+  background: linear-gradient(145deg, #162032 0%, #1d2b42 100%);
+  border: 1px solid rgba(232, 131, 74, 0.35);
+  border-left: 4px solid var(--accent-light);
+}
+
+.v4-quote {
+  background: #ffffff;
+  border-left: 4px solid var(--chart-teal);
+  border-top: 1px solid var(--border-light);
+  border-right: 1px solid var(--border-light);
+  border-bottom: 1px solid var(--border-light);
+}
+
+/* Three-Pillar Comparison Cards */
+.triad-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 1rem;
+  margin: 1.5rem 0;
+}
+
+.triad-card {
+  background: #ffffff;
+  border: 1px solid var(--border);
+  border-top: 4px solid var(--accent);
+  border-radius: 8px;
+  padding: 1.15rem 1.2rem;
+}
+
+.triad-card.triad-exp { border-top-color: var(--chart-gold); }
+.triad-card.triad-vul { border-top-color: var(--chart-teal); }
+
+.triad-card .triad-num {
+  font-family: var(--mono);
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-muted);
+  margin-bottom: 0.35rem;
+  display: block;
+}
+
+.triad-card h3 {
+  font-family: var(--serif);
+  font-size: 1.18rem;
+  font-weight: 700;
+  margin: 0 0 0.45rem;
+  color: var(--primary);
+}
+
+.triad-card p {
+  font-size: 0.9rem;
+  line-height: 1.52;
+  margin: 0;
+  color: var(--text-secondary);
+}
+
+/* Interactive Decoupling Simulator Panel */
+.sim-panel {
+  background: #162032;
+  color: #f9f5ee;
+  border-radius: 10px;
+  padding: 1.5rem 1.6rem;
+  border: 1px solid rgba(232, 131, 74, 0.35);
+  box-shadow: 0 12px 28px rgba(22, 32, 50, 0.14);
+}
+
+.sim-presets {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1.25rem;
+}
+
+.sim-preset {
+  font-family: var(--mono);
+  font-size: 0.74rem;
+  font-weight: 600;
+  padding: 0.45rem 0.8rem;
+  border-radius: 6px;
+  border: 1px solid rgba(249, 245, 238, 0.22);
+  background: rgba(255, 255, 255, 0.05);
+  color: #d6dce6;
+  cursor: pointer;
+  transition: all 0.16s ease;
+}
+
+.sim-preset:hover {
+  border-color: var(--accent-light);
+  color: #ffffff;
+}
+
+.sim-preset.active {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #ffffff;
+}
+
+.sim-controls {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(215px, 1fr));
+  gap: 1.15rem;
+  margin-bottom: 1.35rem;
+}
+
+.sim-control label {
+  display: flex;
+  justify-content: space-between;
+  font-family: var(--mono);
+  font-size: 0.74rem;
+  color: #d6dce6;
+  margin-bottom: 0.4rem;
+}
+
+.sim-control label strong {
+  color: #fbbf24;
+}
+
+.sim-control input[type="range"] {
+  width: 100%;
+  accent-color: var(--accent-light);
+}
+
+.sim-readouts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(165px, 1fr));
+  gap: 0.85rem;
+  margin-bottom: 1.25rem;
+}
+
+.sim-stat {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-top: 2px solid var(--accent-light);
+  border-radius: 7px;
+  padding: 0.8rem 0.9rem;
+}
+
+.sim-stat.stat-teal { border-top-color: #2dd4bf; }
+
+.sim-stat .k {
+  display: block;
+  font-family: var(--mono);
+  font-size: 0.68rem;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  color: #94a3b8;
+  margin-bottom: 0.25rem;
+}
+
+.sim-stat .v {
+  font-family: var(--serif);
+  font-size: 1.65rem;
+  font-weight: 800;
+  color: #ffffff;
+  line-height: 1.12;
+}
+
+.sim-stat .s {
+  display: block;
+  font-size: 0.74rem;
+  color: #cbd5e1;
+  margin-top: 0.25rem;
+}
+
+/* Status Pills for Regional Matrix */
+.tier-pill {
+  display: inline-block;
+  font-family: var(--mono);
+  font-size: 0.69rem;
+  font-weight: 600;
+  padding: 0.18rem 0.5rem;
+  border-radius: 999px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.tier-critical { background: rgba(159, 29, 44, 0.13); color: #9f1d2c; border: 1px solid rgba(159, 29, 44, 0.3); }
+.tier-transition { background: rgba(196, 125, 23, 0.14); color: #9a5d07; border: 1px solid rgba(196, 125, 23, 0.32); }
+.tier-high { background: rgba(13, 110, 110, 0.13); color: #0d6e6e; border: 1px solid rgba(13, 110, 110, 0.3); }

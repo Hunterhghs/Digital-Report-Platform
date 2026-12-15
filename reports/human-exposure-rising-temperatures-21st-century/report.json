@@ -1,0 +1,91 @@
+{
+  "number": "2026-237",
+  "designVersion": 4,
+  "archetype": "heliograph-atlas",
+  "title": "Human Exposure to Rising Temperatures Throughout the 21st Century",
+  "subtitle": "A Global Research Report on Demographic Exposure, Extreme Heat, Development Inequality, and Long-Term Human Vulnerability",
+  "strapline": "Rising temperatures do not automatically translate into equivalent increases in human vulnerability. Between 2026 and 2100, whether 2.0 to 3.7 billion people living in intensifying heat belts suffer chronic crisis or achieve thermal security will depend on economic convergence, clean electricity, cooling access, healthcare, and technological diffusion.",
+  "dek": "In 2024 alone, heat exposure erased a record 639 billion potential labor hours ($1.09 trillion, nearly 1% of global GDP), while over 1 billion people remain at high risk without basic cooling access — and only 8% of residents in the world's hottest regions own air conditioning versus 90% in the United States and Japan.",
+  "abstract": [
+    "This report examines how human exposure to rising temperatures is likely to evolve throughout the twenty-first century, focusing on the geographic distribution of populations, demographic expansion, urbanization, economic development, and the interaction between extreme heat and other systemic stressors. Its central research question asks how many people will be exposed to increasingly dangerous temperatures this century, where that exposure will be concentrated, and how economic and technological development will shape humanity's capacity to adapt.",
+    "Rigorous analysis requires distinguishing three related but distinct phenomena: (1) Temperature Change — the physical rise in average temperatures and the frequency, intensity, and duration of extreme heat; (2) Population Exposure — the number of people residing in regions experiencing elevated temperatures; and (3) Human Vulnerability — the degree to which exposed populations suffer adverse health, labor, and economic consequences due to deficits in income, cooling infrastructure, housing quality, electricity access, and healthcare.",
+    "Empirical baselines from 2024–2025 reveal both rapidly expanding physical exposure and stark development inequality. The Lancet Countdown 2025 documents that heat exposure resulted in a record 639 billion potential hours of lost labor productivity in 2024 — equivalent to US$1.09 trillion (nearly 1% of global GDP) — while heat-related mortality per 100,000 has climbed 23% since the 1990s to an average of 546,000 deaths annually, with mortality costs among adults over 65 hitting an all-time high of US$261 billion. Simultaneously, Sustainable Energy for All (SEforALL) Chilling Prospects 2025 finds just over 1 billion people at high risk from lack of cooling access across 77 countries — with urban poor at high risk now more than double the rural poor — and International Energy Agency (IEA) data highlight that over 90% of households in the United States and Japan own air conditioning compared with just 8% of people in the hottest developing regions.",
+    "Looking through 2100, climate-niche modeling (Xu et al., 2020; Lenton et al., 2023) indicates that every +0.1 °C of warming above 1.2 °C pushes roughly 140 million additional people outside the historical human climate niche (mean annual temperature > 29 °C), leaving 2.0 to 3.7 billion people exposed under 2.7 °C warming. Yet physical exposure is not destiny. By separating exposure from vulnerability, this report demonstrates how rapid clean electrification (with renewables projected by the IEA to meet ~95% of 2025–2027 global electricity growth), universal cooling access, passive urban design, healthcare expansion, and income convergence can dramatically decouple human well-being from a hotter planet."
+  ],
+  "jel": "I15, Q54, J24, O18, Q43 — health and economic development; climate and global warming; human capital and labor productivity; urban and regional analysis; energy and the macroeconomy",
+  "method": "Health and labor-loss baselines draw on the Lancet Countdown 2025 global indicators (639 billion lost work hours, $1.09 trillion income loss, 546,000 annual heat-related deaths, $261 billion over-65 mortality cost). Cooling access inequality synthesizes SEforALL Chilling Prospects 2025 (77-country high-risk tracker and 2030 projections) alongside IEA The Future of Cooling and IEA Electricity 2025 (AC ownership disparities, India 6.3%/yr demand growth, ~95% renewable share of 2025–2027 demand growth). Century-scale population exposure combines UNDESA World Population Prospects 2024 with Lenton et al. (Nature Sustainability, 2023) and Xu et al. (PNAS, 2020) human climate niche elasticities (~140M per +0.1 °C). Section 6 provides an illustrative 2026–2100 decoupling simulator separating physical niche exposure from adaptive-capacity-adjusted vulnerability.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-15",
+  "updated": "2026-12-15",
+  "readingTime": 17,
+  "charts": true,
+  "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
+  "themeColor": "#b84a14",
+  "topics": [
+    "Human Capital",
+    "Climate Adaptation",
+    "Emerging Markets",
+    "Energy Transition",
+    "Systemic Risk",
+    "Infrastructure"
+  ],
+  "keywords": [
+    "human exposure to rising temperatures",
+    "extreme heat vulnerability",
+    "cooling access inequality",
+    "SEforALL Chilling Prospects 2025",
+    "Lancet Countdown 2025",
+    "human climate niche",
+    "air conditioning ownership gap",
+    "heat stress labor productivity",
+    "clean electrification",
+    "development convergence",
+    "H Heuristics",
+    "Hunter Hughes"
+  ],
+  "sections": [
+    { "id": "overview", "label": "Overview" },
+    { "id": "framework", "label": "1. Three-Way Framework" },
+    { "id": "exposure", "label": "2. Century Exposure" },
+    { "id": "inequality", "label": "3. Cooling Divide" },
+    { "id": "toll", "label": "4. Human & GDP Toll" },
+    { "id": "regions", "label": "5. Regional Matrix" },
+    { "id": "simulator", "label": "6. Decoupling Sim" },
+    { "id": "convergence", "label": "7. Convergence Agenda" },
+    { "id": "faq", "label": "Key Questions" },
+    { "id": "references", "label": "Sources" }
+  ],
+  "highlights": [
+    { "value": "639 bn hrs", "label": "Record potential labor hours lost to heat exposure in 2024 — $1.09 trillion (~1% of global GDP) (Lancet Countdown 2025)" },
+    { "value": "1.05 bn", "label": "People forecast to remain at high risk from lack of cooling access in 2030 under BAU (SEforALL 2025)" },
+    { "value": "8% vs 90%", "label": "Air-conditioning ownership in the world's hottest regions compared with the United States and Japan (IEA)" },
+    { "value": "2.0–3.7 bn", "label": "People projected outside the historical human climate niche (MAT > 29 °C) by 2080–2100 at 2.7 °C warming" }
+  ],
+  "faq": [
+    {
+      "q": "What is the difference between temperature change, population exposure, and human vulnerability?",
+      "a": "Temperature change measures physical warming and extreme-heat frequency; population exposure measures how many people live in affected regions; and human vulnerability measures how severely those people are harmed based on income, housing quality, cooling access, electricity reliability, and healthcare. Rising temperatures do not automatically cause proportional harm when adaptive capacity expands."
+    },
+    {
+      "q": "How many people could be exposed to dangerous heat through 2100?",
+      "a": "Climate-niche research (Xu et al., 2020; Lenton et al., 2023) finds that every +0.1 °C of global warming above 1.2 °C pushes roughly 140 million additional people outside the historical human climate niche (mean annual temperature > 29 °C). At 2.7 °C warming, 2.0 to 3.7 billion people (22%–39% of humanity) could be exposed by 2080–2100 — concentrated in South Asia and Sub-Saharan Africa — whereas limiting warming to 1.5 °C cuts exposure roughly fivefold."
+    },
+    {
+      "q": "How large is the global economic and health toll of heat exposure today?",
+      "a": "According to the Lancet Countdown 2025, heat exposure caused a record 639 billion potential hours of lost labor productivity in 2024, equivalent to US$1.09 trillion (almost 1% of global GDP). Heat-related mortality per 100,000 has risen 23% since the 1990s to an average of 546,000 deaths per year, while mortality costs among adults over age 65 reached an all-time high of US$261 billion in 2024."
+    },
+    {
+      "q": "How severe is global inequality in access to cooling?",
+      "a": "IEA data show more than 90% of households in the United States and Japan have air conditioning, compared with just 8% of people in the hottest parts of the world. SEforALL's Chilling Prospects 2025 reports that over 1 billion people across 77 countries face high risk from lack of cooling — with the number of urban poor at high risk now more than double the rural poor — and 1.05 billion are forecast to remain at high risk in 2030 under business as usual."
+    },
+    {
+      "q": "Can rising cooling demand be met without accelerating climate change?",
+      "a": "Yes, if cooling expansion is paired with clean electrification, strict appliance efficiency standards, and passive urban cooling. The IEA Electricity 2025 report projects that renewables (solar, wind, hydro) will meet roughly 95% of global electricity demand growth between 2025 and 2027 — even as India's electricity demand grows 6.3% annually — while passive cool-roof retrofits can reduce indoor room temperatures by up to 20% without additional grid load."
+    },
+    {
+      "q": "How can economic development decouple human well-being from rising temperatures?",
+      "a": "Economic convergence reduces heat vulnerability through five reinforcing channels: reliable clean electricity to power efficient cooling and medical/agricultural cold chains, higher-quality thermally insulated housing, formalization of outdoor labor with heat-safety protocols, accessible primary healthcare and early-warning systems, and municipal investment in urban shade and water infrastructure."
+    }
+  ]
+}
