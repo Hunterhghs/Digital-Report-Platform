@@ -1,0 +1,181 @@
+/* ===========================================================================
+   Theme — Report 2026-232: "The Clean Cooking Deficit"
+   Archetype: Hearth Atlas (bespoke PM2.5 Plume Skyline Masthead & Thermal Ramp)
+   =========================================================================== */
+
+:root {
+  --bg: #f7f3ec;
+  --bg-card: #fffdf9;
+  --bg-accent: #efe8dc;
+  --bg-dark: #1c1816;
+  --bg-dark-2: #120f0e;
+
+  --text: #1c1917;
+  --text-secondary: #44403c;
+  --text-muted: #78716c;
+  --text-inverse: #f7f3ec;
+
+  --primary: #1c1816;
+  --primary-light: #0f6b7a;
+  --accent: #c2410c;
+  --accent-light: #fb923c;
+
+  --border: #ddd3c4;
+  --border-light: #ebe3d6;
+  --rule: #c7baa6;
+
+  /* PM2.5 exposure ramp: clean induction → WHO ceiling → lethal indoor plume */
+  --pm-clean: #2f6f55;
+  --pm-who: #0f6b7a;
+  --pm-mod: #d97706;
+  --pm-high: #c2410c;
+  --pm-severe: #991b1b;
+
+  --chart-blue: #0f6b7a;
+  --chart-blue-light: #67b7c4;
+  --chart-gold: #b45309;
+  --chart-red: #991b1b;
+  --chart-teal: #2f6f55;
+  --chart-gray: #78716c;
+  --chart-orange: #c2410c;
+  --chart-purple: #6d28d9;
+
+  --serif: "Fraunces", Georgia, "Times New Roman", serif;
+  --sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --v3-kicker-color: var(--accent);
+
+  --hearth-skyline: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='860' height='320' viewBox='0 0 860 320'%3E%3Cdefs%3E%3ClinearGradient id='plume' x1='0' y1='0' x2='1' y2='0'%3E%3Cstop offset='0%25' stop-color='%23991b1b' stop-opacity='0.88'/%3E%3Cstop offset='38%25' stop-color='%23c2410c' stop-opacity='0.8'/%3E%3Cstop offset='68%25' stop-color='%23d97706' stop-opacity='0.65'/%3E%3Cstop offset='100%25' stop-color='%232f6f55' stop-opacity='0.9'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M30 48 C150 56 220 135 340 182 C465 230 580 264 830 278 L830 302 L30 302 Z' fill='url(%23plume)' opacity='0.24'/%3E%3Cpath d='M30 48 C150 56 220 135 340 182 C465 230 580 264 830 278' fill='none' stroke='url(%23plume)' stroke-width='3'/%3E%3Ccircle cx='58' cy='50' r='5' fill='%23ef4444'/%3E%3Ctext x='68' y='44' fill='%23fca5a5' font-family='monospace' font-size='10.5'%3E3-Stone Fire · 600–1,000+ %C2%B5g/m%C2%B3%3C/text%3E%3Ccircle cx='280' cy='158' r='4.5' fill='%23fb923c'/%3E%3Ctext x='290' y='152' fill='%23fed7aa' font-family='monospace' font-size='10.5'%3ECharcoal Jiko · 180–350 %C2%B5g/m%C2%B3%3C/text%3E%3Ccircle cx='565' cy='254' r='4.5' fill='%2367b7c4'/%3E%3Ctext x='560' y='242' fill='%23a5f3fc' font-family='monospace' font-size='10.5' text-anchor='end'%3ELPG · 18–30 %C2%B5g/m%C2%B3%3C/text%3E%3Ccircle cx='780' cy='276' r='5' fill='%234ade80'/%3E%3Ctext x='770' y='264' fill='%23bbf7d0' font-family='monospace' font-size='10.5' text-anchor='end'%3EEPC / Induction · %3C10 %C2%B5g/m%C2%B3%3C/text%3E%3Cline x1='0' y1='266' x2='860' y2='266' stroke='%2367b7c4' stroke-width='1.4' stroke-dasharray='5 4' stroke-opacity='0.78'/%3E%3Ctext x='852' y='258' fill='%2367b7c4' font-family='monospace' font-size='10' text-anchor='end'%3EWHO 24-hr PM2.5 guideline (15 %C2%B5g/m%C2%B3)%3C/text%3E%3Cline x1='0' y1='302' x2='860' y2='302' stroke='%23f7f3ec' stroke-opacity='0.22'/%3E%3C/svg%3E");
+}
+
+.progress__bar {
+  background: linear-gradient(90deg, var(--pm-severe), var(--accent), var(--chart-gold), var(--chart-blue), var(--pm-clean));
+}
+
+.masthead {
+  position: relative;
+  background:
+    linear-gradient(92deg, rgba(18, 15, 14, 0.96) 0% 42%, rgba(28, 24, 22, 0.72) 64%, rgba(28, 24, 22, 0.25) 100%),
+    var(--hearth-skyline) right bottom / 840px auto no-repeat,
+    radial-gradient(ellipse at 82% 10%, rgba(194, 65, 12, 0.22), transparent 58%),
+    linear-gradient(180deg, #1f1a17, #120f0e);
+  color: var(--text-inverse);
+  border-bottom: 0;
+  padding: 3.5rem var(--gutter) 3.8rem;
+}
+
+.masthead::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 5px;
+  background: linear-gradient(90deg, var(--pm-severe) 0 28%, var(--accent) 28% 58%, var(--chart-blue) 58% 80%, var(--pm-clean) 80% 100%);
+}
+
+.masthead .overline {
+  font-family: var(--mono);
+  font-size: 0.73rem;
+  letter-spacing: 0.14em;
+  color: var(--accent-light);
+}
+
+.masthead h1 {
+  font-family: var(--serif);
+  font-weight: 700;
+  font-size: clamp(2.4rem, 5.4vw, 3.9rem);
+  line-height: 1.04;
+  letter-spacing: -0.025em;
+  max-width: 18ch;
+  color: #fffdf9;
+}
+
+.masthead .subtitle {
+  font-size: clamp(1.06rem, 2vw, 1.24rem);
+  font-weight: 400;
+  color: #e7dfd3;
+  max-width: 58ch;
+}
+
+.masthead .strapline {
+  font-family: var(--sans);
+  font-style: normal;
+  font-size: 0.97rem;
+  line-height: 1.62;
+  color: #f3ece1;
+  border-left: 4px solid var(--accent-light);
+  background: rgba(18, 15, 14, 0.68);
+  padding: 0.8rem 1.05rem;
+  max-width: 66ch;
+}
+
+.masthead .meta-row {
+  border-top: 1px solid rgba(247, 243, 236, 0.16);
+  color: #cbbba8;
+  font-family: var(--mono);
+  font-size: 0.78rem;
+}
+
+.masthead .meta-row strong {
+  color: var(--accent-light);
+  font-family: var(--mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.1em;
+}
+
+.sticky-nav {
+  background: rgba(247, 243, 236, 0.96);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--border);
+}
+
+.nav-inner a {
+  font-family: var(--mono);
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+.nav-inner a.is-active {
+  color: var(--text);
+  border-bottom-color: var(--accent);
+}
+
+section > h2 {
+  font-family: var(--serif);
+  font-size: clamp(1.65rem, 3vw, 2.2rem);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--text);
+  border-bottom: 0;
+  border-left: 4px solid var(--accent);
+  padding-left: 0.9rem;
+  margin-bottom: 0.6rem;
+}
+
+.calc-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 1.15fr);
+  gap: 1.5rem;
+  align-items: start;
+}
+
+.calc-readout-note {
+  font-size: 0.84rem;
+  line-height: 1.55;
+  color: var(--text-secondary);
+  background: var(--v3-surface-tint);
+  border: 1px solid var(--border-light);
+  border-radius: var(--v3-radius);
+  padding: 0.85rem 1rem;
+  margin-top: 0.9rem;
+}
+
+.calc-readout-note strong {
+  color: var(--text);
+}
+
+@media (max-width: 900px) {
+  .calc-grid { grid-template-columns: 1fr; }
+}

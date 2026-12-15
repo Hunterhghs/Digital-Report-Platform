@@ -1,0 +1,89 @@
+{
+  "number": "2026-232",
+  "designVersion": 3,
+  "archetype": "hearth-atlas",
+  "title": "The Clean Cooking Deficit",
+  "subtitle": "Household smoke exposure, fuel unit economics, and the geography of the e-cooking leapfrog",
+  "strapline": "Roughly 2.1 billion people still cook over open fires or rudimentary biomass stoves, generating $2.4 trillion in annual health, time-poverty, and climate losses — yet closing the global financing gap requires just $8 billion a year. In urban East Africa, insulated electric pressure cookers already cost a fraction of charcoal per meal; the binding constraint is no longer technology, but upfront appliance credit and grid-aligned finance.",
+  "dek": "About 2.1 billion people lack clean cooking access, causing 3.2 million premature deaths a year and $2.4 trillion in annual economic losses. While Asia's deficit is shrinking, Sub-Saharan Africa's is still expanding. Empirical unit-cost analysis shows insulated electric pressure cookers already undercut retail charcoal by up to 80% per heavy meal across urban East Africa, opening a direct e-cooking leapfrog.",
+  "abstract": [
+    "Roughly 2.1 billion people — just over a quarter of humanity — still cook primarily with traditional firewood, charcoal, animal dung, crop residues, coal, or kerosene. While global clean cooking access rose from 64% in 2015 to roughly 74% today, progress has split sharply by geography: Asia's access deficit (~1.1 billion people) is declining rapidly following large-scale liquefied petroleum gas (LPG) and grid-electric rollouts in China (~90% access), Indonesia (~90%), and India (~81%), whereas Sub-Saharan Africa's deficit (~1.0 billion people, roughly four in five households) continues to expand as population growth outpaces clean stove deployment.",
+    "The human and macroeconomic toll is among the largest unpriced externalities in the global economy. The World Health Organization attributes 3.2 million premature deaths annually to household air pollution — driven by indoor 24-hour fine particulate matter (PM2.5) concentrations that routinely reach 200 to 1,000 µg/m³ in biomass kitchens, 13 to 65 times the WHO 24-hour guideline of 15 µg/m³. World Bank ESMAP estimates the annual cost of inaction at $2.4 trillion: $1.4 trillion in health mortality and morbidity, $0.8 trillion in women's lost productivity and time poverty, and $0.2 trillion in climate and forest degradation (~1.0–1.2 Gt CO2e per year, comparable to global aviation and shipping combined).",
+    "Unit-economics evidence from Modern Energy Cooking Services (MECS) across Kenya, Tanzania, and Uganda overturns the conventional assumption that electricity is too expensive for low-income cooking. Because insulated electric pressure cookers (EPCs) trap steam and cut thermal losses, charcoal stoves consume roughly 15 times more final energy per heavy-boil meal and LPG roughly 4 times more. At prevailing urban tariffs, cooking a staple dish on an EPC costs roughly one-seventh of retail charcoal and one-third of bottled LPG — saving urban households $9 to $10 per month and paying back a $65 appliance in under nine months.",
+    "Closing the global clean cooking deficit by 2030 requires an estimated $8 billion in annual investment ($4 billion in Sub-Saharan Africa), yet actual annual capital flows to Africa remain below $1 billion. Avoiding an imported-LPG foreign-exchange trap requires a dual-track Clean Economic Convergence strategy: utility-bundled on-bill and PAYGO financing for urban e-cooking and induction, paired with DC solar-battery microgrids, circular bioethanol, and biochar-producing gasifiers in off-grid rural markets, monetized through digitally metered carbon and health-outcome credits. An interactive household fuel-cost and payback calculator accompanies this report."
+  ],
+  "jel": "O13, Q42, I15, Q53, J16 — economic development and energy; alternative energy sources; health and economic development; air pollution; economics of gender",
+  "method": "Global and regional clean cooking access rates and deficit counts synthesize the IEA, WHO, World Bank, IRENA, and UNSD Tracking SDG 7: The Energy Progress Report (2024–2025 editions) and IEA Clean Cooking in Africa analyses. Household air pollution mortality and PM2.5 exposure benchmarks draw on WHO Global Health Observatory and WHO Air Quality Guidelines (2021). Macroeconomic cost-of-inaction breakdowns ($2.4 trillion total: $1.4T health, $0.8T gender time poverty, $0.2T climate) follow World Bank ESMAP's State of Access to Modern Energy Cooking Services. Comparative per-meal energy intensities and East African fuel cost ratios (EPC vs. LPG vs. retail charcoal) synthesize MECS / Loughborough University cooking-diary studies and national utility tariff schedules. The interactive household calculator uses transparent engineering thermal-efficiency parameters (0.45 kWh/day heavy-boil + 0.65 kWh/day light cooking scaled by household size) to illustrate monthly fuel expenditure, simple appliance payback, and annual fuel savings across user-selected tariffs; actual household expenditure varies with cuisine, fuel-stacking ratios, and retail charcoal moisture content.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-15",
+  "updated": "2026-12-15",
+  "readingTime": 16,
+  "charts": true,
+  "fontsUrl": "https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500;600;700&display=swap",
+  "themeColor": "#1c1816",
+  "topics": [
+    "Energy Transition",
+    "Public Health",
+    "Emerging Markets",
+    "Development Finance"
+  ],
+  "keywords": [
+    "clean cooking",
+    "household air pollution",
+    "PM2.5 exposure",
+    "electric pressure cooker",
+    "e-cooking",
+    "biomass cooking",
+    "charcoal economics",
+    "LPG transition",
+    "Sub-Saharan Africa",
+    "Clean Economic Convergence",
+    "time poverty",
+    "PAYGO clean cooking",
+    "SDG 7",
+    "H Heuristics"
+  ],
+  "sections": [
+    { "id": "overview", "label": "Overview" },
+    { "id": "exposure", "label": "1. The Smoke Ledger" },
+    { "id": "geography", "label": "2. Diverging Geographies" },
+    { "id": "economics", "label": "3. Fuel Unit Economics" },
+    { "id": "calculator", "label": "4. Payback Calculator" },
+    { "id": "spillovers", "label": "5. Spillovers & Finance" },
+    { "id": "faq", "label": "Key Questions" },
+    { "id": "references", "label": "Sources" }
+  ],
+  "highlights": [
+    { "value": "2.1 bn", "label": "People worldwide still lacking clean cooking access — roughly one-quarter of humanity, split between Asia (1.1 bn) and Sub-Saharan Africa (1.0 bn)" },
+    { "value": "$2.4 tn / yr", "label": "Conservative annual global cost of inaction across health ($1.4T), women's time poverty ($0.8T), and climate degradation ($0.2T)" },
+    { "value": "15× less energy", "label": "Final energy needed by an insulated electric pressure cooker vs. a traditional charcoal stove for the same heavy-boil meal" },
+    { "value": "$8 bn / yr", "label": "Global annual investment required to reach universal clean cooking by 2030 ($4B/yr in Africa) — a >30:1 social return" }
+  ],
+  "faq": [
+    {
+      "q": "How many people lack access to clean cooking in 2025–2026?",
+      "a": "Approximately 2.1 billion people — about 26% of the global population — still lack access to clean cooking fuels and technologies according to IEA and Tracking SDG 7 data. Roughly 1.1 billion live in Asia (where the deficit is shrinking) and roughly 1.0 billion live in Sub-Saharan Africa (where roughly four in five households lack access and population growth continues to expand the absolute deficit)."
+    },
+    {
+      "q": "How deadly is household air pollution from biomass cooking?",
+      "a": "The World Health Organization attributes roughly 3.2 million premature deaths every year to household air pollution from cooking with solid biomass, charcoal, coal, and kerosene. Traditional indoor fires generate 24-hour PM2.5 concentrations of 200 to 1,000+ µg/m³ — 13 to 65 times higher than the WHO 24-hour guideline of 15 µg/m³ — driving ischaemic heart disease, stroke, COPD, lung cancer, and childhood pneumonia."
+    },
+    {
+      "q": "Is electric cooking actually cheaper than charcoal or LPG in Africa?",
+      "a": "Yes — when households use insulated appliances such as Electric Pressure Cookers (EPCs) rather than inefficient resistive hotplates. MECS cooking-diary studies in Kenya, Tanzania, and Uganda show that charcoal uses roughly 15 times more final energy and LPG about 4 times more energy than an EPC for long-boil staples like beans or stews. In urban Kenya, cooking a heavy dish costs roughly KSh 10 on an EPC versus KSh 33 on LPG and KSh 70 on retail charcoal, saving households $9–$10 per month."
+    },
+    {
+      "q": "What is the global economic cost of inaction on clean cooking?",
+      "a": "The World Bank's Energy Sector Management Assistance Program (ESMAP) conservatively estimates the annual cost of inaction at $2.4 trillion per year: $1.4 trillion in health mortality, illness, and medical costs; $0.8 trillion in women's lost economic productivity and time poverty from gathering fuelwood and tending slow fires; and $0.2 trillion in climate and deforestation damages from roughly 1.0–1.2 gigatonnes of CO2-equivalent emissions annually."
+    },
+    {
+      "q": "How much investment is required to achieve universal clean cooking access by 2030?",
+      "a": "The International Energy Agency estimates that achieving universal clean cooking access worldwide by 2030 requires approximately $8 billion per year in sustained capital investment, including $4 billion per year in Sub-Saharan Africa. Actual capital flows to Sub-Saharan Africa have hovered below $1 billion annually, leaving a financing gap that is tiny relative to the $2.4 trillion annual economic toll."
+    },
+    {
+      "q": "Why can't LPG alone solve the clean cooking deficit in emerging markets?",
+      "a": "While LPG has been instrumental in rapid urban transitions across India and Indonesia, relying solely on imported LPG exposes low-income economies to global petroleum price spikes, foreign-exchange reserve depletion, and costly last-mile cylinder distribution in rural areas. A resilient Clean Economic Convergence pathway pairs urban e-cooking (EPCs and induction) with DC solar-battery microgrids, circular bioethanol, and biochar-producing biomass gasifiers where grids do not yet reach."
+    }
+  ]
+}
