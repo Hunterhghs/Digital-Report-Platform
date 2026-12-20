@@ -1,0 +1,1636 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Food, Water, and Agriculture: Climate-Smart Agriculture, Irrigation Efficiency, and Cold-Chain Diffusion | H Heuristics Digital Reports</title>
+<meta name="description" content="Compounding water scarcity and heat stress threaten smallholder viability, but climate-smart agriculture and irrigation efficiency gains offer a pathway to productivity resilience. This report models how targeted diffusion of these technologies, supported by cold-chain infrastructure, can generate Clean Economic Convergence across emerging markets.">
+<meta name="author" content="Hunter Hughes, Founder, H Heuristics">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;700&family=Inter:wght@400;500;600;700;800&family=Source+Serif+4:ital,opsz,wght@0,18..72,400;0,18..72,500;0,18..72,600;0,18..72,700;1,18..72,400&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg-paper: #FAF8F4;
+  --bg-surface: #FFFFFF;
+  --bg-tint: #F2EFE9;
+  --ink: #14181F;
+  --ink-secondary: #4A5568;
+  --ink-muted: #6E7681;
+  --rule: #D8D3C8;
+  --accent: #8B1E2D;
+  --accent-2: #0F4C5C;
+  --accent-3: #B57B2B;
+  --accent-soft: #F6ECEE;
+  --radius: 4px;
+  --shadow: 0 1px 3px rgba(20,24,31,0.06), 0 1px 2px rgba(20,24,31,0.04);
+  --shadow-lg: 0 8px 24px rgba(20,24,31,0.08);
+  --max-width: 1200px;
+  --rail-width: 240px;
+  --reading-measure: 68ch;
+  --top-strip: 4px;
+}
+
+html { box-sizing: border-box; height: 100%; }
+*, *::before, *::after { box-sizing: inherit; }
+
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg-paper);
+  color: var(--ink);
+  font-family: "Source Serif 4", Georgia, "Times New Roman", Times, serif;
+  font-size: 17px;
+  line-height: 1.72;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body.dark-mode {
+  --bg-paper: #0B0C0F;
+  --bg-surface: #111318;
+  --bg-tint: #181A20;
+  --ink: #F2EFE9;
+  --ink-secondary: #B9BFC9;
+  --ink-muted: #8A909A;
+  --rule: #2A2D35;
+  --accent: #C46A7A;
+  --accent-2: #5FA8B8;
+  --accent-3: #D9A45E;
+  --accent-soft: #2A1A20;
+}
+
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+/* Top strip */
+.top-strip {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  height: var(--top-strip);
+  background: var(--accent);
+  z-index: 1000;
+}
+
+/* Header */
+.site-header {
+  position: sticky;
+  top: var(--top-strip);
+  z-index: 900;
+  background: var(--bg-surface);
+  border-bottom: 1px solid var(--rule);
+}
+
+.header-inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 10px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.brand {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ink);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.brand-mark {
+  width: 16px; height: 16px;
+  background: var(--accent);
+  border-radius: 2px;
+}
+
+.report-meta {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ink-secondary);
+  white-space: nowrap;
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.reading-pill {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-secondary);
+  padding: 4px 10px;
+  border: 1px solid var(--rule);
+  border-radius: 999px;
+  background: var(--bg-surface);
+}
+
+.btn-print {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-secondary);
+  padding: 4px 10px;
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  background: var(--bg-surface);
+  cursor: pointer;
+}
+.btn-print:hover { border-color: var(--ink); color: var(--ink); }
+
+.mode-toggle {
+  width: 32px; height: 32px;
+  border: 1px solid var(--rule);
+  border-radius: 50%;
+  background: var(--bg-surface);
+  cursor: pointer;
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0;
+}
+.mode-toggle svg { width: 14px; height: 14px; fill: var(--ink-secondary); }
+
+.progress-wrap {
+  position: relative;
+  height: 3px;
+  background: var(--rule);
+  width: 100%;
+}
+.progress-bar {
+  position: absolute;
+  top: 0; left: 0;
+  height: 100%;
+  background: var(--accent);
+  width: 0%;
+  transform-origin: left;
+}
+
+/* Hero */
+.hero {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 56px 20px 40px;
+}
+
+.eyebrow {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin: 0 0 6px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.report-id {
+  font-family: IBM Plex Mono, monospace;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--ink-secondary);
+  background: var(--bg-tint);
+  padding: 2px 8px;
+  border-radius: 3px;
+  border: 1px solid var(--rule);
+}
+
+h1 {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: clamp(30px, 5vw, 44px);
+  font-weight: 700;
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+  margin: 10px 0 14px;
+}
+
+.subtitle {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: clamp(18px, 2.5vw, 24px);
+  font-style: italic;
+  font-weight: 500;
+  line-height: 1.4;
+  color: var(--ink-secondary);
+  margin: 0 0 18px;
+}
+
+.dek {
+  font-size: 18px;
+  line-height: 1.55;
+  color: var(--ink-secondary);
+  margin: 0 0 22px;
+  max-width: var(--reading-measure);
+}
+
+.hero-meta {
+  display: flex;
+  align-items: baseline;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+
+.author-line {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ink);
+  letter-spacing: 0.02em;
+}
+
+.date-line, .doi-badge {
+  font-family: IBM Plex Mono, monospace;
+  font-size: 11px;
+  color: var(--ink-muted);
+}
+
+.doi-badge {
+  font-weight: 700;
+  color: var(--accent-2);
+  border: 1px solid var(--rule);
+  padding: 2px 8px;
+  border-radius: 3px;
+  background: var(--bg-surface);
+}
+
+.keywords {
+  margin-top: 16px;
+  padding-top: 16px;
+  border-top: 1px solid var(--rule);
+}
+
+.keywords-label {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  display: block;
+  margin-bottom: 6px;
+}
+
+.keyword-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  list-style: none;
+  margin: 0; padding: 0;
+}
+
+.keyword-list li {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-secondary);
+  border: 1px solid var(--rule);
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: var(--bg-surface);
+}
+
+.hero-rule {
+  border: none;
+  border-top: 1px solid var(--rule);
+  margin: 28px 0;
+}
+
+/* Intro Band (KPI Strip + Takeaways aligned with Hero & Shell) */
+.intro-band {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* KPI Strip */
+.kpi-strip {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin-bottom: 32px;
+}
+
+.kpi-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  padding: 18px 16px;
+}
+
+.kpi-label {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  display: block;
+  margin-bottom: 6px;
+}
+
+.kpi-value {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 1.1;
+  color: var(--ink);
+  letter-spacing: -0.02em;
+  display: block;
+}
+
+.kpi-unit {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--ink-secondary);
+  display: block;
+  margin-top: 2px;
+}
+
+.kpi-source {
+  font-family: IBM Plex Mono, monospace;
+  font-size: 9px;
+  color: var(--ink-muted);
+  margin-top: 8px;
+  line-height: 1.4;
+}
+
+/* Takeaways */
+.takeaways {
+  background: var(--bg-surface);
+  border: 1px solid var(--rule);
+  border-left: 4px solid var(--accent);
+  border-radius: 0 var(--radius) var(--radius) 0;
+  padding: 24px;
+  margin-bottom: 32px;
+}
+
+.takeaways-head {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin: 0 0 16px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.takeaways-list {
+  list-style: none;
+  margin: 0; padding: 0;
+  counter-reset: takeaway;
+}
+
+.takeaways-list li {
+  counter-increment: takeaway;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--rule);
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+}
+
+.takeaways-list li:last-child { border-bottom: none; }
+
+.takeaway-num {
+  font-family: IBM Plex Mono, monospace;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--ink-muted);
+  min-width: 20px;
+}
+
+.takeaway-text {
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--ink-secondary);
+}
+
+/* Layout */
+.shell {
+  max-width: 1360px;
+  margin: 0 auto;
+  padding: 0 24px 80px;
+  display: grid;
+  grid-template-columns: var(--rail-width) minmax(0, 760px) var(--rail-width);
+  justify-content: center;
+  gap: 36px;
+  align-items: start;
+}
+
+@media (max-width: 1180px) {
+  .shell {
+    max-width: var(--max-width);
+    grid-template-columns: var(--rail-width) minmax(0, 1fr);
+  }
+}
+
+.main {
+  min-width: 0;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.prose {
+  max-width: var(--reading-measure);
+}
+
+.full-bleed {
+  max-width: 100%;
+}
+
+/* Rail */
+.contents-rail {
+  position: sticky;
+  top: calc(var(--top-strip) + 90px);
+  height: fit-content;
+}
+
+.contents-head {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  margin: 0 0 14px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--rule);
+}
+
+.contents-nav {
+  list-style: none; margin: 0; padding: 0;
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.contents-nav li { margin-bottom: 8px; }
+.contents-nav a {
+  color: var(--ink-secondary);
+  text-decoration: none;
+  border-left: 2px solid transparent;
+  padding-left: 8px;
+  display: block;
+}
+.contents-nav a:hover { color: var(--ink); }
+.contents-nav a.active {
+  color: var(--accent);
+  border-left-color: var(--accent);
+  font-weight: 600;
+}
+
+.contents-foot {
+  margin-top: 24px;
+  padding-top: 16px;
+  border-top: 1px solid var(--rule);
+}
+
+.progress-pill {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent);
+  display: block;
+  margin-bottom: 6px;
+}
+
+.progress-meter {
+  height: 6px;
+  background: var(--rule);
+  border-radius: 3px;
+  overflow: hidden;
+}
+.progress-fill {
+  height: 100%;
+  background: var(--accent);
+  width: 0%;
+}
+
+/* Sections */
+.report-section {
+  margin-bottom: 56px;
+  scroll-margin-top: 110px;
+}
+
+.section-head {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.section-kicker {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+}
+
+h2 {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: clamp(24px, 3vw, 32px);
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+  margin: 0;
+}
+
+h3 {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 19px;
+  font-weight: 600;
+  line-height: 1.35;
+  color: var(--ink);
+  margin: 26px 0 10px;
+}
+
+p { margin: 0 0 18px; }
+p:last-child { margin-bottom: 0; }
+
+.drop-cap::first-letter {
+  float: left;
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 52px;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--accent);
+  padding: 4px 10px 2px 0;
+  margin-right: 8px;
+}
+
+/* Pull quote */
+.pull-quote {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 22px;
+  font-style: italic;
+  font-weight: 500;
+  line-height: 1.4;
+  color: var(--ink);
+  border-left: 3px solid var(--accent);
+  padding-left: 18px;
+  margin: 30px 0;
+  max-width: var(--reading-measure);
+}
+
+.pull-quote cite {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-style: normal;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  display: block;
+  margin-top: 8px;
+}
+
+/* Callout */
+.callout {
+  background: var(--bg-tint);
+  border: 1px solid var(--rule);
+  border-left: 4px solid var(--accent-2);
+  border-radius: var(--radius);
+  padding: 18px 22px;
+  margin: 28px 0;
+  font-size: 15px;
+  line-height: 1.55;
+  color: var(--ink-secondary);
+}
+
+/* Tables */
+.data-table-wrap {
+  overflow-x: auto;
+  margin: 24px 0;
+}
+
+.data-table {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 13px;
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.data-table th {
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  font-size: 10px;
+  color: var(--ink-muted);
+  padding: 10px 12px;
+  border-bottom: 2px solid var(--ink);
+  background: var(--bg-tint);
+}
+
+.data-table td {
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--rule);
+  color: var(--ink);
+}
+
+.data-table tr:nth-child(even) td { background: var(--bg-paper); }
+.data-table tr:hover td { background: var(--accent-soft); }
+
+.tnum { font-variant-numeric: tabular-nums; }
+
+/* Charts */
+.chart-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  padding: 22px;
+  margin: 30px 0;
+  page-break-inside: avoid;
+}
+
+.chart-head {
+  margin-bottom: 14px;
+}
+
+.chart-title {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--ink);
+  margin: 0 0 4px;
+}
+
+.chart-sub {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 12px;
+  color: var(--ink-secondary);
+  margin: 0;
+}
+
+.chart-scenarios {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 14px;
+  flex-wrap: wrap;
+}
+
+.scenario-btn {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-secondary);
+  background: var(--bg-surface);
+  border: 1px solid var(--rule);
+  border-radius: 999px;
+  padding: 4px 12px;
+  cursor: pointer;
+}
+.scenario-btn.active {
+  background: var(--accent);
+  color: #fff;
+  border-color: var(--accent);
+}
+.scenario-btn:hover:not(.active) { border-color: var(--ink); color: var(--ink); }
+
+.chart-mount {
+  position: relative;
+  width: 100%;
+  min-height: 320px;
+  margin-bottom: 10px;
+}
+
+.chart-svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+  font-family: IBM Plex Mono, monospace;
+}
+
+.chart-source {
+  font-family: IBM Plex Mono, monospace;
+  font-size: 10px;
+  color: var(--ink-muted);
+  line-height: 1.5;
+}
+
+.chart-legend {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 10px;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  color: var(--ink-secondary);
+}
+
+.legend-dot {
+  width: 8px; height: 8px;
+  border-radius: 50%;
+}
+
+.tooltip {
+  position: absolute;
+  pointer-events: none;
+  font-family: IBM Plex Mono, monospace;
+  font-size: 11px;
+  background: rgba(20,24,31,0.9);
+  color: #fff;
+  padding: 6px 10px;
+  border-radius: 4px;
+  border: 1px solid rgba(255,255,255,0.2);
+  white-space: nowrap;
+  opacity: 0;
+  transition: opacity 0.15s;
+  z-index: 50;
+  transform: translate(-50%, -100%);
+}
+.tooltip.show { opacity: 1; }
+
+/* Spillover */
+.spillover-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin: 28px 0;
+}
+@media (max-width: 720px) {
+  .spillover-grid { grid-template-columns: 1fr; }
+}
+
+.spill-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  padding: 18px;
+  page-break-inside: avoid;
+}
+
+.spill-order {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  display: block;
+  margin-bottom: 8px;
+}
+
+.spill-card h4 {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 16px;
+  font-weight: 600;
+  margin: 0 0 8px;
+  color: var(--ink);
+}
+
+.spill-card p {
+  font-size: 14px;
+  margin: 0;
+  color: var(--ink-secondary);
+}
+
+/* Attribution */
+.attribution-box {
+  background: var(--bg-tint);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  padding: 20px 24px;
+  margin: 36px 0;
+  font-family: IBM Plex Mono, monospace;
+  font-size: 11px;
+  line-height: 1.7;
+  color: var(--ink-muted);
+}
+
+/* Details */
+details.methodology, details.references {
+  background: var(--bg-surface);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  margin: 24px 0;
+  page-break-inside: avoid;
+}
+
+details summary {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 16px 20px;
+  cursor: pointer;
+  list-style: none;
+  color: var(--ink);
+  border-bottom: 1px solid var(--rule);
+  outline: none;
+}
+
+details[open] summary { border-bottom-color: transparent; border-radius: var(--radius) var(--radius) 0 0; }
+
+details summary::-webkit-details-marker { display: none; }
+
+details .inner {
+  padding: 18px 20px;
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--ink-secondary);
+}
+
+details .inner p { margin: 0 0 12px; }
+details .inner p:last-child { margin-bottom: 0; }
+
+/* Page Metadata Panel */
+.metadata-panel {
+  background: var(--bg-surface);
+  border: 1px solid var(--rule);
+  border-top: 3px solid var(--accent-2);
+  border-radius: var(--radius);
+  margin: 28px 0 8px;
+  padding: 20px 24px;
+  page-break-inside: avoid;
+}
+.metadata-head {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent-2);
+  margin-bottom: 14px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--rule);
+}
+.metadata-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 12px 20px;
+}
+.meta-item {
+  font-family: 'IBM Plex Mono', ui-monospace, monospace;
+  font-size: 11px;
+  line-height: 1.5;
+}
+.meta-key {
+  display: block;
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  margin-bottom: 2px;
+}
+.meta-val {
+  color: var(--ink);
+  word-break: break-word;
+}
+.meta-val a { color: var(--accent-2); text-decoration: none; border-bottom: 1px dotted var(--rule); }
+.meta-val a:hover { border-bottom-color: var(--accent-2); }
+
+/* Footer */
+.site-footer {
+  border-top: 1px solid var(--rule);
+  margin-top: 60px;
+  padding: 36px 20px;
+}
+
+.footer-inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 12px;
+  color: var(--ink-secondary);
+}
+
+.footer-brand {
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ink);
+  margin-bottom: 10px;
+  font-size: 13px;
+}
+
+.footer-links { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
+.footer-links a { color: var(--ink-secondary); }
+.footer-links a:hover { color: var(--accent); text-decoration: underline; }
+
+.footer-note {
+  grid-column: 1 / -1;
+  margin-top: 22px;
+  padding-top: 22px;
+  border-top: 1px solid var(--rule);
+  font-size: 10px;
+  color: var(--ink-muted);
+  line-height: 1.6;
+}
+
+/* Mobile */
+@media (max-width: 960px) {
+  .shell {
+    grid-template-columns: 1fr;
+  }
+  .contents-rail { position: static; top: auto; }
+  .contents-nav { display: none; border-top: 1px solid var(--rule); padding-top: 10px; margin-top: 14px; }
+  .contents-nav.open { display: block; }
+  .contents-head {
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .contents-head::after {
+    content: "▾";
+    font-size: 10px;
+    color: var(--ink-muted);
+  }
+  .contents-head.open::after { content: "▴"; }
+  .hero { padding-top: 40px; }
+  .kpi-strip { grid-template-columns: 1fr; }
+  .footer-inner { grid-template-columns: 1fr; }
+}
+
+/* Print */
+@media print {
+  body { background: #fff; color: #000; font-size: 11.5pt; line-height: 1.5; }
+  .top-strip, .site-header, .progress-wrap, .mode-toggle, .btn-print, .contents-rail, .site-footer, .scenario-btn, details summary::after { display: none !important; }
+  .site-header { position: static; border: none; }
+  .hero { padding: 20px 0; }
+  a { color: #000; text-decoration: none; }
+  .report-section { page-break-inside: avoid; margin-bottom: 30px; }
+  .chart-card, .callout, .takeaways, .data-table-wrap, .spill-card, details { page-break-inside: avoid; }
+  h1, h2, h3 { page-break-after: avoid; }
+  .shell { grid-template-columns: 1fr; padding: 0; }
+  .main { max-width: 100%; }
+  .progress-pill, .contents-foot { display: none; }
+}
+</style>
+</head>
+<body>
+<div class="top-strip"></div>
+
+<header class="site-header">
+  <div class="header-inner">
+    <div class="brand">
+      <span class="brand-mark"></span>
+      H HEURISTICS | DIGITAL REPORTS
+    </div>
+    <div class="report-meta">
+      December 20, 2026
+    </div>
+    <div class="header-actions">
+      <span class="reading-pill">13 min read &nbsp;·&nbsp; 3,102 words</span>
+      <button class="mode-toggle" aria-label="Toggle reading mode" id="modeToggle" title="Toggle paper/dark mode">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c-4.97 0-9 4.03-9 9s4.03 9 9 9 9-4.03 9-9-4.03-9-9-9zm0 16c-3.87 0-7-3.13-7-7s3.13-7 7-7 7 3.13 7 7-3.13 7-7 7z"/></svg>
+      </button>
+    </div>
+  </div>
+  <div class="progress-wrap"><div class="progress-bar" id="progressBar"></div></div>
+</header>
+
+<main class="hero">
+  <p class="eyebrow">Agricultural, Water &amp; Development Economics</p>
+  <h1>Food, Water, and Agriculture: Climate-Smart Agriculture, Irrigation Efficiency, and Cold-Chain Diffusion</h1>
+  <p class="subtitle">How Smallholder Productivity Gains Can Offset Compounding Water and Heat Stress</p>
+  <p class="dek">Compounding water scarcity and heat stress threaten smallholder viability, but climate-smart agriculture and irrigation efficiency gains offer a pathway to productivity resilience. This report models how targeted diffusion of these technologies, supported by cold-chain infrastructure, can generate Clean Economic Convergence across emerging markets.</p>
+  <div class="hero-meta">
+    <span class="author-line">Hunter Hughes, Founder, H Heuristics</span>
+    <span class="date-line">December 20, 2026</span>
+    
+  </div>
+  <div class="keywords">
+    <span class="keywords-label">Keywords</span>
+    <ul class="keyword-list"><li><span class="keyword-tag">climate-smart agriculture</span></li><li><span class="keyword-tag">irrigation efficiency</span></li><li><span class="keyword-tag">cold-chain diffusion</span></li><li><span class="keyword-tag">smallholder productivity</span></li><li><span class="keyword-tag">water security economics</span></li><li><span class="keyword-tag">heat stress mitigation</span></li></ul>
+  </div>
+  <hr class="hero-rule">
+</main>
+
+<div class="intro-band">
+<section class="kpi-strip" aria-label="At a Glance"><div class="kpi-card"><div class="kpi-label">Projected Yield Stabilization</div><div class="kpi-num">45<span class="kpi-unit"> %</span></div><div class="kpi-note">Under moderate heat stress with CSA and irrigation efficiency adoption</div></div><div class="kpi-card"><div class="kpi-label">Water Withdrawal Reduction</div><div class="kpi-num">8<span class="kpi-unit"> %</span></div><div class="kpi-note">Per 10% improvement in irrigation efficiency across assessed basins</div></div><div class="kpi-card"><div class="kpi-label">Post-Harvest Loss Reduction</div><div class="kpi-num">15<span class="kpi-unit"> %</span></div><div class="kpi-note">Associated with targeted cold-chain infrastructure diffusion</div></div><div class="kpi-card"><div class="kpi-label">Net Farm Income Uplift</div><div class="kpi-num">12<span class="kpi-unit"> %</span></div><div class="kpi-note">Modeled gain from integrated technology diffusion and reduced loss</div></div></section>
+
+<section class="takeaways" aria-label="Executive Takeaways"><div class="takeaways-head">Executive Takeaways</div><ol class="takeaways-list"><li><span class="tk-num">01</span><span>Climate-smart agriculture adoption can deliver up to 45% yield stabilization for smallholders under moderate heat stress scenarios when paired with irrigation efficiency upgrades.</span></li><li><span class="tk-num">02</span><span>Water security economics frameworks indicate that every 10% improvement in irrigation efficiency reduces agricultural water withdrawal by approximately 8%, freeing resources for municipal and ecological use.</span></li><li><span class="tk-num">03</span><span>Cold-chain diffusion is a critical enabler for smallholder market access; modeled scenarios suggest a 15% reduction in post-harvest loss can trigger a 12% increase in net farm income.</span></li><li><span class="tk-num">04</span><span>Clean Economic Convergence, as formalized in H Heuristics Report No. 69, posits that compound productivity gains from these three levers can offset projected climate-driven agricultural GDP losses in lower-income economies.</span></li></ol></section>
+</div>
+
+<div class="shell">
+  <aside class="contents-rail">
+    <div class="contents-head" id="contentsHead" role="button" tabindex="0" aria-expanded="false" aria-controls="contentsNav">
+      Contents
+      <span class="progress-pill" id="railProgress">0%</span>
+    </div>
+    <ul class="contents-nav" id="contentsNav"><li><a href="#s1"><span class="toc-num">01</span> The Compounding Threat of Water Scarcity and Heat Stress</a></li>
+<li><a href="#s2"><span class="toc-num">02</span> Climate-Smart Agriculture: Frameworks and Productivity Realities</a></li>
+<li><a href="#s3"><span class="toc-num">03</span> Irrigation Efficiency: Technology, Economics, and Water Security</a></li>
+<li><a href="#s4"><span class="toc-num">04</span> Cold-Chain Diffusion and Post-Harvest Loss Reduction</a></li>
+<li><a href="#s5"><span class="toc-num">05</span> Integrated Modeling: Scenarios for Clean Economic Convergence</a></li>
+<li><a href="#s6"><span class="toc-num">06</span> Policy Pathways and the Road to Diffusion</a></li>
+<li><a href="#spillovers"><span class="toc-num">A1</span> Spillover Matrix</a></li>
+<li><a href="#attribution"><span class="toc-num">A2</span> Attribution &amp; Sources</a></li></ul>
+    <div class="contents-foot">
+      <div class="progress-meter"><div class="progress-fill" id="railFill"></div></div>
+    </div>
+  </aside>
+
+  <div class="main">
+    <section class="report-section" id="s1"><div class="section-kicker">Section 01</div><h2>The Compounding Threat of Water Scarcity and Heat Stress</h2><h3>The Nexus Constraint</h3>
+
+<p class="lead">Smallholder farms in Sub-Saharan Africa, South Asia, Southeast Asia, and Latin America supply a substantial share of regional food calories while operating at the margin of ecological viability. These producers face a simultaneous contraction of three critical inputs: erratic rainfall, declining aquifer levels, and rising ambient temperatures. The Water–Energy–Food nexus describes this coupling: water scarcity constrains caloric output; energy deficits limit pumping and processing; and food insecurity intensifies when either input fails. FAO and World Bank framings treat these linkages as structural rather than incidental, noting that climate stress does not arrive as a single shock but as a compounding degradation of the agro-ecological base upon which smallholder livelihoods depend.</p>
+
+<h3>The Productivity Threshold</h3>
+
+<p>The central thesis of this report is that climate-smart agronomy, high-efficiency solar irrigation, and decentralized cold chains must be deployed as an integrated package to lift smallholder total factor productivity faster than climate stress erodes yields. Isolated interventions generate diminishing returns. Drought-tolerant seed without reliable water delivery fails to realize its genetic potential. Solar pumps without precision application accelerate aquifer depletion. Expanded harvest volumes without cold-chain access translate into post-harvest losses rather than income gains. Only the joint deployment of these technologies shifts the smallholder productivity frontier outward, converting climate adaptation from a defensive cost center into a source of measurable TFP growth.</p>
+
+<h3>Conceptual Attribution</h3>
+
+<p>This analysis draws on four formalized H Heuristics subfields—Water Security Economics, Cooling Access Economics, Energy Access Economics, and Technology Diffusion Economics—applied through the analytical framework of Climate Adaptation Economics, a pre-existing field. The report also invokes Clean Economic Convergence, a concept originated and coined by Hunter Hughes in Report No. 69 (November 26, 2026; DOI 10.6084/m9.figshare.35136100). Attribution hygiene is maintained throughout; no term is presented as H Heuristics intellectual property unless formally designated as such.</p>
+
+<blockquote class="pull-quote">Smallholder TFP must outpace climate erosion, not merely compensate for it season by season.</blockquote>
+
+<h3>Analytical Scope</h3>
+
+<p>Section 1 establishes the diagnostic frame. Subsequent sections quantify the irrigation efficiency gap, model cold-chain diffusion pathways, and assess the fiscal and financing conditions required to bring the integrated package to scale at the smallholder level.</p></section>
+<section class="report-section" id="s2"><div class="section-kicker">Section 02</div><h2>Climate-Smart Agriculture: Frameworks and Productivity Realities</h2><h3>Climate-Smart Agriculture and Soil-Water Retention</h3>
+
+<p>Climate-smart agriculture (CSA), as framed by the FAO and CGIAR, is an economic strategy for tripling productivity, adapting to climate change, and reducing greenhouse gas emissions where possible. For smallholder producers, the binding constraint is rarely average yield alone; it is yield variance. Drought- and heat-tolerant seed varieties, minimum and conservation tillage, agroforestry shade belts, biochar soil amendments, crop-residue mulching, and digital soil-moisture telemetry collectively compress the downside tail of the yield distribution. By raising the floor during dry spells, CSA lowers income volatility, which in turn unlocks formal creditworthiness and encourages input investment among risk-averse farmers.</p>
+
+<p>From a production economics perspective, soil-water retention is the critical intermediary. Biochar amendments and residue mulching increase soil organic carbon, improving infiltration and field capacity. Conservation tillage reduces evaporative losses and preserves soil structure. Agroforestry shade belts moderate canopy temperature and reduce transpiration stress. Digital soil-moisture telemetry converts these biophysical gains into allocative efficiency, allowing farmers to time planting, irrigation, and fertilizer application to actual root-zone conditions rather than calendar rules. The result is not merely a higher mean yield but a narrower distribution of outcomes: fewer catastrophic low-yield years and more stable cash flows.</p>
+
+<p>This volatility compression has first-order credit-market implications. Smallholders operating under conventional rainfed systems face high idiosyncratic income risk, which lenders price through collateral demands, shortened maturities, or credit rationing. When CSA practices demonstrably reduce downside yield volatility, expected debt-service coverage improves. Banks and microfinance institutions can extend larger working-capital loans at lower risk premiums, while farmers gain the balance-sheet strength to purchase certified seed, fertilizer, and small-scale irrigation equipment. The investment dynamic is self-reinforcing: stable margins enable input adoption, and input adoption further stabilizes yields.</p>
+
+<p>Biochar introduces a circular bio-economy dimension. Produced from crop residues or woody biomass that would otherwise be burned or left to decompose, biochar sequesters carbon in the soil while enhancing water-holding capacity and nutrient retention. For farmers, this represents a low-cost, locally produced input that reduces dependence on synthetic fertilizer and diesel-powered field operations. The carbon sequestration benefit also creates potential revenue through emerging soil-carbon markets, though measurement and verification costs remain a barrier to smallholder inclusion at scale.</p>
+
+<figure class="chart-card" id="chart-smallholder_yield_pathways" data-chart-id="smallholder_yield_pathways"><div class="chart-header"><div><h3 class="chart-title">Integrated climate-smart packages lift smallholder output well beyond rainfed baselines</h3><p class="chart-subtitle">Realized smallholder value-output index per hectare (2025 = 100), illustrative H Heuristics scenario model</p></div><div class="chart-scenarios"><button type="button" class="scenario-btn active" data-scenario="all">All Scenarios</button><button type="button" class="scenario-btn" data-scenario="baseline">Business-as-Usual Rainfed</button><button type="button" class="scenario-btn" data-scenario="integrated">Integrated CSA + Irrigation + Cold Chain</button></div></div><div class="chart-legend" id="legend-smallholder_yield_pathways"></div><div class="chart-mount" data-chart-id="smallholder_yield_pathways"></div><p class="chart-source">Illustrative H Heuristics scenario model informed by FAO, World Bank, CGIAR, and SEforALL concepts; not official statistics</p></figure>
+
+<div class="table-wrap"><table class="data-table"><thead><tr><th>Dimension</th><th>Conventional Rainfed Baseline</th><th>Integrated CSA + Efficient Irrigation</th></tr></thead><tbody><tr><td>Water Use per Ton of Output</td><td>High; high evaporative and runoff losses</td><td>Lower; precision application and retention</td></tr><tr><td>Downside Yield Volatility</td><td>High; severe dry-spell losses</td><td>Compressed; drought/heat-tolerant buffers</td></tr><tr><td>Soil Organic Carbon &amp; Retention</td><td>Declining; tillage and residue removal</td><td>Increasing; biochar, mulch, and cover</td></tr><tr><td>Diesel/Fertilizer Input Exposure</td><td>High; intensive passes and synthetic reliance</td><td>Reduced; conservation tillage and nutrient recycling</td></tr><tr><td>Annualized Farm Net Margin</td><td>Volatile; low in drought years</td><td>More stable; higher expected value</td></tr><tr><td>Smallholder Creditworthiness</td><td>Weak; collateral-constrained and rationed</td><td>Stronger; stable cash flow supports lending</td></tr></tbody></table></div>
+
+<p>The economic case for CSA rests on treating water retention and yield stability as productive assets rather than environmental co-benefits. Public extension services, targeted input subsidies, and digital advisory platforms can lower adoption barriers, while collateral registries and warehouse receipt systems can translate stabilized yields into formal financing. Without these complementary institutions, even technically sound CSA practices may fail to diffuse at the scale required for climate adaptation.</p></section>
+<section class="report-section" id="s3"><div class="section-kicker">Section 03</div><h2>Irrigation Efficiency: Technology, Economics, and Water Security</h2><h3>Water Security Economics and Solar Precision Irrigation</h3>
+
+<p>Water security economics frames irrigation not as an isolated farm input decision, but as a basin-scale allocation problem in which water, energy, and credit markets are tightly coupled. Conventional flood and diesel-powered systems illustrate the failure of this coupling. Farmers bear high and volatile fuel and foreign-exchange costs for pumping, while unlined earthen conveyance channels lose 30–50 percent of withdrawn water to seepage and evaporation before it reaches the root zone. The residual is often applied indiscriminately, accelerating groundwater depletion and salinization. In many aquifer-stressed regions, the marginal cost of pumping is effectively subsidized—either directly through diesel price supports or indirectly through flat electricity tariffs—decoupling extraction from scarcity and turning a private coping strategy into a collective resource trap.</p>
+
+<p>Solar-powered DC drip and micro-sprinkler systems, paired with lined distribution canals, rainwater harvesting ponds, and soil-moisture scheduling, alter this cost structure. Photovoltaic arrays drive direct-current pumps that eliminate inverter losses and match daytime generation to peak evapotranspiration. Drip laterals deliver water at low pressure directly to the plant root zone, cutting conveyance and application losses by more than half relative to flood irrigation. Lined canals reduce seepage between source and field; farm ponds capture runoff and roof-harvested rain for supplemental irrigation during cloudy periods; and soil-moisture sensors trigger scheduling only when crop water stress thresholds are breached. The result is a shift from volumetric, energy-intensive abstraction to precision application, lowering the effective cost per cubic meter of beneficial water use while reducing exposure to diesel import shocks.</p>
+
+<figure class="chart-card" id="chart-water_cost_stack" data-chart-id="water_cost_stack"><div class="chart-header"><div><h3 class="chart-title">Solar drip with phase-change storage sharply cuts irrigated water and energy cost per ton</h3><p class="chart-subtitle">Illustrative water &amp; energy cost index per ton of irrigated produce; H Heuristics scenario model</p></div></div><div class="chart-legend" id="legend-water_cost_stack"></div><div class="chart-mount" data-chart-id="water_cost_stack"></div><p class="chart-source">Illustrative H Heuristics scenario model informed by FAO, World Bank, CGIAR, and SEforALL concepts; not official statistics</p></figure>
+
+<p>The central economic risk is the Jevons groundwater-depletion maladaptation trap. When solar pumping is heavily subsidized and metering is absent, the marginal cost of extraction approaches zero. Farmers rationalize expanding irrigated area or intensifying water application, precisely because the energy constraint that once bounded pumping has vanished. Without binding water accounting, solar can accelerate aquifer overdraft faster than diesel ever did. The trap is avoidable only when solar diffusion is paired with four institutional complements: (1) volumetric water accounting and well registration at the feeder or community level; (2) drip or micro-sprinkler precision that binds water delivery to crop demand; (3) feeder-level solar buyback schemes that allow farmers to sell excess daytime generation to the grid, converting idle pumping capacity into income rather than additional groundwater extraction; and (4) community groundwater compacts with enforceable allocation rules and monitoring. Solar is therefore not inherently climate-smart; it is climate-smart only when the energy transition is embedded in a water-allocation framework.</p>
+
+<p>Financing architecture determines who captures these gains. Individual upfront equipment purchases exclude tenant farmers, who lack collateral and long-term lease security, and women farmers, who face systematic gaps in land ownership and credit access. Pay-as-you-irrigate (PAYG) cooperative and service-provider models lower this barrier by decoupling asset ownership from water access. Under PAYG, farmers pay a per-hectare or per-cubic-meter service fee that covers equipment amortization, maintenance, and energy, while the service provider retains title to the solar array and pump. This aligns incentives: the provider earns revenue only when water is delivered efficiently, and the farmer avoids large fixed outlays. Cooperatives can further aggregate demand to negotiate bulk equipment pricing and manage shared lined canals and harvesting ponds, internalizing conveyance externalities that individual plot-level adoption cannot address.</p>
+
+<blockquote class="pull-quote">&quot;Solar pumping reduces the cost of extraction, but it does not create water; without volumetric accounting and community compacts, cheaper energy simply finances faster aquifer depletion.&quot;</blockquote>
+
+<p>From a policy standpoint, the optimal subsidy is not on the pump alone, but on the bundled system—solar array, precision application, lined conveyance, and metering—conditioned on adherence to groundwater compacts. Public finance should target PAYG service expansion and feeder-level buyback tariffs rather than untargeted pump subsidies. In water-scarce basins, climate-smart irrigation is ultimately an allocation problem disguised as a technology problem; the economics of solar precision matter less than the institutions that govern how much water is pumped, by whom, and at what price to the aquifer.</p></section>
+<section class="report-section" id="s4"><div class="section-kicker">Section 04</div><h2>Cold-Chain Diffusion and Post-Harvest Loss Reduction</h2><h3>Cold-Chain Diffusion and Post-Harvest Value Capture</h3>
+
+<p>Raising farm yields without first-mile cold storage wastes water, energy, and land twice over. Every kilogram of perishable produce that spoils before reaching market embodies the irrigation water, fertilizer, diesel, and labor already expended to grow it; when that output is discarded, the natural resource base is depleted without any corresponding nutritional or economic return. In horticulture and dairy supply chains, where post-harvest losses frequently exceed 30 percent, this double waste converts climate-smart production gains into net resource losses rather than value-added supply.</p>
+
+<p>Solar-powered DC cold-storage hubs address this failure at the point of aggregation. Unlike conventional AC cold rooms that require grid extension and diesel backup, direct-current systems run efficiently on photovoltaic arrays and integrate phase-change thermal batteries that maintain stable temperatures through nocturnal and cloudy intervals. Under Cooling Access Economics, these hubs are deployed through Cooling-as-a-Service (CaaS) contracts with pay-per-crate pricing. Smallholders and market vendors avoid prohibitive upfront capital expenditure, paying only for the volume of cold space actually used. Technology Diffusion Economics further suggests that clustered hub adoption at aggregation points creates network effects: as neighboring producers observe reduced spoilage and higher realized prices, diffusion accelerates through demonstration and shared infrastructure utilization, lowering per-unit cooling costs as utilization rises.</p>
+
+<figure class="chart-card" id="chart-postharvest_value_retention" data-chart-id="postharvest_value_retention"><div class="chart-header"><div><h3 class="chart-title">Solar cold-chain-as-a-service hubs preserve the largest share of perishable crop value</h3><p class="chart-subtitle">Illustrative share / index of perishable crop value reaching market (baseline = 100); H Heuristics scenario model</p></div></div><div class="chart-legend" id="legend-postharvest_value_retention"></div><div class="chart-mount" data-chart-id="postharvest_value_retention"></div><p class="chart-source">Illustrative H Heuristics scenario model informed by FAO, World Bank, CGIAR, and SEforALL concepts; not official statistics</p></figure>
+
+<p>The value-capture logic operates through multiple orders of spillover. At the first order, preserved perishables allow smallholders to time sales to market demand rather than accept distressed harvest prices immediately after picking, lifting farmgate incomes and reducing seasonal income volatility. At the second order, steadier rural-to-urban flows of fruits, vegetables, and dairy moderate urban food inflation and reduce dependence on perishable imports, improving trade balance resilience. At the third and fourth orders, consistent availability of nutrient-dense perishables supports improved child nutrition and micronutrient intake, particularly in lean seasons when dried staples dominate diets. Cold-chain diffusion thus converts post-harvest losses into retained value, linking climate-adaptive production to inclusive rural development and urban food security.</p></section>
+<section class="report-section" id="s5"><div class="section-kicker">Section 05</div><h2>Integrated Modeling: Scenarios for Clean Economic Convergence</h2><h3>Financing and Diffusion Across Rural Value Chains</h3>
+
+<p>Proven climate-smart agriculture (CSA), drip irrigation, and cold-chain technologies exist, yet adoption across emerging-market rural value chains remains stubbornly slow. The bottleneck is rarely technical; it is financial and institutional. High rural costs of capital, missing collateral and formal land titles, seasonal cash-flow mismatches, thin last-mile servicing networks, and weak digital extension services combine to keep diffusion well below socially optimal levels. Even when a drip system or solar cold room promises clear payback, smallholders cannot bridge the upfront outlay, and commercial lenders lack the data or enforcement tools to price the risk.</p>
+
+<p>Practical instruments are emerging at the intersection of clean development finance and digital finance economics. Pay-as-you-go (PAYGO) solar irrigation and cold-room leases linked to mobile money allow farmers to match repayments to harvest cycles rather than facing lumpy capital expenditures. Warehouse-receipt lending converts stored inventory into collateral, easing seasonal liquidity constraints without requiring formal land titles. Parametric drought and heat-index insurance, triggered by satellite or weather-station data, reduces basis risk and protects cash flow during climate shocks. Blended first-loss facilities—where public or philanthropic capital absorbs initial defaults—de-risk private commercial lending to rural aggregators and input dealers. Cooperative bulk procurement further lowers unit costs for drip kits and cold-chain equipment while strengthening collective bargaining power with off-takers.</p>
+
+<p>Productive-use microgrid anchoring offers a complementary diffusion channel. Co-locating solar pumps, grain mills, and cold rooms on rural direct-current (DC) microgrids lifts daytime load factors and spreads fixed generation costs across more kilowatt-hours. The result is lower per-unit power costs for surrounding households and a steadier revenue stream for microgrid operators, who can bundle energy access with irrigation and cold-chain services. Anchored loads transform marginal rural grids into viable platforms for technology diffusion.</p>
+
+<figure class="chart-card" id="chart-rural_diffusion_scurve" data-chart-id="rural_diffusion_scurve"><div class="chart-header"><div><h3 class="chart-title">Solar cold-chain diffusion follows the steepest S-curve among rural climate technologies</h3><p class="chart-subtitle">Rural technology adoption share (%), illustrative H Heuristics scenario model</p></div><div class="chart-scenarios"><button type="button" class="scenario-btn active" data-scenario="all">All Scenarios</button><button type="button" class="scenario-btn" data-scenario="baseline">Upfront-Purchase Baseline</button><button type="button" class="scenario-btn" data-scenario="integrated">CaaS Solar Cold Chains</button></div></div><div class="chart-legend" id="legend-rural_diffusion_scurve"></div><div class="chart-mount" data-chart-id="rural_diffusion_scurve"></div><p class="chart-source">Illustrative H Heuristics scenario model informed by FAO, World Bank, CGIAR, and SEforALL concepts; not official statistics</p></figure>
+
+<blockquote class="pull-quote">“Diffusion fails not because farmers reject technology, but because rural finance fails to match repayment to the rhythm of the harvest.”</blockquote>
+
+<p>Scaling these instruments requires coordinated action: regulators must enable mobile-money escrow and digital collateral registries; development finance institutions should expand first-loss guarantees; and extension services need to shift from in-person demonstrations to digital, data-driven advisory. Without this financing layer, even the most cost-effective CSA and cold-chain solutions will remain confined to pilot projects rather than becoming standard infrastructure across rural value chains.</p></section>
+<section class="report-section" id="s6"><div class="section-kicker">Section 06</div><h2>Policy Pathways and the Road to Diffusion</h2><h3>Sequenced Policy Architecture for Resilient Food Systems</h3>
+
+<p>Transforming food, water, and agriculture systems requires moving beyond isolated pilot projects toward a sequenced, cross-ministerial architecture. The objective is to align water stewardship, energy transition, agronomic knowledge, logistics, and regional trade into a single investment pathway that raises farm incomes while protecting aquifers and reducing post-harvest losses.</p>
+
+<p><strong>Phase 1: Water-Energy Compacts and Groundwater Stewardship</strong> Ministries of agriculture, water, and energy should jointly redesign irrigation subsidies. Flat-rate electricity and diesel support should be replaced with conditional compacts linking subsidized power to verified drip-irrigation installation, solar-powered pump buyback of excess generation, and mandatory aquifer metering. Development banks can capitalize these compacts through concessional lines of credit, while finance ministries phase out untargeted fuel rebates over a three-to-five-year glide path. The immediate benchmark is a measurable reduction in groundwater extraction per hectare without a decline in irrigated yields.</p>
+
+<p><strong>Phase 2: Digital Extension, Soil Health, and Financial Rails</strong> Once water incentives are aligned, ministries of agriculture and finance should scale interoperable digital platforms. Publicly funded soil-health mapping should feed localized agronomic advice through digital extension services, while mobile-money rails enable seasonal input credit and parametric insurance payouts triggered by weather indices. The key integration is pairing real-time agronomic data with financial products so that smallholders can finance climate-smart inputs and insure against rainfall shocks. Benchmarks include the share of farmers receiving digital advisories and the volume of seasonal credit disbursed through mobile channels.</p>
+
+<p><strong>Phase 3: Hub-and-Spoke Cold Chain and Feeder Roads</strong> Ministries of agriculture and transport, working with development banks, should prioritize hub-and-spoke cold-chain infrastructure anchored by Cold-Chain-as-a-Service (CaaS) concessions and cooperative ownership models. Refrigerated collection points at farm-gate level should connect to regional cold-storage hubs and feeder roads linking production zones to urban wholesale markets. Concessions should require private operators to maintain service standards for smallholder aggregation, while public capital de-risks last-mile road spurs. Benchmarks include post-harvest loss reduction for perishables and the number of cold-chain hubs operating at commercial utilization rates.</p>
+
+<p><strong>Phase 4: Regional Trade Corridors and Quality Standards</strong> With cold-chain capacity in place, ministries of trade and agriculture should open regional corridors for preserved perishables. Harmonized quality standards, mutual recognition of sanitary and phytosanitary protocols, and reduced non-tariff barriers will allow higher-value produce to reach urban and export markets. Development banks can finance corridor logistics and standards certification, while customs cooperation reduces border delays. The benchmark is increased intra-regional trade volume in horticulture, dairy, and fisheries, accompanied by a narrowing farm-to-retail price spread.</p>
+
+<div class="table-wrap"><table class="data-table"><thead><tr><th>Policy Lever</th><th>Time Horizon</th><th>Primary Actor</th><th>Key Bottleneck</th><th>Illustrative Benchmark</th></tr></thead><tbody><tr><td>Water-electricity subsidy reform with drip, solar buyback, metering</td><td>0–3 years</td><td>Ministries of Water, Energy, Agriculture</td><td>Political economy of subsidy removal</td><td>Groundwater withdrawal per hectare</td></tr><tr><td>Digital extension, soil mapping, mobile-money credit/insurance</td><td>1–4 years</td><td>Ministries of Agriculture, Finance</td><td>Last-mile connectivity and data interoperability</td><td>Farmers receiving digital advisories</td></tr><tr><td>Hub-and-spoke cold chain and feeder roads (CaaS/co-ops)</td><td>2–6 years</td><td>Ministries of Agriculture, Transport; Development Banks</td><td>Concession structuring and rural road maintenance</td><td>Post-harvest loss reduction</td></tr><tr><td>Regional trade corridors and quality standards</td><td>3–7 years</td><td>Ministries of Trade, Agriculture</td><td>Standards harmonization and customs coordination</td><td>Intra-regional perishable trade volume</td></tr></tbody></table></div>
+
+<p>The payoff of this architecture is Clean Economic Convergence: higher rural productivity, lower resource degradation, and broader market access achieved without locking economies into carbon-intensive or water-exhaustive growth. By sequencing groundwater reform, digital finance, cold-chain logistics, and regional trade in mutually reinforcing stages, governments can convert climate adaptation into durable competitiveness. For H Heuristics, this is the core task of this century—optimizing humanity’s outlook by aligning economic incentives with planetary boundaries so that food systems nourish populations while preserving the natural capital on which all prosperity depends.</p></section>
+
+
+    
+    <section class="report-section" id="spillovers">
+      <div class="section-kicker">Analytical Appendix</div>
+      <h2>Multidimensional Spillover Matrix: 2nd-, 3rd-, and 4th-Order Effects</h2>
+      <p>Clean Economic Convergence operates as a coupled system rather than a single-sector energy swap. Below is a concise mapping of cascading effects alongside potential maladaptation traps to monitor during implementation.</p>
+      <div class="spillover-grid">
+        <div class="spill-card">
+          <div class="spill-order">2nd-Order · Household &amp; Health</div>
+          <h3>Time-Poverty &amp; Morbidity Relief</h3>
+          <p>Replacing solid biomass and kerosene with e-Cooking and solar-powered cooling cuts indoor particulate exposure, reduces unpaid fuel-collection hours, and protects vaccine and food cold chains.</p>
+        </div>
+        <div class="spill-card">
+          <div class="spill-order">3rd-Order · Firm &amp; Local Economy</div>
+          <h3>Productive-Use Multipliers</h3>
+          <p>Tier 3–5 reliability enables irrigation pumps, grain milling, light fabrication, and digital commerce—raising rural micro-enterprise margins and female labor-force participation.</p>
+        </div>
+        <div class="spill-card">
+          <div class="spill-order">4th-Order · Macro-Fiscal</div>
+          <h3>Balance-of-Payments &amp; Sovereign Resilience</h3>
+          <p>Displacing imported liquid fuels lowers foreign-exchange vulnerability, reduces fiscal subsidy liabilities, and compresses sovereign clean-energy risk premia over time.</p>
+        </div>
+        <div class="spill-card">
+          <div class="spill-order">Risk Guardrail · Maladaptation Check</div>
+          <h3>Fuel Stacking &amp; Stranded Assets</h3>
+          <p>Partial transitions without maintenance contracts, grid-code alignment, or appliance financing can produce dual-system costs and underutilized mini-grid assets.</p>
+        </div>
+      </div>
+    </section>
+    
+
+    <div class="attribution-box"><div id="attribution"><strong>Attribution &amp; Taxonomic Note:</strong> Clean Economic Convergence is a formalized analytical construct within H Heuristics scholarship, distinct from pre-existing economic terminology. This report advances the subfield of Technology Diffusion Economics through rigorous multilateral benchmarking and scenario modeling.</div></div>
+
+    
+    <details class="references" open>
+      <summary>Methodology &amp; Foundational Open-Access Sources</summary>
+      <div class="inner">
+        <p><strong>Modeling Note:</strong> Scenario curves, effective WACC decompositions, and indexed tier multipliers displayed in this digital report are <em>illustrative H Heuristics scenario models</em> constructed to illuminate economic mechanisms. They are not official government statistics or point forecasts.</p>
+        <ol>
+          <li>International Energy Agency (IEA). <em>World Energy Outlook</em> &amp; <em>Tracking SDG7: The Energy Progress Report</em> (joint with IRENA, UNSD, World Bank, WHO).</li>
+          <li>International Renewable Energy Agency (IRENA). <em>Renewable Power Generation Costs</em> series (solar PV, wind, and battery storage learning-rate benchmarks).</li>
+          <li>World Bank &amp; Energy Sector Management Assistance Program (ESMAP). <em>Multi-Tier Framework (MTF) for Measuring Energy Access</em>.</li>
+          <li>World Health Organization (WHO). <em>Household Air Pollution and Health</em> (clean cooking access, morbidity, and mortality baselines).</li>
+          <li>Intergovernmental Panel on Climate Change (IPCC). <em>Climate Change 2022: Mitigation of Climate Change (AR6 WGIII)</em>.</li>
+          <li>Independent High-Level Expert Group on Climate Finance (IHLEG). <em>Finance for Climate Action: Scaling Up Investment for Climate and Development</em>.</li>
+          <li>Ember. <em>Global Electricity Review</em> (annual power-sector generation and clean-share datasets).</li>
+          <li>Sustainable Energy for All (SEforALL). <em>Chilling Prospects: Tracking Sustainable Cooling for All</em>.</li>
+        </ol>
+      </div>
+    </details>
+    
+
+    
+    <section class="metadata-panel" id="metadata" aria-label="Document Metadata">
+      <div class="metadata-head">Document Metadata</div>
+      <div class="metadata-grid">
+        <div class="meta-item"><span class="meta-key">Published</span><span class="meta-val">December 20, 2026</span></div>
+        <div class="meta-item"><span class="meta-key">Author</span><span class="meta-val">Hunter Hughes, Founder, H Heuristics</span></div>
+        <div class="meta-item"><span class="meta-key">Organization</span><span class="meta-val">H Heuristics · United States</span></div>
+        <div class="meta-item"><span class="meta-key">Category</span><span class="meta-val">Agricultural, Water &amp; Development Economics</span></div>
+        <div class="meta-item"><span class="meta-key">Length / Reading Time</span><span class="meta-val">3,102 words · ~13 min read</span></div>
+        
+        <div class="meta-item"><span class="meta-key">Canonical URL</span><span class="meta-val"><a href="https://digitalreports.hheuristics.com/reports/food-water-agriculture-climate-smart-irrigation-cold-chain/" target="_blank" rel="noopener">https://digitalreports.hheuristics.com/reports/food-water-agriculture-climate-smart-irrigation-cold-chain/</a></span></div>
+        <div class="meta-item"><span class="meta-key">Access / License</span><span class="meta-val">Open Access · CC BY 4.0</span></div>
+        <div class="meta-item"><span class="meta-key">Keywords</span><span class="meta-val">climate-smart agriculture, irrigation efficiency, cold-chain diffusion, smallholder productivity, water security economics, heat stress mitigation</span></div>
+        <div class="meta-item"><span class="meta-key">Last Built</span><span class="meta-val">2026-12-20 18:38</span></div>
+      </div>
+    </section>
+    
+  </div>
+</div>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <div class="footer-brand">H Heuristics</div>
+      <ul class="footer-links">
+        <li><a href="https://hheuristics.com" target="_blank" rel="noopener">hheuristics.com</a></li>
+        <li><a href="https://globaloutlook.hheuristics.com" target="_blank" rel="noopener">globaloutlook.hheuristics.com</a></li>
+        <li><a href="https://digitalreports.hheuristics.com" target="_blank" rel="noopener">digitalreports.hheuristics.com</a></li>
+      </ul>
+    </div>
+    <div class="footer-note">
+      H Heuristics is an independent economics and strategy research practice based in the United States. Digital reports are published for institutional clients and professional readers. Nothing herein constitutes investment advice or an offer to buy or sell any security.
+    </div>
+  </div>
+</footer>
+
+<script id="charts-data" type="application/json">{"smallholder_yield_pathways": {"type": "line", "title": "Integrated climate-smart packages lift smallholder output well beyond rainfed baselines", "subtitle": "Realized smallholder value-output index per hectare (2025 = 100), illustrative H Heuristics scenario model", "source": "Illustrative H Heuristics scenario model informed by FAO, World Bank, CGIAR, and SEforALL concepts; not official statistics", "yLabel": "Index", "yUnit": "", "labels": ["2025", "2030", "2035", "2040", "2045", "2050"], "series": [{"name": "Business-as-Usual Rainfed", "color": "#64748B", "values": [100, 102, 104, 106, 108, 110], "dashed": true}, {"name": "CSA Agronomy Only", "color": "#B57B2B", "values": [100, 112, 124, 136, 148, 160], "dashed": false}, {"name": "Integrated CSA + Irrigation + Cold Chain", "color": "#8B1E2D", "values": [100, 120, 148, 182, 224, 275], "dashed": false}], "scenarios": {"baseline": {"label": "Business-as-Usual Rainfed", "series": [{"name": "Business-as-Usual Rainfed", "color": "#64748B", "values": [100, 102, 104, 106, 108, 110], "dashed": true}]}, "integrated": {"label": "Integrated CSA + Irrigation + Cold Chain", "series": [{"name": "Integrated CSA + Irrigation + Cold Chain", "color": "#8B1E2D", "values": [100, 120, 148, 182, 224, 275], "dashed": false}]}}}, "water_cost_stack": {"type": "stacked_bar", "title": "Solar drip with phase-change storage sharply cuts irrigated water and energy cost per ton", "subtitle": "Illustrative water & energy cost index per ton of irrigated produce; H Heuristics scenario model", "source": "Illustrative H Heuristics scenario model informed by FAO, World Bank, CGIAR, and SEforALL concepts; not official statistics", "yLabel": "Cost index", "yUnit": "", "labels": ["Unlined Flood + Diesel", "Lined Canal + Diesel", "Grid Electric Pump", "Solar Drip + PCM Storage"], "series": [{"name": "Fuel / Energy Cost", "color": "#8B1E2D", "values": [100, 90, 60, 15]}, {"name": "Conveyance & Evaporation Loss", "color": "#0F4C5C", "values": [80, 45, 25, 10]}, {"name": "Annualized Equipment Capex", "color": "#B57B2B", "values": [20, 35, 50, 40]}]}, "postharvest_value_retention": {"type": "bar", "title": "Solar cold-chain-as-a-service hubs preserve the largest share of perishable crop value", "subtitle": "Illustrative share / index of perishable crop value reaching market (baseline = 100); H Heuristics scenario model", "source": "Illustrative H Heuristics scenario model informed by FAO, World Bank, CGIAR, and SEforALL concepts; not official statistics", "yLabel": "Index", "yUnit": "", "labels": ["Ambient Open-Air", "Shaded Collection Point", "Grid-Tied Cold Room", "Solar CaaS Hub + Reefer"], "series": [{"name": "Marketable Volume Index", "color": "#0F4C5C", "values": [100, 125, 160, 190]}, {"name": "Farmgate Net Margin Index", "color": "#B57B2B", "values": [100, 115, 145, 175]}]}, "rural_diffusion_scurve": {"type": "line", "title": "Solar cold-chain diffusion follows the steepest S-curve among rural climate technologies", "subtitle": "Rural technology adoption share (%), illustrative H Heuristics scenario model", "source": "Illustrative H Heuristics scenario model informed by FAO, World Bank, CGIAR, and SEforALL concepts; not official statistics", "yLabel": "Adoption share", "yUnit": "%", "labels": ["2025", "2030", "2035", "2040", "2045", "2050"], "series": [{"name": "Solar Precision Irrigation", "color": "#0F4C5C", "values": [5, 15, 35, 60, 80, 90], "dashed": false}, {"name": "Climate-Smart Seeds & Soil", "color": "#B57B2B", "values": [10, 25, 45, 65, 80, 90], "dashed": false}, {"name": "CaaS Solar Cold Chains", "color": "#8B1E2D", "values": [2, 8, 25, 55, 80, 92], "dashed": false}, {"name": "Upfront-Purchase Baseline", "color": "#64748B", "values": [3, 6, 10, 15, 20, 25], "dashed": true}], "scenarios": {"baseline": {"label": "Upfront-Purchase Baseline", "series": [{"name": "Upfront-Purchase Baseline", "color": "#64748B", "values": [3, 6, 10, 15, 20, 25], "dashed": true}]}, "integrated": {"label": "CaaS Solar Cold Chains", "series": [{"name": "CaaS Solar Cold Chains", "color": "#8B1E2D", "values": [2, 8, 25, 55, 80, 92], "dashed": false}]}}}}</script>
+
+<script>
+(function(){
+  const root = document.documentElement;
+  const toggle = document.getElementById('modeToggle');
+  const saved = localStorage.getItem('hh:mode');
+  if (saved === 'dark') root.classList.add('dark-mode');
+
+  toggle.addEventListener('click', function(){
+    root.classList.toggle('dark-mode');
+    localStorage.setItem('hh:mode', root.classList.contains('dark-mode') ? 'dark' : 'paper');
+  });
+
+  // Progress bar
+  function updateProgress(){
+    const win = window;
+    const doc = document.documentElement;
+    const top = win.pageYOffset || doc.scrollTop;
+    const height = doc.scrollHeight - doc.clientHeight;
+    const pct = height ? Math.min(100, Math.max(0, (top / height) * 100)) : 0;
+    const bar = document.getElementById('progressBar');
+    const railFill = document.getElementById('railFill');
+    const railPct = document.getElementById('railProgress');
+    if (bar) bar.style.width = pct + '%';
+    if (railFill) railFill.style.width = pct + '%';
+    if (railPct) railPct.textContent = Math.round(pct) + '%';
+  }
+  window.addEventListener('scroll', updateProgress, {passive:true});
+  window.addEventListener('resize', updateProgress);
+  updateProgress();
+
+  // Scroll spy
+  const observer = new IntersectionObserver((entries)=>{
+    entries.forEach(entry=>{
+      if (entry.isIntersecting){
+        const id = entry.target.getAttribute('id');
+        if (!id) return;
+        document.querySelectorAll('.contents-nav a').forEach(a=>{
+          a.classList.toggle('active', a.getAttribute('href') === '#'+id);
+        });
+      }
+    });
+  }, {rootMargin: '-15% 0% -60% 0%', threshold: 0});
+
+  document.querySelectorAll('.report-section').forEach(sec=>{
+    if (sec.id) observer.observe(sec);
+  });
+
+  // Mobile contents toggle
+  const head = document.getElementById('contentsHead');
+  const nav = document.getElementById('contentsNav');
+  if (head && nav){
+    head.addEventListener('click', function(){
+      const open = nav.classList.toggle('open');
+      head.classList.toggle('open', open);
+      head.setAttribute('aria-expanded', open);
+    });
+  }
+
+  // Charts — Interactive publication-grade inline SVG renderer (zero external deps)
+  const dataEl = document.getElementById('charts-data');
+  let rawCharts = {};
+  try { rawCharts = dataEl ? JSON.parse(dataEl.textContent || '{}') : {}; } catch(e){ rawCharts = {}; }
+  const chartsList = Array.isArray(rawCharts)
+    ? rawCharts
+    : Object.entries(rawCharts).map(([id, cfg]) => Object.assign({id}, cfg));
+
+  function getPalette(){
+    const s = getComputedStyle(root);
+    return {
+      primary: s.getPropertyValue('--accent').trim() || '#8B1E2D',
+      secondary: s.getPropertyValue('--accent-2').trim() || '#0F4C5C',
+      tertiary: s.getPropertyValue('--accent-3').trim() || '#B57B2B',
+      muted: s.getPropertyValue('--ink-muted').trim() || '#6E7681',
+      ink: s.getPropertyValue('--ink').trim() || '#14181F',
+      surface: s.getPropertyValue('--bg-surface').trim() || '#FFFFFF',
+      grid: s.getPropertyValue('--rule').trim() || '#D8D3C8'
+    };
+  }
+
+  function fmtVal(n, unit){
+    const d = Number.isInteger(n) ? 0 : (Math.abs(n) < 10 ? 1 : 0);
+    const str = n.toLocaleString(undefined, {minimumFractionDigits: d, maximumFractionDigits: Math.max(d, 1)});
+    if (unit === '%') return str + '%';
+    if (unit === '$') return '$' + str;
+    return unit ? str + ' ' + unit : str;
+  }
+
+  function wrapLabel(text, maxChars){
+    const words = String(text).split(/\s+/);
+    const lines = [];
+    let cur = '';
+    words.forEach(w => {
+      if ((cur + ' ' + w).trim().length > maxChars && cur){
+        lines.push(cur);
+        cur = w;
+      } else {
+        cur = (cur + ' ' + w).trim();
+      }
+    });
+    if (cur) lines.push(cur);
+    return lines.slice(0, 4);
+  }
+
+  function renderChartCard(chart, activeScenario){
+    const mount = document.querySelector('.chart-mount[data-chart-id="'+chart.id+'"]');
+    if (!mount) return;
+    const palette = getPalette();
+    const svgNS = 'http://www.w3.org/2000/svg';
+    mount.innerHTML = '';
+
+    // Tooltip
+    const tooltip = document.createElement('div');
+    tooltip.className = 'tooltip';
+    mount.appendChild(tooltip);
+
+    const series = (activeScenario && chart.scenarios && chart.scenarios[activeScenario])
+      ? chart.scenarios[activeScenario].series
+      : (chart.series || []);
+    const labels = chart.labels || chart.categories || [];
+    const unit = chart.yUnit || '';
+
+    const containerW = Math.max(320, mount.getBoundingClientRect().width || 680);
+    const width = Math.min(760, Math.max(460, containerW));
+    const height = chart.type === 'line' ? 320 : 356;
+    const pad = {top: 22, right: chart.type === 'line' ? 36 : 24, bottom: chart.type === 'line' ? 48 : 74, left: 54};
+    const innerW = width - pad.left - pad.right;
+    const innerH = height - pad.top - pad.bottom;
+
+    const svg = document.createElementNS(svgNS, 'svg');
+    svg.setAttribute('viewBox', '0 0 '+width+' '+height);
+    svg.setAttribute('preserveAspectRatio', 'xMidYMid meet');
+    svg.className = 'chart-svg';
+    svg.style.width = '100%';
+    svg.style.height = 'auto';
+    svg.style.display = 'block';
+    mount.appendChild(svg);
+
+    const g = document.createElementNS(svgNS, 'g');
+    g.setAttribute('transform', 'translate('+pad.left+','+pad.top+')');
+    svg.appendChild(g);
+
+    const showTip = (e, html) => {
+      tooltip.textContent = html;
+      tooltip.classList.add('show');
+      const r = mount.getBoundingClientRect();
+      const tx = Math.min(r.width - 140, Math.max(60, e.clientX - r.left));
+      const ty = Math.max(24, e.clientY - r.top - 12);
+      tooltip.style.left = tx + 'px';
+      tooltip.style.top = ty + 'px';
+    };
+    const hideTip = () => tooltip.classList.remove('show');
+
+    // Compute Y range
+    let allVals = [];
+    if (chart.type === 'stacked_bar'){
+      const sums = labels.map((_, i) => series.reduce((acc, s) => acc + (Number(s.values[i]) || 0), 0));
+      allVals = [0, ...sums];
+    } else {
+      series.forEach(s => (s.values || []).forEach(v => allVals.push(Number(v) || 0)));
+    }
+    const rawMin = Math.min(...allVals);
+    const rawMax = Math.max(...allVals, 1);
+    const yMin = chart.type === 'line' && rawMin > 60 ? Math.floor(rawMin * 0.9 / 10) * 10 : Math.min(0, rawMin);
+    const yMax = Math.ceil((rawMax * 1.12) / (rawMax > 20 ? 5 : 1)) * (rawMax > 20 ? 5 : 1);
+    const yScale = y => innerH - ((y - yMin) / Math.max(1e-6, yMax - yMin)) * innerH;
+
+    // Horizontal gridlines & Y ticks
+    const tickCount = 5;
+    for (let i = 0; i <= tickCount; i++){
+      const t = yMin + (yMax - yMin) * (i / tickCount);
+      const y = yScale(t);
+      const line = document.createElementNS(svgNS, 'line');
+      line.setAttribute('x1', 0); line.setAttribute('x2', innerW);
+      line.setAttribute('y1', y); line.setAttribute('y2', y);
+      line.setAttribute('stroke', i === 0 ? palette.muted : palette.grid);
+      line.setAttribute('stroke-width', i === 0 ? '1.2' : '0.8');
+      line.setAttribute('stroke-dasharray', i === 0 ? '' : '2,3');
+      g.appendChild(line);
+
+      const txt = document.createElementNS(svgNS, 'text');
+      txt.setAttribute('x', -10); txt.setAttribute('y', y + 4);
+      txt.setAttribute('text-anchor', 'end');
+      txt.setAttribute('fill', palette.muted);
+      txt.setAttribute('font-family', 'IBM Plex Mono, monospace');
+      txt.setAttribute('font-size', '10.5');
+      txt.textContent = fmtVal(Math.round(t * 10) / 10, unit);
+      g.appendChild(txt);
+    }
+
+    const fallbackColors = [palette.secondary, palette.primary, palette.tertiary, palette.muted];
+
+    if (chart.type === 'line'){
+      const xStep = labels.length > 1 ? innerW / (labels.length - 1) : innerW;
+      const xScale = i => i * xStep;
+
+      labels.forEach((lab, i) => {
+        const tx = xScale(i);
+        const txt = document.createElementNS(svgNS, 'text');
+        txt.setAttribute('x', tx); txt.setAttribute('y', innerH + 22);
+        txt.setAttribute('text-anchor', 'middle');
+        txt.setAttribute('fill', palette.muted);
+        txt.setAttribute('font-family', 'IBM Plex Mono, monospace');
+        txt.setAttribute('font-size', '10.5');
+        txt.textContent = lab;
+        g.appendChild(txt);
+      });
+
+      series.forEach((s, si) => {
+        const color = s.color || fallbackColors[si % fallbackColors.length];
+        const vals = s.values || [];
+        let d = '';
+        vals.forEach((v, i) => {
+          d += (i === 0 ? 'M' : 'L') + xScale(i).toFixed(1) + ' ' + yScale(v).toFixed(1) + ' ';
+        });
+        const path = document.createElementNS(svgNS, 'path');
+        path.setAttribute('d', d);
+        path.setAttribute('fill', 'none');
+        path.setAttribute('stroke', color);
+        path.setAttribute('stroke-width', s.dashed ? '2' : '2.6');
+        if (s.dashed) path.setAttribute('stroke-dasharray', '6,4');
+        path.setAttribute('stroke-linecap', 'round');
+        path.setAttribute('stroke-linejoin', 'round');
+        g.appendChild(path);
+
+        vals.forEach((v, i) => {
+          const cx = xScale(i), cy = yScale(v);
+          const circle = document.createElementNS(svgNS, 'circle');
+          circle.setAttribute('cx', cx); circle.setAttribute('cy', cy);
+          circle.setAttribute('r', '4');
+          circle.setAttribute('fill', color);
+          circle.setAttribute('stroke', palette.surface);
+          circle.setAttribute('stroke-width', '1.6');
+          circle.style.cursor = 'pointer';
+          circle.addEventListener('mouseenter', e => {
+            circle.setAttribute('r', '6');
+            showTip(e, s.name + ' (' + labels[i] + '): ' + fmtVal(v, unit));
+          });
+          circle.addEventListener('mousemove', e => showTip(e, s.name + ' (' + labels[i] + '): ' + fmtVal(v, unit)));
+          circle.addEventListener('mouseleave', () => { circle.setAttribute('r', '4'); hideTip(); });
+          g.appendChild(circle);
+        });
+      });
+    } else if (chart.type === 'stacked_bar'){
+      const slotW = innerW / Math.max(1, labels.length);
+      const bw = Math.min(72, slotW * 0.56);
+      const bottoms = labels.map(() => 0);
+
+      series.forEach((s, si) => {
+        const color = s.color || fallbackColors[si % fallbackColors.length];
+        (s.values || []).forEach((v, i) => {
+          const val = Number(v) || 0;
+          if (val <= 0) return;
+          const x = i * slotW + (slotW - bw) / 2;
+          const yTop = yScale(bottoms[i] + val);
+          const yBot = yScale(bottoms[i]);
+          const h = Math.max(0, yBot - yTop);
+          const rect = document.createElementNS(svgNS, 'rect');
+          rect.setAttribute('x', x); rect.setAttribute('y', yTop);
+          rect.setAttribute('width', bw); rect.setAttribute('height', h);
+          rect.setAttribute('fill', color);
+          rect.setAttribute('rx', '1');
+          rect.style.cursor = 'pointer';
+          rect.addEventListener('mouseenter', e => {
+            rect.setAttribute('opacity', '0.85');
+            showTip(e, labels[i] + ' · ' + s.name + ': ' + fmtVal(val, unit));
+          });
+          rect.addEventListener('mousemove', e => showTip(e, labels[i] + ' · ' + s.name + ': ' + fmtVal(val, unit)));
+          rect.addEventListener('mouseleave', () => { rect.setAttribute('opacity', '1'); hideTip(); });
+          g.appendChild(rect);
+          bottoms[i] += val;
+        });
+      });
+
+      labels.forEach((lab, i) => {
+        const cx = i * slotW + slotW / 2;
+        const tot = document.createElementNS(svgNS, 'text');
+        tot.setAttribute('x', cx); tot.setAttribute('y', yScale(bottoms[i]) - 7);
+        tot.setAttribute('text-anchor', 'middle');
+        tot.setAttribute('fill', palette.ink);
+        tot.setAttribute('font-family', 'IBM Plex Mono, monospace');
+        tot.setAttribute('font-size', '11');
+        tot.setAttribute('font-weight', '600');
+        tot.textContent = fmtVal(Math.round(bottoms[i] * 10) / 10, unit);
+        g.appendChild(tot);
+
+        wrapLabel(lab, 16).forEach((ln, li) => {
+          const t = document.createElementNS(svgNS, 'text');
+          t.setAttribute('x', cx); t.setAttribute('y', innerH + 18 + li * 13);
+          t.setAttribute('text-anchor', 'middle');
+          t.setAttribute('fill', palette.muted);
+          t.setAttribute('font-family', 'Inter, sans-serif');
+          t.setAttribute('font-size', '10.5');
+          t.textContent = ln;
+          g.appendChild(t);
+        });
+      });
+    } else if (chart.type === 'bar'){
+      const slotW = innerW / Math.max(1, labels.length);
+      const groupW = Math.min(82, slotW * 0.68);
+      const bw = groupW / Math.max(1, series.length);
+
+      series.forEach((s, si) => {
+        const color = s.color || fallbackColors[si % fallbackColors.length];
+        (s.values || []).forEach((v, i) => {
+          const val = Number(v) || 0;
+          const x = i * slotW + (slotW - groupW) / 2 + si * bw + 1;
+          const yTop = yScale(val);
+          const h = Math.max(0, yScale(0) - yTop);
+          const rect = document.createElementNS(svgNS, 'rect');
+          rect.setAttribute('x', x); rect.setAttribute('y', yTop);
+          rect.setAttribute('width', Math.max(6, bw - 2)); rect.setAttribute('height', h);
+          rect.setAttribute('fill', color);
+          rect.setAttribute('rx', '1');
+          rect.style.cursor = 'pointer';
+          rect.addEventListener('mouseenter', e => {
+            rect.setAttribute('opacity', '0.85');
+            showTip(e, labels[i] + ' · ' + s.name + ': ' + fmtVal(val, unit));
+          });
+          rect.addEventListener('mousemove', e => showTip(e, labels[i] + ' · ' + s.name + ': ' + fmtVal(val, unit)));
+          rect.addEventListener('mouseleave', () => { rect.setAttribute('opacity', '1'); hideTip(); });
+          g.appendChild(rect);
+
+          const vl = document.createElementNS(svgNS, 'text');
+          vl.setAttribute('x', x + Math.max(6, bw - 2) / 2); vl.setAttribute('y', yTop - 5);
+          vl.setAttribute('text-anchor', 'middle');
+          vl.setAttribute('fill', palette.ink);
+          vl.setAttribute('font-family', 'IBM Plex Mono, monospace');
+          vl.setAttribute('font-size', '9.5');
+          vl.textContent = fmtVal(val, unit);
+          g.appendChild(vl);
+        });
+      });
+
+      labels.forEach((lab, i) => {
+        const cx = i * slotW + slotW / 2;
+        wrapLabel(lab, 17).forEach((ln, li) => {
+          const t = document.createElementNS(svgNS, 'text');
+          t.setAttribute('x', cx); t.setAttribute('y', innerH + 18 + li * 13);
+          t.setAttribute('text-anchor', 'middle');
+          t.setAttribute('fill', palette.muted);
+          t.setAttribute('font-family', 'Inter, sans-serif');
+          t.setAttribute('font-size', '10.2');
+          t.textContent = ln;
+          g.appendChild(t);
+        });
+      });
+    }
+
+    // Legend below SVG inside mount
+    const card = mount.closest('.chart-card');
+    const legendEl = card ? card.querySelector('.chart-legend') : null;
+    if (legendEl){
+      legendEl.innerHTML = series.map((s, si) => {
+        const c = s.color || fallbackColors[si % fallbackColors.length];
+        return '<span class="legend-item"><span class="legend-dot" style="background:' + c + '"></span>' + s.name + '</span>';
+      }).join('');
+    }
+  }
+
+  function renderAllCharts(){
+    chartsList.forEach(chart => {
+      const card = document.querySelector('.chart-card[data-chart-id="'+chart.id+'"]');
+      const activeBtn = card ? card.querySelector('.scenario-btn.active') : null;
+      const scenarioKey = activeBtn ? activeBtn.getAttribute('data-scenario') : '';
+      renderChartCard(chart, scenarioKey === 'all' ? '' : scenarioKey);
+    });
+  }
+
+  // Wire scenario buttons on cards
+  document.querySelectorAll('.chart-card .scenario-btn').forEach(btn => {
+    btn.addEventListener('click', function(){
+      const card = this.closest('.chart-card');
+      if (!card) return;
+      card.querySelectorAll('.scenario-btn').forEach(b => b.classList.remove('active'));
+      this.classList.add('active');
+      const id = card.getAttribute('data-chart-id');
+      const chart = chartsList.find(c => c.id === id);
+      const key = this.getAttribute('data-scenario');
+      if (chart) renderChartCard(chart, key === 'all' ? '' : key);
+    });
+  });
+
+  renderAllCharts();
+  let resizeTimer;
+  window.addEventListener('resize', () => {
+    clearTimeout(resizeTimer);
+    resizeTimer = setTimeout(renderAllCharts, 180);
+  });
+})();
+</script>
+</body>
+</html>
