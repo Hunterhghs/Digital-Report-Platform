@@ -432,17 +432,27 @@ h1 {
 
 /* Layout */
 .shell {
-  max-width: var(--max-width);
+  max-width: 1360px;
   margin: 0 auto;
-  padding: 0 20px 80px;
+  padding: 0 24px 80px;
   display: grid;
-  grid-template-columns: var(--rail-width) 1fr;
-  gap: 40px;
+  grid-template-columns: var(--rail-width) minmax(0, 760px) var(--rail-width);
+  justify-content: center;
+  gap: 36px;
   align-items: start;
+}
+
+@media (max-width: 1180px) {
+  .shell {
+    max-width: var(--max-width);
+    grid-template-columns: var(--rail-width) minmax(0, 1fr);
+  }
 }
 
 .main {
   min-width: 0;
+  width: 100%;
+  margin: 0 auto;
 }
 
 .prose {
@@ -1244,7 +1254,7 @@ details .inner p:last-child { margin-bottom: 0; }
         <div class="meta-item"><span class="meta-key">Canonical URL</span><span class="meta-val"><a href="https://digitalreports.hheuristics.com/reports/clean-convergence-leapfrog-dividend/" target="_blank" rel="noopener">https://digitalreports.hheuristics.com/reports/clean-convergence-leapfrog-dividend/</a></span></div>
         <div class="meta-item"><span class="meta-key">Access / License</span><span class="meta-val">Open Access · CC BY 4.0</span></div>
         <div class="meta-item"><span class="meta-key">Keywords</span><span class="meta-val">Clean Economic Convergence, Leapfrog Dividend, Clean Transition Economics, Clean Development Finance, Energy Access Economics, Technology Diffusion Economics</span></div>
-        <div class="meta-item"><span class="meta-key">Last Built</span><span class="meta-val">2026-12-20 18:18</span></div>
+        <div class="meta-item"><span class="meta-key">Last Built</span><span class="meta-val">2026-12-20 18:19</span></div>
       </div>
     </section>
     
