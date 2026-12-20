@@ -1,0 +1,1678 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Energy, Water, and Food Nexus Planning in Emerging Economies | H Heuristics Digital Reports</title>
+<meta name="description" content="Emerging economies face compounding resource constraints where isolated sectoral policies amplify systemic risk. Integrated planning frameworks align energy, water, and food systems to convert potential polycrisis triggers into coordinated development outcomes.">
+<meta name="author" content="Hunter Hughes, Founder, H Heuristics">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;700&family=Inter:wght@400;500;600;700;800&family=Source+Serif+4:ital,opsz,wght@0,18..72,400;0,18..72,500;0,18..72,600;0,18..72,700;1,18..72,400&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg-paper: #FAF8F4;
+  --bg-surface: #FFFFFF;
+  --bg-tint: #F2EFE9;
+  --ink: #14181F;
+  --ink-secondary: #4A5568;
+  --ink-muted: #6E7681;
+  --rule: #D8D3C8;
+  --accent: #8B1E2D;
+  --accent-2: #0F4C5C;
+  --accent-3: #B57B2B;
+  --accent-soft: #F6ECEE;
+  --radius: 4px;
+  --shadow: 0 1px 3px rgba(20,24,31,0.06), 0 1px 2px rgba(20,24,31,0.04);
+  --shadow-lg: 0 8px 24px rgba(20,24,31,0.08);
+  --max-width: 1200px;
+  --rail-width: 240px;
+  --reading-measure: 68ch;
+  --top-strip: 4px;
+}
+
+html { box-sizing: border-box; height: 100%; }
+*, *::before, *::after { box-sizing: inherit; }
+
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg-paper);
+  color: var(--ink);
+  font-family: "Source Serif 4", Georgia, "Times New Roman", Times, serif;
+  font-size: 17px;
+  line-height: 1.72;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body.dark-mode {
+  --bg-paper: #0B0C0F;
+  --bg-surface: #111318;
+  --bg-tint: #181A20;
+  --ink: #F2EFE9;
+  --ink-secondary: #B9BFC9;
+  --ink-muted: #8A909A;
+  --rule: #2A2D35;
+  --accent: #C46A7A;
+  --accent-2: #5FA8B8;
+  --accent-3: #D9A45E;
+  --accent-soft: #2A1A20;
+}
+
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+/* Top strip */
+.top-strip {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  height: var(--top-strip);
+  background: var(--accent);
+  z-index: 1000;
+}
+
+/* Header */
+.site-header {
+  position: sticky;
+  top: var(--top-strip);
+  z-index: 900;
+  background: var(--bg-surface);
+  border-bottom: 1px solid var(--rule);
+}
+
+.header-inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 10px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.brand {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ink);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.brand-mark {
+  width: 16px; height: 16px;
+  background: var(--accent);
+  border-radius: 2px;
+}
+
+.report-meta {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ink-secondary);
+  white-space: nowrap;
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.reading-pill {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-secondary);
+  padding: 4px 10px;
+  border: 1px solid var(--rule);
+  border-radius: 999px;
+  background: var(--bg-surface);
+}
+
+.btn-print {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-secondary);
+  padding: 4px 10px;
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  background: var(--bg-surface);
+  cursor: pointer;
+}
+.btn-print:hover { border-color: var(--ink); color: var(--ink); }
+
+.mode-toggle {
+  width: 32px; height: 32px;
+  border: 1px solid var(--rule);
+  border-radius: 50%;
+  background: var(--bg-surface);
+  cursor: pointer;
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0;
+}
+.mode-toggle svg { width: 14px; height: 14px; fill: var(--ink-secondary); }
+
+.progress-wrap {
+  position: relative;
+  height: 3px;
+  background: var(--rule);
+  width: 100%;
+}
+.progress-bar {
+  position: absolute;
+  top: 0; left: 0;
+  height: 100%;
+  background: var(--accent);
+  width: 0%;
+  transform-origin: left;
+}
+
+/* Hero */
+.hero {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 56px 20px 40px;
+}
+
+.eyebrow {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin: 0 0 6px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.report-id {
+  font-family: IBM Plex Mono, monospace;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--ink-secondary);
+  background: var(--bg-tint);
+  padding: 2px 8px;
+  border-radius: 3px;
+  border: 1px solid var(--rule);
+}
+
+h1 {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: clamp(30px, 5vw, 44px);
+  font-weight: 700;
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+  margin: 10px 0 14px;
+}
+
+.subtitle {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: clamp(18px, 2.5vw, 24px);
+  font-style: italic;
+  font-weight: 500;
+  line-height: 1.4;
+  color: var(--ink-secondary);
+  margin: 0 0 18px;
+}
+
+.dek {
+  font-size: 18px;
+  line-height: 1.55;
+  color: var(--ink-secondary);
+  margin: 0 0 22px;
+  max-width: var(--reading-measure);
+}
+
+.hero-meta {
+  display: flex;
+  align-items: baseline;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+
+.author-line {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ink);
+  letter-spacing: 0.02em;
+}
+
+.date-line, .doi-badge {
+  font-family: IBM Plex Mono, monospace;
+  font-size: 11px;
+  color: var(--ink-muted);
+}
+
+.doi-badge {
+  font-weight: 700;
+  color: var(--accent-2);
+  border: 1px solid var(--rule);
+  padding: 2px 8px;
+  border-radius: 3px;
+  background: var(--bg-surface);
+}
+
+.keywords {
+  margin-top: 16px;
+  padding-top: 16px;
+  border-top: 1px solid var(--rule);
+}
+
+.keywords-label {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  display: block;
+  margin-bottom: 6px;
+}
+
+.keyword-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  list-style: none;
+  margin: 0; padding: 0;
+}
+
+.keyword-list li {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-secondary);
+  border: 1px solid var(--rule);
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: var(--bg-surface);
+}
+
+.hero-rule {
+  border: none;
+  border-top: 1px solid var(--rule);
+  margin: 28px 0;
+}
+
+/* Intro Band (KPI Strip + Takeaways aligned with Hero & Shell) */
+.intro-band {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* KPI Strip */
+.kpi-strip {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin-bottom: 32px;
+}
+
+.kpi-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  padding: 18px 16px;
+}
+
+.kpi-label {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  display: block;
+  margin-bottom: 6px;
+}
+
+.kpi-value {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 1.1;
+  color: var(--ink);
+  letter-spacing: -0.02em;
+  display: block;
+}
+
+.kpi-unit {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--ink-secondary);
+  display: block;
+  margin-top: 2px;
+}
+
+.kpi-source {
+  font-family: IBM Plex Mono, monospace;
+  font-size: 9px;
+  color: var(--ink-muted);
+  margin-top: 8px;
+  line-height: 1.4;
+}
+
+/* Takeaways */
+.takeaways {
+  background: var(--bg-surface);
+  border: 1px solid var(--rule);
+  border-left: 4px solid var(--accent);
+  border-radius: 0 var(--radius) var(--radius) 0;
+  padding: 24px;
+  margin-bottom: 32px;
+}
+
+.takeaways-head {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin: 0 0 16px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.takeaways-list {
+  list-style: none;
+  margin: 0; padding: 0;
+  counter-reset: takeaway;
+}
+
+.takeaways-list li {
+  counter-increment: takeaway;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--rule);
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+}
+
+.takeaways-list li:last-child { border-bottom: none; }
+
+.takeaway-num {
+  font-family: IBM Plex Mono, monospace;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--ink-muted);
+  min-width: 20px;
+}
+
+.takeaway-text {
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--ink-secondary);
+}
+
+/* Layout */
+.shell {
+  max-width: 1360px;
+  margin: 0 auto;
+  padding: 0 24px 80px;
+  display: grid;
+  grid-template-columns: var(--rail-width) minmax(0, 760px) var(--rail-width);
+  justify-content: center;
+  gap: 36px;
+  align-items: start;
+}
+
+@media (max-width: 1180px) {
+  .shell {
+    max-width: var(--max-width);
+    grid-template-columns: var(--rail-width) minmax(0, 1fr);
+  }
+}
+
+.main {
+  min-width: 0;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.prose {
+  max-width: var(--reading-measure);
+}
+
+.full-bleed {
+  max-width: 100%;
+}
+
+/* Rail */
+.contents-rail {
+  position: sticky;
+  top: calc(var(--top-strip) + 90px);
+  height: fit-content;
+}
+
+.contents-head {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  margin: 0 0 14px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--rule);
+}
+
+.contents-nav {
+  list-style: none; margin: 0; padding: 0;
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.contents-nav li { margin-bottom: 8px; }
+.contents-nav a {
+  color: var(--ink-secondary);
+  text-decoration: none;
+  border-left: 2px solid transparent;
+  padding-left: 8px;
+  display: block;
+}
+.contents-nav a:hover { color: var(--ink); }
+.contents-nav a.active {
+  color: var(--accent);
+  border-left-color: var(--accent);
+  font-weight: 600;
+}
+
+.contents-foot {
+  margin-top: 24px;
+  padding-top: 16px;
+  border-top: 1px solid var(--rule);
+}
+
+.progress-pill {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent);
+  display: block;
+  margin-bottom: 6px;
+}
+
+.progress-meter {
+  height: 6px;
+  background: var(--rule);
+  border-radius: 3px;
+  overflow: hidden;
+}
+.progress-fill {
+  height: 100%;
+  background: var(--accent);
+  width: 0%;
+}
+
+/* Sections */
+.report-section {
+  margin-bottom: 56px;
+  scroll-margin-top: 110px;
+}
+
+.section-head {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.section-kicker {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+}
+
+h2 {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: clamp(24px, 3vw, 32px);
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+  margin: 0;
+}
+
+h3 {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 19px;
+  font-weight: 600;
+  line-height: 1.35;
+  color: var(--ink);
+  margin: 26px 0 10px;
+}
+
+p { margin: 0 0 18px; }
+p:last-child { margin-bottom: 0; }
+
+.drop-cap::first-letter {
+  float: left;
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 52px;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--accent);
+  padding: 4px 10px 2px 0;
+  margin-right: 8px;
+}
+
+/* Pull quote */
+.pull-quote {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 22px;
+  font-style: italic;
+  font-weight: 500;
+  line-height: 1.4;
+  color: var(--ink);
+  border-left: 3px solid var(--accent);
+  padding-left: 18px;
+  margin: 30px 0;
+  max-width: var(--reading-measure);
+}
+
+.pull-quote cite {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-style: normal;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  display: block;
+  margin-top: 8px;
+}
+
+/* Callout */
+.callout {
+  background: var(--bg-tint);
+  border: 1px solid var(--rule);
+  border-left: 4px solid var(--accent-2);
+  border-radius: var(--radius);
+  padding: 18px 22px;
+  margin: 28px 0;
+  font-size: 15px;
+  line-height: 1.55;
+  color: var(--ink-secondary);
+}
+
+/* Tables */
+.data-table-wrap {
+  overflow-x: auto;
+  margin: 24px 0;
+}
+
+.data-table {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 13px;
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.data-table th {
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  font-size: 10px;
+  color: var(--ink-muted);
+  padding: 10px 12px;
+  border-bottom: 2px solid var(--ink);
+  background: var(--bg-tint);
+}
+
+.data-table td {
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--rule);
+  color: var(--ink);
+}
+
+.data-table tr:nth-child(even) td { background: var(--bg-paper); }
+.data-table tr:hover td { background: var(--accent-soft); }
+
+.tnum { font-variant-numeric: tabular-nums; }
+
+/* Charts */
+.chart-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  padding: 22px;
+  margin: 30px 0;
+  page-break-inside: avoid;
+}
+
+.chart-head {
+  margin-bottom: 14px;
+}
+
+.chart-title {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--ink);
+  margin: 0 0 4px;
+}
+
+.chart-sub {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 12px;
+  color: var(--ink-secondary);
+  margin: 0;
+}
+
+.chart-scenarios {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 14px;
+  flex-wrap: wrap;
+}
+
+.scenario-btn {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-secondary);
+  background: var(--bg-surface);
+  border: 1px solid var(--rule);
+  border-radius: 999px;
+  padding: 4px 12px;
+  cursor: pointer;
+}
+.scenario-btn.active {
+  background: var(--accent);
+  color: #fff;
+  border-color: var(--accent);
+}
+.scenario-btn:hover:not(.active) { border-color: var(--ink); color: var(--ink); }
+
+.chart-mount {
+  position: relative;
+  width: 100%;
+  min-height: 320px;
+  margin-bottom: 10px;
+}
+
+.chart-svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+  font-family: IBM Plex Mono, monospace;
+}
+
+.chart-source {
+  font-family: IBM Plex Mono, monospace;
+  font-size: 10px;
+  color: var(--ink-muted);
+  line-height: 1.5;
+}
+
+.chart-legend {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 10px;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  color: var(--ink-secondary);
+}
+
+.legend-dot {
+  width: 8px; height: 8px;
+  border-radius: 50%;
+}
+
+.tooltip {
+  position: absolute;
+  pointer-events: none;
+  font-family: IBM Plex Mono, monospace;
+  font-size: 11px;
+  background: rgba(20,24,31,0.9);
+  color: #fff;
+  padding: 6px 10px;
+  border-radius: 4px;
+  border: 1px solid rgba(255,255,255,0.2);
+  white-space: nowrap;
+  opacity: 0;
+  transition: opacity 0.15s;
+  z-index: 50;
+  transform: translate(-50%, -100%);
+}
+.tooltip.show { opacity: 1; }
+
+/* Spillover */
+.spillover-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin: 28px 0;
+}
+@media (max-width: 720px) {
+  .spillover-grid { grid-template-columns: 1fr; }
+}
+
+.spill-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  padding: 18px;
+  page-break-inside: avoid;
+}
+
+.spill-order {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  display: block;
+  margin-bottom: 8px;
+}
+
+.spill-card h4 {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 16px;
+  font-weight: 600;
+  margin: 0 0 8px;
+  color: var(--ink);
+}
+
+.spill-card p {
+  font-size: 14px;
+  margin: 0;
+  color: var(--ink-secondary);
+}
+
+/* Attribution */
+.attribution-box {
+  background: var(--bg-tint);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  padding: 20px 24px;
+  margin: 36px 0;
+  font-family: IBM Plex Mono, monospace;
+  font-size: 11px;
+  line-height: 1.7;
+  color: var(--ink-muted);
+}
+
+/* Details */
+details.methodology, details.references {
+  background: var(--bg-surface);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  margin: 24px 0;
+  page-break-inside: avoid;
+}
+
+details summary {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 16px 20px;
+  cursor: pointer;
+  list-style: none;
+  color: var(--ink);
+  border-bottom: 1px solid var(--rule);
+  outline: none;
+}
+
+details[open] summary { border-bottom-color: transparent; border-radius: var(--radius) var(--radius) 0 0; }
+
+details summary::-webkit-details-marker { display: none; }
+
+details .inner {
+  padding: 18px 20px;
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--ink-secondary);
+}
+
+details .inner p { margin: 0 0 12px; }
+details .inner p:last-child { margin-bottom: 0; }
+
+/* Page Metadata Panel */
+.metadata-panel {
+  background: var(--bg-surface);
+  border: 1px solid var(--rule);
+  border-top: 3px solid var(--accent-2);
+  border-radius: var(--radius);
+  margin: 28px 0 8px;
+  padding: 20px 24px;
+  page-break-inside: avoid;
+}
+.metadata-head {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent-2);
+  margin-bottom: 14px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--rule);
+}
+.metadata-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 12px 20px;
+}
+.meta-item {
+  font-family: 'IBM Plex Mono', ui-monospace, monospace;
+  font-size: 11px;
+  line-height: 1.5;
+}
+.meta-key {
+  display: block;
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  margin-bottom: 2px;
+}
+.meta-val {
+  color: var(--ink);
+  word-break: break-word;
+}
+.meta-val a { color: var(--accent-2); text-decoration: none; border-bottom: 1px dotted var(--rule); }
+.meta-val a:hover { border-bottom-color: var(--accent-2); }
+
+/* Footer */
+.site-footer {
+  border-top: 1px solid var(--rule);
+  margin-top: 60px;
+  padding: 36px 20px;
+}
+
+.footer-inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 12px;
+  color: var(--ink-secondary);
+}
+
+.footer-brand {
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ink);
+  margin-bottom: 10px;
+  font-size: 13px;
+}
+
+.footer-links { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
+.footer-links a { color: var(--ink-secondary); }
+.footer-links a:hover { color: var(--accent); text-decoration: underline; }
+
+.footer-note {
+  grid-column: 1 / -1;
+  margin-top: 22px;
+  padding-top: 22px;
+  border-top: 1px solid var(--rule);
+  font-size: 10px;
+  color: var(--ink-muted);
+  line-height: 1.6;
+}
+
+/* Mobile */
+@media (max-width: 960px) {
+  .shell {
+    grid-template-columns: 1fr;
+  }
+  .contents-rail { position: static; top: auto; }
+  .contents-nav { display: none; border-top: 1px solid var(--rule); padding-top: 10px; margin-top: 14px; }
+  .contents-nav.open { display: block; }
+  .contents-head {
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .contents-head::after {
+    content: "▾";
+    font-size: 10px;
+    color: var(--ink-muted);
+  }
+  .contents-head.open::after { content: "▴"; }
+  .hero { padding-top: 40px; }
+  .kpi-strip { grid-template-columns: 1fr; }
+  .footer-inner { grid-template-columns: 1fr; }
+}
+
+/* Print */
+@media print {
+  body { background: #fff; color: #000; font-size: 11.5pt; line-height: 1.5; }
+  .top-strip, .site-header, .progress-wrap, .mode-toggle, .btn-print, .contents-rail, .site-footer, .scenario-btn, details summary::after { display: none !important; }
+  .site-header { position: static; border: none; }
+  .hero { padding: 20px 0; }
+  a { color: #000; text-decoration: none; }
+  .report-section { page-break-inside: avoid; margin-bottom: 30px; }
+  .chart-card, .callout, .takeaways, .data-table-wrap, .spill-card, details { page-break-inside: avoid; }
+  h1, h2, h3 { page-break-after: avoid; }
+  .shell { grid-template-columns: 1fr; padding: 0; }
+  .main { max-width: 100%; }
+  .progress-pill, .contents-foot { display: none; }
+}
+</style>
+</head>
+<body>
+<div class="top-strip"></div>
+
+<header class="site-header">
+  <div class="header-inner">
+    <div class="brand">
+      <span class="brand-mark"></span>
+      H HEURISTICS | DIGITAL REPORTS
+    </div>
+    <div class="report-meta">
+      December 20, 2026
+    </div>
+    <div class="header-actions">
+      <span class="reading-pill">16 min read &nbsp;·&nbsp; 3,769 words</span>
+      <button class="mode-toggle" aria-label="Toggle reading mode" id="modeToggle" title="Toggle paper/dark mode">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c-4.97 0-9 4.03-9 9s4.03 9 9 9 9-4.03 9-9-4.03-9-9-9zm0 16c-3.87 0-7-3.13-7-7s3.13-7 7-7 7 3.13 7 7-3.13 7-7 7z"/></svg>
+      </button>
+    </div>
+  </div>
+  <div class="progress-wrap"><div class="progress-bar" id="progressBar"></div></div>
+</header>
+
+<main class="hero">
+  <p class="eyebrow">Resource Systems &amp; Development Economics</p>
+  <h1>Energy, Water, and Food Nexus Planning in Emerging Economies</h1>
+  <p class="subtitle">How Integrated Resource Strategies Prevent One Shock From Cascading Into Three</p>
+  <p class="dek">Emerging economies face compounding resource constraints where isolated sectoral policies amplify systemic risk. Integrated planning frameworks align energy, water, and food systems to convert potential polycrisis triggers into coordinated development outcomes.</p>
+  <div class="hero-meta">
+    <span class="author-line">Hunter Hughes, Founder, H Heuristics</span>
+    <span class="date-line">December 20, 2026</span>
+    
+  </div>
+  <div class="keywords">
+    <span class="keywords-label">Keywords</span>
+    <ul class="keyword-list"><li><span class="keyword-tag">energy-water-food nexus</span></li><li><span class="keyword-tag">emerging economies</span></li><li><span class="keyword-tag">integrated resource planning</span></li><li><span class="keyword-tag">polycrisis resilience</span></li><li><span class="keyword-tag">water security economics</span></li><li><span class="keyword-tag">cooling access economics</span></li></ul>
+  </div>
+  <hr class="hero-rule">
+</main>
+
+<div class="intro-band">
+<section class="kpi-strip" aria-label="At a Glance"><div class="kpi-card"><div class="kpi-label">Integrated Resource Planning Adoption</div><div class="kpi-num">32<span class="kpi-unit"> %</span></div><div class="kpi-note">Share of emerging economies with coordinated WEF nexus strategies (FAO benchmark).</div></div><div class="kpi-card"><div class="kpi-label">Water-Energy-Food Nexus Efficiency</div><div class="kpi-num">0.68<span class="kpi-unit"> index</span></div><div class="kpi-note">Composite efficiency score relative to optimal integrated allocation (FAO WEF Nexus).</div></div><div class="kpi-card"><div class="kpi-label">Cooling Access Gap</div><div class="kpi-num">410<span class="kpi-unit"> TWh</span></div><div class="kpi-note">Illustrative modeled deficit in residential cooling infrastructure for high-growth emerging markets.</div></div><div class="kpi-card"><div class="kpi-label">Development Multiplier Effect</div><div class="kpi-num">2.3<span class="kpi-unit"> x</span></div><div class="kpi-note">GDP impact coefficient for every $1 invested in preventive nexus infrastructure versus reactive补救.</div></div></section>
+
+<section class="takeaways" aria-label="Executive Takeaways"><div class="takeaways-head">Executive Takeaways</div><ol class="takeaways-list"><li><span class="tk-num">01</span><span>Integrated resource planning prevents single-sector shocks from cascading into multi-dimensional development setbacks across energy, water, and food systems.</span></li><li><span class="tk-num">02</span><span>Clean Economic Convergence frameworks align infrastructure investment with climate resilience, enabling emerging economies to achieve developmental leapfrogging without resource lock-in.</span></li><li><span class="tk-num">03</span><span>Modelled scenario analysis demonstrates that preventive development economics deliver higher total factor productivity gains than reactive emergency interventions.</span></li><li><span class="tk-num">04</span><span>Formalized subfields—Water Security Economics, Energy Access Economics, and Cooling Access Economics—provide the analytical architecture for measuring and managing systemic risk.</span></li></ol></section>
+</div>
+
+<div class="shell">
+  <aside class="contents-rail">
+    <div class="contents-head" id="contentsHead" role="button" tabindex="0" aria-expanded="false" aria-controls="contentsNav">
+      Contents
+      <span class="progress-pill" id="railProgress">0%</span>
+    </div>
+    <ul class="contents-nav" id="contentsNav"><li><a href="#s1"><span class="toc-num">01</span> Why Siloed Ministries Turn One Shock Into Three</a></li>
+<li><a href="#s2"><span class="toc-num">02</span> Cascade Anatomy: How Shocks Propagate Across Systems</a></li>
+<li><a href="#s3"><span class="toc-num">03</span> Decentralized WEF Meshes and Clean Infrastructure Buffers</a></li>
+<li><a href="#s4"><span class="toc-num">04</span> Integrated Resource Modeling and Pricing Coherence</a></li>
+<li><a href="#s5"><span class="toc-num">05</span> Financing Integrated Nexus Infrastructure</a></li>
+<li><a href="#s6"><span class="toc-num">06</span> Institutional Architecture for Nexus Governance</a></li>
+<li><a href="#spillovers"><span class="toc-num">A1</span> Spillover Matrix</a></li>
+<li><a href="#attribution"><span class="toc-num">A2</span> Attribution &amp; Sources</a></li></ul>
+    <div class="contents-foot">
+      <div class="progress-meter"><div class="progress-fill" id="railFill"></div></div>
+    </div>
+  </aside>
+
+  <div class="main">
+    <section class="report-section" id="s1"><div class="section-kicker">Section 01</div><h2>Why Siloed Ministries Turn One Shock Into Three</h2><h3>The Structural Coupling of Energy, Water, and Food</h3>
+
+<p class="lead">Emerging economies operate on tightly coupled resource systems. Thermal power generation requires substantial cooling water; hydropower depends on predictable inflows; and biofuel production competes directly with food crops for land and irrigation. Conversely, water security is energy-intensive. Groundwater pumping, desalination, wastewater treatment, and long-distance conveyance consume significant electricity and fuel. Agriculture, typically the largest freshwater user in low- and middle-income countries, depends on diesel for machinery, natural gas for fertilizer, and electricity for cold-chain storage and irrigation.</p>
+
+<p>These dependencies are not marginal. In many emerging economies, the energy sector is among the largest industrial water users, while the water sector is among the largest electricity consumers. Agriculture sits at the intersection, translating water and energy inputs into caloric output. When one node is stressed, the others inherit the shock automatically. A drought reduces reservoir levels, cutting hydropower generation and cooling capacity for thermal plants just as irrigation demand rises. A fuel-price spike increases the cost of groundwater pumping and fertilizer, compressing farm margins and pushing up food prices. A heatwave simultaneously raises electricity demand for cooling, accelerates evaporation from reservoirs, and stresses crops. The result is not a single-sector crisis but a synchronized resource failure.</p>
+
+<h3>Why Siloed Ministries Amplify Cascades</h3>
+
+<p>Resource governance in most emerging economies remains vertically siloed. Energy, water, and agriculture ministries typically operate under separate legal mandates, budget cycles, and technical agencies. Each ministry optimizes for its own sectoral target—megawatts added, cubic meters delivered, or tons of grain produced—without internalizing the externalities imposed on the other two.</p>
+
+<p>This institutional design systematically breeds cross-sector fragility. An energy ministry may approve thermal plants in water-stressed basins without consulting water authorities. An agriculture ministry may subsidize electric groundwater pumps without coordinating with the power ministry on grid capacity. A water ministry may prioritize urban supply during drought without modeling the impact on irrigation-dependent food production. Because no single agency owns the full nexus, adaptation in one sector becomes maladaptation in another.</p>
+
+<p>The consequences are visible during shocks. A drought that begins as a meteorological event becomes an energy crisis when reservoirs fall below operating thresholds, a water crisis when municipal taps run dry, and a food crisis when irrigated yields collapse. FAO and IEA nexus analyses consistently document these transmission channels across developing regions, showing how climate and price shocks propagate through coupled resource systems rather than remaining contained within administrative boundaries.</p>
+
+<h3>From Shocks to Polycrisis Resilience</h3>
+
+<p>When siloed planning intersects with climate volatility and commodity price swings, the result is what H Heuristics terms <em>Polycrisis Resilience</em>—a named compound concept building on Edgar Morin’s <em>polycrisis</em> and C.S. Holling’s <em>resilience</em>. In this framework, a single shock does not remain a single crisis. It cascades across energy, water, and food systems, overwhelming ministries designed to manage one variable at a time.</p>
+
+<p>Preventing this requires integrated resource strategies that treat the nexus as a single planning domain. Coordinated investment in water-efficient cooling, solar-powered irrigation, and drought-resilient generation can break the transmission chain before a localized shock becomes a triple crisis. The alternative is repeated cycles of rolling blackouts, water rationing, and food inflation—each reinforcing the others and eroding macroeconomic stability.</p>
+
+<blockquote class="pull-quote">Integrated nexus planning is not an environmental preference; it is a macroeconomic stability requirement for emerging economies exposed to coupled resource shocks.</blockquote></section>
+<section class="report-section" id="s2"><div class="section-kicker">Section 02</div><h2>Cascade Anatomy: How Shocks Propagate Across Systems</h2><h2>Cascade Anatomy: How Shocks Propagate Across Systems</h2>
+
+<p>In emerging economies, energy, water, and food systems do not fail in isolation. They are bound by shared infrastructure, fiscal constraints, and physical dependencies that convert localized shocks into systemic disruptions. Because these economies often operate with thin reserve margins, aging distribution networks, and limited fiscal buffers, a single weather or commodity event can cascade across sectors faster than institutional response mechanisms can contain it. Understanding the anatomy of these cascades is the first step toward designing nexus-aware planning that interrupts transmission before a manageable shock becomes a systemic crisis.</p>
+
+<h3>Drought → Energy → Food</h3>
+
+<p>The hydrological-energy-food loop is among the most visible in emerging economies reliant on hydropower and thermally cooled generation. When river levels fall or reservoirs shrink, hydropower turbines lose head pressure and thermal plants lose cooling water, forcing output curtailments exactly when irrigation demand is highest. The resulting power shortages raise the cost of electric groundwater pumping and compromise cold-chain refrigeration for perishable harvests. Farmers respond by reducing irrigated acreage or switching to diesel-powered pumps, which raises production costs and exposes them to diesel price volatility. Post-harvest spoilage increases as refrigerated storage and transport falter, compressing farm incomes and tightening urban food supply. The loop closes when reduced agricultural output raises food prices, eroding household real incomes and political stability, which in turn constrains the government’s ability to invest in water storage or grid resilience.</p>
+
+<h3>Fuel/FX Shock → Food → Fiscal</h3>
+
+<p>Emerging economies that import diesel, natural gas, or fertilizer feedstocks are exposed to a second cascade that begins in global commodity and foreign-exchange markets. A spike in imported fuel prices or a depreciation of the local currency raises the cost of tractor operation, irrigation pumping, agricultural freight, and nitrogen-based fertilizer. These input costs transmit rapidly to retail food prices, particularly for staple crops dependent on intensive input use. Governments often respond with untargeted consumer subsidies or price controls to avert social unrest. Such measures drain fiscal space, crowd out capital expenditure on water infrastructure and grid modernization, and can trigger sovereign rating pressure. The fiscal contraction then limits the state’s capacity to buffer future shocks, creating a self-reinforcing cycle in which each successive commodity spike inflicts greater economic damage.</p>
+
+<h3>Heatwave → Grid → Water</h3>
+
+<p>Extreme heat generates a third cascade centered on urban infrastructure. As temperatures rise, cooling loads in residential and commercial buildings spike, pushing electricity grids toward peak capacity. When transformers or transmission lines trip under thermal stress, outages disable municipal water treatment plants, booster pumps, and wastewater facilities. Simultaneously, clinic cold chains for vaccines and temperature-sensitive medicines lose power, creating public-health externalities that extend beyond the immediate water disruption. Water utilities may be forced to ration supply or rely on diesel generators, raising operating costs and reducing water quality monitoring. The loop intensifies because heat also increases evaporation from reservoirs and raises water demand for cooling thermal power plants, further straining the very resource that grid recovery depends upon.</p>
+
+<div class="table-wrap"><table class="data-table"><thead><tr><th>Cascade Loop</th><th>Trigger Shock</th><th>Primary Transmission Link</th><th>Second/Third-Order Economic Hit</th><th>Nexus Buffer Intervention</th></tr></thead><tbody><tr><td>Drought → Energy → Food</td><td>Low reservoir/river levels</td><td>Reduced hydropower and thermal cooling capacity</td><td>Higher pumping and cold-chain costs; irrigated acreage falls; perishable spoilage rises</td><td>Distributed solar irrigation with water-efficient drip systems</td></tr><tr><td>Fuel/FX Shock → Food → Fiscal</td><td>Imported diesel/gas price spike or currency depreciation</td><td>Fertilizer, pumping, tractor, and freight cost inflation</td><td>Retail food price jumps; untargeted subsidies drain fiscal space</td><td>Targeted cash transfers paired with strategic grain reserves</td></tr><tr><td>Heatwave → Grid → Water</td><td>Extreme urban heatwave</td><td>Peak cooling load triggers grid outages</td><td>Water treatment and clinic cold-chain failures; public-health costs rise</td><td>Grid-scale battery storage and decentralized water treatment</td></tr></tbody></table></div>
+
+<figure class="chart-card" id="chart-nexus_cascade_amplification" data-chart-id="nexus_cascade_amplification"><div class="chart-header"><div><h3 class="chart-title">Cross-sector shock amplification under siloed planning</h3><p class="chart-subtitle">Illustrative shock-cost multiplier index; direct single-sector hit = 1.0. Modeled H Heuristics scenario model.</p></div></div><div class="chart-legend" id="legend-nexus_cascade_amplification"></div><div class="chart-mount" data-chart-id="nexus_cascade_amplification"></div><p class="chart-source">Illustrative H Heuristics scenario model informed by FAO, IEA, World Bank, and IRENA concepts. Not official statistics.</p></figure>
+
+<p>These three loops share a common structure: a physical or price shock in one nexus sector transmits through infrastructure or price channels to a second sector, then loops back to impose fiscal, health, or welfare costs that weaken the capacity to absorb the next shock. In emerging economies, where energy, water, and food systems are often managed by separate ministries with incompatible data systems, these cascades are frequently diagnosed only after they have already caused damage. Nexus planning requires mapping these transmission channels in advance, identifying the nodes with the highest cascade potential, and pre-positioning buffer interventions that can break the loop before it closes.</p></section>
+<section class="report-section" id="s3"><div class="section-kicker">Section 03</div><h2>Decentralized WEF Meshes and Clean Infrastructure Buffers</h2><h3>Decentralized WEF Meshes and Clean Infrastructure Buffers</h3>
+
+<p>District- and community-scale WEF meshes are emerging as a critical planning layer for emerging economies seeking to bypass centralized infrastructure bottlenecks. Rather than treating power, water, and food as vertically integrated monopolies, these meshes couple distributed solar PV with battery and thermal storage to run precision drip irrigation, reverse-osmosis purification, electric grain milling, induction e-cooking, and pay-per-crate cold rooms. The architecture is intentionally modular: a 20–50 kW solar array can simultaneously pressurize a community borehole, chill a post-harvest aggregation hub, and power a micro-milling cooperative, with excess energy diverted to thermal water heating or battery reserves for evening cooking loads.</p>
+
+<p>The economic logic rests on load diversification. Agricultural pumping demand is highly seasonal and diurnal; cold-room demand spikes at harvest; household cooking concentrates in morning and evening peaks. By aggregating these profiles behind a single distributed generator, developers improve asset utilization and lower the levelized cost of energy for end users. Pay-as-you-go metering and mobile-money collections further reduce collection risk, making these systems bankable even where grid extension is uneconomic.</p>
+
+<figure class="chart-card" id="chart-wef_water_intensity_stack" data-chart-id="wef_water_intensity_stack"><div class="chart-header"><div><h3 class="chart-title">Water-intensity stack by illustrative energy-food pathway</h3><p class="chart-subtitle">Illustrative system resource-stress index per unit of delivered GDP. Modeled H Heuristics scenario model.</p></div></div><div class="chart-legend" id="legend-wef_water_intensity_stack"></div><div class="chart-mount" data-chart-id="wef_water_intensity_stack"></div><p class="chart-source">Illustrative H Heuristics scenario model informed by FAO, IEA, World Bank, and IRENA concepts. Not official statistics.</p></figure>
+
+<p>A parallel structural shift is occurring at the grid level. Dry-cooled renewables—chiefly solar PV and wind—decouple electricity generation from freshwater withdrawals. Unlike coal and gas thermal plants, which require vast quantities of cooling water, or run-of-river and reservoir hydro, which consume water through evaporation and compete directly with irrigation and municipal allocations, PV and wind operate with negligible operational water use. In water-stressed emerging economies, this decoupling is not merely an environmental co-benefit; it is a system-resilience imperative. Every megawatt-hour shifted from a water-intensive thermal plant to dry-cooled renewable generation frees freshwater for food production and human consumption, reducing the risk of forced power curtailments during droughts.</p>
+
+<p>Yet the decentralized WEF transition carries genuine maladaptation risks. The most acute is the subsidized solar pump trap. When governments offer zero-marginal-cost solar irrigation without groundwater governance, farmers expand cultivated area and pump continuously, accelerating aquifer overdraft and lowering water tables for neighboring communities. Cheap energy removes the economic brake on extraction, converting an energy solution into a water-security crisis. Similarly, bioenergy interventions—such as dedicating irrigated land to jatropha, sugarcane ethanol, or woodlots for charcoal—can compete directly with food calories and scarce water, undermining the very food-security objectives the WEF nexus is designed to protect.</p>
+
+<blockquote class="pull-quote">&quot;Decentralized solar pumps solve the energy constraint but expose the governance gap: without groundwater abstraction limits, cheap power becomes an accelerator of aquifer collapse rather than a buffer against it.&quot;</blockquote>
+
+<p>Policy design must therefore pair infrastructure deployment with extraction permits, metered pumping, and crop-water accounting. Cold rooms and purification units should be sized to actual post-harvest losses and water-quality needs, avoiding stranded assets. When governed properly, decentralized WEF meshes function as clean infrastructure buffers—absorbing climate shocks, reducing power-sector water stress, and keeping food value chains intact. Without those guardrails, they risk optimizing one nexus pillar at the direct expense of the other two.</p></section>
+<section class="report-section" id="s4"><div class="section-kicker">Section 04</div><h2>Integrated Resource Modeling and Pricing Coherence</h2><h3>Integrated Resource Modeling and Pricing Coherence</h3>
+
+<h4>Why Misaligned Subsidies Destroy Nexus Resilience</h4>
+
+<p>Resource subsidies in emerging economies are frequently designed in sectoral silos, producing feedback loops that degrade the very systems they intend to protect. Flat-rate or free agricultural electricity decouples pumping decisions from marginal cost, incentivizing continuous groundwater extraction regardless of aquifer recharge rates. The result is falling water tables, deeper boreholes, and escalating energy intensity per liter of water delivered—ultimately stranding both the water resource and the grid infrastructure required to move it.</p>
+
+<p>Likewise, diesel and kerosene subsidies for irrigation and cooking distort technology adoption at the nexus margin. By keeping fossil-fuel operating costs artificially low, these subsidies crowd out solar pumping and electric cooking, locking households into volatile import-price exposure and indoor air pollution. A farmer subsidized to run a diesel pump has little economic incentive to invest in drip irrigation, while a household subsidized for kerosene resists transitioning to cleaner e-cooking even when grid or mini-bus solar becomes available.</p>
+
+<p>Municipal water pricing compounds the problem. Underpriced tariffs leave utilities without sufficient revenue for maintenance capital expenditure, driving massive non-revenue water (NRW) through leaks, illegal connections, and metering failures. In many emerging economies, NRW exceeds 40 percent of system input volume, meaning scarce treated water—and the energy used to pump and treat it—is literally lost before reaching consumers. When water is treated as free, energy is wasted moving it, and food production faces unreliable supply.</p>
+
+<h4>Core Principles of Joint Energy–Water–Food Planning</h4>
+
+<p>Integrated nexus planning requires replacing sequential, sector-by-sector investment models with joint optimization across shared constraints. The first principle is shared river-basin and grid demand modeling. Hydropower generation, thermal-plant cooling, irrigation withdrawals, and municipal consumption all draw from the same hydrological system; a drought that reduces reservoir levels simultaneously constrains electricity generation and food production. Integrated models must therefore simulate climate scenarios across energy and water demand curves rather than optimizing each sector in isolation.</p>
+
+<p>The second principle is shadow pricing. Scarce water should carry an opportunity cost in energy and agricultural planning, reflecting its value in alternative uses. Similarly, imported fuel exposure should be priced into domestic resource decisions, internalizing foreign-exchange risk and the macroeconomic volatility associated with diesel and coal imports. Shadow prices provide planners with a common metric for comparing a solar pump against a grid extension, or drip irrigation against flood irrigation, based on full resource scarcity rather than nominal tariffs.</p>
+
+<p>The third principle is conditional subsidy redirection. Blanket price supports should be replaced with targeted instruments: direct digital cash transfers to vulnerable farming and urban households; solar feed-in buyback tariffs that reward distributed generation; and metered incentives for drip irrigation and water-efficient appliances. Conditionality ensures that price reform protects poor consumers while removing the perverse incentives that drive over-extraction and fuel dependence.</p>
+
+<h4>Data and Telemetry Rails</h4>
+
+<p>Effective pricing coherence depends on granular, real-time data. Satellite soil-moisture and aquifer monitoring can establish basin-level extraction baselines and detect over-abstraction in near real time, providing the evidentiary foundation for volumetric groundwater pricing. Smart water and power meters at the farm, feeder, and household levels convert flat-rate consumption into measurable, billable units, enabling utilities to track NRW and farmers to manage energy-water use intensity.</p>
+
+<p>Interoperable digital payment platforms complete the rail. Mobile money and digital ID systems allow governments to deliver conditional cash transfers instantly when tariffs rise, insulating low-income households from price shocks. They also enable pay-as-you-go solar pumping and e-cooking models, where users purchase energy in small increments aligned with cash flow. Without this telemetry and payment infrastructure, nexus pricing remains politically and technically infeasible; with it, targeted reform becomes administratively credible.</p>
+
+<figure class="chart-card" id="chart-nexus_efficiency_pathways" data-chart-id="nexus_efficiency_pathways"><div class="chart-header"><div><h3 class="chart-title">Integrated nexus planning widens the resilience gap</h3><p class="chart-subtitle">Delivered Water-Energy-Food resilience index (2025 = 100). Modeled H Heuristics scenario model.</p></div><div class="chart-scenarios"><button type="button" class="scenario-btn active" data-scenario="all">All Scenarios</button><button type="button" class="scenario-btn" data-scenario="siloed">Siloed Business-as-Usual</button><button type="button" class="scenario-btn" data-scenario="integrated">Integrated Nexus Planning</button></div></div><div class="chart-legend" id="legend-nexus_efficiency_pathways"></div><div class="chart-mount" data-chart-id="nexus_efficiency_pathways"></div><p class="chart-source">Illustrative H Heuristics scenario model informed by FAO, IEA, World Bank, and IRENA concepts. Not official statistics.</p></figure></section>
+<section class="report-section" id="s5"><div class="section-kicker">Section 05</div><h2>Financing Integrated Nexus Infrastructure</h2><h3>The Financing Mismatch in WEF Infrastructure</h3>
+
+<p>Emerging economies continue to treat energy, water, and food infrastructure as discrete verticals. Multilateral development banks allocate capital through sector-specific mandates—power to energy ministries, irrigation to agriculture departments, and cold-chain logistics to trade bodies. Private investors, meanwhile, underwrite assets against single-sector cash flows and standalone credit ratings.</p>
+
+<p>This siloed approach ignores the core economics of the Water-Energy-Food (WEF) nexus. Co-located assets generate intersectoral synergies that traditional project finance fails to price. A solar-powered irrigation hub, for instance, increases daytime load factors for microgrids while reducing groundwater extraction costs for farmers. Cold-chain storage co-located with pack-houses lowers post-harvest losses and stabilizes utility demand curves. These linkages reduce systemic default risk and avoid costly emergency fiscal outlays during droughts or heatwaves. Yet because no single balance sheet captures the full stack of benefits—revenue-stacking across power sales, water tariffs, and agricultural value-added—bankable nexus projects remain structurally underfinanced.</p>
+
+<h3>Blended Finance Structures for Nexus Assets</h3>
+
+<p>Closing this gap requires instruments that bridge public risk absorption with private capital deployment. <em>Clean Development Finance</em> and <em>Preventive Development Economics</em> offer complementary frameworks: the former mobilizes climate-aligned capital for low-carbon infrastructure, while the latter front-loads concessional resources to avert costlier crisis response.</p>
+
+<p><strong>Pooled Municipal and Basin Resilience Bonds</strong> Rather than financing a single pump station or solar array, municipalities and river-basin authorities can issue pooled resilience bonds that bundle WEF assets into a single credit tranche. Diversification across energy off-takers, water utilities, and agricultural aggregators reduces idiosyncratic risk, while ring-fenced revenue streams—water tariffs, electricity sales, and irrigation fees—support investment-grade ratings. Sub-sovereign guarantees from national development banks can further compress the weighted average cost of capital (WACC) for frontier-market issuers.</p>
+
+<p><strong>Parametric Insurance Triggers</strong> Parametric drought and heat-index insurance provides rapid liquidity before crises escalate into food or power emergencies. When satellite-verified rainfall or temperature thresholds are breached, pre-agreed payouts release working capital to water utilities for emergency pumping, to microgrid operators for diesel backup, or to farmers for supplemental irrigation. This preventive liquidity avoids the fiscal spiral of post-disaster bailouts and protects revenue streams that underpin nexus infrastructure debt service.</p>
+
+<p><strong>Cooling-as-a-Service and Pay-as-You-Irrigate Concessions</strong> Asset-light service models shift capital expenditure off public balance sheets. Cooling-as-a-Service (CaaS) providers finance, install, and maintain solar-powered cold-chain hubs, charging users per kilowatt-hour of cooling or per tonne of stored produce. Similarly, pay-as-you-irrigate concessions bundle solar pumps, drip irrigation, and water-user fees into a single mobile-money enabled tariff. These models align user willingness-to-pay with infrastructure cash flows, making WEF assets bankable without upfront sovereign borrowing.</p>
+
+<p><strong>First-Loss Concessional Guarantees</strong> Concessional first-loss tranches—typically 10–15 percent of project capital—absorb initial defaults and crowd in senior private debt. By subordinating public capital, development finance institutions de-risk nexus projects for commercial lenders, compressing WACC by 200–400 basis points in frontier markets. Guarantee structures can be calibrated to intersectoral performance metrics, such as combined energy-water efficiency ratios or aggregate food-loss reduction targets.</p>
+
+<figure class="chart-card" id="chart-nexus_resilience_returns" data-chart-id="nexus_resilience_returns"><div class="chart-header"><div><h3 class="chart-title">Blended WEF Nexus Stack compounds fiscal and social returns</h3><p class="chart-subtitle">Cumulative net fiscal &amp; social return index (2025 = 100). Modeled H Heuristics scenario model.</p></div><div class="chart-scenarios"><button type="button" class="scenario-btn active" data-scenario="all">All Scenarios</button><button type="button" class="scenario-btn" data-scenario="siloed">Reactive Emergency Subsidies</button><button type="button" class="scenario-btn" data-scenario="integrated">Blended WEF Nexus Stack</button></div></div><div class="chart-legend" id="legend-nexus_resilience_returns"></div><div class="chart-mount" data-chart-id="nexus_resilience_returns"></div><p class="chart-source">Illustrative H Heuristics scenario model informed by FAO, IEA, World Bank, and IRENA concepts. Not official statistics.</p></figure>
+
+<blockquote class="pull-quote">“Nexus infrastructure is not more expensive to finance; it is mispriced by sectoral mandates that fail to internalize avoided crisis costs and stacked revenue streams.”</blockquote>
+
+<p>Without these instruments, emerging economies will continue to build isolated power plants, water utilities, and cold-chain hubs—missing the resilience dividends that integrated WEF planning can deliver at lower fiscal cost.</p></section>
+<section class="report-section" id="s6"><div class="section-kicker">Section 06</div><h2>Institutional Architecture for Nexus Governance</h2><h3>Cross-Ministerial WEF Planning Unit</h3>
+
+<p>Energy, water, and food decisions are still made in silos. A power ministry approves a thermal plant without consulting the water ministry on cooling requirements; an agriculture ministry subsidizes groundwater pumping without regard to grid stability. Emerging economies need a cross-ministerial Water-Energy-Food (WEF) planning unit housed in the Ministry of Finance or central planning agency, not embedded in a single line ministry. This placement gives the unit the fiscal authority to screen major power, water, and agriculture capital expenditures for cross-sector cascade exposure before funds are committed. The unit should be staffed by economists, engineers, and hydrologists with a mandate to issue “nexus impact statements” for projects above a defined threshold, ensuring that a new irrigation scheme does not collapse the local distribution grid or that a desalination plant does not strand agricultural water rights.</p>
+
+<h3>Subsidy Reallocation Compacts</h3>
+
+<p>Untargeted power, fuel, and water subsidies lock emerging economies into inefficient resource use and fiscal fragility. Governments should negotiate subsidy reallocation compacts that replace flat-rate distortions with metered, conditional incentives. Electricity tariffs should rise toward cost-reflective levels while targeted rebates support drip irrigation, solar feed-in buyback, non-revenue water leak reduction, and cooling-as-a-service (CaaS) for cold chains. These compacts must be sequenced: metering and data infrastructure first, then gradual price adjustment, with conditional transfers to protect vulnerable households. The fiscal savings can be ring-fenced for nexus infrastructure, turning consumption subsidies into productive investment.</p>
+
+<h3>Basin-Level WEF Data Commons</h3>
+
+<p>Nexus governance fails without shared, real-time information. Basin authorities should operate a WEF data commons integrating river-flow and groundwater monitoring, grid load dispatch, crop-spoilage telemetry, and weather forecasts into a single platform. This commons enables early-warning dispatch: when reservoir levels fall, the grid operator can prioritize efficient pumping; when a cold snap threatens harvests, cold-chain operators can pre-position storage. Data standards must be open and interoperable, with access granted to utilities, irrigation districts, agribusinesses, and development banks. The commons transforms fragmented sectoral data into a public good that reduces uncertainty across the nexus.</p>
+
+<h3>Nexus-Priced Blended Capital Stacks</h3>
+
+<p>Co-located solar, storage, water treatment, and cold-chain projects are commercially viable but rarely financed as integrated assets. Development banks should structure nexus-priced blended capital stacks that bundle these investments into single transactions, using concessional first-loss capital to crowd in private equity and infrastructure debt. By internalizing water savings, avoided crop losses, and grid deferral benefits into the pricing, these stacks lower the weighted average cost of capital and achieve the scale necessary for bankable projects. A single portfolio can finance a solar-powered irrigation pump paired with a community cold store and a micro-grid, delivering energy, water, and food security in one investment.</p>
+
+<div class="table-wrap"><table class="data-table"><thead><tr><th>Policy Lever</th><th>Time Horizon</th><th>Primary Actor</th><th>Cross-Sector Cascade Prevented</th><th>Illustrative Benchmark</th></tr></thead><tbody><tr><td>Cross-ministerial WEF planning unit</td><td>0–12 months</td><td>Ministry of Finance/Planning</td><td>Power–water–agriculture capex misalignment</td><td>100% of major projects screened for nexus exposure</td></tr><tr><td>Subsidy reallocation compacts</td><td>12–36 months</td><td>Cabinet / Treasury</td><td>Untargeted energy/water distortions driving groundwater depletion</td><td>30% reduction in untargeted power/water subsidies</td></tr><tr><td>Basin-level WEF data commons</td><td>6–24 months</td><td>Basin authority</td><td>Uncoordinated drought response across grid and irrigation</td><td>Real-time flow-load-crop telemetry in pilot basin</td></tr><tr><td>Nexus-priced blended capital stacks</td><td>18–48 months</td><td>Development bank</td><td>Fragmented solar-water-cold-chain financing</td><td>25–40 basis point WACC reduction on bundled assets</td></tr></tbody></table></div>
+
+<h3>Strategic Conclusion</h3>
+
+<p>The energy-water-food nexus is not a technical coordination problem; it is the central institutional challenge of the coming decades. By embedding cross-ministerial planning in fiscal authorities, reallocating subsidies toward conditional, metered incentives, building basin-level data commons, and deploying blended capital for integrated infrastructure, emerging economies can achieve Clean Economic Convergence—growth that decouples prosperity from resource depletion. This architecture builds Polycrisis Resilience, ensuring that climate shocks, energy volatility, and food insecurity do not cascade into systemic collapse. For H Heuristics, this is the core mission: optimizing Humanity’s outlook this century by designing institutions that manage interdependence not as a vulnerability, but as a source of competitive advantage.</p></section>
+
+
+    
+    <section class="report-section" id="spillovers">
+      <div class="section-kicker">Analytical Appendix</div>
+      <h2>Multidimensional Spillover Matrix: 2nd-, 3rd-, and 4th-Order Effects</h2>
+      <p>Clean Economic Convergence operates as a coupled system rather than a single-sector energy swap. Below is a concise mapping of cascading effects alongside potential maladaptation traps to monitor during implementation.</p>
+      <div class="spillover-grid">
+        <div class="spill-card">
+          <div class="spill-order">2nd-Order · Household &amp; Health</div>
+          <h3>Time-Poverty &amp; Morbidity Relief</h3>
+          <p>Replacing solid biomass and kerosene with e-Cooking and solar-powered cooling cuts indoor particulate exposure, reduces unpaid fuel-collection hours, and protects vaccine and food cold chains.</p>
+        </div>
+        <div class="spill-card">
+          <div class="spill-order">3rd-Order · Firm &amp; Local Economy</div>
+          <h3>Productive-Use Multipliers</h3>
+          <p>Tier 3–5 reliability enables irrigation pumps, grain milling, light fabrication, and digital commerce—raising rural micro-enterprise margins and female labor-force participation.</p>
+        </div>
+        <div class="spill-card">
+          <div class="spill-order">4th-Order · Macro-Fiscal</div>
+          <h3>Balance-of-Payments &amp; Sovereign Resilience</h3>
+          <p>Displacing imported liquid fuels lowers foreign-exchange vulnerability, reduces fiscal subsidy liabilities, and compresses sovereign clean-energy risk premia over time.</p>
+        </div>
+        <div class="spill-card">
+          <div class="spill-order">Risk Guardrail · Maladaptation Check</div>
+          <h3>Fuel Stacking &amp; Stranded Assets</h3>
+          <p>Partial transitions without maintenance contracts, grid-code alignment, or appliance financing can produce dual-system costs and underutilized mini-grid assets.</p>
+        </div>
+      </div>
+    </section>
+    
+
+    <div class="attribution-box"><div id="attribution"><strong>Attribution &amp; Taxonomic Note:</strong> Clean Economic Convergence originates from Hunter Hughes&#x27;s Report No. 69, providing the report&#x27;s constructive framework. Polycrisis Resilience is an H Heuristics compound concept building on established multilateral scholarship.</div></div>
+
+    
+    <details class="references" open>
+      <summary>Methodology &amp; Foundational Open-Access Sources</summary>
+      <div class="inner">
+        <p><strong>Modeling Note:</strong> Scenario curves, effective WACC decompositions, and indexed tier multipliers displayed in this digital report are <em>illustrative H Heuristics scenario models</em> constructed to illuminate economic mechanisms. They are not official government statistics or point forecasts.</p>
+        <ol>
+          <li>International Energy Agency (IEA). <em>World Energy Outlook</em> &amp; <em>Tracking SDG7: The Energy Progress Report</em> (joint with IRENA, UNSD, World Bank, WHO).</li>
+          <li>International Renewable Energy Agency (IRENA). <em>Renewable Power Generation Costs</em> series (solar PV, wind, and battery storage learning-rate benchmarks).</li>
+          <li>World Bank &amp; Energy Sector Management Assistance Program (ESMAP). <em>Multi-Tier Framework (MTF) for Measuring Energy Access</em>.</li>
+          <li>World Health Organization (WHO). <em>Household Air Pollution and Health</em> (clean cooking access, morbidity, and mortality baselines).</li>
+          <li>Intergovernmental Panel on Climate Change (IPCC). <em>Climate Change 2022: Mitigation of Climate Change (AR6 WGIII)</em>.</li>
+          <li>Independent High-Level Expert Group on Climate Finance (IHLEG). <em>Finance for Climate Action: Scaling Up Investment for Climate and Development</em>.</li>
+          <li>Ember. <em>Global Electricity Review</em> (annual power-sector generation and clean-share datasets).</li>
+          <li>Sustainable Energy for All (SEforALL). <em>Chilling Prospects: Tracking Sustainable Cooling for All</em>.</li>
+        </ol>
+      </div>
+    </details>
+    
+
+    
+    <section class="metadata-panel" id="metadata" aria-label="Document Metadata">
+      <div class="metadata-head">Document Metadata</div>
+      <div class="metadata-grid">
+        <div class="meta-item"><span class="meta-key">Published</span><span class="meta-val">December 20, 2026</span></div>
+        <div class="meta-item"><span class="meta-key">Author</span><span class="meta-val">Hunter Hughes, Founder, H Heuristics</span></div>
+        <div class="meta-item"><span class="meta-key">Organization</span><span class="meta-val">H Heuristics · United States</span></div>
+        <div class="meta-item"><span class="meta-key">Category</span><span class="meta-val">Resource Systems &amp; Development Economics</span></div>
+        <div class="meta-item"><span class="meta-key">Length / Reading Time</span><span class="meta-val">3,769 words · ~16 min read</span></div>
+        
+        <div class="meta-item"><span class="meta-key">Canonical URL</span><span class="meta-val"><a href="https://digitalreports.hheuristics.com/reports/energy-water-food-nexus-planning-emerging-economies/" target="_blank" rel="noopener">https://digitalreports.hheuristics.com/reports/energy-water-food-nexus-planning-emerging-economies/</a></span></div>
+        <div class="meta-item"><span class="meta-key">Access / License</span><span class="meta-val">Open Access · CC BY 4.0</span></div>
+        <div class="meta-item"><span class="meta-key">Keywords</span><span class="meta-val">energy-water-food nexus, emerging economies, integrated resource planning, polycrisis resilience, water security economics, cooling access economics</span></div>
+        <div class="meta-item"><span class="meta-key">Last Built</span><span class="meta-val">2026-12-20 18:51</span></div>
+      </div>
+    </section>
+    
+  </div>
+</div>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <div class="footer-brand">H Heuristics</div>
+      <ul class="footer-links">
+        <li><a href="https://hheuristics.com" target="_blank" rel="noopener">hheuristics.com</a></li>
+        <li><a href="https://globaloutlook.hheuristics.com" target="_blank" rel="noopener">globaloutlook.hheuristics.com</a></li>
+        <li><a href="https://digitalreports.hheuristics.com" target="_blank" rel="noopener">digitalreports.hheuristics.com</a></li>
+      </ul>
+    </div>
+    <div class="footer-note">
+      H Heuristics is an independent economics and strategy research practice based in the United States. Digital reports are published for institutional clients and professional readers. Nothing herein constitutes investment advice or an offer to buy or sell any security.
+    </div>
+  </div>
+</footer>
+
+<script id="charts-data" type="application/json">{"nexus_cascade_amplification": {"type": "bar", "title": "Cross-sector shock amplification under siloed planning", "subtitle": "Illustrative shock-cost multiplier index; direct single-sector hit = 1.0. Modeled H Heuristics scenario model.", "source": "Illustrative H Heuristics scenario model informed by FAO, IEA, World Bank, and IRENA concepts. Not official statistics.", "yLabel": "Shock-cost multiplier index", "yUnit": "", "labels": ["Severe Drought", "Imported Fuel/FX Spike", "Extreme Heatwave", "Combined Shock Year"], "series": [{"name": "Siloed Planning (Total Hit)", "color": "#8B1E2D", "values": [1.8, 2.1, 1.9, 3.4]}, {"name": "Integrated WEF Nexus Buffer", "color": "#0F4C5C", "values": [1.2, 1.3, 1.1, 1.6]}]}, "wef_water_intensity_stack": {"type": "stacked_bar", "title": "Water-intensity stack by illustrative energy-food pathway", "subtitle": "Illustrative system resource-stress index per unit of delivered GDP. Modeled H Heuristics scenario model.", "source": "Illustrative H Heuristics scenario model informed by FAO, IEA, World Bank, and IRENA concepts. Not official statistics.", "yLabel": "Resource-stress index", "yUnit": "", "labels": ["Coal + Flood Irrigation", "Gas + Diesel Pumping", "Hydro-Heavy + Unlined", "Solar PV + Drip + CaaS"], "series": [{"name": "Power Cooling / Water Stress", "color": "#8B1E2D", "values": [4.2, 2.8, 3.5, 0.6]}, {"name": "Agricultural Withdrawal Intensity", "color": "#0F4C5C", "values": [5.1, 4.0, 3.2, 1.4]}, {"name": "Imported Fuel Exposure", "color": "#B57B2B", "values": [3.3, 4.5, 1.1, 0.3]}]}, "nexus_efficiency_pathways": {"type": "line", "title": "Integrated nexus planning widens the resilience gap", "subtitle": "Delivered Water-Energy-Food resilience index (2025 = 100). Modeled H Heuristics scenario model.", "source": "Illustrative H Heuristics scenario model informed by FAO, IEA, World Bank, and IRENA concepts. Not official statistics.", "yLabel": "Resilience index", "yUnit": "", "labels": ["2025", "2030", "2035", "2040", "2045", "2050"], "series": [{"name": "Siloed Business-as-Usual", "color": "#8B1E2D", "values": [100, 96, 91, 85, 78, 70], "dashed": true}, {"name": "Partial Subsidy Reform", "color": "#B57B2B", "values": [100, 102, 105, 108, 110, 112]}, {"name": "Integrated Nexus Planning", "color": "#0F4C5C", "values": [100, 108, 118, 130, 145, 162]}], "scenarios": {"siloed": {"label": "Siloed Business-as-Usual", "series": [{"name": "Siloed Business-as-Usual", "color": "#8B1E2D", "values": [100, 96, 91, 85, 78, 70], "dashed": true}]}, "integrated": {"label": "Integrated Nexus Planning", "series": [{"name": "Integrated Nexus Planning", "color": "#0F4C5C", "values": [100, 108, 118, 130, 145, 162]}]}}}, "nexus_resilience_returns": {"type": "line", "title": "Blended WEF Nexus Stack compounds fiscal and social returns", "subtitle": "Cumulative net fiscal & social return index (2025 = 100). Modeled H Heuristics scenario model.", "source": "Illustrative H Heuristics scenario model informed by FAO, IEA, World Bank, and IRENA concepts. Not official statistics.", "yLabel": "Cumulative return index", "yUnit": "", "labels": ["2025", "2030", "2035", "2040", "2045", "2050"], "series": [{"name": "Reactive Emergency Subsidies", "color": "#8B1E2D", "values": [100, 98, 95, 90, 84, 76], "dashed": true}, {"name": "Single-Sector Projects", "color": "#B57B2B", "values": [100, 103, 107, 112, 118, 125]}, {"name": "Blended WEF Nexus Stack", "color": "#0F4C5C", "values": [100, 109, 122, 140, 165, 198]}], "scenarios": {"siloed": {"label": "Reactive Emergency Subsidies", "series": [{"name": "Reactive Emergency Subsidies", "color": "#8B1E2D", "values": [100, 98, 95, 90, 84, 76], "dashed": true}]}, "integrated": {"label": "Blended WEF Nexus Stack", "series": [{"name": "Blended WEF Nexus Stack", "color": "#0F4C5C", "values": [100, 109, 122, 140, 165, 198]}]}}}}</script>
+
+<script>
+(function(){
+  const root = document.documentElement;
+  const toggle = document.getElementById('modeToggle');
+  const saved = localStorage.getItem('hh:mode');
+  if (saved === 'dark') root.classList.add('dark-mode');
+
+  toggle.addEventListener('click', function(){
+    root.classList.toggle('dark-mode');
+    localStorage.setItem('hh:mode', root.classList.contains('dark-mode') ? 'dark' : 'paper');
+  });
+
+  // Progress bar
+  function updateProgress(){
+    const win = window;
+    const doc = document.documentElement;
+    const top = win.pageYOffset || doc.scrollTop;
+    const height = doc.scrollHeight - doc.clientHeight;
+    const pct = height ? Math.min(100, Math.max(0, (top / height) * 100)) : 0;
+    const bar = document.getElementById('progressBar');
+    const railFill = document.getElementById('railFill');
+    const railPct = document.getElementById('railProgress');
+    if (bar) bar.style.width = pct + '%';
+    if (railFill) railFill.style.width = pct + '%';
+    if (railPct) railPct.textContent = Math.round(pct) + '%';
+  }
+  window.addEventListener('scroll', updateProgress, {passive:true});
+  window.addEventListener('resize', updateProgress);
+  updateProgress();
+
+  // Scroll spy
+  const observer = new IntersectionObserver((entries)=>{
+    entries.forEach(entry=>{
+      if (entry.isIntersecting){
+        const id = entry.target.getAttribute('id');
+        if (!id) return;
+        document.querySelectorAll('.contents-nav a').forEach(a=>{
+          a.classList.toggle('active', a.getAttribute('href') === '#'+id);
+        });
+      }
+    });
+  }, {rootMargin: '-15% 0% -60% 0%', threshold: 0});
+
+  document.querySelectorAll('.report-section').forEach(sec=>{
+    if (sec.id) observer.observe(sec);
+  });
+
+  // Mobile contents toggle
+  const head = document.getElementById('contentsHead');
+  const nav = document.getElementById('contentsNav');
+  if (head && nav){
+    head.addEventListener('click', function(){
+      const open = nav.classList.toggle('open');
+      head.classList.toggle('open', open);
+      head.setAttribute('aria-expanded', open);
+    });
+  }
+
+  // Charts — Interactive publication-grade inline SVG renderer (zero external deps)
+  const dataEl = document.getElementById('charts-data');
+  let rawCharts = {};
+  try { rawCharts = dataEl ? JSON.parse(dataEl.textContent || '{}') : {}; } catch(e){ rawCharts = {}; }
+  const chartsList = Array.isArray(rawCharts)
+    ? rawCharts
+    : Object.entries(rawCharts).map(([id, cfg]) => Object.assign({id}, cfg));
+
+  function getPalette(){
+    const s = getComputedStyle(root);
+    return {
+      primary: s.getPropertyValue('--accent').trim() || '#8B1E2D',
+      secondary: s.getPropertyValue('--accent-2').trim() || '#0F4C5C',
+      tertiary: s.getPropertyValue('--accent-3').trim() || '#B57B2B',
+      muted: s.getPropertyValue('--ink-muted').trim() || '#6E7681',
+      ink: s.getPropertyValue('--ink').trim() || '#14181F',
+      surface: s.getPropertyValue('--bg-surface').trim() || '#FFFFFF',
+      grid: s.getPropertyValue('--rule').trim() || '#D8D3C8'
+    };
+  }
+
+  function fmtVal(n, unit){
+    const d = Number.isInteger(n) ? 0 : (Math.abs(n) < 10 ? 1 : 0);
+    const str = n.toLocaleString(undefined, {minimumFractionDigits: d, maximumFractionDigits: Math.max(d, 1)});
+    if (unit === '%') return str + '%';
+    if (unit === '$') return '$' + str;
+    return unit ? str + ' ' + unit : str;
+  }
+
+  function wrapLabel(text, maxChars){
+    const words = String(text).split(/\s+/);
+    const lines = [];
+    let cur = '';
+    words.forEach(w => {
+      if ((cur + ' ' + w).trim().length > maxChars && cur){
+        lines.push(cur);
+        cur = w;
+      } else {
+        cur = (cur + ' ' + w).trim();
+      }
+    });
+    if (cur) lines.push(cur);
+    return lines.slice(0, 4);
+  }
+
+  function renderChartCard(chart, activeScenario){
+    const mount = document.querySelector('.chart-mount[data-chart-id="'+chart.id+'"]');
+    if (!mount) return;
+    const palette = getPalette();
+    const svgNS = 'http://www.w3.org/2000/svg';
+    mount.innerHTML = '';
+
+    // Tooltip
+    const tooltip = document.createElement('div');
+    tooltip.className = 'tooltip';
+    mount.appendChild(tooltip);
+
+    const series = (activeScenario && chart.scenarios && chart.scenarios[activeScenario])
+      ? chart.scenarios[activeScenario].series
+      : (chart.series || []);
+    const labels = chart.labels || chart.categories || [];
+    const unit = chart.yUnit || '';
+
+    const containerW = Math.max(320, mount.getBoundingClientRect().width || 680);
+    const width = Math.min(760, Math.max(460, containerW));
+    const height = chart.type === 'line' ? 320 : 356;
+    const pad = {top: 22, right: chart.type === 'line' ? 36 : 24, bottom: chart.type === 'line' ? 48 : 74, left: 54};
+    const innerW = width - pad.left - pad.right;
+    const innerH = height - pad.top - pad.bottom;
+
+    const svg = document.createElementNS(svgNS, 'svg');
+    svg.setAttribute('viewBox', '0 0 '+width+' '+height);
+    svg.setAttribute('preserveAspectRatio', 'xMidYMid meet');
+    svg.className = 'chart-svg';
+    svg.style.width = '100%';
+    svg.style.height = 'auto';
+    svg.style.display = 'block';
+    mount.appendChild(svg);
+
+    const g = document.createElementNS(svgNS, 'g');
+    g.setAttribute('transform', 'translate('+pad.left+','+pad.top+')');
+    svg.appendChild(g);
+
+    const showTip = (e, html) => {
+      tooltip.textContent = html;
+      tooltip.classList.add('show');
+      const r = mount.getBoundingClientRect();
+      const tx = Math.min(r.width - 140, Math.max(60, e.clientX - r.left));
+      const ty = Math.max(24, e.clientY - r.top - 12);
+      tooltip.style.left = tx + 'px';
+      tooltip.style.top = ty + 'px';
+    };
+    const hideTip = () => tooltip.classList.remove('show');
+
+    // Compute Y range
+    let allVals = [];
+    if (chart.type === 'stacked_bar'){
+      const sums = labels.map((_, i) => series.reduce((acc, s) => acc + (Number(s.values[i]) || 0), 0));
+      allVals = [0, ...sums];
+    } else {
+      series.forEach(s => (s.values || []).forEach(v => allVals.push(Number(v) || 0)));
+    }
+    const rawMin = Math.min(...allVals);
+    const rawMax = Math.max(...allVals, 1);
+    const yMin = chart.type === 'line' && rawMin > 60 ? Math.floor(rawMin * 0.9 / 10) * 10 : Math.min(0, rawMin);
+    const yMax = Math.ceil((rawMax * 1.12) / (rawMax > 20 ? 5 : 1)) * (rawMax > 20 ? 5 : 1);
+    const yScale = y => innerH - ((y - yMin) / Math.max(1e-6, yMax - yMin)) * innerH;
+
+    // Horizontal gridlines & Y ticks
+    const tickCount = 5;
+    for (let i = 0; i <= tickCount; i++){
+      const t = yMin + (yMax - yMin) * (i / tickCount);
+      const y = yScale(t);
+      const line = document.createElementNS(svgNS, 'line');
+      line.setAttribute('x1', 0); line.setAttribute('x2', innerW);
+      line.setAttribute('y1', y); line.setAttribute('y2', y);
+      line.setAttribute('stroke', i === 0 ? palette.muted : palette.grid);
+      line.setAttribute('stroke-width', i === 0 ? '1.2' : '0.8');
+      line.setAttribute('stroke-dasharray', i === 0 ? '' : '2,3');
+      g.appendChild(line);
+
+      const txt = document.createElementNS(svgNS, 'text');
+      txt.setAttribute('x', -10); txt.setAttribute('y', y + 4);
+      txt.setAttribute('text-anchor', 'end');
+      txt.setAttribute('fill', palette.muted);
+      txt.setAttribute('font-family', 'IBM Plex Mono, monospace');
+      txt.setAttribute('font-size', '10.5');
+      txt.textContent = fmtVal(Math.round(t * 10) / 10, unit);
+      g.appendChild(txt);
+    }
+
+    const fallbackColors = [palette.secondary, palette.primary, palette.tertiary, palette.muted];
+
+    if (chart.type === 'line'){
+      const xStep = labels.length > 1 ? innerW / (labels.length - 1) : innerW;
+      const xScale = i => i * xStep;
+
+      labels.forEach((lab, i) => {
+        const tx = xScale(i);
+        const txt = document.createElementNS(svgNS, 'text');
+        txt.setAttribute('x', tx); txt.setAttribute('y', innerH + 22);
+        txt.setAttribute('text-anchor', 'middle');
+        txt.setAttribute('fill', palette.muted);
+        txt.setAttribute('font-family', 'IBM Plex Mono, monospace');
+        txt.setAttribute('font-size', '10.5');
+        txt.textContent = lab;
+        g.appendChild(txt);
+      });
+
+      series.forEach((s, si) => {
+        const color = s.color || fallbackColors[si % fallbackColors.length];
+        const vals = s.values || [];
+        let d = '';
+        vals.forEach((v, i) => {
+          d += (i === 0 ? 'M' : 'L') + xScale(i).toFixed(1) + ' ' + yScale(v).toFixed(1) + ' ';
+        });
+        const path = document.createElementNS(svgNS, 'path');
+        path.setAttribute('d', d);
+        path.setAttribute('fill', 'none');
+        path.setAttribute('stroke', color);
+        path.setAttribute('stroke-width', s.dashed ? '2' : '2.6');
+        if (s.dashed) path.setAttribute('stroke-dasharray', '6,4');
+        path.setAttribute('stroke-linecap', 'round');
+        path.setAttribute('stroke-linejoin', 'round');
+        g.appendChild(path);
+
+        vals.forEach((v, i) => {
+          const cx = xScale(i), cy = yScale(v);
+          const circle = document.createElementNS(svgNS, 'circle');
+          circle.setAttribute('cx', cx); circle.setAttribute('cy', cy);
+          circle.setAttribute('r', '4');
+          circle.setAttribute('fill', color);
+          circle.setAttribute('stroke', palette.surface);
+          circle.setAttribute('stroke-width', '1.6');
+          circle.style.cursor = 'pointer';
+          circle.addEventListener('mouseenter', e => {
+            circle.setAttribute('r', '6');
+            showTip(e, s.name + ' (' + labels[i] + '): ' + fmtVal(v, unit));
+          });
+          circle.addEventListener('mousemove', e => showTip(e, s.name + ' (' + labels[i] + '): ' + fmtVal(v, unit)));
+          circle.addEventListener('mouseleave', () => { circle.setAttribute('r', '4'); hideTip(); });
+          g.appendChild(circle);
+        });
+      });
+    } else if (chart.type === 'stacked_bar'){
+      const slotW = innerW / Math.max(1, labels.length);
+      const bw = Math.min(72, slotW * 0.56);
+      const bottoms = labels.map(() => 0);
+
+      series.forEach((s, si) => {
+        const color = s.color || fallbackColors[si % fallbackColors.length];
+        (s.values || []).forEach((v, i) => {
+          const val = Number(v) || 0;
+          if (val <= 0) return;
+          const x = i * slotW + (slotW - bw) / 2;
+          const yTop = yScale(bottoms[i] + val);
+          const yBot = yScale(bottoms[i]);
+          const h = Math.max(0, yBot - yTop);
+          const rect = document.createElementNS(svgNS, 'rect');
+          rect.setAttribute('x', x); rect.setAttribute('y', yTop);
+          rect.setAttribute('width', bw); rect.setAttribute('height', h);
+          rect.setAttribute('fill', color);
+          rect.setAttribute('rx', '1');
+          rect.style.cursor = 'pointer';
+          rect.addEventListener('mouseenter', e => {
+            rect.setAttribute('opacity', '0.85');
+            showTip(e, labels[i] + ' · ' + s.name + ': ' + fmtVal(val, unit));
+          });
+          rect.addEventListener('mousemove', e => showTip(e, labels[i] + ' · ' + s.name + ': ' + fmtVal(val, unit)));
+          rect.addEventListener('mouseleave', () => { rect.setAttribute('opacity', '1'); hideTip(); });
+          g.appendChild(rect);
+          bottoms[i] += val;
+        });
+      });
+
+      labels.forEach((lab, i) => {
+        const cx = i * slotW + slotW / 2;
+        const tot = document.createElementNS(svgNS, 'text');
+        tot.setAttribute('x', cx); tot.setAttribute('y', yScale(bottoms[i]) - 7);
+        tot.setAttribute('text-anchor', 'middle');
+        tot.setAttribute('fill', palette.ink);
+        tot.setAttribute('font-family', 'IBM Plex Mono, monospace');
+        tot.setAttribute('font-size', '11');
+        tot.setAttribute('font-weight', '600');
+        tot.textContent = fmtVal(Math.round(bottoms[i] * 10) / 10, unit);
+        g.appendChild(tot);
+
+        wrapLabel(lab, 16).forEach((ln, li) => {
+          const t = document.createElementNS(svgNS, 'text');
+          t.setAttribute('x', cx); t.setAttribute('y', innerH + 18 + li * 13);
+          t.setAttribute('text-anchor', 'middle');
+          t.setAttribute('fill', palette.muted);
+          t.setAttribute('font-family', 'Inter, sans-serif');
+          t.setAttribute('font-size', '10.5');
+          t.textContent = ln;
+          g.appendChild(t);
+        });
+      });
+    } else if (chart.type === 'bar'){
+      const slotW = innerW / Math.max(1, labels.length);
+      const groupW = Math.min(82, slotW * 0.68);
+      const bw = groupW / Math.max(1, series.length);
+
+      series.forEach((s, si) => {
+        const color = s.color || fallbackColors[si % fallbackColors.length];
+        (s.values || []).forEach((v, i) => {
+          const val = Number(v) || 0;
+          const x = i * slotW + (slotW - groupW) / 2 + si * bw + 1;
+          const yTop = yScale(val);
+          const h = Math.max(0, yScale(0) - yTop);
+          const rect = document.createElementNS(svgNS, 'rect');
+          rect.setAttribute('x', x); rect.setAttribute('y', yTop);
+          rect.setAttribute('width', Math.max(6, bw - 2)); rect.setAttribute('height', h);
+          rect.setAttribute('fill', color);
+          rect.setAttribute('rx', '1');
+          rect.style.cursor = 'pointer';
+          rect.addEventListener('mouseenter', e => {
+            rect.setAttribute('opacity', '0.85');
+            showTip(e, labels[i] + ' · ' + s.name + ': ' + fmtVal(val, unit));
+          });
+          rect.addEventListener('mousemove', e => showTip(e, labels[i] + ' · ' + s.name + ': ' + fmtVal(val, unit)));
+          rect.addEventListener('mouseleave', () => { rect.setAttribute('opacity', '1'); hideTip(); });
+          g.appendChild(rect);
+
+          const vl = document.createElementNS(svgNS, 'text');
+          vl.setAttribute('x', x + Math.max(6, bw - 2) / 2); vl.setAttribute('y', yTop - 5);
+          vl.setAttribute('text-anchor', 'middle');
+          vl.setAttribute('fill', palette.ink);
+          vl.setAttribute('font-family', 'IBM Plex Mono, monospace');
+          vl.setAttribute('font-size', '9.5');
+          vl.textContent = fmtVal(val, unit);
+          g.appendChild(vl);
+        });
+      });
+
+      labels.forEach((lab, i) => {
+        const cx = i * slotW + slotW / 2;
+        wrapLabel(lab, 17).forEach((ln, li) => {
+          const t = document.createElementNS(svgNS, 'text');
+          t.setAttribute('x', cx); t.setAttribute('y', innerH + 18 + li * 13);
+          t.setAttribute('text-anchor', 'middle');
+          t.setAttribute('fill', palette.muted);
+          t.setAttribute('font-family', 'Inter, sans-serif');
+          t.setAttribute('font-size', '10.2');
+          t.textContent = ln;
+          g.appendChild(t);
+        });
+      });
+    }
+
+    // Legend below SVG inside mount
+    const card = mount.closest('.chart-card');
+    const legendEl = card ? card.querySelector('.chart-legend') : null;
+    if (legendEl){
+      legendEl.innerHTML = series.map((s, si) => {
+        const c = s.color || fallbackColors[si % fallbackColors.length];
+        return '<span class="legend-item"><span class="legend-dot" style="background:' + c + '"></span>' + s.name + '</span>';
+      }).join('');
+    }
+  }
+
+  function renderAllCharts(){
+    chartsList.forEach(chart => {
+      const card = document.querySelector('.chart-card[data-chart-id="'+chart.id+'"]');
+      const activeBtn = card ? card.querySelector('.scenario-btn.active') : null;
+      const scenarioKey = activeBtn ? activeBtn.getAttribute('data-scenario') : '';
+      renderChartCard(chart, scenarioKey === 'all' ? '' : scenarioKey);
+    });
+  }
+
+  // Wire scenario buttons on cards
+  document.querySelectorAll('.chart-card .scenario-btn').forEach(btn => {
+    btn.addEventListener('click', function(){
+      const card = this.closest('.chart-card');
+      if (!card) return;
+      card.querySelectorAll('.scenario-btn').forEach(b => b.classList.remove('active'));
+      this.classList.add('active');
+      const id = card.getAttribute('data-chart-id');
+      const chart = chartsList.find(c => c.id === id);
+      const key = this.getAttribute('data-scenario');
+      if (chart) renderChartCard(chart, key === 'all' ? '' : key);
+    });
+  });
+
+  renderAllCharts();
+  let resizeTimer;
+  window.addEventListener('resize', () => {
+    clearTimeout(resizeTimer);
+    resizeTimer = setTimeout(renderAllCharts, 180);
+  });
+})();
+</script>
+</body>
+</html>
