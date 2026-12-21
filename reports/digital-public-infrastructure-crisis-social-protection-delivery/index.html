@@ -1,0 +1,1627 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Digital Public Infrastructure as Crisis Infrastructure | H Heuristics Digital Reports</title>
+<meta name="description" content="When floods, heatwaves, food-price spikes, and macroeconomic shocks overlap, paper-based welfare bureaucracies deliver aid months after households have already liquidated productive assets. Pre-positioned Digital Public Infrastructure—interoperable identity, instant payments, and consent-based data exchange—compresses emergency disbursement from months to days while curbing leakage and exclusion.">
+<meta name="author" content="Hunter Hughes, Founder, H Heuristics">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;700&family=Inter:wght@400;500;600;700;800&family=Source+Serif+4:ital,opsz,wght@0,18..72,400;0,18..72,500;0,18..72,600;0,18..72,700;1,18..72,400&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg-paper: #FAF8F4;
+  --bg-surface: #FFFFFF;
+  --bg-tint: #F2EFE9;
+  --ink: #14181F;
+  --ink-secondary: #4A5568;
+  --ink-muted: #6E7681;
+  --rule: #D8D3C8;
+  --accent: #8B1E2D;
+  --accent-2: #0F4C5C;
+  --accent-3: #B57B2B;
+  --accent-soft: #F6ECEE;
+  --radius: 4px;
+  --shadow: 0 1px 3px rgba(20,24,31,0.06), 0 1px 2px rgba(20,24,31,0.04);
+  --shadow-lg: 0 8px 24px rgba(20,24,31,0.08);
+  --max-width: 1200px;
+  --rail-width: 240px;
+  --reading-measure: 68ch;
+  --top-strip: 4px;
+}
+
+html { box-sizing: border-box; height: 100%; }
+*, *::before, *::after { box-sizing: inherit; }
+
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg-paper);
+  color: var(--ink);
+  font-family: "Source Serif 4", Georgia, "Times New Roman", Times, serif;
+  font-size: 17px;
+  line-height: 1.72;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+:root.dark-mode, body.dark-mode {
+  --bg-paper: #0B0C0F;
+  --bg-surface: #111318;
+  --bg-tint: #181A20;
+  --ink: #F2EFE9;
+  --ink-secondary: #B9BFC9;
+  --ink-muted: #8A909A;
+  --rule: #2A2D35;
+  --accent: #C46A7A;
+  --accent-2: #5FA8B8;
+  --accent-3: #D9A45E;
+  --accent-soft: #2A1A20;
+}
+
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+/* Top strip */
+.top-strip {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  height: var(--top-strip);
+  background: var(--accent);
+  z-index: 1000;
+}
+
+/* Header */
+.site-header {
+  position: sticky;
+  top: var(--top-strip);
+  z-index: 900;
+  background: var(--bg-surface);
+  border-bottom: 1px solid var(--rule);
+}
+
+.header-inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 10px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.brand {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ink);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.brand-mark {
+  width: 16px; height: 16px;
+  background: var(--accent);
+  border-radius: 2px;
+}
+
+.report-meta {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ink-secondary);
+  white-space: nowrap;
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.reading-pill {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-secondary);
+  padding: 4px 10px;
+  border: 1px solid var(--rule);
+  border-radius: 999px;
+  background: var(--bg-surface);
+}
+
+.btn-print {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-secondary);
+  padding: 4px 10px;
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  background: var(--bg-surface);
+  cursor: pointer;
+}
+.btn-print:hover { border-color: var(--ink); color: var(--ink); }
+
+.mode-toggle {
+  width: 32px; height: 32px;
+  border: 1px solid var(--rule);
+  border-radius: 50%;
+  background: var(--bg-surface);
+  cursor: pointer;
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0;
+}
+.mode-toggle svg { width: 14px; height: 14px; fill: var(--ink-secondary); }
+
+.progress-wrap {
+  position: relative;
+  height: 3px;
+  background: var(--rule);
+  width: 100%;
+}
+.progress-bar {
+  position: absolute;
+  top: 0; left: 0;
+  height: 100%;
+  background: var(--accent);
+  width: 0%;
+  transform-origin: left;
+}
+
+/* Hero */
+.hero {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 56px 20px 40px;
+}
+
+.eyebrow {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin: 0 0 6px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.report-id {
+  font-family: IBM Plex Mono, monospace;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--ink-secondary);
+  background: var(--bg-tint);
+  padding: 2px 8px;
+  border-radius: 3px;
+  border: 1px solid var(--rule);
+}
+
+h1 {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: clamp(30px, 5vw, 44px);
+  font-weight: 700;
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+  margin: 10px 0 14px;
+}
+
+.subtitle {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: clamp(18px, 2.5vw, 24px);
+  font-style: italic;
+  font-weight: 500;
+  line-height: 1.4;
+  color: var(--ink-secondary);
+  margin: 0 0 18px;
+}
+
+.dek {
+  font-size: 18px;
+  line-height: 1.55;
+  color: var(--ink-secondary);
+  margin: 0 0 22px;
+  max-width: var(--reading-measure);
+}
+
+.hero-meta {
+  display: flex;
+  align-items: baseline;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+
+.author-line {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ink);
+  letter-spacing: 0.02em;
+}
+
+.date-line, .doi-badge {
+  font-family: IBM Plex Mono, monospace;
+  font-size: 11px;
+  color: var(--ink-muted);
+}
+
+.doi-badge {
+  font-weight: 700;
+  color: var(--accent-2);
+  border: 1px solid var(--rule);
+  padding: 2px 8px;
+  border-radius: 3px;
+  background: var(--bg-surface);
+}
+
+.keywords {
+  margin-top: 16px;
+  padding-top: 16px;
+  border-top: 1px solid var(--rule);
+}
+
+.keywords-label {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  display: block;
+  margin-bottom: 6px;
+}
+
+.keyword-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  list-style: none;
+  margin: 0; padding: 0;
+}
+
+.keyword-list li {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-secondary);
+  border: 1px solid var(--rule);
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: var(--bg-surface);
+}
+
+.hero-rule {
+  border: none;
+  border-top: 1px solid var(--rule);
+  margin: 28px 0;
+}
+
+/* Intro Band (KPI Strip + Takeaways aligned with Hero & Shell) */
+.intro-band {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* KPI Strip */
+.kpi-strip {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin-bottom: 32px;
+}
+
+.kpi-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  padding: 18px 16px;
+}
+
+.kpi-label {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  display: block;
+  margin-bottom: 6px;
+}
+
+.kpi-value {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 1.1;
+  color: var(--ink);
+  letter-spacing: -0.02em;
+  display: block;
+}
+
+.kpi-unit {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--ink-secondary);
+  display: block;
+  margin-top: 2px;
+}
+
+.kpi-source {
+  font-family: IBM Plex Mono, monospace;
+  font-size: 9px;
+  color: var(--ink-muted);
+  margin-top: 8px;
+  line-height: 1.4;
+}
+
+/* Takeaways */
+.takeaways {
+  background: var(--bg-surface);
+  border: 1px solid var(--rule);
+  border-left: 4px solid var(--accent);
+  border-radius: 0 var(--radius) var(--radius) 0;
+  padding: 24px;
+  margin-bottom: 32px;
+}
+
+.takeaways-head {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin: 0 0 16px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.takeaways-list {
+  list-style: none;
+  margin: 0; padding: 0;
+  counter-reset: takeaway;
+}
+
+.takeaways-list li {
+  counter-increment: takeaway;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--rule);
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+}
+
+.takeaways-list li:last-child { border-bottom: none; }
+
+.takeaway-num {
+  font-family: IBM Plex Mono, monospace;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--ink-muted);
+  min-width: 20px;
+}
+
+.takeaway-text {
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--ink-secondary);
+}
+
+/* Layout */
+.shell {
+  max-width: 1360px;
+  margin: 0 auto;
+  padding: 0 24px 80px;
+  display: grid;
+  grid-template-columns: var(--rail-width) minmax(0, 760px) var(--rail-width);
+  justify-content: center;
+  gap: 36px;
+  align-items: start;
+}
+
+@media (max-width: 1180px) {
+  .shell {
+    max-width: var(--max-width);
+    grid-template-columns: var(--rail-width) minmax(0, 1fr);
+  }
+}
+
+.main {
+  min-width: 0;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.prose {
+  max-width: var(--reading-measure);
+}
+
+.full-bleed {
+  max-width: 100%;
+}
+
+/* Rail */
+.contents-rail {
+  position: sticky;
+  top: calc(var(--top-strip) + 90px);
+  height: fit-content;
+}
+
+.contents-head {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  margin: 0 0 14px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--rule);
+}
+
+.contents-nav {
+  list-style: none; margin: 0; padding: 0;
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.contents-nav li { margin-bottom: 8px; }
+.contents-nav a {
+  color: var(--ink-secondary);
+  text-decoration: none;
+  border-left: 2px solid transparent;
+  padding-left: 8px;
+  display: block;
+}
+.contents-nav a:hover { color: var(--ink); }
+.contents-nav a.active {
+  color: var(--accent);
+  border-left-color: var(--accent);
+  font-weight: 600;
+}
+
+.contents-foot {
+  margin-top: 24px;
+  padding-top: 16px;
+  border-top: 1px solid var(--rule);
+}
+
+.progress-pill {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent);
+  display: block;
+  margin-bottom: 6px;
+}
+
+.progress-meter {
+  height: 6px;
+  background: var(--rule);
+  border-radius: 3px;
+  overflow: hidden;
+}
+.progress-fill {
+  height: 100%;
+  background: var(--accent);
+  width: 0%;
+}
+
+/* Sections */
+.report-section {
+  margin-bottom: 56px;
+  scroll-margin-top: 110px;
+}
+
+.section-head {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.section-kicker {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+}
+
+h2 {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: clamp(24px, 3vw, 32px);
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+  margin: 0;
+}
+
+h3 {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 19px;
+  font-weight: 600;
+  line-height: 1.35;
+  color: var(--ink);
+  margin: 26px 0 10px;
+}
+
+p { margin: 0 0 18px; }
+p:last-child { margin-bottom: 0; }
+
+.drop-cap::first-letter {
+  float: left;
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 52px;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--accent);
+  padding: 4px 10px 2px 0;
+  margin-right: 8px;
+}
+
+/* Pull quote */
+.pull-quote {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 22px;
+  font-style: italic;
+  font-weight: 500;
+  line-height: 1.4;
+  color: var(--ink);
+  border-left: 3px solid var(--accent);
+  padding-left: 18px;
+  margin: 30px 0;
+  max-width: var(--reading-measure);
+}
+
+.pull-quote cite {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-style: normal;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  display: block;
+  margin-top: 8px;
+}
+
+/* Callout */
+.callout {
+  background: var(--bg-tint);
+  border: 1px solid var(--rule);
+  border-left: 4px solid var(--accent-2);
+  border-radius: var(--radius);
+  padding: 18px 22px;
+  margin: 28px 0;
+  font-size: 15px;
+  line-height: 1.55;
+  color: var(--ink-secondary);
+}
+
+/* Tables */
+.data-table-wrap {
+  overflow-x: auto;
+  margin: 24px 0;
+}
+
+.data-table {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 13px;
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.data-table th {
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  font-size: 10px;
+  color: var(--ink-muted);
+  padding: 10px 12px;
+  border-bottom: 2px solid var(--ink);
+  background: var(--bg-tint);
+}
+
+.data-table td {
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--rule);
+  color: var(--ink);
+}
+
+.data-table tr:nth-child(even) td { background: var(--bg-paper); }
+.data-table tr:hover td { background: var(--accent-soft); }
+
+.tnum { font-variant-numeric: tabular-nums; }
+
+/* Charts */
+.chart-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  padding: 22px;
+  margin: 30px 0;
+  page-break-inside: avoid;
+}
+
+.chart-head {
+  margin-bottom: 14px;
+}
+
+.chart-title {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--ink);
+  margin: 0 0 4px;
+}
+
+.chart-sub {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 12px;
+  color: var(--ink-secondary);
+  margin: 0;
+}
+
+.chart-scenarios {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 14px;
+  flex-wrap: wrap;
+}
+
+.scenario-btn {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-secondary);
+  background: var(--bg-surface);
+  border: 1px solid var(--rule);
+  border-radius: 999px;
+  padding: 4px 12px;
+  cursor: pointer;
+}
+.scenario-btn.active {
+  background: var(--accent);
+  color: #fff;
+  border-color: var(--accent);
+}
+.scenario-btn:hover:not(.active) { border-color: var(--ink); color: var(--ink); }
+
+.chart-mount {
+  position: relative;
+  width: 100%;
+  min-height: 320px;
+  margin-bottom: 10px;
+}
+
+.chart-svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+  font-family: IBM Plex Mono, monospace;
+}
+
+.chart-source {
+  font-family: IBM Plex Mono, monospace;
+  font-size: 10px;
+  color: var(--ink-muted);
+  line-height: 1.5;
+}
+
+.chart-legend {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 10px;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  color: var(--ink-secondary);
+}
+
+.legend-dot {
+  width: 8px; height: 8px;
+  border-radius: 50%;
+}
+
+.tooltip {
+  position: absolute;
+  pointer-events: none;
+  font-family: IBM Plex Mono, monospace;
+  font-size: 11px;
+  background: rgba(20,24,31,0.9);
+  color: #fff;
+  padding: 6px 10px;
+  border-radius: 4px;
+  border: 1px solid rgba(255,255,255,0.2);
+  white-space: nowrap;
+  opacity: 0;
+  transition: opacity 0.15s;
+  z-index: 50;
+  transform: translate(-50%, -100%);
+}
+.tooltip.show { opacity: 1; }
+
+/* Spillover */
+.spillover-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin: 28px 0;
+}
+@media (max-width: 720px) {
+  .spillover-grid { grid-template-columns: 1fr; }
+}
+
+.spill-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  padding: 18px;
+  page-break-inside: avoid;
+}
+
+.spill-order {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  display: block;
+  margin-bottom: 8px;
+}
+
+.spill-card h4 {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 16px;
+  font-weight: 600;
+  margin: 0 0 8px;
+  color: var(--ink);
+}
+
+.spill-card p {
+  font-size: 14px;
+  margin: 0;
+  color: var(--ink-secondary);
+}
+
+/* Attribution */
+.attribution-box {
+  background: var(--bg-tint);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  padding: 20px 24px;
+  margin: 36px 0;
+  font-family: IBM Plex Mono, monospace;
+  font-size: 11px;
+  line-height: 1.7;
+  color: var(--ink-muted);
+}
+
+/* Details */
+details.methodology, details.references {
+  background: var(--bg-surface);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  margin: 24px 0;
+  page-break-inside: avoid;
+}
+
+details summary {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 16px 20px;
+  cursor: pointer;
+  list-style: none;
+  color: var(--ink);
+  border-bottom: 1px solid var(--rule);
+  outline: none;
+}
+
+details[open] summary { border-bottom-color: transparent; border-radius: var(--radius) var(--radius) 0 0; }
+
+details summary::-webkit-details-marker { display: none; }
+
+details .inner {
+  padding: 18px 20px;
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--ink-secondary);
+}
+
+details .inner p { margin: 0 0 12px; }
+details .inner p:last-child { margin-bottom: 0; }
+
+/* Page Metadata Panel */
+.metadata-panel {
+  background: var(--bg-surface);
+  border: 1px solid var(--rule);
+  border-top: 3px solid var(--accent-2);
+  border-radius: var(--radius);
+  margin: 28px 0 8px;
+  padding: 20px 24px;
+  page-break-inside: avoid;
+}
+.metadata-head {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent-2);
+  margin-bottom: 14px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--rule);
+}
+.metadata-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 12px 20px;
+}
+.meta-item {
+  font-family: 'IBM Plex Mono', ui-monospace, monospace;
+  font-size: 11px;
+  line-height: 1.5;
+}
+.meta-key {
+  display: block;
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  margin-bottom: 2px;
+}
+.meta-val {
+  color: var(--ink);
+  word-break: break-word;
+}
+.meta-val a { color: var(--accent-2); text-decoration: none; border-bottom: 1px dotted var(--rule); }
+.meta-val a:hover { border-bottom-color: var(--accent-2); }
+
+/* Footer */
+.site-footer {
+  border-top: 1px solid var(--rule);
+  margin-top: 60px;
+  padding: 36px 20px;
+}
+
+.footer-inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 12px;
+  color: var(--ink-secondary);
+}
+
+.footer-brand {
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ink);
+  margin-bottom: 10px;
+  font-size: 13px;
+}
+
+.footer-links { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
+.footer-links a { color: var(--ink-secondary); }
+.footer-links a:hover { color: var(--accent); text-decoration: underline; }
+
+.footer-note {
+  grid-column: 1 / -1;
+  margin-top: 22px;
+  padding-top: 22px;
+  border-top: 1px solid var(--rule);
+  font-size: 10px;
+  color: var(--ink-muted);
+  line-height: 1.6;
+}
+
+/* Mobile */
+@media (max-width: 960px) {
+  .shell {
+    grid-template-columns: 1fr;
+  }
+  .contents-rail { position: static; top: auto; }
+  .contents-nav { display: none; border-top: 1px solid var(--rule); padding-top: 10px; margin-top: 14px; }
+  .contents-nav.open { display: block; }
+  .contents-head {
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .contents-head::after {
+    content: "▾";
+    font-size: 10px;
+    color: var(--ink-muted);
+  }
+  .contents-head.open::after { content: "▴"; }
+  .hero { padding-top: 40px; }
+  .kpi-strip { grid-template-columns: 1fr; }
+  .footer-inner { grid-template-columns: 1fr; }
+}
+
+/* Print */
+@media print {
+  body { background: #fff; color: #000; font-size: 11.5pt; line-height: 1.5; }
+  .top-strip, .site-header, .progress-wrap, .mode-toggle, .btn-print, .contents-rail, .site-footer, .scenario-btn, details summary::after { display: none !important; }
+  .site-header { position: static; border: none; }
+  .hero { padding: 20px 0; }
+  a { color: #000; text-decoration: none; }
+  .report-section { page-break-inside: avoid; margin-bottom: 30px; }
+  .chart-card, .callout, .takeaways, .data-table-wrap, .spill-card, details { page-break-inside: avoid; }
+  h1, h2, h3 { page-break-after: avoid; }
+  .shell { grid-template-columns: 1fr; padding: 0; }
+  .main { max-width: 100%; }
+  .progress-pill, .contents-foot { display: none; }
+}
+</style>
+<link rel="canonical" href="https://digitalreports.hheuristics.com/reports/digital-public-infrastructure-crisis-social-protection-delivery/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Digital Public Infrastructure as Crisis Infrastructure | H Heuristics Digital Reports">
+<meta property="og:description" content="When floods, heatwaves, food-price spikes, and macroeconomic shocks overlap, paper-based welfare bureaucracies deliver aid months after households have already liquidated productive assets. Pre-positioned Digital Public Infrastructure—interoperable identity, instant payments, and consent-based data exchange—compresses emergency disbursement from months to days while curbing leakage and exclusion.">
+<meta property="og:url" content="https://digitalreports.hheuristics.com/reports/digital-public-infrastructure-crisis-social-protection-delivery/">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Report", "headline": "Digital Public Infrastructure as Crisis Infrastructure", "alternativeHeadline": "How Identity, Payments, and Data Rails Enable Rapid Social Protection Delivery During Overlapping Emergencies", "description": "When floods, heatwaves, food-price spikes, and macroeconomic shocks overlap, paper-based welfare bureaucracies deliver aid months after households have already liquidated productive assets. Pre-positioned Digital Public Infrastructure—interoperable identity, instant payments, and consent-based data exchange—compresses emergency disbursement from months to days while curbing leakage and exclusion.", "datePublished": "2026-12-20", "dateModified": "2026-12-20", "author": {"@type": "Person", "name": "Hunter Hughes"}, "publisher": {"@type": "Organization", "name": "H Heuristics", "url": "https://hheuristics.com"}, "url": "https://digitalreports.hheuristics.com/reports/digital-public-infrastructure-crisis-social-protection-delivery/", "keywords": "digital public infrastructure, crisis social protection, digital identity, instant payment rails, data exchange, polycrisis resilience, clean economic convergence, digital development economics", "license": "https://creativecommons.org/licenses/by/4.0/"}</script>
+</head>
+<body>
+<div class="top-strip"></div>
+
+<header class="site-header">
+  <div class="header-inner">
+    <div class="brand">
+      <span class="brand-mark"></span>
+      H HEURISTICS | DIGITAL REPORTS
+    </div>
+    <div class="report-meta">
+      December 20, 2026
+    </div>
+    <div class="header-actions">
+      <span class="reading-pill">15 min read &nbsp;·&nbsp; 3,530 words</span>
+      <button class="mode-toggle" aria-label="Toggle reading mode" id="modeToggle" title="Toggle paper/dark mode">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c-4.97 0-9 4.03-9 9s4.03 9 9 9 9-4.03 9-9-4.03-9-9-9zm0 16c-3.87 0-7-3.13-7-7s3.13-7 7-7 7 3.13 7 7-3.13 7-7 7z"/></svg>
+      </button>
+    </div>
+  </div>
+  <div class="progress-wrap"><div class="progress-bar" id="progressBar"></div></div>
+</header>
+
+<main class="hero">
+  <p class="eyebrow">Digital Governance &amp; Development Economics</p>
+  <h1>Digital Public Infrastructure as Crisis Infrastructure</h1>
+  <p class="subtitle">How Identity, Payments, and Data Rails Enable Rapid Social Protection Delivery During Overlapping Emergencies</p>
+  <p class="dek">When floods, heatwaves, food-price spikes, and macroeconomic shocks overlap, paper-based welfare bureaucracies deliver aid months after households have already liquidated productive assets. Pre-positioned Digital Public Infrastructure—interoperable identity, instant payments, and consent-based data exchange—compresses emergency disbursement from months to days while curbing leakage and exclusion.</p>
+  <div class="hero-meta">
+    <span class="author-line">Hunter Hughes, Founder, H Heuristics</span>
+    <span class="date-line">December 20, 2026</span>
+    
+  </div>
+  <div class="keywords">
+    <span class="keywords-label">Keywords</span>
+    <ul class="keyword-list"><li>digital public infrastructure</li><li>crisis social protection</li><li>digital identity</li><li>instant payment rails</li><li>data exchange</li><li>polycrisis resilience</li><li>clean economic convergence</li><li>digital development economics</li></ul>
+  </div>
+  <hr class="hero-rule">
+</main>
+
+<div class="intro-band">
+<section class="kpi-strip" aria-label="At a Glance"><div class="kpi-card"><span class="kpi-label">Unidentified Population</span><span class="kpi-value">800M</span><span class="kpi-unit">lack official ID</span><div class="kpi-source">Plus at least 2.8 billion without government-recognized digital ID for online services (World Bank ID4D 2025).</div></div><div class="kpi-card"><span class="kpi-label">Digital Crisis Reach</span><span class="kpi-value">641.9M</span><span class="kpi-unit">digital recipients</span><div class="kpi-source">80% of analyzed LMICs deployed digital payments during COVID-19 social assistance (World Bank G2Px).</div></div><div class="kpi-card"><span class="kpi-label">Rapid Launch Benchmark</span><span class="kpi-value">10</span><span class="kpi-unit">days (Novissi)</span><div class="kpi-source">Togo&#x27;s USSD program reached 920,000+ informal workers (63% women) with $34M via mobile money (World Bank).</div></div><div class="kpi-card"><span class="kpi-label">ID Gender Gap (LICs)</span><span class="kpi-value">5.1</span><span class="kpi-unit">percentage points</span><div class="kpi-source">Women in low-income countries remain less likely to hold official ID than men, down from 8.0 pp in 2021 (ID4D 2025).</div></div></section>
+
+<section class="takeaways" aria-label="Executive Takeaways"><div class="takeaways-head">Executive Takeaways</div><ol class="takeaways-list"><li><span class="takeaway-num">01</span><span class="takeaway-text">Digital Public Infrastructure (DPI)—comprising verifiable digital identity, interoperable fast-payment rails, and consent-based data exchange—functions as a macroeconomic shock absorber, allowing states to identify, verify, and pay affected households within days rather than months.</span></li><li><span class="takeaway-num">02</span><span class="takeaway-text">Global emergency benchmarks validate the speed and scale advantage: 80% of countries analyzed by the World Bank used digital payments during the COVID-19 response (reaching 641.9 million recipients digitally), while Togo&#x27;s USSD-based Novissi program launched in 10 days to disburse $34 million to over 920,000 informal workers—63% of them women.</span></li><li><span class="takeaway-num">03</span><span class="takeaway-text">Closing the remaining inclusion gap is urgent: the World Bank&#x27;s 2025 ID4D Global Dataset shows roughly 800 million people still lack official ID, at least 2.8 billion lack government-recognized digital ID for online transactions, and women in low-income countries remain 5.1 percentage points less likely to hold an ID than men.</span></li><li><span class="takeaway-num">04</span><span class="takeaway-text">Open-protocol digital public goods (such as MOSIP for identity and X-Road for data exchange), paired with offline fallback channels, privacy-by-design data safeguards, and pre-arranged shock-responsive fiscal triggers, prevent emergency digitalization from hardening into exclusion or vendor lock-in.</span></li></ol></section>
+</div>
+
+<div class="shell">
+  <aside class="contents-rail">
+    <div class="contents-head" id="contentsHead" role="button" tabindex="0" aria-expanded="false" aria-controls="contentsNav">
+      Contents
+      <span class="progress-pill" id="railProgress">0%</span>
+    </div>
+    <ul class="contents-nav" id="contentsNav"><li><a href="#s1"><span class="toc-num">01</span> The Latency Penalty in Traditional Crisis Relief</a></li>
+<li><a href="#s2"><span class="toc-num">02</span> The Three Rails of Crisis-Ready Digital Public Infrastructure</a></li>
+<li><a href="#s3"><span class="toc-num">03</span> Evidence From Overlapping Emergencies: Speed, Reach, and Leakage</a></li>
+<li><a href="#s4"><span class="toc-num">04</span> Exclusion Risks, Offline Fallbacks, and Trust Architecture</a></li>
+<li><a href="#s5"><span class="toc-num">05</span> Fiscal Economics: Anticipatory Triggers and Open-Protocol Savings</a></li>
+<li><a href="#s6"><span class="toc-num">06</span> Governance Blueprint for Interoperable Crisis Rails</a></li>
+<li><a href="#spillovers"><span class="toc-num">A1</span> Spillover Matrix</a></li>
+<li><a href="#attribution"><span class="toc-num">A2</span> Attribution &amp; Sources</a></li></ul>
+    <div class="contents-foot">
+      <div class="progress-meter"><div class="progress-fill" id="railFill"></div></div>
+    </div>
+  </aside>
+
+  <div class="main">
+    <section class="report-section" id="s1"><div class="section-kicker">Section 01</div><h2>The Latency Penalty in Traditional Crisis Relief</h2><h3>Why Aid Arrives After the Damage Is Irreversible</h3>
+<p class="drop-cap">In disaster economics, timing is not an administrative footnote; it is the difference between temporary disruption and permanent impoverishment. When a cyclone inundates coastal farmland, a heatwave collapses informal urban construction wages, or a global grain shock doubles staple food prices, low-income households face an immediate liquidity cliff. Without rapid cash transfers within the first two to four weeks, families are forced into irreversible coping strategies: selling breeding livestock at distressed prices, pulling children out of school, skipping prenatal nutrition, or borrowing from informal moneylenders at punitive monthly interest rates. Once those assets are liquidated, a household&#x27;s post-crisis earnings trajectory can remain depressed for a decade.</p>
+<p>Traditional social protection bureaucracies were never engineered for overlapping, high-frequency shocks. Built around paper registries, periodic household censuses updated every five to ten years, and over-the-counter physical cash distribution at district offices, legacy safety nets routinely take three to nine months to identify newly vulnerable informal workers, verify eligibility, procure cash-in-transit logistics, and disburse relief. Worse, paper registries capture only the <em>chronically</em> poor who qualified during the last survey cycle—missing the much larger &quot;missing middle&quot; of informal urban traders, gig workers, and near-poor smallholders who fall below the poverty line only when overlapping climate and price shocks hit simultaneously.</p>
+<h3>Reframing Digital Public Infrastructure as Core Crisis Hardware</h3>
+<p>The structural answer to this latency penalty is <strong>Digital Public Infrastructure (DPI)</strong>—society-scale digital rails for verifiable identity, instant interoperable payments, and consent-based data exchange. Too often, finance ministries classify DPI as a back-office e-government upgrade or a fintech convenience for urban consumers. In an era of compounding climate volatility, sovereign debt stress, and commodity shocks, that framing understates its macroeconomic role. Pre-positioned DPI is physical-grade <strong>crisis infrastructure</strong>, analogous to flood levees or strategic grain reserves: its highest economic return occurs precisely during tail-risk emergencies when legacy institutions clog or fail.</p>
+<div class="data-table-wrap"><table class="data-table"><thead><tr><th>Delivery Bottleneck</th><th>Legacy Paper-Based Relief</th><th>Crisis-Ready DPI Stack</th><th>Operational Impact Under Compound Shocks</th></tr></thead><tbody><tr><td>Beneficiary Identification</td><td>Static 5- to 10-year household census; informal workers invisible</td><td>Foundational digital ID + dynamic social registry + USSD self-enrollment</td><td>Newly affected informal households verified in minutes rather than months</td></tr><tr><td>Eligibility &amp; Deduplication</td><td>Manual cross-checks across siloed ministries; high ghost-beneficiary risk</td><td>Federated X-Road-style data exchange querying tax, utility, and telecom signals</td><td>Eliminates duplicate claims while expanding horizontal coverage rapidly</td></tr><tr><td>Cash Disbursement</td><td>Physical cash convoys, district queues, and paper vouchers</td><td>Interoperable instant payments (bank + mobile money + postal wallets)</td><td>Direct-to-account transfers arrive in hours with minimal physical-contact risk</td></tr><tr><td>Shock Responsiveness</td><td>Ex-post budget reallocations after humanitarian damage peaks</td><td>Pre-agreed parametric meteorological triggers linked to automated payroll rails</td><td>Shifts relief from reactive disaster recovery to anticipatory protection</td></tr></tbody></table></div>
+<p>Within the H Heuristics framework, deploying DPI as crisis infrastructure sits at the core of <strong>Polycrisis Resilience</strong>—a named compound concept building on Edgar Morin&#x27;s <em>polycrisis</em> and C.S. Holling&#x27;s <em>resilience</em>—and advances <strong>Clean Economic Convergence</strong> (<em>Clean Convergence</em>, originated by Hunter Hughes in H Heuristics Report No. 69, November 26, 2026; DOI: <code>10.6084/m9.figshare.35136100</code>). Just as distributed clean energy allows developing economies to leapfrog brittle fossil grids, open-protocol DPI lets states build fast, accountable, shock-responsive safety nets without spending decades replicating costly twentieth-century brick-and-mortar bureaucracies.</p>
+<blockquote class="pull-quote">A cash transfer that arrives in week two prevents a family from selling its livestock; the exact same dollar arriving in month six merely subsidizes permanent destitution.</blockquote></section>
+<section class="report-section" id="s2"><div class="section-kicker">Section 02</div><h2>The Three Rails of Crisis-Ready Digital Public Infrastructure</h2><h3>Rail One: Verifiable Foundational Digital Identity</h3>
+<p>Every rapid social protection response begins with a deceptively simple question: <em>who is this person, and have they already been paid?</em> Without a trusted, deduplicated identity layer, emergency cash programs face an agonizing trade-off between speed and integrity—either relaxing verification and absorbing severe fraud and ghost-beneficiary leakage, or enforcing manual paperwork that excludes the poorest citizens. Foundational digital ID systems—exemplified by India&#x27;s Aadhaar and open-source platforms such as the Modular Open Source Identity Platform (MOSIP), already deployed across 11 countries according to World Bank tracking—solve this bottleneck by separating identity authentication from any single ministry or commercial bank.</p>
+<p>When a foundational ID supports lightweight remote verification (including USSD one-time passcodes and offline-capable QR credentials), an emergency agency can authenticate millions of applicants per week without assembling crowds at flooded municipal offices. Yet coverage gaps remain stark. The World Bank&#x27;s <em>2025 ID4D Global Dataset</em> estimates that roughly <strong>800 million people</strong> worldwide still lack any official legal ID—more than half of them children and over half concentrated in Sub-Saharan Africa—while <strong>at least 2.8 billion people</strong> lack access to a government-recognized digital ID capable of secure online transactions. Closing that baseline gap before a crisis strikes is the single highest-leverage investment in disaster preparedness.</p>
+<h3>Rail Two: Interoperable Instant Payment Rails</h3>
+<p>Identity alone cannot put food on a table if the state lacks a fast, low-cost rail to move money into citizens&#x27; hands. Traditional government-to-person (G2P) welfare programs historically locked beneficiaries into a single state-owned bank or cash-disbursement contractor, creating long queues, liquidity bottlenecks at rural branches, and high withdrawal fees. Modern <strong>G2P 3.0</strong> payment rails invert that model through <strong>customer-choice interoperability</strong>: the treasury pushes funds to a recipient&#x27;s ID-linked financial address (a bank account, mobile money wallet, or microfinance account), and an open instant-payment switch clears the transfer in seconds across competing providers.</p>
+<p>The scale of these rails has expanded dramatically. Alongside bank-led fast-payment systems such as Brazil&#x27;s Pix and India&#x27;s Unified Payments Interface (UPI), mobile money wallets processed more than <strong>$2 trillion</strong> in annual transaction volume globally in 2025 (GSMA <em>State of the Industry Report on Mobile Money 2026</em>). In low-income economies where commercial bank branch density remains below five branches per 100,000 adults, connecting treasury disbursement systems directly to interoperable mobile-money switches transforms corner shops and village airtime kiosks into a nationwide emergency cash-out network.</p>
+<h3>Rail Three: Consent-Based Data Exchange and Dynamic Registries</h3>
+<p>The third and least understood rail of crisis DPI is <strong>interoperable data exchange</strong>—secure, audited protocols (such as Estonia&#x27;s open-source X-Road architecture, now adopted by 22 countries) that allow separate government agencies to verify eligibility attributes without pooling sensitive citizen records into a single vulnerable megadatabase. During an overlapping crisis, static poverty registries quickly go stale: a flood hits a previously non-poor coastal district, or a fuel-price shock pushes urban minibus drivers into food insecurity overnight.</p>
+<figure class="chart-card" id="chart-dpi_disbursement_speed" data-chart-id="dpi_disbursement_speed"><div class="chart-head"><h3 class="chart-title">Emergency cash transfer latency by infrastructure readiness</h3><p class="chart-sub">Illustrative median days from shock onset to first household receipt. Modeled H Heuristics scenario.</p></div><div class="chart-mount" data-chart-id="dpi_disbursement_speed"></div><div class="chart-legend" id="legend-dpi_disbursement_speed"></div><p class="chart-source">Illustrative H Heuristics scenario model informed by World Bank G2Px, Togo Novissi (10-day launch), and ID4D benchmarks. Not official statistics.</p></figure>
+<p>Consent-based data exchange enables <strong>dynamic social registries</strong> that cross-reference foundational IDs against utility billing, agricultural cooperatives, municipal flood maps, and anonymized telecom activity to expand eligibility horizontally in real time. Instead of sending enumerators door-to-door during a hurricane or pandemic lockdown, ministries query existing administrative and geospatial datasets under strict purpose-limitation rules, cutting intake latency from months to days.</p>
+<blockquote class="pull-quote">Identity verifies the citizen, instant payments move the liquidity, and federated data exchange finds the newly vulnerable—remove any one rail, and emergency relief reverts to slow, leaky crisis improvisation.</blockquote></section>
+<section class="report-section" id="s3"><div class="section-kicker">Section 03</div><h2>Evidence From Overlapping Emergencies: Speed, Reach, and Leakage</h2><h3>Lessons From the Global COVID-19 Stress Test</h3>
+<p>The largest natural experiment in crisis social protection history occurred between 2020 and 2021, when governments across low- and middle-income countries raced to cushion households against simultaneous health, employment, and supply-chain shocks. According to the World Bank&#x27;s <em>The Role of Digital in the COVID-19 Social Assistance Response</em> (G2Px), an estimated <strong>1.7 billion people</strong> in developing economies received emergency social assistance by May 2021—and in most regions, more than half had never previously received a government cash transfer.</p>
+<p>The divergence between countries with pre-existing DPI and those without was stark. Roughly <strong>80% of analyzed countries</strong> deployed digital payments for at least one new or expanded emergency program, reaching <strong>641.9 million recipients</strong> digitally (218.3 million excluding China and India). Countries with high pre-crisis coverage of digitized ID records, interoperable payment accounts, and linked administrative databases processed more than one million applications per week and delivered initial cash transfers within days to weeks. By contrast, at least 11 countries lacking sufficient digital ID and database assets had to deploy local officials for manual field registration—delaying relief by months while elevating administrative costs and exclusion errors.</p>
+<h3>Country Benchmarks: Togo, India, and Brazil</h3>
+<p>Three contrasting operational models illustrate how different combinations of DPI rails perform under acute stress:</p>
+<ul>
+<li><strong>Togo&#x27;s <em>Novissi</em> (Leapfrogging Without a Social Registry):</strong> Facing lockdowns with no comprehensive poverty registry and only 30% national ID coverage, Togo designed an end-to-end digital cash transfer program from scratch in <strong>10 days</strong>. Citizens dialed a simple USSD code (<code><em>855#</code>) on basic feature phones—requiring zero smartphone or internet access—authenticated via the national voter registry (86% adult coverage), and were prioritized using satellite imagery and anonymized mobile-phone data. With a total spend of <strong>$34 million</strong>, </em>Novissi* reached <strong>over 920,000 poor and vulnerable individuals</strong> (roughly 25% of Togo&#x27;s adult population), <strong>63% of whom were women</strong>, paying directly into mobile money wallets.</li>
+<li><strong>India&#x27;s JAM Trinity (Scale at Marginal Cost):</strong> Having pre-built Aadhaar (digital ID), Jan Dhan (basic bank accounts), and mobile connectivity over the prior decade, India&#x27;s Pradhan Mantri Garib Kalyan Yojana (PMGKY) disbursed direct benefit transfers to hundreds of millions of women&#x27;s bank accounts and rural households within weeks of lockdown—avoiding intermediate cash-handling layers that historically drained substantial shares of public subsidies.</li>
+<li><strong>Brazil&#x27;s <em>Auxílio Emergencial</em> (Rapid Horizontal Expansion):</strong> By linking its tax registry, <em>Cadastro Único</em> social database, and digital bank accounts through a dedicated mobile onboarding flow, Brazil scaled emergency transfers rapidly enough that World Bank poverty analyses documented a measurable <em>reduction</em> in extreme poverty even amid a sharp macroeconomic contraction.</li>
+</ul>
+<figure class="chart-card" id="chart-delivery_cost_leakage_stack" data-chart-id="delivery_cost_leakage_stack"><div class="chart-head"><h3 class="chart-title">Fiscal overhead &amp; leakage per $100 of emergency relief disbursed</h3><p class="chart-sub">Illustrative non-beneficiary cost and leakage share (% of gross emergency spend). Modeled H Heuristics scenario.</p></div><div class="chart-mount" data-chart-id="delivery_cost_leakage_stack"></div><div class="chart-legend" id="legend-delivery_cost_leakage_stack"></div><p class="chart-source">Illustrative H Heuristics scenario model informed by World Bank G2Px, IMF digital G2P, and ID4D analyses. Not official statistics.</p></figure>
+<h3>Cutting Administrative Overhead and Leakage</h3>
+<p>As the illustrative cost-and-leakage decomposition above highlights, manual cash-in-transit programs suffer a double fiscal penalty: high logistical delivery overhead (often 10% to 18% of transfer value in remote regions) plus substantial leakage through ghost beneficiaries, duplicate enrollments, and informal &quot;facilitation fees&quot; charged by local intermediaries. Within <strong>Digital Development Economics</strong>, interoperable DPI compresses both losses simultaneously—directing 92 to 97 cents of every emergency fiscal dollar straight into verifiable household accounts while generating an immutable audit trail that strengthens donor and taxpayer confidence during rapid-disbursement emergencies.</p>
+<blockquote class="pull-quote">Togo&#x27;s ten-day Novissi launch proved that low-income states do not need universal smartphones or decades-old welfare bureaucracies to deliver fast, targeted relief—only a clean ID anchor, a USSD rail, and interoperable mobile money.</blockquote></section>
+<section class="report-section" id="s4"><div class="section-kicker">Section 04</div><h2>Exclusion Risks, Offline Fallbacks, and Trust Architecture</h2><h3>The Dual Hazard: Exclusion by Design and Infrastructure Failure</h3>
+<p>Enthusiasm for digital crisis rails carries a dangerous blind spot: when poorly designed, digital-only social protection can systematically exclude the exact households most vulnerable to overlapping emergencies. The World Bank&#x27;s <em>2025 ID4D Global Dataset</em> underscores the structural nature of this risk. Women in low-income countries remain <strong>5.1 percentage points</strong> less likely than men to possess official identification (down from an 8.0-percentage-point gap in 2021, but still translating into tens of millions of excluded women). Adults with primary schooling or less, rural residents, displaced persons, and people with disabilities face compounded barriers: 46% of unidentified adults in low-income countries cite documentary prerequisites, 44% cite distance to registration offices, and 40% cite prohibitive fees.</p>
+<p>During a compound disaster, technical fragility compounds demographic exclusion. A cyclone that flattens cell towers disables smartphone apps; a regional blackout drains point-of-sale terminals and knocks mobile-money agents offline; and biometric fingerprint scanners routinely fail for manual agricultural laborers and elderly citizens whose fingerprints are worn. If an emergency cash program mandates online-only smartphone registration or single-modality biometric authentication with no human override, the state inadvertently converts a technology upgrade into an exclusionary wall.</p>
+<h3>Engineering Inclusive, Fault-Tolerant Crisis Rails</h3>
+<p>Preventing digital exclusion requires treating <strong>accessibility, offline resilience, and grievance redress</strong> as non-negotiable engineering specifications rather than post-launch patches:</p>
+<ol>
+<li><strong>Multi-channel, feature-phone-first intake:</strong> Every emergency enrollment and balance-check flow must operate seamlessly over USSD (<code><em>code#</code>) and voice IVR in local languages—following Togo&#x27;s </em>Novissi* precedent—so households without smartphones or mobile data remain fully reachable.</li>
+<li><strong>Multi-modal authentication with human fallback:</strong> Digital ID rails should support offline verifiable QR credentials, PIN/OTP verification, and assisted local-agent authentication alongside biometrics, ensuring worn fingerprints or temporary connectivity loss never block an eligible family from receiving food assistance.</li>
+<li><strong>Agent liquidity and solar continuity:</strong> Digital transfers fail at the &quot;last 100 meters&quot; if rural cash-out agents run out of physical liquidity or electricity during a flood or blackout. Coupling crisis DPI with distributed solar-powered telecom hubs and pre-positioned central-bank liquidity lines for rural agent networks keeps digital value convertible into local food and fuel.</li>
+<li><strong>Independent grievance redress and data safeguards:</strong> World Bank empirical analysis (<em>Digital Payments and the COVID-19 Shock</em>) finds that robust data-enabler rules and statutory data safeguards are associated with <strong>+6.6 to +8.8 percentage points</strong> higher digital payment adoption. Citizens will not register for crisis registries if they fear surveillance, arbitrary benefit cutoffs, or commercial data resale.</li>
+</ol>
+<figure class="chart-card" id="chart-dpi_crisis_coverage_pathways" data-chart-id="dpi_crisis_coverage_pathways"><div class="chart-head"><h3 class="chart-title">Effective crisis coverage diverges sharply under inclusive DPI</h3><p class="chart-sub">Share of shock-affected vulnerable households reached within 14 days (%). Modeled H Heuristics scenario.</p></div><div class="chart-scenarios"><button type="button" class="scenario-btn active" data-scenario="all">All Scenarios</button><button type="button" class="scenario-btn" data-scenario="legacy">Legacy Paper Nets</button><button type="button" class="scenario-btn" data-scenario="inclusive_dpi">Inclusive Open DPI</button></div><div class="chart-mount" data-chart-id="dpi_crisis_coverage_pathways"></div><div class="chart-legend" id="legend-dpi_crisis_coverage_pathways"></div><p class="chart-source">Illustrative H Heuristics scenario model informed by World Bank ID4D 2025, G2Px, and GSMA benchmarks. Not official statistics.</p></figure>
+<h3>Privacy-by-Design as an Operational Asset</h3>
+<p>In fragile and politically polarized settings, strong privacy architecture is not a regulatory luxury that slows down crisis response—it is what makes citizens willing to enroll in peacetime. Federated data exchange (where agencies query narrow yes/no eligibility assertions rather than copying entire citizen dossiers), minimal data collection, cryptographic audit logs showing every agency access, and enforceable purpose-limitation laws ensure that emergency data links sunset cleanly once a shock subsides.</p>
+<blockquote class="pull-quote">Digital-only relief without USSD access, offline credentials, and rapid human grievance redress does not eliminate crisis vulnerability—it merely shifts the burden onto the poorest, least connected households.</blockquote></section>
+<section class="report-section" id="s5"><div class="section-kicker">Section 05</div><h2>Fiscal Economics: Anticipatory Triggers and Open-Protocol Savings</h2><h3>From Ex-Post Crisis Borrowing to Anticipatory Fiscal Buffers</h3>
+<p>Overlapping climate, food, and macroeconomic shocks are straining sovereign budgets across emerging markets. When a major flood or drought strikes a country lacking pre-positioned DPI and shock-responsive finance, the finance ministry is forced into the most expensive form of fiscal management: emergency budget reallocations that raid capital investment, high-interest short-term domestic borrowing, and slow humanitarian appeals that arrive after household assets have already been wiped out. Within <strong>Preventive Development Economics</strong>, the macroeconomic case for crisis DPI rests on shifting public spending from high-cost ex-post recovery to low-cost <strong>anticipatory action</strong>.</p>
+<p>When interoperable identity, payment, and data rails are connected directly to pre-agreed <strong>parametric triggers</strong>—such as satellite rainfall deficits, river-gauge flood thresholds, or wet-bulb heatwave indices—emergency transfers can fire automatically 48 to 72 hours <em>before</em> peak impact or within days of shock onset. Households use anticipatory cash to evacuate livestock, reinforce roofs, stockpile clean water and staple grains, or pay for solar cold-room storage—compressing downstream reconstruction and public-health costs by multiples of the initial disbursement.</p>
+<h3>Open-Protocol Digital Public Goods vs. Proprietary Lock-In</h3>
+<p>A critical fiscal decision for developing-country governments is <em>how</em> DPI is procured. Historically, many ministries contracted proprietary, closed-source identity and payment vendors on multi-year licensing agreements that charged per-verification fees, locked citizen databases inside vendor-controlled formats, and imposed steep integration charges whenever a new social program needed to plug in. Under tight fiscal constraints, proprietary lock-in starves the exact cross-ministerial interoperability that crisis response requires.</p>
+<p>Open-protocol <strong>Digital Public Goods (DPGs)</strong>—such as MOSIP for foundational identity, Mojaloop for interoperable instant payment clearing, and X-Road for secure data exchange—dramatically lower total cost of ownership. Governments retain sovereign ownership of codebases and citizen data, nurture competitive domestic system-integrator ecosystems, and reuse the same core identity and payment rails across health, agriculture, climate adaptation, and tax administration. Within <strong>Development Multiplier Economics</strong>, this horizontal reuse turns a single capital outlay into a permanent economy-wide productivity platform.</p>
+<figure class="chart-card" id="chart-dpi_fiscal_return_index" data-chart-id="dpi_fiscal_return_index"><div class="chart-head"><h3 class="chart-title">Anticipatory DPI compounds sovereign fiscal &amp; welfare returns</h3><p class="chart-sub">Cumulative net fiscal &amp; household-welfare return index (2025 = 100). Modeled H Heuristics scenario.</p></div><div class="chart-scenarios"><button type="button" class="scenario-btn active" data-scenario="all">All Scenarios</button><button type="button" class="scenario-btn" data-scenario="expost">Ex-Post Relief</button><button type="button" class="scenario-btn" data-scenario="anticipatory">Open DPI + Triggers</button></div><div class="chart-mount" data-chart-id="dpi_fiscal_return_index"></div><div class="chart-legend" id="legend-dpi_fiscal_return_index"></div><p class="chart-source">Illustrative H Heuristics scenario model informed by World Bank Digital Progress &amp; Trends, G2Px, and IMF fiscal-resilience concepts. Not official statistics.</p></figure>
+<h3>Financing Crisis DPI Through Blended Sovereign &amp; Concessional Vehicles</h3>
+<p>Because DPI exhibits classic public-good characteristics—high upfront institutional design costs, near-zero marginal transaction costs, and massive cross-sector spillovers—<strong>Clean Development Finance</strong> and multilateral development banks are well positioned to co-finance core rails alongside domestic treasuries.</p>
+<div class="data-table-wrap"><table class="data-table"><thead><tr><th>Financing &amp; Procurement Lever</th><th>Fiscal Problem Addressed</th><th>Institutional Mechanism</th><th>Long-Run Public Finance Dividend</th></tr></thead><tbody><tr><td>Open-Protocol DPG Adoption (MOSIP / X-Road / Mojaloop)</td><td>High proprietary licensing fees &amp; vendor lock-in</td><td>Shared open-source standards + competitive local integrators</td><td>Cuts 10-year total cost of ownership by 40%–60% while preserving sovereignty</td></tr><tr><td>Pre-Arranged Contingent Credit &amp; Parametric Triggers</td><td>Slow ex-post budget reallocations &amp; emergency debt spikes</td><td>MDB catastrophe deferred drawdown options (Cat DDOs) linked to DPI payrolls</td><td>Releases liquidity in days at concessional rates before asset liquidation</td></tr><tr><td>Shared Multi-Ministry Rail Co-Funding</td><td>Siloed IT budgets duplicating ID &amp; payment builds</td><td>Treasury-led horizontal DPI fund serving health, welfare, and agriculture</td><td>Amortizes core infrastructure cost across all G2P and P2G flows</td></tr><tr><td>Targeted Inclusion &amp; Registration Grants</td><td>Last-mile rural, female, and displaced-person ID gaps</td><td>Mobile civil-registration campaigns + zero-fee foundational ID issuance</td><td>Expands verified crisis reach to the bottom two income quintiles</td></tr></tbody></table></div>
+<blockquote class="pull-quote">Every dollar invested in peacetime open-protocol DPI and anticipatory triggers saves multiples in avoided emergency borrowing, lower leakage, and preserved household tax and earnings capacity.</blockquote></section>
+<section class="report-section" id="s6"><div class="section-kicker">Section 06</div><h2>Governance Blueprint for Interoperable Crisis Rails</h2><h3>Five Institutional Pillars for Crisis-Ready DPI</h3>
+<p>Building Digital Public Infrastructure that holds up under overlapping emergencies is primarily a governance challenge, not a software challenge. As World Bank and G20 assessments emphasize, code and open protocols are the easiest layer to replicate; legal safeguards, cross-agency coordination, and inclusive last-mile operations determine whether the rails actually deliver when crises collide. Finance ministries, central banks, and social-protection agencies should anchor national crisis DPI strategies around five concrete operational pillars:</p>
+<ol>
+<li><strong>Legislate independent data protection and DPI governance before scaling:</strong> Enact statutory privacy laws, purpose-limitation mandates, and independent oversight authorities alongside foundational ID rollouts—establishing clear legal guardrails against unauthorized surveillance, commercial misuse, or arbitrary de-duplication errors.</li>
+<li><strong>Mandate open-API interoperability across banks, telcos, and ministries:</strong> Central banks should require full account-to-wallet and wallet-to-wallet interoperability under transparent, low-cost switch pricing, ensuring G2P emergency transfers land in whichever bank or mobile-money account a citizen already trusts and uses.</li>
+<li><strong>Close the foundational ID and gender gap through zero-fee, mobile registration:</strong> Pair civil registration and vital statistics (CRVS) reform with decentralized mobile enrollment drives targeting rural women, youth, and informal settlements—eliminating documentary traps and registration fees so the 800 million currently unidentified are not invisible when disasters hit.</li>
+<li><strong>Institutionalize dynamic social registries linked to parametric early-warning systems:</strong> Connect federated data-exchange layers to national meteorological, hydrological, and agricultural monitoring agencies, pre-authorizing automated horizontal expansion rules so anticipatory transfers trigger without waiting for parliamentary emergency sessions.</li>
+<li><strong>Stress-test offline fallbacks and agent liquidity annually:</strong> Run routine &quot;crisis drills&quot; simulating simultaneous grid blackouts, telecom disruptions, and flood-damaged roads—verifying that USSD intake, offline verifiable credentials, distributed solar-powered agent hubs, and rapid human grievance desks function under degraded conditions.</li>
+</ol>
+<h3>Strategic Conclusion: Speed, Dignity, and Sovereign Resilience</h3>
+<p>In a twenty-first century defined by overlapping climate extremes, food-price volatility, and tight sovereign balance sheets, the speed and integrity of a nation&#x27;s social protection rails are a first-order macroeconomic variable. Countries that treat digital identity, instant payments, and consent-based data exchange as core crisis infrastructure protect household human capital before shocks cascade into permanent poverty traps—while preserving scarce fiscal space for long-term productive investment.</p>
+<p>Paired with decentralized physical buffers such as distributed solar and community cold chains, inclusive open-protocol DPI forms the digital backbone of <strong>Clean Economic Convergence</strong> (Hunter Hughes, H Heuristics Report No. 69, November 26, 2026; DOI: <code>10.6084/m9.figshare.35136100</code>) and operationalizes <strong>Polycrisis Resilience</strong> at national scale—turning public digital rails into a durable shield for households navigating an increasingly volatile century.</p></section>
+
+
+    
+<section class="report-section" id="spillovers">
+  <div class="section-kicker">Analytical Appendix</div>
+  <h2>Multidimensional Spillover Matrix: 2nd-, 3rd-, and 4th-Order Effects</h2>
+  <p>Crisis-ready Digital Public Infrastructure generates compounding spillovers well beyond emergency cash disbursement. Below is a concise mapping of cascading household, market, and sovereign effects alongside governance guardrails.</p>
+  <div class="spillover-grid">
+    <div class="spill-card">
+      <div class="spill-order">2nd-Order · Household &amp; Human Capital</div>
+      <h4>Prevented Asset Liquidation &amp; Schooling Continuity</h4>
+      <p>Delivering emergency cash within 5 to 14 days stops families from selling breeding livestock, withdrawing children from school, or cutting maternal and infant nutrition during overlapping climate and price shocks.</p>
+    </div>
+    <div class="spill-card">
+      <div class="spill-order">3rd-Order · Financial Inclusion &amp; Local Commerce</div>
+      <h4>Peacetime Account Activation &amp; Merchant Digitization</h4>
+      <p>Emergency G2P transfers onboard hundreds of millions of first-time account holders—especially women—building permanent digital savings, credit histories, and interoperable local merchant payment ecosystems.</p>
+    </div>
+    <div class="spill-card">
+      <div class="spill-order">4th-Order · Sovereign &amp; Fiscal</div>
+      <h4>Compressed Leakage &amp; Lower Crisis-Borrowing Costs</h4>
+      <p>Auditable open-protocol rails curb ghost-beneficiary leakage, reduce reliance on expensive ex-post emergency debt, and lower donor and sovereign transaction costs across health, welfare, and agricultural programs.</p>
+    </div>
+    <div class="spill-card">
+      <div class="spill-order">Risk Guardrail · Inclusion &amp; Privacy Check</div>
+      <h4>Digital Exclusion &amp; Surveillance Drift</h4>
+      <p>Mandating smartphone-only apps, skipping offline/USSD fallbacks, or deploying centralized databases without statutory privacy laws and independent grievance redress can exclude the poorest citizens and erode public trust.</p>
+    </div>
+  </div>
+</section>
+
+
+    <div class="attribution-box"><div id="attribution"><strong>Attribution &amp; Taxonomic Note:</strong> Clean Economic Convergence (Clean Convergence) was originated by Hunter Hughes in H Heuristics Report No. 69 (November 26, 2026; DOI: 10.6084/m9.figshare.35136100). Polycrisis Resilience is a named compound concept originated by H Heuristics building on Edgar Morin&#x27;s polycrisis and C.S. Holling&#x27;s resilience. Digital Development Economics, Preventive Development Economics, Development Multiplier Economics, and Clean Development Finance are formalized H Heuristics analytical subfields.</div></div>
+
+    
+<details class="references" open>
+  <summary>Methodology &amp; Foundational Open-Access Sources</summary>
+  <div class="inner">
+    <p><strong>Modeling Note:</strong> Disbursement latency benchmarks, fiscal cost-and-leakage stacks, 14-day crisis reach trajectories, and cumulative sovereign return curves displayed in this digital report are <em>illustrative H Heuristics scenario models</em> constructed to illuminate economic mechanisms. They are not official government statistics or point forecasts.</p>
+    <ol>
+      <li>World Bank. <em>The Role of Digital in the COVID-19 Social Assistance Response</em> (G2Px Initiative; 1.7B recipients, 80% digital payment adoption, 641.9M digital recipients).</li>
+      <li>World Bank Identification for Development (ID4D). <em>2025 ID4D Global Dataset</em> (800M without official ID, 2.8B without digital ID for online transactions, 5.1 pp LIC gender gap).</li>
+      <li>Government of Togo &amp; World Bank. <em>Novissi Togo: Harnessing Artificial Intelligence to Deliver Shock-Responsive Social Protection</em> (10-day launch, USSD *855#, 920,000+ beneficiaries, 63% women, $34M disbursed).</li>
+      <li>World Bank. <em>Digital Progress and Trends Report</em> (open-source DPG adoption: X-Road across 22 countries, MOSIP across 11 countries; DPI governance principles).</li>
+      <li>World Bank Research. <em>Digital Payments and the COVID-19 Shock</em> (data-enabler regulations and safeguards associated with +6.6 to +8.8 pp digital payment adoption; Brazil poverty mitigation).</li>
+      <li>GSMA. <em>The State of the Industry Report on Mobile Money 2026</em> (over $2 trillion annual mobile money transaction volume in 2025).</li>
+      <li>Hughes, H. (2026). <em>Clean Economic Convergence</em>. H Heuristics Report No. 69, November 26, 2026. Figshare DOI: 10.6084/m9.figshare.35136100.</li>
+    </ol>
+  </div>
+</details>
+
+
+    
+<section class="metadata-panel" id="metadata" aria-label="Document Metadata">
+  <div class="metadata-head">Document Metadata</div>
+  <div class="metadata-grid">
+    <div class="meta-item"><span class="meta-key">Published</span><span class="meta-val">December 20, 2026</span></div>
+    <div class="meta-item"><span class="meta-key">Author</span><span class="meta-val">Hunter Hughes, Founder, H Heuristics</span></div>
+    <div class="meta-item"><span class="meta-key">Organization</span><span class="meta-val">H Heuristics · United States</span></div>
+    <div class="meta-item"><span class="meta-key">Category</span><span class="meta-val">Digital Governance &amp; Development Economics</span></div>
+    <div class="meta-item"><span class="meta-key">Length / Reading Time</span><span class="meta-val">3,530 words · ~15 min read</span></div>
+    <div class="meta-item"><span class="meta-key">Canonical URL</span><span class="meta-val"><a href="https://digitalreports.hheuristics.com/reports/digital-public-infrastructure-crisis-social-protection-delivery/" target="_blank" rel="noopener">https://digitalreports.hheuristics.com/reports/digital-public-infrastructure-crisis-social-protection-delivery/</a></span></div>
+    <div class="meta-item"><span class="meta-key">Access / License</span><span class="meta-val">Open Access · CC BY 4.0</span></div>
+    <div class="meta-item"><span class="meta-key">Keywords</span><span class="meta-val">digital public infrastructure, crisis social protection, digital identity, instant payment rails, data exchange, polycrisis resilience, clean economic convergence, digital development economics</span></div>
+    <div class="meta-item"><span class="meta-key">Last Built</span><span class="meta-val">2026-12-21 00:03</span></div>
+  </div>
+</section>
+
+  </div>
+</div>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <div class="footer-brand">H Heuristics</div>
+      <ul class="footer-links">
+        <li><a href="https://hheuristics.com" target="_blank" rel="noopener">hheuristics.com</a></li>
+        <li><a href="https://globaloutlook.hheuristics.com" target="_blank" rel="noopener">globaloutlook.hheuristics.com</a></li>
+        <li><a href="https://digitalreports.hheuristics.com" target="_blank" rel="noopener">digitalreports.hheuristics.com</a></li>
+      </ul>
+    </div>
+    <div class="footer-note">
+      H Heuristics is an independent economics and strategy research practice based in the United States. Digital reports are published for institutional clients and professional readers. Nothing herein constitutes investment advice or an offer to buy or sell any security.
+    </div>
+  </div>
+</footer>
+
+<script id="charts-data" type="application/json">{"dpi_disbursement_speed": {"type": "bar", "title": "Emergency cash transfer latency by infrastructure readiness", "subtitle": "Illustrative median days from shock onset to first household receipt. Modeled H Heuristics scenario.", "source": "Illustrative H Heuristics scenario model informed by World Bank G2Px, Togo Novissi (10-day launch), and ID4D benchmarks. Not official statistics.", "yLabel": "Days to first transfer", "yUnit": "d", "labels": ["Paper Registry + Cash", "Partial Digital Payments", "ID + Mobile Money (USSD)", "Full DPI + Parametric Trigger"], "series": [{"name": "Existing Beneficiaries (Vertical)", "color": "#0F4C5C", "values": [48, 21, 7, 2]}, {"name": "Newly Affected Informal (Horizontal)", "color": "#8B1E2D", "values": [125, 64, 14, 5]}]}, "delivery_cost_leakage_stack": {"type": "stacked_bar", "title": "Fiscal overhead & leakage per $100 of emergency relief disbursed", "subtitle": "Illustrative non-beneficiary cost and leakage share (% of gross emergency spend). Modeled H Heuristics scenario.", "source": "Illustrative H Heuristics scenario model informed by World Bank G2Px, IMF digital G2P, and ID4D analyses. Not official statistics.", "yLabel": "Cost & leakage (%)", "yUnit": "%", "labels": ["Manual Cash Convoy", "Single-Bank Voucher", "ID + Mobile Money Rail", "Full Interoperable DPI"], "series": [{"name": "Logistics & Admin Overhead", "color": "#0F4C5C", "values": [14.0, 8.5, 4.2, 2.1]}, {"name": "Ghost / Duplicate Leakage", "color": "#8B1E2D", "values": [11.5, 6.0, 2.3, 0.9]}, {"name": "Recipient Travel & Time Cost", "color": "#B57B2B", "values": [7.5, 5.0, 1.8, 0.7]}]}, "dpi_crisis_coverage_pathways": {"type": "line", "title": "Effective crisis coverage diverges sharply under inclusive DPI", "subtitle": "Share of shock-affected vulnerable households reached within 14 days (%). Modeled H Heuristics scenario.", "source": "Illustrative H Heuristics scenario model informed by World Bank ID4D 2025, G2Px, and GSMA benchmarks. Not official statistics.", "yLabel": "14-day reach (%)", "yUnit": "%", "labels": ["2025", "2030", "2035", "2040", "2045", "2050"], "series": [{"name": "Paper-Based Legacy Safety Nets", "color": "#8B1E2D", "values": [18, 20, 22, 23, 24, 25], "dashed": true}, {"name": "Digital-Only (No Offline/USSD Fallback)", "color": "#B57B2B", "values": [34, 45, 53, 59, 63, 66]}, {"name": "Inclusive Open-Protocol DPI + Fallbacks", "color": "#0F4C5C", "values": [42, 61, 76, 86, 92, 95]}], "scenarios": {"legacy": {"label": "Legacy Paper Nets", "series": [{"name": "Paper-Based Legacy Safety Nets", "color": "#8B1E2D", "values": [18, 20, 22, 23, 24, 25], "dashed": true}]}, "inclusive_dpi": {"label": "Inclusive Open DPI", "series": [{"name": "Inclusive Open-Protocol DPI + Fallbacks", "color": "#0F4C5C", "values": [42, 61, 76, 86, 92, 95]}]}}}, "dpi_fiscal_return_index": {"type": "line", "title": "Anticipatory DPI compounds sovereign fiscal & welfare returns", "subtitle": "Cumulative net fiscal & household-welfare return index (2025 = 100). Modeled H Heuristics scenario.", "source": "Illustrative H Heuristics scenario model informed by World Bank Digital Progress & Trends, G2Px, and IMF fiscal-resilience concepts. Not official statistics.", "yLabel": "Cumulative return index", "yUnit": "", "labels": ["2025", "2030", "2035", "2040", "2045", "2050"], "series": [{"name": "Ex-Post Emergency Borrowing & Paper Relief", "color": "#8B1E2D", "values": [100, 95, 89, 83, 77, 71], "dashed": true}, {"name": "Proprietary Siloed GovTech", "color": "#B57B2B", "values": [100, 104, 108, 111, 114, 116]}, {"name": "Open-Protocol DPI + Anticipatory Triggers", "color": "#0F4C5C", "values": [100, 116, 138, 165, 196, 232]}], "scenarios": {"expost": {"label": "Ex-Post Relief", "series": [{"name": "Ex-Post Emergency Borrowing & Paper Relief", "color": "#8B1E2D", "values": [100, 95, 89, 83, 77, 71], "dashed": true}]}, "anticipatory": {"label": "Open DPI + Triggers", "series": [{"name": "Open-Protocol DPI + Anticipatory Triggers", "color": "#0F4C5C", "values": [100, 116, 138, 165, 196, 232]}]}}}}</script>
+
+<script>
+(function(){
+  const root = document.documentElement;
+  const toggle = document.getElementById('modeToggle');
+  const saved = localStorage.getItem('hh:mode');
+  if (saved === 'dark') root.classList.add('dark-mode');
+
+  toggle.addEventListener('click', function(){
+    root.classList.toggle('dark-mode');
+    localStorage.setItem('hh:mode', root.classList.contains('dark-mode') ? 'dark' : 'paper');
+  });
+
+  // Progress bar
+  function updateProgress(){
+    const win = window;
+    const doc = document.documentElement;
+    const top = win.pageYOffset || doc.scrollTop;
+    const height = doc.scrollHeight - doc.clientHeight;
+    const pct = height ? Math.min(100, Math.max(0, (top / height) * 100)) : 0;
+    const bar = document.getElementById('progressBar');
+    const railFill = document.getElementById('railFill');
+    const railPct = document.getElementById('railProgress');
+    if (bar) bar.style.width = pct + '%';
+    if (railFill) railFill.style.width = pct + '%';
+    if (railPct) railPct.textContent = Math.round(pct) + '%';
+  }
+  window.addEventListener('scroll', updateProgress, {passive:true});
+  window.addEventListener('resize', updateProgress);
+  updateProgress();
+
+  // Scroll spy
+  const observer = new IntersectionObserver((entries)=>{
+    entries.forEach(entry=>{
+      if (entry.isIntersecting){
+        const id = entry.target.getAttribute('id');
+        if (!id) return;
+        document.querySelectorAll('.contents-nav a').forEach(a=>{
+          a.classList.toggle('active', a.getAttribute('href') === '#'+id);
+        });
+      }
+    });
+  }, {rootMargin: '-15% 0% -60% 0%', threshold: 0});
+
+  document.querySelectorAll('.report-section').forEach(sec=>{
+    if (sec.id) observer.observe(sec);
+  });
+
+  // Mobile contents toggle
+  const head = document.getElementById('contentsHead');
+  const nav = document.getElementById('contentsNav');
+  if (head && nav){
+    head.addEventListener('click', function(){
+      const open = nav.classList.toggle('open');
+      head.classList.toggle('open', open);
+      head.setAttribute('aria-expanded', open);
+    });
+  }
+
+  // Charts — Interactive publication-grade inline SVG renderer (zero external deps)
+  const dataEl = document.getElementById('charts-data');
+  let rawCharts = {};
+  try { rawCharts = dataEl ? JSON.parse(dataEl.textContent || '{}') : {}; } catch(e){ rawCharts = {}; }
+  const chartsList = Array.isArray(rawCharts)
+    ? rawCharts
+    : Object.entries(rawCharts).map(([id, cfg]) => Object.assign({id}, cfg));
+
+  function getPalette(){
+    const s = getComputedStyle(root);
+    return {
+      primary: s.getPropertyValue('--accent').trim() || '#8B1E2D',
+      secondary: s.getPropertyValue('--accent-2').trim() || '#0F4C5C',
+      tertiary: s.getPropertyValue('--accent-3').trim() || '#B57B2B',
+      muted: s.getPropertyValue('--ink-muted').trim() || '#6E7681',
+      ink: s.getPropertyValue('--ink').trim() || '#14181F',
+      surface: s.getPropertyValue('--bg-surface').trim() || '#FFFFFF',
+      grid: s.getPropertyValue('--rule').trim() || '#D8D3C8'
+    };
+  }
+
+  function fmtVal(n, unit){
+    const d = Number.isInteger(n) ? 0 : (Math.abs(n) < 10 ? 1 : 0);
+    const str = n.toLocaleString(undefined, {minimumFractionDigits: d, maximumFractionDigits: Math.max(d, 1)});
+    if (unit === '%') return str + '%';
+    if (unit === '$') return '$' + str;
+    return unit ? str + ' ' + unit : str;
+  }
+
+  function wrapLabel(text, maxChars){
+    const words = String(text).split(/\s+/);
+    const lines = [];
+    let cur = '';
+    words.forEach(w => {
+      if ((cur + ' ' + w).trim().length > maxChars && cur){
+        lines.push(cur);
+        cur = w;
+      } else {
+        cur = (cur + ' ' + w).trim();
+      }
+    });
+    if (cur) lines.push(cur);
+    return lines.slice(0, 4);
+  }
+
+  function renderChartCard(chart, activeScenario){
+    const mount = document.querySelector('.chart-mount[data-chart-id="'+chart.id+'"]');
+    if (!mount) return;
+    const palette = getPalette();
+    const svgNS = 'http://www.w3.org/2000/svg';
+    mount.innerHTML = '';
+
+    // Tooltip
+    const tooltip = document.createElement('div');
+    tooltip.className = 'tooltip';
+    mount.appendChild(tooltip);
+
+    const series = (activeScenario && chart.scenarios && chart.scenarios[activeScenario])
+      ? chart.scenarios[activeScenario].series
+      : (chart.series || []);
+    const labels = chart.labels || chart.categories || [];
+    const unit = chart.yUnit || '';
+
+    const containerW = Math.max(320, mount.getBoundingClientRect().width || 680);
+    const width = Math.min(760, Math.max(460, containerW));
+    const height = chart.type === 'line' ? 320 : 356;
+    const pad = {top: 22, right: chart.type === 'line' ? 36 : 24, bottom: chart.type === 'line' ? 48 : 74, left: 54};
+    const innerW = width - pad.left - pad.right;
+    const innerH = height - pad.top - pad.bottom;
+
+    const svg = document.createElementNS(svgNS, 'svg');
+    svg.setAttribute('viewBox', '0 0 '+width+' '+height);
+    svg.setAttribute('preserveAspectRatio', 'xMidYMid meet');
+    svg.className = 'chart-svg';
+    svg.style.width = '100%';
+    svg.style.height = 'auto';
+    svg.style.display = 'block';
+    mount.appendChild(svg);
+
+    const g = document.createElementNS(svgNS, 'g');
+    g.setAttribute('transform', 'translate('+pad.left+','+pad.top+')');
+    svg.appendChild(g);
+
+    const showTip = (e, html) => {
+      tooltip.textContent = html;
+      tooltip.classList.add('show');
+      const r = mount.getBoundingClientRect();
+      const tx = Math.min(r.width - 140, Math.max(60, e.clientX - r.left));
+      const ty = Math.max(24, e.clientY - r.top - 12);
+      tooltip.style.left = tx + 'px';
+      tooltip.style.top = ty + 'px';
+    };
+    const hideTip = () => tooltip.classList.remove('show');
+
+    // Compute Y range
+    let allVals = [];
+    if (chart.type === 'stacked_bar'){
+      const sums = labels.map((_, i) => series.reduce((acc, s) => acc + (Number(s.values[i]) || 0), 0));
+      allVals = [0, ...sums];
+    } else {
+      series.forEach(s => (s.values || []).forEach(v => allVals.push(Number(v) || 0)));
+    }
+    const rawMin = Math.min(...allVals);
+    const rawMax = Math.max(...allVals, 1);
+    const yMin = chart.type === 'line' && rawMin > 60 ? Math.floor(rawMin * 0.9 / 10) * 10 : Math.min(0, rawMin);
+    const yMax = Math.ceil((rawMax * 1.12) / (rawMax > 20 ? 5 : 1)) * (rawMax > 20 ? 5 : 1);
+    const yScale = y => innerH - ((y - yMin) / Math.max(1e-6, yMax - yMin)) * innerH;
+
+    // Horizontal gridlines & Y ticks
+    const tickCount = 5;
+    for (let i = 0; i <= tickCount; i++){
+      const t = yMin + (yMax - yMin) * (i / tickCount);
+      const y = yScale(t);
+      const line = document.createElementNS(svgNS, 'line');
+      line.setAttribute('x1', 0); line.setAttribute('x2', innerW);
+      line.setAttribute('y1', y); line.setAttribute('y2', y);
+      line.setAttribute('stroke', i === 0 ? palette.muted : palette.grid);
+      line.setAttribute('stroke-width', i === 0 ? '1.2' : '0.8');
+      line.setAttribute('stroke-dasharray', i === 0 ? '' : '2,3');
+      g.appendChild(line);
+
+      const txt = document.createElementNS(svgNS, 'text');
+      txt.setAttribute('x', -10); txt.setAttribute('y', y + 4);
+      txt.setAttribute('text-anchor', 'end');
+      txt.setAttribute('fill', palette.muted);
+      txt.setAttribute('font-family', 'IBM Plex Mono, monospace');
+      txt.setAttribute('font-size', '10.5');
+      txt.textContent = fmtVal(Math.round(t * 10) / 10, unit);
+      g.appendChild(txt);
+    }
+
+    const fallbackColors = [palette.secondary, palette.primary, palette.tertiary, palette.muted];
+
+    if (chart.type === 'line'){
+      const xStep = labels.length > 1 ? innerW / (labels.length - 1) : innerW;
+      const xScale = i => i * xStep;
+
+      labels.forEach((lab, i) => {
+        const tx = xScale(i);
+        const txt = document.createElementNS(svgNS, 'text');
+        txt.setAttribute('x', tx); txt.setAttribute('y', innerH + 22);
+        txt.setAttribute('text-anchor', 'middle');
+        txt.setAttribute('fill', palette.muted);
+        txt.setAttribute('font-family', 'IBM Plex Mono, monospace');
+        txt.setAttribute('font-size', '10.5');
+        txt.textContent = lab;
+        g.appendChild(txt);
+      });
+
+      series.forEach((s, si) => {
+        const color = s.color || fallbackColors[si % fallbackColors.length];
+        const vals = s.values || [];
+        let d = '';
+        vals.forEach((v, i) => {
+          d += (i === 0 ? 'M' : 'L') + xScale(i).toFixed(1) + ' ' + yScale(v).toFixed(1) + ' ';
+        });
+        const path = document.createElementNS(svgNS, 'path');
+        path.setAttribute('d', d);
+        path.setAttribute('fill', 'none');
+        path.setAttribute('stroke', color);
+        path.setAttribute('stroke-width', s.dashed ? '2' : '2.6');
+        if (s.dashed) path.setAttribute('stroke-dasharray', '6,4');
+        path.setAttribute('stroke-linecap', 'round');
+        path.setAttribute('stroke-linejoin', 'round');
+        g.appendChild(path);
+
+        vals.forEach((v, i) => {
+          const cx = xScale(i), cy = yScale(v);
+          const circle = document.createElementNS(svgNS, 'circle');
+          circle.setAttribute('cx', cx); circle.setAttribute('cy', cy);
+          circle.setAttribute('r', '4');
+          circle.setAttribute('fill', color);
+          circle.setAttribute('stroke', palette.surface);
+          circle.setAttribute('stroke-width', '1.6');
+          circle.style.cursor = 'pointer';
+          circle.addEventListener('mouseenter', e => {
+            circle.setAttribute('r', '6');
+            showTip(e, s.name + ' (' + labels[i] + '): ' + fmtVal(v, unit));
+          });
+          circle.addEventListener('mousemove', e => showTip(e, s.name + ' (' + labels[i] + '): ' + fmtVal(v, unit)));
+          circle.addEventListener('mouseleave', () => { circle.setAttribute('r', '4'); hideTip(); });
+          g.appendChild(circle);
+        });
+      });
+    } else if (chart.type === 'stacked_bar'){
+      const slotW = innerW / Math.max(1, labels.length);
+      const bw = Math.min(72, slotW * 0.56);
+      const bottoms = labels.map(() => 0);
+
+      series.forEach((s, si) => {
+        const color = s.color || fallbackColors[si % fallbackColors.length];
+        (s.values || []).forEach((v, i) => {
+          const val = Number(v) || 0;
+          if (val <= 0) return;
+          const x = i * slotW + (slotW - bw) / 2;
+          const yTop = yScale(bottoms[i] + val);
+          const yBot = yScale(bottoms[i]);
+          const h = Math.max(0, yBot - yTop);
+          const rect = document.createElementNS(svgNS, 'rect');
+          rect.setAttribute('x', x); rect.setAttribute('y', yTop);
+          rect.setAttribute('width', bw); rect.setAttribute('height', h);
+          rect.setAttribute('fill', color);
+          rect.setAttribute('rx', '1');
+          rect.style.cursor = 'pointer';
+          rect.addEventListener('mouseenter', e => {
+            rect.setAttribute('opacity', '0.85');
+            showTip(e, labels[i] + ' · ' + s.name + ': ' + fmtVal(val, unit));
+          });
+          rect.addEventListener('mousemove', e => showTip(e, labels[i] + ' · ' + s.name + ': ' + fmtVal(val, unit)));
+          rect.addEventListener('mouseleave', () => { rect.setAttribute('opacity', '1'); hideTip(); });
+          g.appendChild(rect);
+          bottoms[i] += val;
+        });
+      });
+
+      labels.forEach((lab, i) => {
+        const cx = i * slotW + slotW / 2;
+        const tot = document.createElementNS(svgNS, 'text');
+        tot.setAttribute('x', cx); tot.setAttribute('y', yScale(bottoms[i]) - 7);
+        tot.setAttribute('text-anchor', 'middle');
+        tot.setAttribute('fill', palette.ink);
+        tot.setAttribute('font-family', 'IBM Plex Mono, monospace');
+        tot.setAttribute('font-size', '11');
+        tot.setAttribute('font-weight', '600');
+        tot.textContent = fmtVal(Math.round(bottoms[i] * 10) / 10, unit);
+        g.appendChild(tot);
+
+        wrapLabel(lab, 16).forEach((ln, li) => {
+          const t = document.createElementNS(svgNS, 'text');
+          t.setAttribute('x', cx); t.setAttribute('y', innerH + 18 + li * 13);
+          t.setAttribute('text-anchor', 'middle');
+          t.setAttribute('fill', palette.muted);
+          t.setAttribute('font-family', 'Inter, sans-serif');
+          t.setAttribute('font-size', '10.5');
+          t.textContent = ln;
+          g.appendChild(t);
+        });
+      });
+    } else if (chart.type === 'bar'){
+      const slotW = innerW / Math.max(1, labels.length);
+      const groupW = Math.min(82, slotW * 0.68);
+      const bw = groupW / Math.max(1, series.length);
+
+      series.forEach((s, si) => {
+        const color = s.color || fallbackColors[si % fallbackColors.length];
+        (s.values || []).forEach((v, i) => {
+          const val = Number(v) || 0;
+          const x = i * slotW + (slotW - groupW) / 2 + si * bw + 1;
+          const yTop = yScale(val);
+          const h = Math.max(0, yScale(0) - yTop);
+          const rect = document.createElementNS(svgNS, 'rect');
+          rect.setAttribute('x', x); rect.setAttribute('y', yTop);
+          rect.setAttribute('width', Math.max(6, bw - 2)); rect.setAttribute('height', h);
+          rect.setAttribute('fill', color);
+          rect.setAttribute('rx', '1');
+          rect.style.cursor = 'pointer';
+          rect.addEventListener('mouseenter', e => {
+            rect.setAttribute('opacity', '0.85');
+            showTip(e, labels[i] + ' · ' + s.name + ': ' + fmtVal(val, unit));
+          });
+          rect.addEventListener('mousemove', e => showTip(e, labels[i] + ' · ' + s.name + ': ' + fmtVal(val, unit)));
+          rect.addEventListener('mouseleave', () => { rect.setAttribute('opacity', '1'); hideTip(); });
+          g.appendChild(rect);
+
+          const vl = document.createElementNS(svgNS, 'text');
+          vl.setAttribute('x', x + Math.max(6, bw - 2) / 2); vl.setAttribute('y', yTop - 5);
+          vl.setAttribute('text-anchor', 'middle');
+          vl.setAttribute('fill', palette.ink);
+          vl.setAttribute('font-family', 'IBM Plex Mono, monospace');
+          vl.setAttribute('font-size', '9.5');
+          vl.textContent = fmtVal(val, unit);
+          g.appendChild(vl);
+        });
+      });
+
+      labels.forEach((lab, i) => {
+        const cx = i * slotW + slotW / 2;
+        wrapLabel(lab, 17).forEach((ln, li) => {
+          const t = document.createElementNS(svgNS, 'text');
+          t.setAttribute('x', cx); t.setAttribute('y', innerH + 18 + li * 13);
+          t.setAttribute('text-anchor', 'middle');
+          t.setAttribute('fill', palette.muted);
+          t.setAttribute('font-family', 'Inter, sans-serif');
+          t.setAttribute('font-size', '10.2');
+          t.textContent = ln;
+          g.appendChild(t);
+        });
+      });
+    }
+
+    // Legend below SVG inside mount
+    const card = mount.closest('.chart-card');
+    const legendEl = card ? card.querySelector('.chart-legend') : null;
+    if (legendEl){
+      legendEl.innerHTML = series.map((s, si) => {
+        const c = s.color || fallbackColors[si % fallbackColors.length];
+        return '<span class="legend-item"><span class="legend-dot" style="background:' + c + '"></span>' + s.name + '</span>';
+      }).join('');
+    }
+  }
+
+  function renderAllCharts(){
+    chartsList.forEach(chart => {
+      const card = document.querySelector('.chart-card[data-chart-id="'+chart.id+'"]');
+      const activeBtn = card ? card.querySelector('.scenario-btn.active') : null;
+      const scenarioKey = activeBtn ? activeBtn.getAttribute('data-scenario') : '';
+      renderChartCard(chart, scenarioKey === 'all' ? '' : scenarioKey);
+    });
+  }
+
+  // Wire scenario buttons on cards
+  document.querySelectorAll('.chart-card .scenario-btn').forEach(btn => {
+    btn.addEventListener('click', function(){
+      const card = this.closest('.chart-card');
+      if (!card) return;
+      card.querySelectorAll('.scenario-btn').forEach(b => b.classList.remove('active'));
+      this.classList.add('active');
+      const id = card.getAttribute('data-chart-id');
+      const chart = chartsList.find(c => c.id === id);
+      const key = this.getAttribute('data-scenario');
+      if (chart) renderChartCard(chart, key === 'all' ? '' : key);
+    });
+  });
+
+  renderAllCharts();
+  let resizeTimer;
+  window.addEventListener('resize', () => {
+    clearTimeout(resizeTimer);
+    resizeTimer = setTimeout(renderAllCharts, 180);
+  });
+})();
+</script>
+</body>
+</html>
