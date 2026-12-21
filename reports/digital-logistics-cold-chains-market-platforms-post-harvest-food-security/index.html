@@ -1,0 +1,1637 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Digital Logistics, Cold Chains, and Market Platforms | H Heuristics Digital Reports</title>
+<meta name="description" content="Globally, 13.2% of food is lost between harvest and retail—including 526 million tonnes lost annually to absent cold chains, enough to feed 950 million people. In Sub-Saharan Africa, staple food travels an average of 4,000 kilometers over 23 days—four times longer than in Europe—losing up to 40% of perishables along the way. Pairing modular solar cold chains, digital freight matching, and electronic warehouse-receipt market platforms collapses the post-harvest wedge and converts farm-level productivity gains into lasting urban and rural food security.">
+<meta name="author" content="Hunter Hughes, Founder, H Heuristics">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;700&family=Inter:wght@400;500;600;700;800&family=Source+Serif+4:ital,opsz,wght@0,18..72,400;0,18..72,500;0,18..72,600;0,18..72,700;1,18..72,400&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg-paper: #FAF8F4;
+  --bg-surface: #FFFFFF;
+  --bg-tint: #F2EFE9;
+  --ink: #14181F;
+  --ink-secondary: #4A5568;
+  --ink-muted: #6E7681;
+  --rule: #D8D3C8;
+  --accent: #8B1E2D;
+  --accent-2: #0F4C5C;
+  --accent-3: #B57B2B;
+  --accent-soft: #F6ECEE;
+  --radius: 4px;
+  --shadow: 0 1px 3px rgba(20,24,31,0.06), 0 1px 2px rgba(20,24,31,0.04);
+  --shadow-lg: 0 8px 24px rgba(20,24,31,0.08);
+  --max-width: 1200px;
+  --rail-width: 240px;
+  --reading-measure: 68ch;
+  --top-strip: 4px;
+}
+
+html { box-sizing: border-box; height: 100%; }
+*, *::before, *::after { box-sizing: inherit; }
+
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg-paper);
+  color: var(--ink);
+  font-family: "Source Serif 4", Georgia, "Times New Roman", Times, serif;
+  font-size: 17px;
+  line-height: 1.72;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+:root.dark-mode, body.dark-mode {
+  --bg-paper: #0B0C0F;
+  --bg-surface: #111318;
+  --bg-tint: #181A20;
+  --ink: #F2EFE9;
+  --ink-secondary: #B9BFC9;
+  --ink-muted: #8A909A;
+  --rule: #2A2D35;
+  --accent: #C46A7A;
+  --accent-2: #5FA8B8;
+  --accent-3: #D9A45E;
+  --accent-soft: #2A1A20;
+}
+
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+/* Top strip */
+.top-strip {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  height: var(--top-strip);
+  background: var(--accent);
+  z-index: 1000;
+}
+
+/* Header */
+.site-header {
+  position: sticky;
+  top: var(--top-strip);
+  z-index: 900;
+  background: var(--bg-surface);
+  border-bottom: 1px solid var(--rule);
+}
+
+.header-inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 10px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.brand {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ink);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.brand-mark {
+  width: 16px; height: 16px;
+  background: var(--accent);
+  border-radius: 2px;
+}
+
+.report-meta {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ink-secondary);
+  white-space: nowrap;
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.reading-pill {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-secondary);
+  padding: 4px 10px;
+  border: 1px solid var(--rule);
+  border-radius: 999px;
+  background: var(--bg-surface);
+}
+
+.btn-print {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-secondary);
+  padding: 4px 10px;
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  background: var(--bg-surface);
+  cursor: pointer;
+}
+.btn-print:hover { border-color: var(--ink); color: var(--ink); }
+
+.mode-toggle {
+  width: 32px; height: 32px;
+  border: 1px solid var(--rule);
+  border-radius: 50%;
+  background: var(--bg-surface);
+  cursor: pointer;
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0;
+}
+.mode-toggle svg { width: 14px; height: 14px; fill: var(--ink-secondary); }
+
+.progress-wrap {
+  position: relative;
+  height: 3px;
+  background: var(--rule);
+  width: 100%;
+}
+.progress-bar {
+  position: absolute;
+  top: 0; left: 0;
+  height: 100%;
+  background: var(--accent);
+  width: 0%;
+  transform-origin: left;
+}
+
+/* Hero */
+.hero {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 56px 20px 40px;
+}
+
+.eyebrow {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin: 0 0 6px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.report-id {
+  font-family: IBM Plex Mono, monospace;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--ink-secondary);
+  background: var(--bg-tint);
+  padding: 2px 8px;
+  border-radius: 3px;
+  border: 1px solid var(--rule);
+}
+
+h1 {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: clamp(30px, 5vw, 44px);
+  font-weight: 700;
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+  margin: 10px 0 14px;
+}
+
+.subtitle {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: clamp(18px, 2.5vw, 24px);
+  font-style: italic;
+  font-weight: 500;
+  line-height: 1.4;
+  color: var(--ink-secondary);
+  margin: 0 0 18px;
+}
+
+.dek {
+  font-size: 18px;
+  line-height: 1.55;
+  color: var(--ink-secondary);
+  margin: 0 0 22px;
+  max-width: var(--reading-measure);
+}
+
+.hero-meta {
+  display: flex;
+  align-items: baseline;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+
+.author-line {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ink);
+  letter-spacing: 0.02em;
+}
+
+.date-line, .doi-badge {
+  font-family: IBM Plex Mono, monospace;
+  font-size: 11px;
+  color: var(--ink-muted);
+}
+
+.doi-badge {
+  font-weight: 700;
+  color: var(--accent-2);
+  border: 1px solid var(--rule);
+  padding: 2px 8px;
+  border-radius: 3px;
+  background: var(--bg-surface);
+}
+
+.keywords {
+  margin-top: 16px;
+  padding-top: 16px;
+  border-top: 1px solid var(--rule);
+}
+
+.keywords-label {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  display: block;
+  margin-bottom: 6px;
+}
+
+.keyword-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  list-style: none;
+  margin: 0; padding: 0;
+}
+
+.keyword-list li {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-secondary);
+  border: 1px solid var(--rule);
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: var(--bg-surface);
+}
+
+.hero-rule {
+  border: none;
+  border-top: 1px solid var(--rule);
+  margin: 28px 0;
+}
+
+/* Intro Band (KPI Strip + Takeaways aligned with Hero & Shell) */
+.intro-band {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* KPI Strip */
+.kpi-strip {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin-bottom: 32px;
+}
+
+.kpi-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  padding: 18px 16px;
+}
+
+.kpi-label {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  display: block;
+  margin-bottom: 6px;
+}
+
+.kpi-value {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 1.1;
+  color: var(--ink);
+  letter-spacing: -0.02em;
+  display: block;
+}
+
+.kpi-unit {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--ink-secondary);
+  display: block;
+  margin-top: 2px;
+}
+
+.kpi-source {
+  font-family: IBM Plex Mono, monospace;
+  font-size: 9px;
+  color: var(--ink-muted);
+  margin-top: 8px;
+  line-height: 1.4;
+}
+
+/* Takeaways */
+.takeaways {
+  background: var(--bg-surface);
+  border: 1px solid var(--rule);
+  border-left: 4px solid var(--accent);
+  border-radius: 0 var(--radius) var(--radius) 0;
+  padding: 24px;
+  margin-bottom: 32px;
+}
+
+.takeaways-head {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin: 0 0 16px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.takeaways-list {
+  list-style: none;
+  margin: 0; padding: 0;
+  counter-reset: takeaway;
+}
+
+.takeaways-list li {
+  counter-increment: takeaway;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--rule);
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+}
+
+.takeaways-list li:last-child { border-bottom: none; }
+
+.takeaway-num {
+  font-family: IBM Plex Mono, monospace;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--ink-muted);
+  min-width: 20px;
+}
+
+.takeaway-text {
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--ink-secondary);
+}
+
+/* Layout */
+.shell {
+  max-width: 1360px;
+  margin: 0 auto;
+  padding: 0 24px 80px;
+  display: grid;
+  grid-template-columns: var(--rail-width) minmax(0, 760px) var(--rail-width);
+  justify-content: center;
+  gap: 36px;
+  align-items: start;
+}
+
+@media (max-width: 1180px) {
+  .shell {
+    max-width: var(--max-width);
+    grid-template-columns: var(--rail-width) minmax(0, 1fr);
+  }
+}
+
+.main {
+  min-width: 0;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.prose {
+  max-width: var(--reading-measure);
+}
+
+.full-bleed {
+  max-width: 100%;
+}
+
+/* Rail */
+.contents-rail {
+  position: sticky;
+  top: calc(var(--top-strip) + 90px);
+  height: fit-content;
+}
+
+.contents-head {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  margin: 0 0 14px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--rule);
+}
+
+.contents-nav {
+  list-style: none; margin: 0; padding: 0;
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.contents-nav li { margin-bottom: 8px; }
+.contents-nav a {
+  color: var(--ink-secondary);
+  text-decoration: none;
+  border-left: 2px solid transparent;
+  padding-left: 8px;
+  display: block;
+}
+.contents-nav a:hover { color: var(--ink); }
+.contents-nav a.active {
+  color: var(--accent);
+  border-left-color: var(--accent);
+  font-weight: 600;
+}
+
+.contents-foot {
+  margin-top: 24px;
+  padding-top: 16px;
+  border-top: 1px solid var(--rule);
+}
+
+.progress-pill {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent);
+  display: block;
+  margin-bottom: 6px;
+}
+
+.progress-meter {
+  height: 6px;
+  background: var(--rule);
+  border-radius: 3px;
+  overflow: hidden;
+}
+.progress-fill {
+  height: 100%;
+  background: var(--accent);
+  width: 0%;
+}
+
+/* Sections */
+.report-section {
+  margin-bottom: 56px;
+  scroll-margin-top: 110px;
+}
+
+.section-head {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.section-kicker {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+}
+
+h2 {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: clamp(24px, 3vw, 32px);
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+  margin: 0;
+}
+
+h3 {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 19px;
+  font-weight: 600;
+  line-height: 1.35;
+  color: var(--ink);
+  margin: 26px 0 10px;
+}
+
+p { margin: 0 0 18px; }
+p:last-child { margin-bottom: 0; }
+
+.drop-cap::first-letter {
+  float: left;
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 52px;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--accent);
+  padding: 4px 10px 2px 0;
+  margin-right: 8px;
+}
+
+/* Pull quote */
+.pull-quote {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 22px;
+  font-style: italic;
+  font-weight: 500;
+  line-height: 1.4;
+  color: var(--ink);
+  border-left: 3px solid var(--accent);
+  padding-left: 18px;
+  margin: 30px 0;
+  max-width: var(--reading-measure);
+}
+
+.pull-quote cite {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-style: normal;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  display: block;
+  margin-top: 8px;
+}
+
+/* Callout */
+.callout {
+  background: var(--bg-tint);
+  border: 1px solid var(--rule);
+  border-left: 4px solid var(--accent-2);
+  border-radius: var(--radius);
+  padding: 18px 22px;
+  margin: 28px 0;
+  font-size: 15px;
+  line-height: 1.55;
+  color: var(--ink-secondary);
+}
+
+/* Tables */
+.data-table-wrap {
+  overflow-x: auto;
+  margin: 24px 0;
+}
+
+.data-table {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 13px;
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.data-table th {
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  font-size: 10px;
+  color: var(--ink-muted);
+  padding: 10px 12px;
+  border-bottom: 2px solid var(--ink);
+  background: var(--bg-tint);
+}
+
+.data-table td {
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--rule);
+  color: var(--ink);
+}
+
+.data-table tr:nth-child(even) td { background: var(--bg-paper); }
+.data-table tr:hover td { background: var(--accent-soft); }
+
+.tnum { font-variant-numeric: tabular-nums; }
+
+/* Charts */
+.chart-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  padding: 22px;
+  margin: 30px 0;
+  page-break-inside: avoid;
+}
+
+.chart-head {
+  margin-bottom: 14px;
+}
+
+.chart-title {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--ink);
+  margin: 0 0 4px;
+}
+
+.chart-sub {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 12px;
+  color: var(--ink-secondary);
+  margin: 0;
+}
+
+.chart-scenarios {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 14px;
+  flex-wrap: wrap;
+}
+
+.scenario-btn {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-secondary);
+  background: var(--bg-surface);
+  border: 1px solid var(--rule);
+  border-radius: 999px;
+  padding: 4px 12px;
+  cursor: pointer;
+}
+.scenario-btn.active {
+  background: var(--accent);
+  color: #fff;
+  border-color: var(--accent);
+}
+.scenario-btn:hover:not(.active) { border-color: var(--ink); color: var(--ink); }
+
+.chart-mount {
+  position: relative;
+  width: 100%;
+  min-height: 320px;
+  margin-bottom: 10px;
+}
+
+.chart-svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+  font-family: IBM Plex Mono, monospace;
+}
+
+.chart-source {
+  font-family: IBM Plex Mono, monospace;
+  font-size: 10px;
+  color: var(--ink-muted);
+  line-height: 1.5;
+}
+
+.chart-legend {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 10px;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  color: var(--ink-secondary);
+}
+
+.legend-dot {
+  width: 8px; height: 8px;
+  border-radius: 50%;
+}
+
+.tooltip {
+  position: absolute;
+  pointer-events: none;
+  font-family: IBM Plex Mono, monospace;
+  font-size: 11px;
+  background: rgba(20,24,31,0.9);
+  color: #fff;
+  padding: 6px 10px;
+  border-radius: 4px;
+  border: 1px solid rgba(255,255,255,0.2);
+  white-space: nowrap;
+  opacity: 0;
+  transition: opacity 0.15s;
+  z-index: 50;
+  transform: translate(-50%, -100%);
+}
+.tooltip.show { opacity: 1; }
+
+/* Spillover */
+.spillover-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin: 28px 0;
+}
+@media (max-width: 720px) {
+  .spillover-grid { grid-template-columns: 1fr; }
+}
+
+.spill-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  padding: 18px;
+  page-break-inside: avoid;
+}
+
+.spill-order {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  display: block;
+  margin-bottom: 8px;
+}
+
+.spill-card h4 {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 16px;
+  font-weight: 600;
+  margin: 0 0 8px;
+  color: var(--ink);
+}
+
+.spill-card p {
+  font-size: 14px;
+  margin: 0;
+  color: var(--ink-secondary);
+}
+
+/* Attribution */
+.attribution-box {
+  background: var(--bg-tint);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  padding: 20px 24px;
+  margin: 36px 0;
+  font-family: IBM Plex Mono, monospace;
+  font-size: 11px;
+  line-height: 1.7;
+  color: var(--ink-muted);
+}
+
+/* Details */
+details.methodology, details.references {
+  background: var(--bg-surface);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  margin: 24px 0;
+  page-break-inside: avoid;
+}
+
+details summary {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 16px 20px;
+  cursor: pointer;
+  list-style: none;
+  color: var(--ink);
+  border-bottom: 1px solid var(--rule);
+  outline: none;
+}
+
+details[open] summary { border-bottom-color: transparent; border-radius: var(--radius) var(--radius) 0 0; }
+
+details summary::-webkit-details-marker { display: none; }
+
+details .inner {
+  padding: 18px 20px;
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--ink-secondary);
+}
+
+details .inner p { margin: 0 0 12px; }
+details .inner p:last-child { margin-bottom: 0; }
+
+/* Page Metadata Panel */
+.metadata-panel {
+  background: var(--bg-surface);
+  border: 1px solid var(--rule);
+  border-top: 3px solid var(--accent-2);
+  border-radius: var(--radius);
+  margin: 28px 0 8px;
+  padding: 20px 24px;
+  page-break-inside: avoid;
+}
+.metadata-head {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent-2);
+  margin-bottom: 14px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--rule);
+}
+.metadata-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 12px 20px;
+}
+.meta-item {
+  font-family: 'IBM Plex Mono', ui-monospace, monospace;
+  font-size: 11px;
+  line-height: 1.5;
+}
+.meta-key {
+  display: block;
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  margin-bottom: 2px;
+}
+.meta-val {
+  color: var(--ink);
+  word-break: break-word;
+}
+.meta-val a { color: var(--accent-2); text-decoration: none; border-bottom: 1px dotted var(--rule); }
+.meta-val a:hover { border-bottom-color: var(--accent-2); }
+
+/* Footer */
+.site-footer {
+  border-top: 1px solid var(--rule);
+  margin-top: 60px;
+  padding: 36px 20px;
+}
+
+.footer-inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 12px;
+  color: var(--ink-secondary);
+}
+
+.footer-brand {
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ink);
+  margin-bottom: 10px;
+  font-size: 13px;
+}
+
+.footer-links { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
+.footer-links a { color: var(--ink-secondary); }
+.footer-links a:hover { color: var(--accent); text-decoration: underline; }
+
+.footer-note {
+  grid-column: 1 / -1;
+  margin-top: 22px;
+  padding-top: 22px;
+  border-top: 1px solid var(--rule);
+  font-size: 10px;
+  color: var(--ink-muted);
+  line-height: 1.6;
+}
+
+/* Mobile */
+@media (max-width: 960px) {
+  .shell {
+    grid-template-columns: 1fr;
+  }
+  .contents-rail { position: static; top: auto; }
+  .contents-nav { display: none; border-top: 1px solid var(--rule); padding-top: 10px; margin-top: 14px; }
+  .contents-nav.open { display: block; }
+  .contents-head {
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .contents-head::after {
+    content: "▾";
+    font-size: 10px;
+    color: var(--ink-muted);
+  }
+  .contents-head.open::after { content: "▴"; }
+  .hero { padding-top: 40px; }
+  .kpi-strip { grid-template-columns: 1fr; }
+  .footer-inner { grid-template-columns: 1fr; }
+}
+
+/* Print */
+@media print {
+  body { background: #fff; color: #000; font-size: 11.5pt; line-height: 1.5; }
+  .top-strip, .site-header, .progress-wrap, .mode-toggle, .btn-print, .contents-rail, .site-footer, .scenario-btn, details summary::after { display: none !important; }
+  .site-header { position: static; border: none; }
+  .hero { padding: 20px 0; }
+  a { color: #000; text-decoration: none; }
+  .report-section { page-break-inside: avoid; margin-bottom: 30px; }
+  .chart-card, .callout, .takeaways, .data-table-wrap, .spill-card, details { page-break-inside: avoid; }
+  h1, h2, h3 { page-break-after: avoid; }
+  .shell { grid-template-columns: 1fr; padding: 0; }
+  .main { max-width: 100%; }
+  .progress-pill, .contents-foot { display: none; }
+}
+</style>
+<link rel="canonical" href="https://digitalreports.hheuristics.com/reports/digital-logistics-cold-chains-market-platforms-post-harvest-food-security/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Digital Logistics, Cold Chains, and Market Platforms | H Heuristics Digital Reports">
+<meta property="og:description" content="Globally, 13.2% of food is lost between harvest and retail—including 526 million tonnes lost annually to absent cold chains, enough to feed 950 million people. In Sub-Saharan Africa, staple food travels an average of 4,000 kilometers over 23 days—four times longer than in Europe—losing up to 40% of perishables along the way. Pairing modular solar cold chains, digital freight matching, and electronic warehouse-receipt market platforms collapses the post-harvest wedge and converts farm-level productivity gains into lasting urban and rural food security.">
+<meta property="og:url" content="https://digitalreports.hheuristics.com/reports/digital-logistics-cold-chains-market-platforms-post-harvest-food-security/">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Report", "headline": "Digital Logistics, Cold Chains, and Market Platforms", "alternativeHeadline": "How Reducing Post-Harvest Loss and Transaction Costs Converts Productivity Gains Into Food Security", "description": "Globally, 13.2% of food is lost between harvest and retail—including 526 million tonnes lost annually to absent cold chains, enough to feed 950 million people. In Sub-Saharan Africa, staple food travels an average of 4,000 kilometers over 23 days—four times longer than in Europe—losing up to 40% of perishables along the way. Pairing modular solar cold chains, digital freight matching, and electronic warehouse-receipt market platforms collapses the post-harvest wedge and converts farm-level productivity gains into lasting urban and rural food security.", "datePublished": "2026-12-20", "dateModified": "2026-12-20", "author": {"@type": "Person", "name": "Hunter Hughes"}, "publisher": {"@type": "Organization", "name": "H Heuristics", "url": "https://hheuristics.com"}, "url": "https://digitalreports.hheuristics.com/reports/digital-logistics-cold-chains-market-platforms-post-harvest-food-security/", "keywords": "post-harvest loss, cold chains, digital logistics, agricultural market platforms, electronic warehouse receipts, food security, transaction costs, Cooling-as-a-Service, corridor modernization, clean economic convergence", "license": "https://creativecommons.org/licenses/by/4.0/"}</script>
+</head>
+<body>
+<div class="top-strip"></div>
+
+<header class="site-header">
+  <div class="header-inner">
+    <div class="brand">
+      <span class="brand-mark"></span>
+      H HEURISTICS | DIGITAL REPORTS
+    </div>
+    <div class="report-meta">
+      December 20, 2026
+    </div>
+    <div class="header-actions">
+      <span class="reading-pill">14 min read &nbsp;·&nbsp; 3,131 words</span>
+      <button class="mode-toggle" aria-label="Toggle reading mode" id="modeToggle" title="Toggle paper/dark mode">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c-4.97 0-9 4.03-9 9s4.03 9 9 9 9-4.03 9-9-4.03-9-9-9zm0 16c-3.87 0-7-3.13-7-7s3.13-7 7-7 7 3.13 7 7-3.13 7-7 7z"/></svg>
+      </button>
+    </div>
+  </div>
+  <div class="progress-wrap"><div class="progress-bar" id="progressBar"></div></div>
+</header>
+
+<main class="hero">
+  <p class="eyebrow">Food Systems, Logistics Economics &amp; Cold-Chain Infrastructure</p>
+  <h1>Digital Logistics, Cold Chains, and Market Platforms</h1>
+  <p class="subtitle">How Reducing Post-Harvest Loss and Transaction Costs Converts Productivity Gains Into Food Security</p>
+  <p class="dek">Globally, 13.2% of food is lost between harvest and retail—including 526 million tonnes lost annually to absent cold chains, enough to feed 950 million people. In Sub-Saharan Africa, staple food travels an average of 4,000 kilometers over 23 days—four times longer than in Europe—losing up to 40% of perishables along the way. Pairing modular solar cold chains, digital freight matching, and electronic warehouse-receipt market platforms collapses the post-harvest wedge and converts farm-level productivity gains into lasting urban and rural food security.</p>
+  <div class="hero-meta">
+    <span class="author-line">Hunter Hughes, Founder, H Heuristics</span>
+    <span class="date-line">December 20, 2026</span>
+    
+  </div>
+  <div class="keywords">
+    <span class="keywords-label">Keywords</span>
+    <ul class="keyword-list"><li>post-harvest loss</li><li>cold chains</li><li>digital logistics</li><li>agricultural market platforms</li><li>electronic warehouse receipts</li><li>food security</li><li>transaction costs</li><li>Cooling-as-a-Service</li><li>corridor modernization</li><li>clean economic convergence</li></ul>
+  </div>
+  <hr class="hero-rule">
+</main>
+
+<div class="intro-band">
+<section class="kpi-strip" aria-label="At a Glance"><div class="kpi-card"><span class="kpi-label">Cold-Chain Food Loss</span><span class="kpi-value">526M</span><span class="kpi-unit">tonnes / year</span><div class="kpi-source">~12%–13% of global food production lost to absent cold chains—enough to feed 950M people (FAO / SEforALL, 2026).</div></div><div class="kpi-card"><span class="kpi-label">Africa Food Transit Time</span><span class="kpi-value">23 days</span><span class="kpi-unit">4× longer than Europe</span><div class="kpi-source">Staples travel ~4,000 km on average; 36% lost along the way, up to 40% for fruits &amp; vegetables (World Bank, 2025).</div></div><div class="kpi-card"><span class="kpi-label">Seasonal Price Swing</span><span class="kpi-value">+40–80%</span><span class="kpi-unit">9-month post-harvest</span><div class="kpi-source">35% of Kenyan smallholders sell at harvest lows and buy back at lean-season highs (Burke, Bergquist &amp; Miguel, QJE).</div></div><div class="kpi-card"><span class="kpi-label">Priority Port Calories</span><span class="kpi-value">78B</span><span class="kpi-unit">kcal / year (10 ports)</span><div class="kpi-source">Just 10 high-stress African seaports, 20 borders, and 20 corridors anchor continental food access (World Bank, 2025).</div></div></section>
+
+<section class="takeaways" aria-label="Executive Takeaways"><div class="takeaways-head">Executive Takeaways</div><ol class="takeaways-list"><li><span class="takeaway-num">01</span><span class="takeaway-text">Raising farm yields alone does not guarantee food security if harvests spoil in transit: FAO and SEforALL (reaffirmed March 2026) document 13.2% global pre-retail food loss and 526 million tonnes lost annually to missing cold chains—enough food to feed 950 million people.</span></li><li><span class="takeaway-num">02</span><span class="takeaway-text">Logistics and border frictions impose a massive hidden food tax: World Bank Transport Connectivity for Food Security in Africa (2025) shows African staples travel an average of 4,000 km over 23 days (four times longer than in Europe), driving 36% overall supply-chain losses (20% of cereals, 25% of rice and maize, and up to 40% of fruits and vegetables).</span></li><li><span class="takeaway-num">03</span><span class="takeaway-text">Credit-constrained farmers face a seasonal &#x27;sell low, buy high&#x27; trap: Burke, Bergquist, and Miguel (QJE) document +40% to +80% post-harvest grain price swings in East Africa, where 35% of farmers liquidate harvests at trough prices and buy food back at peak lean-season prices—a cycle broken by solar cold hubs and electronic Negotiable Warehouse Receipts (e-NWR).</span></li><li><span class="takeaway-num">04</span><span class="takeaway-text">Integrating digital market platforms (such as India&#x27;s e-NAM and 12-language Platform of Platforms) with standardized quality assaying, digital freight aggregators, and targeted upgrades across Africa&#x27;s 20 priority borders, 20 road corridors, and 10 critical ports raises farmer price realization while lowering urban food costs and price volatility.</span></li></ol></section>
+</div>
+
+<div class="shell">
+  <aside class="contents-rail">
+    <div class="contents-head" id="contentsHead" role="button" tabindex="0" aria-expanded="false" aria-controls="contentsNav">
+      Contents
+      <span class="progress-pill" id="railProgress">0%</span>
+    </div>
+    <ul class="contents-nav" id="contentsNav"><li><a href="#s1"><span class="toc-num">01</span> The Missing Middle: Why Farm Productivity Gains Evaporate Between the Field and the Plate</a></li>
+<li><a href="#s2"><span class="toc-num">02</span> Closing the 526-Million-Tonne Cold-Chain Gap With Solar Cooling-as-a-Service</a></li>
+<li><a href="#s3"><span class="toc-num">03</span> Digital Freight and Corridor Modernization: Compressing Africa&#x27;s 23-Day Food Journey</a></li>
+<li><a href="#s4"><span class="toc-num">04</span> Market Platforms, Quality Assaying, and Electronic Warehouse Receipts: Breaking the &#x27;Sell Low, Buy High&#x27; Trap</a></li>
+<li><a href="#s5"><span class="toc-num">05</span> How Post-Harvest Infrastructure Converts Farm Yield Into Urban Food Security and Price Stability</a></li>
+<li><a href="#s6"><span class="toc-num">06</span> A Five-Point Policy Blueprint for Connected Post-Harvest Food Systems</a></li>
+<li><a href="#spillovers"><span class="toc-num">A1</span> Spillover Matrix</a></li>
+<li><a href="#attribution"><span class="toc-num">A2</span> Attribution &amp; Sources</a></li></ul>
+    <div class="contents-foot">
+      <div class="progress-meter"><div class="progress-fill" id="railFill"></div></div>
+    </div>
+  </aside>
+
+  <div class="main">
+    <section class="report-section" id="s1"><div class="section-kicker">Section 01</div><h2>The Missing Middle: Why Farm Productivity Gains Evaporate Between the Field and the Plate</h2><h3>The Paradox of Rising Farm Output Alongside Rising Hunger</h3>
+<p class="drop-cap">For half a century, agricultural development policy treated food security almost exclusively as a farm-gate production problem: breed better seeds, expand irrigation, raise kilograms per hectare, and hunger will recede. Yet recent multilateral evidence reveals a stubborn paradox. Despite three decades of rising aggregate food production across Africa, <strong>more than six in ten people on the continent faced moderate-to-severe food insecurity in 2022</strong>, and the total number of food-insecure people in Africa <strong>climbed 60% between 2014 and 2023</strong> (World Bank, <em>Transport Connectivity for Food Security in Africa</em>, May–July 2025).</p>
+<p>The culprit sits in the <strong>missing middle</strong> between the smallholder&#x27;s plot and the urban consumer&#x27;s kitchen. According to FAO and UNEP Global Food Loss and Waste statistics, <strong>13.2% of all food produced globally is lost in the supply chain after harvest and before reaching retail</strong>. In developing economies with hot climates, unpaved feeder roads, fragmented trucking markets, and absent refrigeration, that pre-retail hemorrhage is far worse: World Bank 2025 logistics modeling estimates <strong>36% of food is lost along Sub-Saharan African supply chains</strong>—spanning <strong>20% of cereals</strong>, <strong>25% of rice and maize</strong>, and <strong>up to 40% of perishable fruits and vegetables</strong>.</p>
+<p>When a third of the harvest rots in open trucks or uncooled market stalls—and when opaque middleman networks, empty return trips, and multi-day border queues double the cost of moving a tonne of grain—every extra bushel produced on the farm leaks away before it can lower urban grocery bills or raise rural farm incomes. Worse, growing food that never gets eaten wastes scarce freshwater, imported fertilizer, smallholder labor, and generates substantial methane emissions in landfills.</p>
+<h3>Connecting the Post-Harvest Triad</h3>
+<p>Converting on-farm productivity into genuine food security requires modernizing three interlocking post-harvest layers simultaneously:</p>
+<ol>
+<li><strong>Decentralized solar cold chains</strong> that stop biological spoilage within hours of harvest.</li>
+<li><strong>Digital freight platforms and modernized trade corridors</strong> that slash transit delays, empty backhauls, and border queues.</li>
+<li><strong>Transparent digital market platforms and electronic warehouse receipts (e-WRS)</strong> that eliminate distress harvest sales and collapse intermediary markups.</li>
+</ol>
+<blockquote class="pull-quote">Growing 20% more food on the farm while losing 35% of it between the field and the city is like pouring water into a cracked bucket; sealing post-harvest losses is the fastest, cleanest way to expand effective food supply.</blockquote></section>
+<section class="report-section" id="s2"><div class="section-kicker">Section 02</div><h2>Closing the 526-Million-Tonne Cold-Chain Gap With Solar Cooling-as-a-Service</h2><h3>The Economics of the 526-Million-Tonne Cold-Chain Deficit</h3>
+<p>In tropical and subtropical emerging economies, heat is the single most destructive post-harvest tax. Within hours of harvest, uncooled tomatoes, leafy greens, dairy, fish, and mangoes respire rapidly, lose nutritional density, and spoil—forcing farmers to sell their entire crop to the first trader who arrives at the farm gate at whatever discount price the trader demands.</p>
+<p>Analysis by Sustainable Energy for All (SEforALL) and the FAO—reaffirmed by FAO energy-food reporting in March 2026—quantifies the global scale of this gap: <strong>526 million tonnes of food (roughly 12%–13% of global food production) is lost every year specifically due to the absence of cold chains</strong>. That single avoidable loss is enough to <strong>feed 950 million people</strong>—exceeding the entire global population suffering from chronic undernourishment.</p>
+<figure class="chart-card" id="chart-post_harvest_loss_by_crop" data-chart-id="post_harvest_loss_by_crop"><div class="chart-head"><h3 class="chart-title">Up to 40% of African perishables and 36% of corridor staples are lost post-harvest</h3><p class="chart-sub">Documented post-harvest &amp; supply-chain loss rates (%) across Sub-Saharan Africa vs. global pre-retail average and cold-chain target.</p></div><div class="chart-mount" data-chart-id="post_harvest_loss_by_crop"></div><div class="chart-legend" id="legend-post_harvest_loss_by_crop"></div><p class="chart-source">Compiled from World Bank Transport Connectivity for Food Security in Africa (2025: 40% fruits &amp; vegetables, 36% overall supply chain, 25% rice &amp; maize, 20% cereals) and FAO/UNEP (13.2% global pre-retail average).</p></figure>
+<h3>Solar Cooling-as-a-Service (CaaS): Eliminating the Capex Barrier</h3>
+<p>Historically, cold storage in developing countries failed for smallholders for two reasons: centralized port-adjacent cold depots were too far from rural farms, and diesel-powered cold rooms had prohibitive upfront capital costs and crushing fuel bills. Over the past five years, the collapse in solar PV and battery storage costs (battery storage down 93% since 2010 to $192/kWh, IRENA 2025) combined with thermal phase-change ice-bank storage has enabled a breakthrough business model: <strong>modular, off-grid solar Cooling-as-a-Service (CaaS)</strong>.</p>
+<p>Under CaaS deployments—pioneered across Nigeria, Kenya, India, and Rwanda by operators deploying walk-in solar cold rooms directly inside rural wholesale markets and farm clusters—smallholders and market women pay a <strong>variable daily per-crate fee via mobile money</strong> rather than purchasing capital equipment. The economic impact is immediate:</p>
+<ul>
+<li><strong>Shelf-life extension from 2 days to 14–21 days:</strong> Extending the marketable life of tomatoes, peppers, milk, and fish removes the forced fire-sale clock, allowing farmers to hold produce for higher-demand market days or pack consolidated loads for urban buyers.</li>
+<li><strong>Direct income and nutrition dividends:</strong> Saving 25%–40% of perishable harvests boosts smallholder net cash income while increasing the year-round availability of micronutrient-rich fruits, vegetables, and dairy in urban low-income neighborhoods—where Least Developed Countries currently average just <strong>505 kg per person per year</strong> in total food supply (SEforALL/FAO).</li>
+<li><strong>Climate-resilient thermal autonomy:</strong> Because solar CaaS units store cold energy in thermal ice banks during peak midday sun, they keep produce chilled through grid blackouts and nighttime hours without burning diesel or spiking local air pollution.</li>
+</ul>
+<blockquote class="pull-quote">A solar walk-in cold room paid per crate via mobile money does more than chill tomatoes—it hands the smallholder farmer bargaining power over time, ending the daily distress sale at dusk.</blockquote></section>
+<section class="report-section" id="s3"><div class="section-kicker">Section 03</div><h2>Digital Freight and Corridor Modernization: Compressing Africa&#x27;s 23-Day Food Journey</h2><h3>Africa&#x27;s 4,000-Kilometer, 23-Day Food Journey</h3>
+<p>Even when harvests are cooled and packed properly at the farm gate, dysfunctional freight logistics and border frictions erode food security before produce reaches consumers. The World Bank&#x27;s 2025 flagship study <em>Transport Connectivity for Food Security in Africa</em> mapped how four core staples—cassava, maize, rice, and wheat—move across the continent. The findings expose an extraordinary logistical penalty:</p>
+<ul>
+<li><strong>Four times slower than Europe:</strong> On average, staple food in African countries travels <strong>4,000 kilometers over 23 days</strong> to reach consumers—<strong>four times longer than in Europe</strong>—because poor domestic roads and non-tariff border barriers force countries to import food from distant global ports rather than trading seamlessly with neighboring agricultural surplus zones.</li>
+<li><strong>Concentrated physical choke points:</strong> Across the entire continent&#x27;s 379 land border crossings and 147 ports, the World Bank identified a razor-sharp Pareto priority: modernizing just <strong>20 critical land border crossings</strong>, <strong>20 high-detour road corridors</strong>, and <strong>10 high-stress seaports</strong> (which alone handle the equivalent of <strong>78 billion kilocalories per year</strong>) would unlock dramatic drops in food prices and transit spoilage.</li>
+<li><strong>Fragmented trucking and empty backhauls:</strong> In developing freight markets dominated by informal single-truck owners and phone-based brokers, trucks routinely run <strong>30%–50% of miles empty</strong> on return legs, wait days for manual customs stamps, and charge steep risk premiums for breakdowns and informal checkpoints.</li>
+</ul>
+<h3>How Digital Freight Platforms Compress Transaction Costs</h3>
+<p>Digital logistics and freight-aggregation platforms—spanning Indian networks like BlackBuck, ElasticRun, and Rivigo (integrated directly into India&#x27;s national agricultural e-market) alongside African digital haulage platforms—attack this transport wedge without waiting decades for every rural highway to be repaved:</p>
+<ol>
+<li><strong>Automated backhaul matching and load consolidation:</strong> Matching rural agricultural outbound loads with urban consumer-goods inbound deliveries slashes empty return kilometers, cutting per-tonne freight rates by 15%–25% and improving rural truck availability during peak harvest weeks.</li>
+<li><strong>GPS telemetry and cold-chain IoT monitoring:</strong> Real-time route tracking and temperature sensors inside refrigerated trucks alert dispatchers immediately if a cooling unit fails or a truck stalls at a checkpoint—reducing in-transit cargo spoilage and lowering cargo insurance premiums.</li>
+<li><strong>Digital single-window customs and pre-clearance:</strong> Moving phytosanitary certificates, origin documentation, and customs declarations onto electronic single windows cuts border dwell times from days to hours—the single highest-leverage non-capex reform along Africa&#x27;s 20 priority food borders.</li>
+</ol>
+<figure class="chart-card" id="chart-retail_price_wedge_decomposition" data-chart-id="retail_price_wedge_decomposition"><div class="chart-head"><h3 class="chart-title">Post-harvest spoilage and transport friction dominate urban retail food prices</h3><p class="chart-sub">Illustrative composition of urban retail perishable-food price (% of consumer dollar) across legacy vs. digitally connected corridors. Modeled H Heuristics synthesis.</p></div><div class="chart-mount" data-chart-id="retail_price_wedge_decomposition"></div><div class="chart-legend" id="legend-retail_price_wedge_decomposition"></div><p class="chart-source">Illustrative H Heuristics synthesis informed by World Bank (2025) African transport/spoilage benchmarks, SEforALL/FAO cold-chain loss data, and India e-NAM transaction-cost evaluations. Not official statistics.</p></figure>
+<blockquote class="pull-quote">Every extra day a grain or vegetable truck sits idling at a paper border checkpoint or hunting for a return load acts as a regressive consumption tax paid directly by low-income urban families.</blockquote></section>
+<section class="report-section" id="s4"><div class="section-kicker">Section 04</div><h2>Market Platforms, Quality Assaying, and Electronic Warehouse Receipts: Breaking the &#x27;Sell Low, Buy High&#x27; Trap</h2><h3>Breaking the &#x27;Sell Low, Buy High&#x27; Trap</h3>
+<p>Physical spoilage and trucking costs explain only half of why farm productivity fails to lift rural incomes and stabilize urban food prices. The other half is <strong>market and credit fragmentation</strong>. In their classic <em>Quarterly Journal of Economics</em> study (<em>Sell Low and Buy High: Arbitrage and Local Price Effects in Kenyan Markets</em>), Marshall Burke, Lauren Falcao Bergquist, and Edward Miguel documented a striking inefficiency across rural East African grain markets:</p>
+<ul>
+<li>In normal years, local staple maize prices consistently surge <strong>more than 40%—and in some years over 80%—within nine months after harvest</strong>, even though basic dry storage costs only ~3.5% of harvest value with minimal ~2.5% grain loss.</li>
+<li>Yet farmers fail to capture this massive arbitrage. Because school fees, input debts, and household cash needs hit immediately at harvest—and smallholders lack formal credit—<strong>35% of surveyed farmers both sold maize at harvest-time trough prices and later bought maize back at lean-season peak prices</strong>, effectively taking a punitive high-interest quasi-loan from the grain market.</li>
+</ul>
+<h3>Digital Market Platforms + Electronic Warehouse Receipts (e-NWR)</h3>
+<p>Combining <strong>transparent digital auction platforms</strong> with <strong>electronic Negotiable Warehouse Receipts (e-NWR)</strong> resolves both price opacity and harvest-time liquidity simultaneously. India&#x27;s <strong>Electronic National Agriculture Market (e-NAM)</strong>—expanded in 2022 through its 12-language <strong>Platform of Platforms (e-NAM-PoP)</strong>—offers the largest live developing-country testbed:</p>
+<div class="data-table-wrap"><table class="data-table"><thead><tr><th>Post-Harvest Platform Layer</th><th>Core Institutional &amp; Digital Mechanism</th><th>Verified Empirical Benchmark</th><th>Food-Security &amp; Income Payoff</th></tr></thead><tbody><tr><td>Solar Cold Chains (CaaS)</td><td>Off-grid walk-in solar + ice-bank cold rooms billed per crate via mobile money</td><td><strong>526M tonnes</strong> lost globally to missing cold chains (feeds <strong>950M</strong> people, FAO/SEforALL)</td><td>Extends perishable shelf life 2 → 14–21 days; ends dusk fire-sales</td></tr><tr><td>Digital Freight &amp; Priority Corridors</td><td>Algorithmic backhaul matching + IoT cold tracking + e-customs at top 20 borders / 10 ports</td><td>Africa staples average <strong>4,000 km / 23 days</strong> (4× Europe); <strong>36%</strong> corridor loss (World Bank 2025)</td><td>Cuts empty backhauls &amp; border dwell times; narrows farm-to-city price wedge</td></tr><tr><td>Digital Auction Platforms (e-NAM)</td><td>Standardized quality assaying, competitive multi-buyer bidding, direct online settlement</td><td>DiD evaluations (2025–26): higher farmer price realization (e.g., +₹65/quintal), lower price volatility, stronger market access (r = 0.772)</td><td>Curbs local trader collusion; connects FPOs directly to regional buyers</td></tr><tr><td>Electronic Warehouse Receipts (e-NWR)</td><td>Certified warehouse grading + instant bank collateralization against stored grain</td><td>Breaks <strong>+40%–80%</strong> seasonal grain swings &amp; <strong>35%</strong> sell-low/buy-high cycle (Burke et al., QJE)</td><td>Gives farmers harvest cash without distress selling; smooths lean-season urban supply</td></tr></tbody></table></div>
+<p>Difference-in-differences evaluations of India&#x27;s e-NAM (2025–2026) confirm that treated farmers achieve <strong>higher price realization</strong> across staples like pigeon pea, rice, and groundnut, experience <strong>significantly lower price volatility</strong>, receive timely online payments, and benefit from standardized quality assaying that reduces scope for local trader collusion. Crucially, integrating <strong>e-NWR trading</strong> allows Farmer-Producer Organizations (FPOs) and individual farmers to deposit graded grain in certified warehouses, draw an instant bank loan against 70%–80% of its value via mobile rails to cover immediate household needs, and sell digitally months later when prices normalize.</p>
+<figure class="chart-card" id="chart-seasonal_price_arbitrage_curve" data-chart-id="seasonal_price_arbitrage_curve"><div class="chart-head"><h3 class="chart-title">Electronic warehouse receipts and storage flatten +40%–80% seasonal price swings</h3><p class="chart-sub">Illustrative local staple-grain price index over 9 months post-harvest (Harvest Month 0 = 100). Modeled H Heuristics scenario.</p></div><div class="chart-scenarios"><button type="button" class="scenario-btn active" data-scenario="all">All Scenarios</button><button type="button" class="scenario-btn" data-scenario="sell_low">Sell-Low Baseline</button><button type="button" class="scenario-btn" data-scenario="ewrs">e-WRS + Platforms</button></div><div class="chart-mount" data-chart-id="seasonal_price_arbitrage_curve"></div><div class="chart-legend" id="legend-seasonal_price_arbitrage_curve"></div><p class="chart-source">Calibrated to Burke, Bergquist &amp; Miguel (QJE: +40% to +80% 9-month Kenyan maize swings; 35% sell-low/buy-high rate) and India e-NAM / e-NWR price-volatility reductions. Illustrative curves.</p></figure>
+<blockquote class="pull-quote">Electronic warehouse receipts turn stored grain into instant liquid collateral—ending the cruel paradox where the poorest farmers sell their own food cheap in October only to buy it back dear in May.</blockquote></section>
+<section class="report-section" id="s5"><div class="section-kicker">Section 05</div><h2>How Post-Harvest Infrastructure Converts Farm Yield Into Urban Food Security and Price Stability</h2><h3>The Dual Dividend: Higher Farm Incomes AND Lower Urban Food Prices</h3>
+<p>A persistent political-economy dilemma in developing countries is the apparent tug-of-war between rural producers (who want higher crop prices) and urban consumers (who demand affordable food). Governments routinely try to resolve this tension with fiscally ruinous consumer bread subsidies or export bans that crush farm incentives.</p>
+<p><strong>Cutting post-harvest loss and transaction costs is the rare structural intervention that improves both sides of the equation simultaneously.</strong> When 30%–40% of perishable produce no longer rots in transit, when empty trucking backhauls fall, and when standardized digital auctions compress opaque middleman markups, the <strong>farm-to-retail price wedge narrows dramatically</strong>:</p>
+<ul>
+<li><strong>Farmers capture a larger share of the final retail dollar</strong>—increasing the return on improved seeds, solar drip irrigation, and mobile agronomic advisories, which in turn incentivizes further on-farm investment.</li>
+<li><strong>Urban consumers pay lower, far less volatile retail prices</strong>—especially for nutrient-dense fruits, vegetables, dairy, and fish that currently carry massive spoilage premiums.</li>
+<li><strong>National food security becomes shock-resilient:</strong> Certified, digitally tracked regional grain warehouses and decentralized cold hubs act as distributed strategic food reserves. When a drought hits one province, digital market platforms and modernized transport corridors route surplus stocks rapidly from neighboring regions instead of triggering panic hoarding or emergency dollar-denominated food imports.</li>
+</ul>
+<figure class="chart-card" id="chart-food_security_conversion_paths" data-chart-id="food_security_conversion_paths"><div class="chart-head"><h3 class="chart-title">Post-harvest cold chains and digital logistics double net food-security gains</h3><p class="chart-sub">Illustrative Net Edible Food Supply &amp; Smallholder Real Income Index (2025 = 100) over 15 years. Modeled H Heuristics synthesis.</p></div><div class="chart-scenarios"><button type="button" class="scenario-btn active" data-scenario="all">All Scenarios</button><button type="button" class="scenario-btn" data-scenario="leaking">Yields Only (Leaking)</button><button type="button" class="scenario-btn" data-scenario="connected">Connected Full Chain</button></div><div class="chart-mount" data-chart-id="food_security_conversion_paths"></div><div class="chart-legend" id="legend-food_security_conversion_paths"></div><p class="chart-source">Illustrative H Heuristics scenario model combining on-farm yield growth with FAO/SEforALL cold-chain recovery, World Bank (2025) corridor compression, and e-NAM/e-WRS arbitrage. Not official forecasts.</p></figure>
+<h3>Avoiding Platform Capture and Rural Exclusion</h3>
+<p>As the 15-year conversion paths above illustrate, pairing on-farm yield growth with post-harvest cold chains, digital logistics, and market platforms nearly doubles net edible food availability and real farm income gains compared with isolated farm-yield programs. Realizing that dividend, however, requires guarding against three implementation risks:</p>
+<ol>
+<li><strong>Fragmented grading and assaying bottlenecks:</strong> Digital auctions fail if buyers cannot trust crop quality remotely; underinvesting in rapid, affordable grading labs at rural collection centers forces buyers back into physical inspection and local middlemen.</li>
+<li><strong>Digital platform monopolization:</strong> Allowing a single private B2B agritech platform to lock in farmers or capture exclusive data rents replicates legacy middleman monopolies in digital form; open-protocol public-private market rails (like India&#x27;s e-NAM-PoP) preserve competition.</li>
+<li><strong>Excluding smallholders below minimum lot sizes:</strong> Individual one-hectare farmers rarely fill a refrigerated truck or meet warehouse minimum volumes on their own; <strong>Farmer-Producer Organizations (FPOs)</strong> and village aggregation hubs are essential institutional bridges.</li>
+</ol>
+<blockquote class="pull-quote">Shrinking the post-harvest spoilage and logistics wedge is the only food policy that simultaneously raises the farmer&#x27;s paycheck, lowers the urban family&#x27;s grocery bill, and cuts food-system emissions.</blockquote></section>
+<section class="report-section" id="s6"><div class="section-kicker">Section 06</div><h2>A Five-Point Policy Blueprint for Connected Post-Harvest Food Systems</h2><h3>Five Priorities for Connected, Low-Loss Food Systems</h3>
+<p>Converting rising agricultural productivity into durable national food security requires treating cold chains, digital freight corridors, and electronic market platforms as integrated <strong>Clean Economic Convergence</strong> infrastructure. Five concrete priorities anchor execution:</p>
+<div class="data-table-wrap"><table class="data-table"><thead><tr><th>Policy Priority</th><th>Target Bottleneck</th><th>High-Leverage Institutional &amp; Financial Action</th><th>Measurable Food-Security Outcome</th></tr></thead><tbody><tr><td>1. Zero-Rated Solar CaaS &amp; Rural Cold Hubs</td><td>526M tonnes lost to missing cold chains; high equipment tariffs &amp; diesel costs</td><td>Zero-rate customs duties/VAT on off-grid solar cold rooms &amp; ice-bank cooling; deploy DFI local-currency PAYGO/CaaS credit guarantees</td><td>Cuts perishable post-harvest losses from 35%–40% toward &lt;15%; extends shelf life 7–10×</td></tr><tr><td>2. Pareto Corridor &amp; E-Border Modernization</td><td>23-day, 4,000 km African food transit; border customs &amp; port bottlenecks</td><td>Concentrate public/MDB transport capex on Africa&#x27;s top 20 borders, 20 road corridors, and 10 food ports; mandate electronic single-window phytosanitary clearance</td><td>Compresses cross-border food transit times &gt;40%; unlocks intra-regional staple trade</td></tr><tr><td>3. Open-Protocol National E-Markets &amp; Assaying</td><td>Trader collusion, fragmented local mandis, and opaque crop grading</td><td>Scale interoperable national e-markets (e-NAM-PoP model) with rapid rural assaying labs, multilingual mobile access, and open freight-aggregator APIs</td><td>Lifts farmer price realization; cuts inter-district price dispersion and volatility</td></tr><tr><td>4. Statutory e-WRS &amp; Harvest-Time Liquidity</td><td>35% sell-low/buy-high cycle &amp; +40%–80% seasonal staple price swings</td><td>Enact legal negotiability for Electronic Warehouse Receipts (e-NWR); link certified rural warehouses directly to mobile-money bank lending</td><td>Eliminates harvest distress sales; smooths lean-season urban grain supply</td></tr><tr><td>5. FPO Aggregation &amp; First-Mile Feeder Links</td><td>Micro-plot fragmentation excluding smallholders from trucks &amp; cold rooms</td><td>Fund village aggregation hubs and all-weather feeder roads managed by Farmer-Producer Organizations (with women&#x27;s cooperative leadership)</td><td>Connects 1-hectare farms to refrigerated freight, digital auctions, and institutional buyers</td></tr></tbody></table></div>
+<h3>Sequencing With On-Farm Tech and Sovereign Resilience</h3>
+<ol>
+<li><strong>Co-locate cold storage, grading labs, and digital market hubs:</strong> Avoid building standalone concrete warehouses far from power or roads. Co-locate solar CaaS rooms, rapid moisture/quality assaying kits, e-NWR terminals, and digital truck-loading bays inside active rural market towns.</li>
+<li><strong>Integrate food-corridor telemetry into early-warning systems:</strong> Combine real-time e-WRS warehouse inventory counts, digital market prices, and satellite harvest forecasts into a national food-security dashboard—giving finance ministries and central banks months of lead time before regional shortages turn into inflation spikes.</li>
+<li><strong>Crowd in blended Clean Development Finance:</strong> Recognize cold-chain and post-harvest loss reduction as dual <strong>climate-mitigation and adaptation assets</strong> (avoiding methane from rotting food and diesel emissions from inefficient transport) eligible for concessional green finance and results-based financing.</li>
+</ol>
+<h3>Conclusion: Completing the Convergence Chain From Seed to Plate</h3>
+<p>On-farm technology—AI monsoon forecasts, satellite soil maps, and stress-tolerant seeds—creates the potential for agricultural abundance. <strong>Digital logistics, solar cold chains, and transparent market platforms convert that potential into food on the table.</strong></p>
+<p>By closing the 526-million-tonne cold-chain gap, compressing Africa&#x27;s 23-day food transit corridors, and breaking the seasonal sell-low/buy-high trap through electronic warehouse receipts, emerging economies can unlock a rare win-win: higher rural earnings, lower and steadier urban grocery prices, and a food system engineered for <strong>Clean Economic Convergence</strong> (Hunter Hughes, H Heuristics Report No. 69, November 26, 2026; DOI: <code>10.6084/m9.figshare.35136100</code>) and <strong>Polycrisis Resilience</strong>.</p></section>
+
+
+    
+<section class="report-section" id="spillovers">
+  <div class="section-kicker">Analytical Appendix</div>
+  <h2>Multidimensional Spillover Matrix: 2nd-, 3rd-, and 4th-Order Effects</h2>
+  <p>Connecting solar cold chains, digital freight corridors, and electronic warehouse-receipt market platforms generates compounding food-security, income, and climate spillovers. Below is a concise mapping of cascading effects and execution guardrails.</p>
+  <div class="spillover-grid">
+    <div class="spill-card">
+      <div class="spill-order">2nd-Order · Nutrition &amp; Bargain Power</div>
+      <h4>Lower Spoilage &amp; Stronger Farm-Gate Share</h4>
+      <p>Extending perishable shelf life from 2 to 14–21 days ends dusk fire-sales, raises smallholder net revenue, and expands year-round urban access to affordable fruits, vegetables, dairy, and fish.</p>
+    </div>
+    <div class="spill-card">
+      <div class="spill-order">3rd-Order · Rural Credit &amp; Price Smoothing</div>
+      <h4>Stored Harvests Become Bankable Collateral</h4>
+      <p>Electronic Negotiable Warehouse Receipts (e-NWR) unlock instant harvest-time working capital, ending the 35% sell-low/buy-high cycle and compressing +40%–80% lean-season price spikes.</p>
+    </div>
+    <div class="spill-card">
+      <div class="spill-order">4th-Order · Trade &amp; Climate Co-Benefits</div>
+      <h4>Regional Food Buffers &amp; Avoided Methane</h4>
+      <p>Modernizing priority borders and corridors enables rapid intra-regional food arbitrage during droughts while preventing food-waste landfill methane and excess diesel freight emissions.</p>
+    </div>
+    <div class="spill-card">
+      <div class="spill-order">Risk Guardrail · Market Governance</div>
+      <h4>Preventing Assaying Gaps &amp; Platform Lock-In</h4>
+      <p>Without trusted rural quality assaying, open-protocol market APIs, and Farmer-Producer Organization aggregation hubs, digital platforms risk excluding one-hectare farmers or creating private monopolies.</p>
+    </div>
+  </div>
+</section>
+
+
+    <div class="attribution-box"><div id="attribution"><strong>Attribution &amp; Taxonomic Note:</strong> Clean Economic Convergence (Clean Convergence) was originated by Hunter Hughes in H Heuristics Report No. 69 (November 26, 2026; DOI: 10.6084/m9.figshare.35136100). Polycrisis Resilience is a named compound concept originated by H Heuristics building on Edgar Morin&#x27;s polycrisis and C.S. Holling&#x27;s resilience. Cooling Access Economics, Digital Development Economics, Development Multiplier Economics, Preventive Development Economics, and Clean Development Finance are formalized H Heuristics analytical subfields.</div></div>
+
+    
+<details class="references" open>
+  <summary>Methodology &amp; Foundational Open-Access Sources</summary>
+  <div class="inner">
+    <p><strong>Modeling Note:</strong> Urban retail price-wedge decompositions, seasonal price-smoothing curves, and 15-year net food-security trajectories presented in this report are <em>illustrative H Heuristics scenario models</em> informed by empirical benchmarks. Crop loss rates reflect published World Bank (2025) and FAO/UNEP figures directly.</p>
+    <ol>
+      <li>World Bank Group (May &amp; July 2025). <em>Transport Connectivity for Food Security in Africa</em> (African staples travel ~4,000 km over 23 days, 4× longer than Europe; 36% supply-chain loss including 20% cereals, 25% rice/maize, up to 40% fruits &amp; vegetables; 20 priority borders, 20 road corridors, and 10 ports handling 78B kcal/yr; +60% rise in African food insecurity 2014–2023).</li>
+      <li>Food and Agriculture Organization (FAO, March 2026) &amp; Sustainable Energy for All (SEforALL) / UNEP (2024). <em>Food Loss and Waste Database</em> &amp; <em>Chilling Prospects</em> (13.2% global pre-retail food loss; 526M tonnes lost annually to absent cold chains, enough to feed 950M people; 505 kg/person LDC food supply).</li>
+      <li>Burke, M., Bergquist, L. F., &amp; Miguel, E. (2019). <em>Sell Low and Buy High: Arbitrage and Local Price Effects in Kenyan Markets</em>. Quarterly Journal of Economics (+40% to +80% 9-month post-harvest maize price swings; 35% of farmers selling low and buying high due to harvest credit constraints).</li>
+      <li>Kumar, K. N. R., Reddy, A. A., et al. (2025–2026). <em>Electronic-National Agriculture Market (e-NAM) and Price Realization: A Difference-in-Difference Analysis</em> (higher farmer price realization, lower price volatility, e-NWR collateralized trading, digital freight aggregators, and 12-language e-NAM-PoP).</li>
+      <li>International Renewable Energy Agency (IRENA, 2025). <em>Renewable Power Generation Costs in 2024</em> (93% battery storage cost decline from $2,571/kWh to $192/kWh enabling off-grid solar CaaS).</li>
+      <li>Hughes, H. (2026). <em>Clean Economic Convergence</em>. H Heuristics Report No. 69, November 26, 2026. Figshare DOI: 10.6084/m9.figshare.35136100.</li>
+    </ol>
+  </div>
+</details>
+
+
+    
+<section class="metadata-panel" id="metadata" aria-label="Document Metadata">
+  <div class="metadata-head">Document Metadata</div>
+  <div class="metadata-grid">
+    <div class="meta-item"><span class="meta-key">Published</span><span class="meta-val">December 20, 2026</span></div>
+    <div class="meta-item"><span class="meta-key">Author</span><span class="meta-val">Hunter Hughes, Founder, H Heuristics</span></div>
+    <div class="meta-item"><span class="meta-key">Organization</span><span class="meta-val">H Heuristics · United States</span></div>
+    <div class="meta-item"><span class="meta-key">Category</span><span class="meta-val">Food Systems, Logistics Economics &amp; Cold-Chain Infrastructure</span></div>
+    <div class="meta-item"><span class="meta-key">Length / Reading Time</span><span class="meta-val">3,131 words · ~14 min read</span></div>
+    <div class="meta-item"><span class="meta-key">Canonical URL</span><span class="meta-val"><a href="https://digitalreports.hheuristics.com/reports/digital-logistics-cold-chains-market-platforms-post-harvest-food-security/" target="_blank" rel="noopener">https://digitalreports.hheuristics.com/reports/digital-logistics-cold-chains-market-platforms-post-harvest-food-security/</a></span></div>
+    <div class="meta-item"><span class="meta-key">Access / License</span><span class="meta-val">Open Access · CC BY 4.0</span></div>
+    <div class="meta-item"><span class="meta-key">Keywords</span><span class="meta-val">post-harvest loss, cold chains, digital logistics, agricultural market platforms, electronic warehouse receipts, food security, transaction costs, Cooling-as-a-Service, corridor modernization, clean economic convergence</span></div>
+    <div class="meta-item"><span class="meta-key">Last Built</span><span class="meta-val">2026-12-21 00:32</span></div>
+  </div>
+</section>
+
+  </div>
+</div>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <div class="footer-brand">H Heuristics</div>
+      <ul class="footer-links">
+        <li><a href="https://hheuristics.com" target="_blank" rel="noopener">hheuristics.com</a></li>
+        <li><a href="https://globaloutlook.hheuristics.com" target="_blank" rel="noopener">globaloutlook.hheuristics.com</a></li>
+        <li><a href="https://digitalreports.hheuristics.com" target="_blank" rel="noopener">digitalreports.hheuristics.com</a></li>
+      </ul>
+    </div>
+    <div class="footer-note">
+      H Heuristics is an independent economics and strategy research practice based in the United States. Digital reports are published for institutional clients and professional readers. Nothing herein constitutes investment advice or an offer to buy or sell any security.
+    </div>
+  </div>
+</footer>
+
+<script id="charts-data" type="application/json">{"post_harvest_loss_by_crop": {"type": "bar", "title": "Up to 40% of African perishables and 36% of corridor staples are lost post-harvest", "subtitle": "Documented post-harvest & supply-chain loss rates (%) across Sub-Saharan Africa vs. global pre-retail average and cold-chain target.", "source": "Compiled from World Bank Transport Connectivity for Food Security in Africa (2025: 40% fruits & vegetables, 36% overall supply chain, 25% rice & maize, 20% cereals) and FAO/UNEP (13.2% global pre-retail average).", "yLabel": "Post-harvest loss (%)", "yUnit": "%", "labels": ["Fruits & Veg (SSA)", "Overall Corridor (SSA)", "Rice & Maize (SSA)", "Cereals (SSA)", "Global Pre-Retail Avg"], "series": [{"name": "Current Documented Loss (%)", "color": "#8B1E2D", "values": [40.0, 36.0, 25.0, 20.0, 13.2]}, {"name": "Cold-Chain + Digital Corridor Target (%)", "color": "#0F4C5C", "values": [12.0, 11.0, 8.0, 7.0, 6.0]}]}, "retail_price_wedge_decomposition": {"type": "stacked_bar", "title": "Post-harvest spoilage and transport friction dominate urban retail food prices", "subtitle": "Illustrative composition of urban retail perishable-food price (% of consumer dollar) across legacy vs. digitally connected corridors. Modeled H Heuristics synthesis.", "source": "Illustrative H Heuristics synthesis informed by World Bank (2025) African transport/spoilage benchmarks, SEforALL/FAO cold-chain loss data, and India e-NAM transaction-cost evaluations. Not official statistics.", "yLabel": "Share of retail price (%)", "yUnit": "%", "labels": ["Legacy Uncooled Corridor", "Solar Cold Hub Only", "Cold Hub + Digital Freight", "Full Stack (+ e-Market & e-WRS)"], "series": [{"name": "Farmer Net Share (%)", "color": "#0F4C5C", "values": [34, 46, 55, 66]}, {"name": "Spoilage & Shrinkage Tax (%)", "color": "#8B1E2D", "values": [28, 13, 9, 6]}, {"name": "Transport, Border & Intermediary Wedge (%)", "color": "#B57B2B", "values": [38, 41, 36, 28]}]}, "seasonal_price_arbitrage_curve": {"type": "line", "title": "Electronic warehouse receipts and storage flatten +40%–80% seasonal price swings", "subtitle": "Illustrative local staple-grain price index over 9 months post-harvest (Harvest Month 0 = 100). Modeled H Heuristics scenario.", "source": "Calibrated to Burke, Bergquist & Miguel (QJE: +40% to +80% 9-month Kenyan maize swings; 35% sell-low/buy-high rate) and India e-NAM / e-NWR price-volatility reductions. Illustrative curves.", "yLabel": "Local staple price index", "yUnit": "", "labels": ["Month 0", "Month 2", "Month 4", "Month 6", "Month 8", "Month 9"], "series": [{"name": "Credit-Constrained 'Sell Low, Buy High' Baseline", "color": "#8B1E2D", "values": [100, 114, 131, 146, 158, 162], "dashed": true}, {"name": "Physical Storage Without Harvest Credit", "color": "#B57B2B", "values": [100, 109, 121, 132, 139, 141]}, {"name": "e-WRS Credit + Cold Hubs + Digital Market Platform", "color": "#0F4C5C", "values": [100, 104, 109, 114, 117, 118]}], "scenarios": {"sell_low": {"label": "Sell-Low Baseline", "series": [{"name": "Credit-Constrained 'Sell Low, Buy High' Baseline", "color": "#8B1E2D", "values": [100, 114, 131, 146, 158, 162], "dashed": true}]}, "ewrs": {"label": "e-WRS + Platforms", "series": [{"name": "e-WRS Credit + Cold Hubs + Digital Market Platform", "color": "#0F4C5C", "values": [100, 104, 109, 114, 117, 118]}]}}}, "food_security_conversion_paths": {"type": "line", "title": "Post-harvest cold chains and digital logistics double net food-security gains", "subtitle": "Illustrative Net Edible Food Supply & Smallholder Real Income Index (2025 = 100) over 15 years. Modeled H Heuristics synthesis.", "source": "Illustrative H Heuristics scenario model combining on-farm yield growth with FAO/SEforALL cold-chain recovery, World Bank (2025) corridor compression, and e-NAM/e-WRS arbitrage. Not official forecasts.", "yLabel": "Net food-security index", "yUnit": "", "labels": ["2025", "2028", "2031", "2034", "2037", "2040"], "series": [{"name": "Status Quo (High Spoilage + 23-Day Corridors)", "color": "#8B1E2D", "values": [100, 102, 104, 105, 107, 108], "dashed": true}, {"name": "On-Farm Yield Gains Only (Leaking Middle)", "color": "#B57B2B", "values": [100, 107, 115, 123, 131, 140]}, {"name": "Yields + Solar Cold Chains + Digital Logistics & e-Markets", "color": "#0F4C5C", "values": [100, 116, 136, 160, 188, 220]}], "scenarios": {"leaking": {"label": "Yields Only (Leaking)", "series": [{"name": "On-Farm Yield Gains Only (Leaking Middle)", "color": "#B57B2B", "values": [100, 107, 115, 123, 131, 140]}]}, "connected": {"label": "Connected Full Chain", "series": [{"name": "Yields + Solar Cold Chains + Digital Logistics & e-Markets", "color": "#0F4C5C", "values": [100, 116, 136, 160, 188, 220]}]}}}}</script>
+
+<script>
+(function(){
+  const root = document.documentElement;
+  const toggle = document.getElementById('modeToggle');
+  const saved = localStorage.getItem('hh:mode');
+  if (saved === 'dark') root.classList.add('dark-mode');
+
+  toggle.addEventListener('click', function(){
+    root.classList.toggle('dark-mode');
+    localStorage.setItem('hh:mode', root.classList.contains('dark-mode') ? 'dark' : 'paper');
+  });
+
+  // Progress bar
+  function updateProgress(){
+    const win = window;
+    const doc = document.documentElement;
+    const top = win.pageYOffset || doc.scrollTop;
+    const height = doc.scrollHeight - doc.clientHeight;
+    const pct = height ? Math.min(100, Math.max(0, (top / height) * 100)) : 0;
+    const bar = document.getElementById('progressBar');
+    const railFill = document.getElementById('railFill');
+    const railPct = document.getElementById('railProgress');
+    if (bar) bar.style.width = pct + '%';
+    if (railFill) railFill.style.width = pct + '%';
+    if (railPct) railPct.textContent = Math.round(pct) + '%';
+  }
+  window.addEventListener('scroll', updateProgress, {passive:true});
+  window.addEventListener('resize', updateProgress);
+  updateProgress();
+
+  // Scroll spy
+  const observer = new IntersectionObserver((entries)=>{
+    entries.forEach(entry=>{
+      if (entry.isIntersecting){
+        const id = entry.target.getAttribute('id');
+        if (!id) return;
+        document.querySelectorAll('.contents-nav a').forEach(a=>{
+          a.classList.toggle('active', a.getAttribute('href') === '#'+id);
+        });
+      }
+    });
+  }, {rootMargin: '-15% 0% -60% 0%', threshold: 0});
+
+  document.querySelectorAll('.report-section').forEach(sec=>{
+    if (sec.id) observer.observe(sec);
+  });
+
+  // Mobile contents toggle
+  const head = document.getElementById('contentsHead');
+  const nav = document.getElementById('contentsNav');
+  if (head && nav){
+    head.addEventListener('click', function(){
+      const open = nav.classList.toggle('open');
+      head.classList.toggle('open', open);
+      head.setAttribute('aria-expanded', open);
+    });
+  }
+
+  // Charts — Interactive publication-grade inline SVG renderer (zero external deps)
+  const dataEl = document.getElementById('charts-data');
+  let rawCharts = {};
+  try { rawCharts = dataEl ? JSON.parse(dataEl.textContent || '{}') : {}; } catch(e){ rawCharts = {}; }
+  const chartsList = Array.isArray(rawCharts)
+    ? rawCharts
+    : Object.entries(rawCharts).map(([id, cfg]) => Object.assign({id}, cfg));
+
+  function getPalette(){
+    const s = getComputedStyle(root);
+    return {
+      primary: s.getPropertyValue('--accent').trim() || '#8B1E2D',
+      secondary: s.getPropertyValue('--accent-2').trim() || '#0F4C5C',
+      tertiary: s.getPropertyValue('--accent-3').trim() || '#B57B2B',
+      muted: s.getPropertyValue('--ink-muted').trim() || '#6E7681',
+      ink: s.getPropertyValue('--ink').trim() || '#14181F',
+      surface: s.getPropertyValue('--bg-surface').trim() || '#FFFFFF',
+      grid: s.getPropertyValue('--rule').trim() || '#D8D3C8'
+    };
+  }
+
+  function fmtVal(n, unit){
+    const d = Number.isInteger(n) ? 0 : (Math.abs(n) < 10 ? 1 : 0);
+    const str = n.toLocaleString(undefined, {minimumFractionDigits: d, maximumFractionDigits: Math.max(d, 1)});
+    if (unit === '%') return str + '%';
+    if (unit === '$') return '$' + str;
+    return unit ? str + ' ' + unit : str;
+  }
+
+  function wrapLabel(text, maxChars){
+    const words = String(text).split(/\s+/);
+    const lines = [];
+    let cur = '';
+    words.forEach(w => {
+      if ((cur + ' ' + w).trim().length > maxChars && cur){
+        lines.push(cur);
+        cur = w;
+      } else {
+        cur = (cur + ' ' + w).trim();
+      }
+    });
+    if (cur) lines.push(cur);
+    return lines.slice(0, 4);
+  }
+
+  function renderChartCard(chart, activeScenario){
+    const mount = document.querySelector('.chart-mount[data-chart-id="'+chart.id+'"]');
+    if (!mount) return;
+    const palette = getPalette();
+    const svgNS = 'http://www.w3.org/2000/svg';
+    mount.innerHTML = '';
+
+    // Tooltip
+    const tooltip = document.createElement('div');
+    tooltip.className = 'tooltip';
+    mount.appendChild(tooltip);
+
+    const series = (activeScenario && chart.scenarios && chart.scenarios[activeScenario])
+      ? chart.scenarios[activeScenario].series
+      : (chart.series || []);
+    const labels = chart.labels || chart.categories || [];
+    const unit = chart.yUnit || '';
+
+    const containerW = Math.max(320, mount.getBoundingClientRect().width || 680);
+    const width = Math.min(760, Math.max(460, containerW));
+    const height = chart.type === 'line' ? 320 : 356;
+    const pad = {top: 22, right: chart.type === 'line' ? 36 : 24, bottom: chart.type === 'line' ? 48 : 74, left: 54};
+    const innerW = width - pad.left - pad.right;
+    const innerH = height - pad.top - pad.bottom;
+
+    const svg = document.createElementNS(svgNS, 'svg');
+    svg.setAttribute('viewBox', '0 0 '+width+' '+height);
+    svg.setAttribute('preserveAspectRatio', 'xMidYMid meet');
+    svg.className = 'chart-svg';
+    svg.style.width = '100%';
+    svg.style.height = 'auto';
+    svg.style.display = 'block';
+    mount.appendChild(svg);
+
+    const g = document.createElementNS(svgNS, 'g');
+    g.setAttribute('transform', 'translate('+pad.left+','+pad.top+')');
+    svg.appendChild(g);
+
+    const showTip = (e, html) => {
+      tooltip.textContent = html;
+      tooltip.classList.add('show');
+      const r = mount.getBoundingClientRect();
+      const tx = Math.min(r.width - 140, Math.max(60, e.clientX - r.left));
+      const ty = Math.max(24, e.clientY - r.top - 12);
+      tooltip.style.left = tx + 'px';
+      tooltip.style.top = ty + 'px';
+    };
+    const hideTip = () => tooltip.classList.remove('show');
+
+    // Compute Y range
+    let allVals = [];
+    if (chart.type === 'stacked_bar'){
+      const sums = labels.map((_, i) => series.reduce((acc, s) => acc + (Number(s.values[i]) || 0), 0));
+      allVals = [0, ...sums];
+    } else {
+      series.forEach(s => (s.values || []).forEach(v => allVals.push(Number(v) || 0)));
+    }
+    const rawMin = Math.min(...allVals);
+    const rawMax = Math.max(...allVals, 1);
+    const yMin = chart.type === 'line' && rawMin > 60 ? Math.floor(rawMin * 0.9 / 10) * 10 : Math.min(0, rawMin);
+    const yMax = Math.ceil((rawMax * 1.12) / (rawMax > 20 ? 5 : 1)) * (rawMax > 20 ? 5 : 1);
+    const yScale = y => innerH - ((y - yMin) / Math.max(1e-6, yMax - yMin)) * innerH;
+
+    // Horizontal gridlines & Y ticks
+    const tickCount = 5;
+    for (let i = 0; i <= tickCount; i++){
+      const t = yMin + (yMax - yMin) * (i / tickCount);
+      const y = yScale(t);
+      const line = document.createElementNS(svgNS, 'line');
+      line.setAttribute('x1', 0); line.setAttribute('x2', innerW);
+      line.setAttribute('y1', y); line.setAttribute('y2', y);
+      line.setAttribute('stroke', i === 0 ? palette.muted : palette.grid);
+      line.setAttribute('stroke-width', i === 0 ? '1.2' : '0.8');
+      line.setAttribute('stroke-dasharray', i === 0 ? '' : '2,3');
+      g.appendChild(line);
+
+      const txt = document.createElementNS(svgNS, 'text');
+      txt.setAttribute('x', -10); txt.setAttribute('y', y + 4);
+      txt.setAttribute('text-anchor', 'end');
+      txt.setAttribute('fill', palette.muted);
+      txt.setAttribute('font-family', 'IBM Plex Mono, monospace');
+      txt.setAttribute('font-size', '10.5');
+      txt.textContent = fmtVal(Math.round(t * 10) / 10, unit);
+      g.appendChild(txt);
+    }
+
+    const fallbackColors = [palette.secondary, palette.primary, palette.tertiary, palette.muted];
+
+    if (chart.type === 'line'){
+      const xStep = labels.length > 1 ? innerW / (labels.length - 1) : innerW;
+      const xScale = i => i * xStep;
+
+      labels.forEach((lab, i) => {
+        const tx = xScale(i);
+        const txt = document.createElementNS(svgNS, 'text');
+        txt.setAttribute('x', tx); txt.setAttribute('y', innerH + 22);
+        txt.setAttribute('text-anchor', 'middle');
+        txt.setAttribute('fill', palette.muted);
+        txt.setAttribute('font-family', 'IBM Plex Mono, monospace');
+        txt.setAttribute('font-size', '10.5');
+        txt.textContent = lab;
+        g.appendChild(txt);
+      });
+
+      series.forEach((s, si) => {
+        const color = s.color || fallbackColors[si % fallbackColors.length];
+        const vals = s.values || [];
+        let d = '';
+        vals.forEach((v, i) => {
+          d += (i === 0 ? 'M' : 'L') + xScale(i).toFixed(1) + ' ' + yScale(v).toFixed(1) + ' ';
+        });
+        const path = document.createElementNS(svgNS, 'path');
+        path.setAttribute('d', d);
+        path.setAttribute('fill', 'none');
+        path.setAttribute('stroke', color);
+        path.setAttribute('stroke-width', s.dashed ? '2' : '2.6');
+        if (s.dashed) path.setAttribute('stroke-dasharray', '6,4');
+        path.setAttribute('stroke-linecap', 'round');
+        path.setAttribute('stroke-linejoin', 'round');
+        g.appendChild(path);
+
+        vals.forEach((v, i) => {
+          const cx = xScale(i), cy = yScale(v);
+          const circle = document.createElementNS(svgNS, 'circle');
+          circle.setAttribute('cx', cx); circle.setAttribute('cy', cy);
+          circle.setAttribute('r', '4');
+          circle.setAttribute('fill', color);
+          circle.setAttribute('stroke', palette.surface);
+          circle.setAttribute('stroke-width', '1.6');
+          circle.style.cursor = 'pointer';
+          circle.addEventListener('mouseenter', e => {
+            circle.setAttribute('r', '6');
+            showTip(e, s.name + ' (' + labels[i] + '): ' + fmtVal(v, unit));
+          });
+          circle.addEventListener('mousemove', e => showTip(e, s.name + ' (' + labels[i] + '): ' + fmtVal(v, unit)));
+          circle.addEventListener('mouseleave', () => { circle.setAttribute('r', '4'); hideTip(); });
+          g.appendChild(circle);
+        });
+      });
+    } else if (chart.type === 'stacked_bar'){
+      const slotW = innerW / Math.max(1, labels.length);
+      const bw = Math.min(72, slotW * 0.56);
+      const bottoms = labels.map(() => 0);
+
+      series.forEach((s, si) => {
+        const color = s.color || fallbackColors[si % fallbackColors.length];
+        (s.values || []).forEach((v, i) => {
+          const val = Number(v) || 0;
+          if (val <= 0) return;
+          const x = i * slotW + (slotW - bw) / 2;
+          const yTop = yScale(bottoms[i] + val);
+          const yBot = yScale(bottoms[i]);
+          const h = Math.max(0, yBot - yTop);
+          const rect = document.createElementNS(svgNS, 'rect');
+          rect.setAttribute('x', x); rect.setAttribute('y', yTop);
+          rect.setAttribute('width', bw); rect.setAttribute('height', h);
+          rect.setAttribute('fill', color);
+          rect.setAttribute('rx', '1');
+          rect.style.cursor = 'pointer';
+          rect.addEventListener('mouseenter', e => {
+            rect.setAttribute('opacity', '0.85');
+            showTip(e, labels[i] + ' · ' + s.name + ': ' + fmtVal(val, unit));
+          });
+          rect.addEventListener('mousemove', e => showTip(e, labels[i] + ' · ' + s.name + ': ' + fmtVal(val, unit)));
+          rect.addEventListener('mouseleave', () => { rect.setAttribute('opacity', '1'); hideTip(); });
+          g.appendChild(rect);
+          bottoms[i] += val;
+        });
+      });
+
+      labels.forEach((lab, i) => {
+        const cx = i * slotW + slotW / 2;
+        const tot = document.createElementNS(svgNS, 'text');
+        tot.setAttribute('x', cx); tot.setAttribute('y', yScale(bottoms[i]) - 7);
+        tot.setAttribute('text-anchor', 'middle');
+        tot.setAttribute('fill', palette.ink);
+        tot.setAttribute('font-family', 'IBM Plex Mono, monospace');
+        tot.setAttribute('font-size', '11');
+        tot.setAttribute('font-weight', '600');
+        tot.textContent = fmtVal(Math.round(bottoms[i] * 10) / 10, unit);
+        g.appendChild(tot);
+
+        wrapLabel(lab, 16).forEach((ln, li) => {
+          const t = document.createElementNS(svgNS, 'text');
+          t.setAttribute('x', cx); t.setAttribute('y', innerH + 18 + li * 13);
+          t.setAttribute('text-anchor', 'middle');
+          t.setAttribute('fill', palette.muted);
+          t.setAttribute('font-family', 'Inter, sans-serif');
+          t.setAttribute('font-size', '10.5');
+          t.textContent = ln;
+          g.appendChild(t);
+        });
+      });
+    } else if (chart.type === 'bar'){
+      const slotW = innerW / Math.max(1, labels.length);
+      const groupW = Math.min(82, slotW * 0.68);
+      const bw = groupW / Math.max(1, series.length);
+
+      series.forEach((s, si) => {
+        const color = s.color || fallbackColors[si % fallbackColors.length];
+        (s.values || []).forEach((v, i) => {
+          const val = Number(v) || 0;
+          const x = i * slotW + (slotW - groupW) / 2 + si * bw + 1;
+          const yTop = yScale(val);
+          const h = Math.max(0, yScale(0) - yTop);
+          const rect = document.createElementNS(svgNS, 'rect');
+          rect.setAttribute('x', x); rect.setAttribute('y', yTop);
+          rect.setAttribute('width', Math.max(6, bw - 2)); rect.setAttribute('height', h);
+          rect.setAttribute('fill', color);
+          rect.setAttribute('rx', '1');
+          rect.style.cursor = 'pointer';
+          rect.addEventListener('mouseenter', e => {
+            rect.setAttribute('opacity', '0.85');
+            showTip(e, labels[i] + ' · ' + s.name + ': ' + fmtVal(val, unit));
+          });
+          rect.addEventListener('mousemove', e => showTip(e, labels[i] + ' · ' + s.name + ': ' + fmtVal(val, unit)));
+          rect.addEventListener('mouseleave', () => { rect.setAttribute('opacity', '1'); hideTip(); });
+          g.appendChild(rect);
+
+          const vl = document.createElementNS(svgNS, 'text');
+          vl.setAttribute('x', x + Math.max(6, bw - 2) / 2); vl.setAttribute('y', yTop - 5);
+          vl.setAttribute('text-anchor', 'middle');
+          vl.setAttribute('fill', palette.ink);
+          vl.setAttribute('font-family', 'IBM Plex Mono, monospace');
+          vl.setAttribute('font-size', '9.5');
+          vl.textContent = fmtVal(val, unit);
+          g.appendChild(vl);
+        });
+      });
+
+      labels.forEach((lab, i) => {
+        const cx = i * slotW + slotW / 2;
+        wrapLabel(lab, 17).forEach((ln, li) => {
+          const t = document.createElementNS(svgNS, 'text');
+          t.setAttribute('x', cx); t.setAttribute('y', innerH + 18 + li * 13);
+          t.setAttribute('text-anchor', 'middle');
+          t.setAttribute('fill', palette.muted);
+          t.setAttribute('font-family', 'Inter, sans-serif');
+          t.setAttribute('font-size', '10.2');
+          t.textContent = ln;
+          g.appendChild(t);
+        });
+      });
+    }
+
+    // Legend below SVG inside mount
+    const card = mount.closest('.chart-card');
+    const legendEl = card ? card.querySelector('.chart-legend') : null;
+    if (legendEl){
+      legendEl.innerHTML = series.map((s, si) => {
+        const c = s.color || fallbackColors[si % fallbackColors.length];
+        return '<span class="legend-item"><span class="legend-dot" style="background:' + c + '"></span>' + s.name + '</span>';
+      }).join('');
+    }
+  }
+
+  function renderAllCharts(){
+    chartsList.forEach(chart => {
+      const card = document.querySelector('.chart-card[data-chart-id="'+chart.id+'"]');
+      const activeBtn = card ? card.querySelector('.scenario-btn.active') : null;
+      const scenarioKey = activeBtn ? activeBtn.getAttribute('data-scenario') : '';
+      renderChartCard(chart, scenarioKey === 'all' ? '' : scenarioKey);
+    });
+  }
+
+  // Wire scenario buttons on cards
+  document.querySelectorAll('.chart-card .scenario-btn').forEach(btn => {
+    btn.addEventListener('click', function(){
+      const card = this.closest('.chart-card');
+      if (!card) return;
+      card.querySelectorAll('.scenario-btn').forEach(b => b.classList.remove('active'));
+      this.classList.add('active');
+      const id = card.getAttribute('data-chart-id');
+      const chart = chartsList.find(c => c.id === id);
+      const key = this.getAttribute('data-scenario');
+      if (chart) renderChartCard(chart, key === 'all' ? '' : key);
+    });
+  });
+
+  renderAllCharts();
+  let resizeTimer;
+  window.addEventListener('resize', () => {
+    clearTimeout(resizeTimer);
+    resizeTimer = setTimeout(renderAllCharts, 180);
+  });
+})();
+</script>
+</body>
+</html>
