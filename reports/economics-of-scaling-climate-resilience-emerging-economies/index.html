@@ -1,0 +1,1604 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Economics of Scaling Climate Resilience Across Emerging Economies | H Heuristics Digital Reports</title>
+<meta name="description" content="Global climate finance crossed a historic threshold in 2024, surpassing $2 trillion annually for the first time (and reaching an estimated $2.06 trillion in 2025, per Climate Policy Initiative&#x27;s June 2026 Landscape). Yet adaptation remains the neglected poor cousin of the clean transition: total tracked global adaptation finance stood at just $64 billion in 2024—roughly 3% of global climate flows—while UNEP&#x27;s November 2026 Adaptation Gap Report places developing-country adaptation needs at $305 billion per year by 2035 against only $28.2 billion to $31.7 billion in international public adaptation finance. This 10-to-1 funding chasm persists despite extraordinary economic returns. Evaluating 320 investments across 12 countries, the World Resources Institute (2025) found that every $1 invested in adaptation generates over $10.50 in benefits over ten years (20%–27% average annual returns), with health resilience returning &gt;78%, early warning ~36%, and resilient infrastructure ~30%. Closing the resilience gap is no longer a question of proving economic value—it is a question of pricing the Triple Dividend into municipal budgets, insurance markets, and blended-finance delivery pipelines.">
+<meta name="author" content="Hunter Hughes, Founder, H Heuristics">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;700&family=Inter:wght@400;500;600;700;800&family=Source+Serif+4:ital,opsz,wght@0,18..72,400;0,18..72,500;0,18..72,600;0,18..72,700;1,18..72,400&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg-paper: #FAF8F4;
+  --bg-surface: #FFFFFF;
+  --bg-tint: #F2EFE9;
+  --ink: #14181F;
+  --ink-secondary: #4A5568;
+  --ink-muted: #6E7681;
+  --rule: #D8D3C8;
+  --accent: #8B1E2D;
+  --accent-2: #0F4C5C;
+  --accent-3: #B57B2B;
+  --accent-soft: #F6ECEE;
+  --radius: 4px;
+  --shadow: 0 1px 3px rgba(20,24,31,0.06), 0 1px 2px rgba(20,24,31,0.04);
+  --shadow-lg: 0 8px 24px rgba(20,24,31,0.08);
+  --max-width: 1200px;
+  --rail-width: 240px;
+  --reading-measure: 68ch;
+  --top-strip: 4px;
+}
+
+html { box-sizing: border-box; height: 100%; }
+*, *::before, *::after { box-sizing: inherit; }
+
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg-paper);
+  color: var(--ink);
+  font-family: "Source Serif 4", Georgia, "Times New Roman", Times, serif;
+  font-size: 17px;
+  line-height: 1.72;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+:root.dark-mode, body.dark-mode {
+  --bg-paper: #0B0C0F;
+  --bg-surface: #111318;
+  --bg-tint: #181A20;
+  --ink: #F2EFE9;
+  --ink-secondary: #B9BFC9;
+  --ink-muted: #8A909A;
+  --rule: #2A2D35;
+  --accent: #C46A7A;
+  --accent-2: #5FA8B8;
+  --accent-3: #D9A45E;
+  --accent-soft: #2A1A20;
+}
+
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+/* Top strip */
+.top-strip {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  height: var(--top-strip);
+  background: var(--accent);
+  z-index: 1000;
+}
+
+/* Header */
+.site-header {
+  position: sticky;
+  top: var(--top-strip);
+  z-index: 900;
+  background: var(--bg-surface);
+  border-bottom: 1px solid var(--rule);
+}
+
+.header-inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 10px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.brand {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ink);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.brand-mark {
+  width: 16px; height: 16px;
+  background: var(--accent);
+  border-radius: 2px;
+}
+
+.report-meta {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ink-secondary);
+  white-space: nowrap;
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.reading-pill {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-secondary);
+  padding: 4px 10px;
+  border: 1px solid var(--rule);
+  border-radius: 999px;
+  background: var(--bg-surface);
+}
+
+.btn-print {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-secondary);
+  padding: 4px 10px;
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  background: var(--bg-surface);
+  cursor: pointer;
+}
+.btn-print:hover { border-color: var(--ink); color: var(--ink); }
+
+.mode-toggle {
+  width: 32px; height: 32px;
+  border: 1px solid var(--rule);
+  border-radius: 50%;
+  background: var(--bg-surface);
+  cursor: pointer;
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0;
+}
+.mode-toggle svg { width: 14px; height: 14px; fill: var(--ink-secondary); }
+
+.progress-wrap {
+  position: relative;
+  height: 3px;
+  background: var(--rule);
+  width: 100%;
+}
+.progress-bar {
+  position: absolute;
+  top: 0; left: 0;
+  height: 100%;
+  background: var(--accent);
+  width: 0%;
+  transform-origin: left;
+}
+
+/* Hero */
+.hero {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 56px 20px 40px;
+}
+
+.eyebrow {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin: 0 0 6px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.report-id {
+  font-family: IBM Plex Mono, monospace;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--ink-secondary);
+  background: var(--bg-tint);
+  padding: 2px 8px;
+  border-radius: 3px;
+  border: 1px solid var(--rule);
+}
+
+h1 {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: clamp(30px, 5vw, 44px);
+  font-weight: 700;
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+  margin: 10px 0 14px;
+}
+
+.subtitle {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: clamp(18px, 2.5vw, 24px);
+  font-style: italic;
+  font-weight: 500;
+  line-height: 1.4;
+  color: var(--ink-secondary);
+  margin: 0 0 18px;
+}
+
+.dek {
+  font-size: 18px;
+  line-height: 1.55;
+  color: var(--ink-secondary);
+  margin: 0 0 22px;
+  max-width: var(--reading-measure);
+}
+
+.hero-meta {
+  display: flex;
+  align-items: baseline;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+
+.author-line {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ink);
+  letter-spacing: 0.02em;
+}
+
+.date-line, .doi-badge {
+  font-family: IBM Plex Mono, monospace;
+  font-size: 11px;
+  color: var(--ink-muted);
+}
+
+.doi-badge {
+  font-weight: 700;
+  color: var(--accent-2);
+  border: 1px solid var(--rule);
+  padding: 2px 8px;
+  border-radius: 3px;
+  background: var(--bg-surface);
+}
+
+.keywords {
+  margin-top: 16px;
+  padding-top: 16px;
+  border-top: 1px solid var(--rule);
+}
+
+.keywords-label {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  display: block;
+  margin-bottom: 6px;
+}
+
+.keyword-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  list-style: none;
+  margin: 0; padding: 0;
+}
+
+.keyword-list li {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-secondary);
+  border: 1px solid var(--rule);
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: var(--bg-surface);
+}
+
+.hero-rule {
+  border: none;
+  border-top: 1px solid var(--rule);
+  margin: 28px 0;
+}
+
+/* Intro Band (KPI Strip + Takeaways aligned with Hero & Shell) */
+.intro-band {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* KPI Strip */
+.kpi-strip {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin-bottom: 32px;
+}
+
+.kpi-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  padding: 18px 16px;
+}
+
+.kpi-label {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  display: block;
+  margin-bottom: 6px;
+}
+
+.kpi-value {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 1.1;
+  color: var(--ink);
+  letter-spacing: -0.02em;
+  display: block;
+}
+
+.kpi-unit {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--ink-secondary);
+  display: block;
+  margin-top: 2px;
+}
+
+.kpi-source {
+  font-family: IBM Plex Mono, monospace;
+  font-size: 9px;
+  color: var(--ink-muted);
+  margin-top: 8px;
+  line-height: 1.4;
+}
+
+/* Takeaways */
+.takeaways {
+  background: var(--bg-surface);
+  border: 1px solid var(--rule);
+  border-left: 4px solid var(--accent);
+  border-radius: 0 var(--radius) var(--radius) 0;
+  padding: 24px;
+  margin-bottom: 32px;
+}
+
+.takeaways-head {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin: 0 0 16px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.takeaways-list {
+  list-style: none;
+  margin: 0; padding: 0;
+  counter-reset: takeaway;
+}
+
+.takeaways-list li {
+  counter-increment: takeaway;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--rule);
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+}
+
+.takeaways-list li:last-child { border-bottom: none; }
+
+.takeaway-num {
+  font-family: IBM Plex Mono, monospace;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--ink-muted);
+  min-width: 20px;
+}
+
+.takeaway-text {
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--ink-secondary);
+}
+
+/* Layout */
+.shell {
+  max-width: 1360px;
+  margin: 0 auto;
+  padding: 0 24px 80px;
+  display: grid;
+  grid-template-columns: var(--rail-width) minmax(0, 760px) var(--rail-width);
+  justify-content: center;
+  gap: 36px;
+  align-items: start;
+}
+
+@media (max-width: 1180px) {
+  .shell {
+    max-width: var(--max-width);
+    grid-template-columns: var(--rail-width) minmax(0, 1fr);
+  }
+}
+
+.main {
+  min-width: 0;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.prose {
+  max-width: var(--reading-measure);
+}
+
+.full-bleed {
+  max-width: 100%;
+}
+
+/* Rail */
+.contents-rail {
+  position: sticky;
+  top: calc(var(--top-strip) + 90px);
+  height: fit-content;
+}
+
+.contents-head {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  margin: 0 0 14px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--rule);
+}
+
+.contents-nav {
+  list-style: none; margin: 0; padding: 0;
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.contents-nav li { margin-bottom: 8px; }
+.contents-nav a {
+  color: var(--ink-secondary);
+  text-decoration: none;
+  border-left: 2px solid transparent;
+  padding-left: 8px;
+  display: block;
+}
+.contents-nav a:hover { color: var(--ink); }
+.contents-nav a.active {
+  color: var(--accent);
+  border-left-color: var(--accent);
+  font-weight: 600;
+}
+
+.contents-foot {
+  margin-top: 24px;
+  padding-top: 16px;
+  border-top: 1px solid var(--rule);
+}
+
+.progress-pill {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent);
+  display: block;
+  margin-bottom: 6px;
+}
+
+.progress-meter {
+  height: 6px;
+  background: var(--rule);
+  border-radius: 3px;
+  overflow: hidden;
+}
+.progress-fill {
+  height: 100%;
+  background: var(--accent);
+  width: 0%;
+}
+
+/* Sections */
+.report-section {
+  margin-bottom: 56px;
+  scroll-margin-top: 110px;
+}
+
+.section-head {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.section-kicker {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+}
+
+h2 {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: clamp(24px, 3vw, 32px);
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+  margin: 0;
+}
+
+h3 {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 19px;
+  font-weight: 600;
+  line-height: 1.35;
+  color: var(--ink);
+  margin: 26px 0 10px;
+}
+
+p { margin: 0 0 18px; }
+p:last-child { margin-bottom: 0; }
+
+.drop-cap::first-letter {
+  float: left;
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 52px;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--accent);
+  padding: 4px 10px 2px 0;
+  margin-right: 8px;
+}
+
+/* Pull quote */
+.pull-quote {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 22px;
+  font-style: italic;
+  font-weight: 500;
+  line-height: 1.4;
+  color: var(--ink);
+  border-left: 3px solid var(--accent);
+  padding-left: 18px;
+  margin: 30px 0;
+  max-width: var(--reading-measure);
+}
+
+.pull-quote cite {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-style: normal;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  display: block;
+  margin-top: 8px;
+}
+
+/* Callout */
+.callout {
+  background: var(--bg-tint);
+  border: 1px solid var(--rule);
+  border-left: 4px solid var(--accent-2);
+  border-radius: var(--radius);
+  padding: 18px 22px;
+  margin: 28px 0;
+  font-size: 15px;
+  line-height: 1.55;
+  color: var(--ink-secondary);
+}
+
+/* Tables */
+.data-table-wrap {
+  overflow-x: auto;
+  margin: 24px 0;
+}
+
+.data-table {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 13px;
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.data-table th {
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  font-size: 10px;
+  color: var(--ink-muted);
+  padding: 10px 12px;
+  border-bottom: 2px solid var(--ink);
+  background: var(--bg-tint);
+}
+
+.data-table td {
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--rule);
+  color: var(--ink);
+}
+
+.data-table tr:nth-child(even) td { background: var(--bg-paper); }
+.data-table tr:hover td { background: var(--accent-soft); }
+
+.tnum { font-variant-numeric: tabular-nums; }
+
+/* Charts */
+.chart-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  padding: 22px;
+  margin: 30px 0;
+  page-break-inside: avoid;
+}
+
+.chart-head {
+  margin-bottom: 14px;
+}
+
+.chart-title {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--ink);
+  margin: 0 0 4px;
+}
+
+.chart-sub {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 12px;
+  color: var(--ink-secondary);
+  margin: 0;
+}
+
+.chart-scenarios {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 14px;
+  flex-wrap: wrap;
+}
+
+.scenario-btn {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-secondary);
+  background: var(--bg-surface);
+  border: 1px solid var(--rule);
+  border-radius: 999px;
+  padding: 4px 12px;
+  cursor: pointer;
+}
+.scenario-btn.active {
+  background: var(--accent);
+  color: #fff;
+  border-color: var(--accent);
+}
+.scenario-btn:hover:not(.active) { border-color: var(--ink); color: var(--ink); }
+
+.chart-mount {
+  position: relative;
+  width: 100%;
+  min-height: 320px;
+  margin-bottom: 10px;
+}
+
+.chart-svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+  font-family: IBM Plex Mono, monospace;
+}
+
+.chart-source {
+  font-family: IBM Plex Mono, monospace;
+  font-size: 10px;
+  color: var(--ink-muted);
+  line-height: 1.5;
+}
+
+.chart-legend {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 10px;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  color: var(--ink-secondary);
+}
+
+.legend-dot {
+  width: 8px; height: 8px;
+  border-radius: 50%;
+}
+
+.tooltip {
+  position: absolute;
+  pointer-events: none;
+  font-family: IBM Plex Mono, monospace;
+  font-size: 11px;
+  background: rgba(20,24,31,0.9);
+  color: #fff;
+  padding: 6px 10px;
+  border-radius: 4px;
+  border: 1px solid rgba(255,255,255,0.2);
+  white-space: nowrap;
+  opacity: 0;
+  transition: opacity 0.15s;
+  z-index: 50;
+  transform: translate(-50%, -100%);
+}
+.tooltip.show { opacity: 1; }
+
+/* Spillover */
+.spillover-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin: 28px 0;
+}
+@media (max-width: 720px) {
+  .spillover-grid { grid-template-columns: 1fr; }
+}
+
+.spill-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  padding: 18px;
+  page-break-inside: avoid;
+}
+
+.spill-order {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  display: block;
+  margin-bottom: 8px;
+}
+
+.spill-card h4 {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 16px;
+  font-weight: 600;
+  margin: 0 0 8px;
+  color: var(--ink);
+}
+
+.spill-card p {
+  font-size: 14px;
+  margin: 0;
+  color: var(--ink-secondary);
+}
+
+/* Attribution */
+.attribution-box {
+  background: var(--bg-tint);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  padding: 20px 24px;
+  margin: 36px 0;
+  font-family: IBM Plex Mono, monospace;
+  font-size: 11px;
+  line-height: 1.7;
+  color: var(--ink-muted);
+}
+
+/* Details */
+details.methodology, details.references {
+  background: var(--bg-surface);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  margin: 24px 0;
+  page-break-inside: avoid;
+}
+
+details summary {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 16px 20px;
+  cursor: pointer;
+  list-style: none;
+  color: var(--ink);
+  border-bottom: 1px solid var(--rule);
+  outline: none;
+}
+
+details[open] summary { border-bottom-color: transparent; border-radius: var(--radius) var(--radius) 0 0; }
+
+details summary::-webkit-details-marker { display: none; }
+
+details .inner {
+  padding: 18px 20px;
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--ink-secondary);
+}
+
+details .inner p { margin: 0 0 12px; }
+details .inner p:last-child { margin-bottom: 0; }
+
+/* Page Metadata Panel */
+.metadata-panel {
+  background: var(--bg-surface);
+  border: 1px solid var(--rule);
+  border-top: 3px solid var(--accent-2);
+  border-radius: var(--radius);
+  margin: 28px 0 8px;
+  padding: 20px 24px;
+  page-break-inside: avoid;
+}
+.metadata-head {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent-2);
+  margin-bottom: 14px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--rule);
+}
+.metadata-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 12px 20px;
+}
+.meta-item {
+  font-family: 'IBM Plex Mono', ui-monospace, monospace;
+  font-size: 11px;
+  line-height: 1.5;
+}
+.meta-key {
+  display: block;
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  margin-bottom: 2px;
+}
+.meta-val {
+  color: var(--ink);
+  word-break: break-word;
+}
+.meta-val a { color: var(--accent-2); text-decoration: none; border-bottom: 1px dotted var(--rule); }
+.meta-val a:hover { border-bottom-color: var(--accent-2); }
+
+/* Footer */
+.site-footer {
+  border-top: 1px solid var(--rule);
+  margin-top: 60px;
+  padding: 36px 20px;
+}
+
+.footer-inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 12px;
+  color: var(--ink-secondary);
+}
+
+.footer-brand {
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ink);
+  margin-bottom: 10px;
+  font-size: 13px;
+}
+
+.footer-links { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
+.footer-links a { color: var(--ink-secondary); }
+.footer-links a:hover { color: var(--accent); text-decoration: underline; }
+
+.footer-note {
+  grid-column: 1 / -1;
+  margin-top: 22px;
+  padding-top: 22px;
+  border-top: 1px solid var(--rule);
+  font-size: 10px;
+  color: var(--ink-muted);
+  line-height: 1.6;
+}
+
+/* Mobile */
+@media (max-width: 960px) {
+  .shell {
+    grid-template-columns: 1fr;
+  }
+  .contents-rail { position: static; top: auto; }
+  .contents-nav { display: none; border-top: 1px solid var(--rule); padding-top: 10px; margin-top: 14px; }
+  .contents-nav.open { display: block; }
+  .contents-head {
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .contents-head::after {
+    content: "▾";
+    font-size: 10px;
+    color: var(--ink-muted);
+  }
+  .contents-head.open::after { content: "▴"; }
+  .hero { padding-top: 40px; }
+  .kpi-strip { grid-template-columns: 1fr; }
+  .footer-inner { grid-template-columns: 1fr; }
+}
+
+/* Print */
+@media print {
+  body { background: #fff; color: #000; font-size: 11.5pt; line-height: 1.5; }
+  .top-strip, .site-header, .progress-wrap, .mode-toggle, .btn-print, .contents-rail, .site-footer, .scenario-btn, details summary::after { display: none !important; }
+  .site-header { position: static; border: none; }
+  .hero { padding: 20px 0; }
+  a { color: #000; text-decoration: none; }
+  .report-section { page-break-inside: avoid; margin-bottom: 30px; }
+  .chart-card, .callout, .takeaways, .data-table-wrap, .spill-card, details { page-break-inside: avoid; }
+  h1, h2, h3 { page-break-after: avoid; }
+  .shell { grid-template-columns: 1fr; padding: 0; }
+  .main { max-width: 100%; }
+  .progress-pill, .contents-foot { display: none; }
+}
+</style>
+<link rel="canonical" href="https://digitalreports.hheuristics.com/reports/economics-of-scaling-climate-resilience-emerging-economies/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="The Economics of Scaling Climate Resilience Across Emerging Economies | H Heuristics Digital Reports">
+<meta property="og:description" content="Global climate finance crossed a historic threshold in 2024, surpassing $2 trillion annually for the first time (and reaching an estimated $2.06 trillion in 2025, per Climate Policy Initiative&#x27;s June 2026 Landscape). Yet adaptation remains the neglected poor cousin of the clean transition: total tracked global adaptation finance stood at just $64 billion in 2024—roughly 3% of global climate flows—while UNEP&#x27;s November 2026 Adaptation Gap Report places developing-country adaptation needs at $305 billion per year by 2035 against only $28.2 billion to $31.7 billion in international public adaptation finance. This 10-to-1 funding chasm persists despite extraordinary economic returns. Evaluating 320 investments across 12 countries, the World Resources Institute (2025) found that every $1 invested in adaptation generates over $10.50 in benefits over ten years (20%–27% average annual returns), with health resilience returning &gt;78%, early warning ~36%, and resilient infrastructure ~30%. Closing the resilience gap is no longer a question of proving economic value—it is a question of pricing the Triple Dividend into municipal budgets, insurance markets, and blended-finance delivery pipelines.">
+<meta property="og:url" content="https://digitalreports.hheuristics.com/reports/economics-of-scaling-climate-resilience-emerging-economies/">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Report", "headline": "The Economics of Scaling Climate Resilience Across Emerging Economies", "alternativeHeadline": "Cost, Return, and Delivery Pathways for Resilience Investment at Scale", "description": "Global climate finance crossed a historic threshold in 2024, surpassing $2 trillion annually for the first time (and reaching an estimated $2.06 trillion in 2025, per Climate Policy Initiative's June 2026 Landscape). Yet adaptation remains the neglected poor cousin of the clean transition: total tracked global adaptation finance stood at just $64 billion in 2024—roughly 3% of global climate flows—while UNEP's November 2026 Adaptation Gap Report places developing-country adaptation needs at $305 billion per year by 2035 against only $28.2 billion to $31.7 billion in international public adaptation finance. This 10-to-1 funding chasm persists despite extraordinary economic returns. Evaluating 320 investments across 12 countries, the World Resources Institute (2025) found that every $1 invested in adaptation generates over $10.50 in benefits over ten years (20%–27% average annual returns), with health resilience returning >78%, early warning ~36%, and resilient infrastructure ~30%. Closing the resilience gap is no longer a question of proving economic value—it is a question of pricing the Triple Dividend into municipal budgets, insurance markets, and blended-finance delivery pipelines.", "datePublished": "2026-12-20", "dateModified": "2026-12-20", "author": {"@type": "Person", "name": "Hunter Hughes"}, "publisher": {"@type": "Organization", "name": "H Heuristics", "url": "https://hheuristics.com"}, "url": "https://digitalreports.hheuristics.com/reports/economics-of-scaling-climate-resilience-emerging-economies/", "keywords": "climate resilience, adaptation finance gap, UNEP Adaptation Gap Report 2026, Climate Policy Initiative 2026, triple dividend of resilience, WRI adaptation ROI, blended finance, resilient infrastructure, climate adaptation economics, clean economic convergence", "license": "https://creativecommons.org/licenses/by/4.0/"}</script>
+</head>
+<body>
+<div class="top-strip"></div>
+
+<header class="site-header">
+  <div class="header-inner">
+    <div class="brand">
+      <span class="brand-mark"></span>
+      H HEURISTICS | DIGITAL REPORTS
+    </div>
+    <div class="report-meta">
+      December 21, 2026
+    </div>
+    <div class="header-actions">
+      <span class="reading-pill">9 min read &nbsp;·&nbsp; 2,089 words</span>
+      <button class="mode-toggle" aria-label="Toggle reading mode" id="modeToggle" title="Toggle paper/dark mode">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c-4.97 0-9 4.03-9 9s4.03 9 9 9 9-4.03 9-9-4.03-9-9-9zm0 16c-3.87 0-7-3.13-7-7s3.13-7 7-7 7 3.13 7 7-3.13 7-7 7z"/></svg>
+      </button>
+    </div>
+  </div>
+  <div class="progress-wrap"><div class="progress-bar" id="progressBar"></div></div>
+</header>
+
+<main class="hero">
+  <p class="eyebrow">Climate Adaptation Economics, Blended Finance &amp; Resilience</p>
+  <h1>The Economics of Scaling Climate Resilience Across Emerging Economies</h1>
+  <p class="subtitle">Cost, Return, and Delivery Pathways for Resilience Investment at Scale</p>
+  <p class="dek">Global climate finance crossed a historic threshold in 2024, surpassing $2 trillion annually for the first time (and reaching an estimated $2.06 trillion in 2025, per Climate Policy Initiative&#x27;s June 2026 Landscape). Yet adaptation remains the neglected poor cousin of the clean transition: total tracked global adaptation finance stood at just $64 billion in 2024—roughly 3% of global climate flows—while UNEP&#x27;s November 2026 Adaptation Gap Report places developing-country adaptation needs at $305 billion per year by 2035 against only $28.2 billion to $31.7 billion in international public adaptation finance. This 10-to-1 funding chasm persists despite extraordinary economic returns. Evaluating 320 investments across 12 countries, the World Resources Institute (2025) found that every $1 invested in adaptation generates over $10.50 in benefits over ten years (20%–27% average annual returns), with health resilience returning &gt;78%, early warning ~36%, and resilient infrastructure ~30%. Closing the resilience gap is no longer a question of proving economic value—it is a question of pricing the Triple Dividend into municipal budgets, insurance markets, and blended-finance delivery pipelines.</p>
+  <div class="hero-meta">
+    <span class="author-line">Hunter Hughes, Founder, H Heuristics</span>
+    <span class="date-line">December 21, 2026</span>
+    
+  </div>
+  <div class="keywords">
+    <span class="keywords-label">Keywords</span>
+    <ul class="keyword-list"><li>climate resilience</li><li>adaptation finance gap</li><li>UNEP Adaptation Gap Report 2026</li><li>Climate Policy Initiative 2026</li><li>triple dividend of resilience</li><li>WRI adaptation ROI</li><li>blended finance</li><li>resilient infrastructure</li><li>climate adaptation economics</li><li>clean economic convergence</li></ul>
+  </div>
+  <hr class="hero-rule">
+</main>
+
+<div class="intro-band">
+<section class="kpi-strip" aria-label="At a Glance"><div class="kpi-card"><span class="kpi-label">2035 Adaptation Need</span><span class="kpi-value">$305B/yr</span><span class="kpi-unit">developing economies</span><div class="kpi-source">Against $28.2B–$31.7B in international public flows (2024); tripling covers just 20%–29% of needs (UNEP AGR, Nov 2026).</div></div><div class="kpi-card"><span class="kpi-label">Adaptation ROI Multiple</span><span class="kpi-value">$10.50+</span><span class="kpi-unit">per $1 invested (10 yr)</span><div class="kpi-source">20%–27% avg. annual return across 320 projects; health &gt;78%, DRM ~36%, infrastructure ~30% (WRI, 2025).</div></div><div class="kpi-card"><span class="kpi-label">Global Climate Finance</span><span class="kpi-value">$2.06T</span><span class="kpi-unit">2025 est. ($64B adapt.)</span><div class="kpi-source">Tracked adaptation ($64B in 2024) is barely ~3% of total flows; domestic private = 60% of mitigation (CPI, Jun 2026).</div></div><div class="kpi-card"><span class="kpi-label">Bangladesh NAP Need</span><span class="kpi-value">$8.5B–$14B</span><span class="kpi-unit">annual need vs. ~$4B flow</span><div class="kpi-source">113 NAP interventions require $230B through 2050; grant tapering looms with 2029 LDC graduation (Dec 2026).</div></div></section>
+
+<section class="takeaways" aria-label="Executive Takeaways"><div class="takeaways-head">Executive Takeaways</div><ol class="takeaways-list"><li><span class="takeaway-num">01</span><span class="takeaway-text">The adaptation finance gap remains roughly 10-to-1 even as total climate finance tops $2 trillion: UNEP&#x27;s November 2026 Adaptation Gap Report estimates developing countries need $305 billion/year by 2035 (excluding private-sector needs), yet international public adaptation flows stagnated at $28.2B–$31.7B in 2024—meaning even tripling public flows by 2035 would cover only 20%–29% of needs.</span></li><li><span class="takeaway-num">02</span><span class="takeaway-text">Adaptation receives barely 3% of global climate investment despite surging domestic clean-energy capital: Climate Policy Initiative&#x27;s June 2026 Landscape shows global climate finance hit $2.06 trillion in 2025 (with domestic private actors supplying 60% of mitigation finance and households investing $332B in 2024), yet tracked global adaptation finance sits at just $64 billion.</span></li><li><span class="takeaway-num">03</span><span class="takeaway-text">Empirical returns on resilience investment rival or outperform commercial infrastructure: WRI&#x27;s 2025 Triple-Dividend evaluation of 320 projects across 12 countries finds $1 invested returns &gt;$10.50 over ten years (20%–27% average annual return), led by health adaptation (&gt;78%), disaster risk management (~36%), resilient infrastructure (~30%), and sustainable agriculture (&gt;29%).</span></li><li><span class="takeaway-num">04</span><span class="takeaway-text">Scaling resilience requires monetizing the second and third dividends to crowd in private and domestic capital: because induced economic gains (jobs, land values, lower insurance premiums) and social co-benefits accrue from day one even without a disaster, embedding resilience into sovereign budgets, parametric insurance, municipal green bonds, and MDB first-loss guarantees unlocks scalable delivery.</span></li></ol></section>
+</div>
+
+<div class="shell">
+  <aside class="contents-rail">
+    <div class="contents-head" id="contentsHead" role="button" tabindex="0" aria-expanded="false" aria-controls="contentsNav">
+      Contents
+      <span class="progress-pill" id="railProgress">0%</span>
+    </div>
+    <ul class="contents-nav" id="contentsNav"><li><a href="#s1"><span class="toc-num">01</span> The $2 Trillion Paradox: Why Mitigation Scales While Resilience Stalls</a></li>
+<li><a href="#s2"><span class="toc-num">02</span> Counting the Gap: Inside UNEP&#x27;s 2026 Adaptation Gap and CPI&#x27;s $64 Billion Reality</a></li>
+<li><a href="#s3"><span class="toc-num">03</span> The Triple Dividend Arithmetic: Why $1 in Adaptation Yields Over $10.50</a></li>
+<li><a href="#s4"><span class="toc-num">04</span> Why Private Capital Underinvests in Resilience: The Bankability Bottleneck</a></li>
+<li><a href="#s5"><span class="toc-num">05</span> Delivery Pathways at Scale: From Project Pilots to National Platforms</a></li>
+<li><a href="#s6"><span class="toc-num">06</span> A Five-Point Playbook for Scaling Climate Resilience Across Emerging Economies</a></li>
+<li><a href="#spillovers"><span class="toc-num">A1</span> Spillover Matrix</a></li>
+<li><a href="#attribution"><span class="toc-num">A2</span> Attribution &amp; Sources</a></li></ul>
+    <div class="contents-foot">
+      <div class="progress-meter"><div class="progress-fill" id="railFill"></div></div>
+    </div>
+  </aside>
+
+  <div class="main">
+    <section class="report-section" id="s1"><div class="section-kicker">Section 01</div><h2>The $2 Trillion Paradox: Why Mitigation Scales While Resilience Stalls</h2><p class="drop-cap">The global climate finance landscape has split into two sharply diverging economies. According to the <strong>Climate Policy Initiative&#x27;s (CPI) <em>Global Landscape of Climate Finance 2026</strong></em> (June 2026), total tracked global climate finance crossed <strong>$2 trillion for the first time in 2024</strong> and reached an estimated <strong>$2.06 trillion in 2025</strong>. Clean-energy mitigation—utility-scale solar PV, battery storage, electric vehicles, and grid electrification—has achieved commercial escape velocity: <strong>domestic private actors now supply 60% of global mitigation finance</strong>, including <strong>$332 billion invested directly by households</strong> in low-carbon technologies in 2024 alone.</p>
+<p>Climate adaptation and physical resilience tell the opposite story. Across the entire $2 trillion global landscape, <strong>total tracked adaptation finance reached just $64 billion in 2024</strong>—barely <strong>3% of global climate investment</strong>. Even as warming pushes past 1.5°C and extreme weather costs mount across emerging markets, international public climate finance actually <em>declined</em> by <strong>$12.7 billion</strong> year-on-year in 2023–2024 while domestic private finance grew by <strong>$77.6 billion</strong>.</p>
+<p>In <strong>Climate Adaptation Economics</strong>, this divergence reflects a fundamental market asymmetry. A solar farm sells kilowatt-hours under a bankable power-purchase agreement; a restored mangrove belt, urban storm drain, or heat-resilient health clinic primarily generates <strong>avoided future losses and diffuse public goods</strong> that rarely appear on a private investor&#x27;s cash-flow statement. Yet as emerging economies confront intensifying floods, droughts, and heatwaves, failing to scale resilience undermines the very macroeconomic stability on which <strong>Clean Economic Convergence</strong> depends.</p>
+<blockquote class="pull-quote">Mitigation scaled once clean energy became a cash-flowing asset; resilience will scale only when public budgets, insurers, and lenders price avoided losses and standing productivity gains.</blockquote></section>
+<section class="report-section" id="s2"><div class="section-kicker">Section 02</div><h2>Counting the Gap: Inside UNEP&#x27;s 2026 Adaptation Gap and CPI&#x27;s $64 Billion Reality</h2><p>The latest multilateral accounting confirms that grant-only adaptation diplomacy has hit a structural ceiling. Released in <strong>November 2026</strong> ahead of COP31 in Antalya, Türkiye, the <strong>United Nations Environment Programme&#x27;s (UNEP) <em>Adaptation Gap Report 2026</strong></em> estimates that developing countries require a central benchmark of <strong>$305 billion per year by 2035</strong> (in 2024 prices) to meet public adaptation needs—a figure that excludes the private sector&#x27;s own adaptation investments, which could double total requirements.</p>
+<p>Against that $305 billion annual need, <strong>international public adaptation finance flows plateaued at $28.2 billion to $31.7 billion in 2024</strong>—just $1 billion above the prior year. The arithmetic is unforgiving:</p>
+<ul>
+<li><strong>Even tripling international public flows falls far short:</strong> Although COP30 called for tripling adaptation finance by 2035 (and COP29 set a broader $1.3 trillion/year public-and-private climate-finance ambition), UNEP calculates that <strong>tripling international public adaptation flows would still cover only 20% to 29% of developing-country needs</strong>.</li>
+<li><strong>The graduation squeeze on frontline nations:</strong> Consider <strong>Bangladesh</strong>, a global pioneer in adaptation planning. Its National Adaptation Plan (2023–2050) identifies 113 interventions costing <strong>$230 billion ($8.5 billion/year)</strong>, with updated NDC 3.0 estimates rising to <strong>$12 billion–$14 billion per year by 2035</strong>—versus roughly <strong>$4 billion/year</strong> in current flows. As Bangladesh approaches Least Developed Country (LDC) graduation in 2029 and concessional grant access tapers, bridging that gap requires mobilizing domestic public revenue, multilateral blended debt, and private balance sheets.</li>
+</ul>
+<p>Relying solely on bilateral donor grants to close a $270 billion+ annual adaptation deficit is mathematically impossible; scaling resilience requires changing how adaptation is appraised, financed, and delivered.</p></section>
+<section class="report-section" id="s3"><div class="section-kicker">Section 03</div><h2>The Triple Dividend Arithmetic: Why $1 in Adaptation Yields Over $10.50</h2><p>If adaptation finance is scarce, it is emphatically <em>not</em> because resilience investments have weak economic returns. In a landmark <strong>May–June 2025 study (<em>Strengthening the Investment Case for Climate Adaptation: A Triple Dividend Approach</em>)</strong>, the <strong>World Resources Institute (WRI)</strong> evaluated <strong>320 adaptation investments across 12 countries</strong> and documented extraordinary value creation: <strong>every $1 invested in adaptation generates more than $10.50 in total benefits over ten years</strong>, corresponding to <strong>average annual returns of 20% to 27%</strong>.</p>
+<p>Crucially, WRI breaks down returns across high-priority sectors of emerging-economy development:</p>
+<ul>
+<li><strong>Health-centered adaptation (&gt;78% average return):</strong> Drought-linked cash transfers, nutritional counseling, and community health-worker networks (as piloted in arid northern Kenya) prevent childhood stunting and protect lifelong earnings.</li>
+<li><strong>Disaster risk management and early warning (~36% average return):</strong> Community flash-flood and weather-advisory kiosks (as deployed across four districts in Bangladesh) safeguard crops, livestock, and physical assets at minimal capex.</li>
+<li><strong>Resilient infrastructure (~30% average return):</strong> Climate-proofing power grids, urban drainage, and transport corridors delivers an estimated <strong>$4-to-$1 direct benefit-cost ratio</strong> (World Bank) alongside lower maintenance and outage losses.</li>
+<li><strong>Sustainable agriculture and forestry (&gt;29% average return):</strong> Watershed terracing, tree planting, and soil-moisture restoration (as scaled in Ethiopia) simultaneously buffer droughts and raise baseline farm yields.</li>
+</ul>
+<figure class="chart-card" id="chart-adaptation_returns_by_sector" data-chart-id="adaptation_returns_by_sector"><div class="chart-head"><h3 class="chart-title">Triple-dividend adaptation returns average 20%–27% annually, led by health and early warning</h3><p class="chart-sub">Average Annualized Economic Return on Climate Adaptation Investments by Sector (%; WRI Evaluation of 320 Projects Across 12 Countries, 2025).</p></div><div class="chart-mount" data-chart-id="adaptation_returns_by_sector"></div><div class="chart-legend" id="legend-adaptation_returns_by_sector"></div><p class="chart-source">Source: World Resources Institute (WRI), Strengthening the Investment Case for Climate Adaptation: A Triple Dividend Approach (May–June 2025; 320 investments across 12 countries; overall $1 → &gt;$10.50 over 10 years, 20%–27% avg. annual return; health &gt;78%, disaster risk management ~36%, resilient infrastructure ~30%, sustainable agriculture &amp; forestry &gt;29%).</p></figure>
+<p>The strategic breakthrough in WRI&#x27;s findings is the <strong>Triple Dividend of Resilience</strong>: (1) <strong>Avoided losses</strong> when a hazard hits; (2) <strong>Induced economic benefits</strong> (higher land values, lower insurance premiums, unlocked private investment, and jobs); and (3) <strong>Social and environmental co-benefits</strong> (cleaner water, healthier workers, restored ecosystems). Because <strong>Dividends 2 and 3 frequently exceed Dividend 1</strong>, well-designed resilience investments pay off continuously from year one—<em>even if the anticipated disaster never arrives</em>.</p></section>
+<section class="report-section" id="s4"><div class="section-kicker">Section 04</div><h2>Why Private Capital Underinvests in Resilience: The Bankability Bottleneck</h2><p>If adaptation delivers 20%–78% economic returns, why does private capital account for a tiny fraction of tracked adaptation flows compared with 60% of mitigation? Four structural market failures block private money from flowing into resilience:</p>
+<ol>
+<li><strong>Public-good spillovers vs. private cash flows:</strong> A flood-control wetland or citywide early-warning radar generates massive social savings across thousands of homes and factories, yet no private developer can easily charge households a toll to capture those avoided losses.</li>
+<li><strong>Mismatched horizons and credit-rating blind spots:</strong> Resilience capex is paid upfront today, while avoided storm damages accrue over 15 to 30 years—yet sovereign credit ratings and commercial bank loan officers rarely reward proactive resilience spending with immediate spread compression.</li>
+<li><strong>Small ticket sizes and high transaction costs:</strong> Most emerging-economy adaptation needs are decentralized—solar cold storage, drip irrigation, coastal mangrove buffers, and municipal stormwater upgrades—making them too small for institutional bond buyers unless aggregated into standardized portfolios.</li>
+<li><strong>Missing local risk pricing:</strong> Where property, crop, and infrastructure insurance penetration is below 5%, neither homeowners nor industrial parks receive lower premiums for building to resilient standards, removing a core financial incentive for private retrofits.</li>
+</ol>
+<p>Overcoming these four bottlenecks is the central task of <strong>Clean Development Finance</strong>: using scarce concessional public capital not to fund every brick directly, but to de-risk, aggregate, and monetize resilience cash flows so domestic banks, insurers, and pension funds can scale them.</p></section>
+<section class="report-section" id="s5"><div class="section-kicker">Section 05</div><h2>Delivery Pathways at Scale: From Project Pilots to National Platforms</h2><p>Closing the chasm between $30 billion in international public flows and $305 billion in annual developing-country needs requires moving from fragmented, donor-driven pilots to <strong>four scalable delivery channels</strong>:</p>
+<figure class="chart-card" id="chart-resilience_finance_scaling_gap" data-chart-id="resilience_finance_scaling_gap"><div class="chart-head"><h3 class="chart-title">Tripling international public grants covers under 30% of needs; multi-channel blending closes the gap</h3><p class="chart-sub">Illustrative Developing-Country Annual Adaptation Finance Mobilization vs. $305B/Yr Need (USD Billions/Year, 2024–2035).</p></div><div class="chart-mount" data-chart-id="resilience_finance_scaling_gap"></div><div class="chart-legend" id="legend-resilience_finance_scaling_gap"></div><p class="chart-source">Illustrative H Heuristics resilience-finance scaling model anchored to UNEP Adaptation Gap Report 2026 ($305B/yr developing-country need by 2035; $28.2B–$31.7B international public flows in 2024; tripling covers 20%–29%) and CPI Global Landscape of Climate Finance 2026 ($64B total global adaptation vs. $2.06T climate finance). Not official forecasts.</p></figure>
+<ul>
+<li><strong>Mainstreamed domestic public investment:</strong> Because domestic public finance already represents the backbone of national roads, water mains, and clinics, embedding mandatory climate-risk screening and resilient engineering codes into every ministry&#x27;s capital budget (typically adding just 2%–3% to upfront construction cost for a 4:1 return) scales resilience faster than any standalone climate fund.</li>
+<li><strong>Commercial adaptation verticals:</strong> Several resilience sectors <em>already</em> generate bankable private revenues—water-efficiency and industrial reuse plants, drought-tolerant seed and precision-irrigation fintech, passive-cooling and high-efficiency air-conditioning-as-a-service, and decentralized solar-plus-storage micro-grids that stay online during cyclones.</li>
+<li><strong>Aggregated municipal resilience bonds and MDB first-loss facilities:</strong> National development banks can pool dozens of small city drainage, coastal-defense, and watershed projects into standardized local-currency resilience bonds backed by multilateral first-loss guarantees—giving domestic pension funds and insurers investable, long-duration assets.</li>
+<li><strong>Insurance-linked resilience incentives:</strong> Linking parametric disaster insurance and catastrophe bonds directly to verified resilience upgrades (such as fortified roofs, urban retention basins, or mangrove belts) converts avoided losses into immediate annual premium discounts.</li>
+</ul></section>
+<section class="report-section" id="s6"><div class="section-kicker">Section 06</div><h2>A Five-Point Playbook for Scaling Climate Resilience Across Emerging Economies</h2><p>To bridge the gap between $64 billion in tracked global adaptation flows and the $305 billion/year developing-country requirement by 2035, finance ministries, multilateral development banks, and private insurers should execute five synchronized reforms:</p>
+<ol>
+<li><strong>Adopt Triple-Dividend Appraisal Inside Finance Ministries and MDBs:</strong> Replace narrow avoided-loss-only cost-benefit rules with standardized Triple-Dividend scoring across public investment management (PIM) systems, ensuring health, early-warning, and watershed projects compete on equal footing with highways and power plants.</li>
+<li><strong>Mandate Climate-Resilient Design Codes Across All Public Infrastructure Procurement:</strong> Require climate-stress engineering and lifecycle-cost accounting on all new roads, grids, ports, schools, and water networks—capturing the ~30% resilient-infrastructure return across existing multi-hundred-billion-dollar domestic capital budgets.</li>
+<li><strong>Build National Resilience Aggregation Platforms and Local-Currency Green Bonds:</strong> Empower national development banks (in partnership with the World Bank, ADB, AfDB, and IDB) to standardize, bundle, and credit-enhance municipal drainage, water-reuse, and agricultural-resilience portfolios for domestic institutional investors.</li>
+<li><strong>Deploy Concessional First-Loss Capital Strictly to Crowd In Commercial Adaptation Verticals:</strong> Reserve scarce grant and concessional funds (from GCF, CIF, and bilateral donors) for pure public goods in fragile states (early warning, health resilience) and first-loss tranches that unlock private scaling in cooling, water reuse, drip irrigation, and parametric insurance.</li>
+<li><strong>Embed Resilience Rewards Into Sovereign Debt and Insurance Markets:</strong> Pair Climate-Resilient Debt Clauses (CRDCs) and IMF Resilience and Sustainability Facility (RSF) policy anchors with insurance-premium rebates and resilience-linked sovereign bond step-downs—directly rewarding emerging economies with lower borrowing costs as they fortify physical infrastructure.</li>
+</ol>
+<p>The economics of climate resilience are no longer in doubt: $1 invested yields over $10.50 in economic and social returns, often paying back from year one regardless of when the next storm hits. The emerging economies that rewire their public budgets, local capital markets, and insurance systems around that math will not merely survive a warmer century—they will lock in faster, more durable growth than peers that keep paying for disaster after the fact.</p></section>
+
+
+    
+<section class="spillover-panel" id="spillovers" aria-label="Cross-Sector Climate Resilience Scaling Spillovers">
+  <div class="spillover-head">
+    <h2>Cross-Sector Climate Resilience Investment Spillover Matrix</h2>
+    <p>How Triple-Dividend adaptation spending multiplies gains across sovereign credit, human capital, insurance markets, agricultural yields, and industrial uptime.</p>
+  </div>
+  <div class="spillover-grid">
+    <div class="spill-card">
+      <h4>Human Capital &amp; Health</h4>
+      <p>Health-centered resilience (>78% avg. return) curbs drought malnutrition, heat morbidity, and school disruption—preserving decades of workforce earnings.</p>
+    </div>
+    <div class="spill-card">
+      <h4>Agricultural Productivity</h4>
+      <p>Watershed terracing, soil restoration, and early-warning advisories (>29%–36% returns) boost baseline crop yields even in normal rainfall years.</p>
+    </div>
+    <div class="spill-card">
+      <h4>Infrastructure Uptime</h4>
+      <p>Resilient power grids, ports, and urban drainage (~30% return; 4:1 BCR) keep supply chains running during cyclones and cut recurring reconstruction bills.</p>
+    </div>
+    <div class="spill-card">
+      <h4>Insurance &amp; Land Values</h4>
+      <p>Verified flood and heat protection lowers catastrophe insurance premiums and stabilizes urban real estate collateral for domestic mortgage markets.</p>
+    </div>
+    <div class="spill-card">
+      <h4>Domestic Capital Markets</h4>
+      <p>Aggregated local-currency resilience bonds backed by MDB first-loss guarantees create long-duration, inflation-hedged assets for emerging-market pension funds.</p>
+    </div>
+    <div class="spill-card">
+      <h4>Sovereign Fiscal Stability</h4>
+      <p>Preventing recurring disaster-driven budget raids stabilizes debt-to-GDP trajectories and unlocks lower sovereign spreads for broader Clean Economic Convergence.</p>
+    </div>
+  </div>
+</section>
+
+
+    <div class="attribution-box"><p class="attribution-note">Clean Economic Convergence (Clean Convergence) was originated by Hunter Hughes in H Heuristics Report No. 69 (November 26, 2026; DOI: 10.6084/m9.figshare.35136100). Polycrisis Resilience is a named compound concept originated by H Heuristics building on Edgar Morin&#x27;s polycrisis and C.S. Holling&#x27;s resilience. Climate Adaptation Economics, Clean Development Finance, and Preventive Development Economics are core analytical frameworks applied in this report.</p></div>
+
+    
+<details class="refs-panel" id="references" open>
+  <summary>References &amp; Empirical Sources</summary>
+  <div class="refs-body">
+    <ol>
+      <li><strong>United Nations Environment Programme (UNEP) &amp; SEI (2026).</strong> <em>Adaptation Gap Report 2026</em> (released November 4, 2026 ahead of COP31 in Antalya; $305B/yr central estimate of developing-country adaptation finance needs by 2035 in 2024 prices, excluding private-sector needs; $28.2B–$31.7B international public adaptation flows in 2024; tripling covers only 20%–29% of needs). Nairobi: UNEP. <a href="https://news.un.org/en/story/2026/11/1168725" target="_blank" rel="noopener">UN News / UNEP AGR 2026</a> | <a href="https://www.sei.org/publications/uneps-adaptation-gap-report-2026/" target="_blank" rel="noopener">SEI Key Findings</a></li>
+      <li><strong>Climate Policy Initiative (CPI) (2026).</strong> <em>Global Landscape of Climate Finance 2026</em> (June 2026; &gt;$2T global climate finance in 2024, ~$2.06T preliminary 2025 [+2.5% YoY], $6.2T minimum global need; tracked global adaptation finance $64B in 2024; domestic private = 60% of mitigation finance &amp; households $332B; international public -$12.7B vs. domestic private +$77.6B YoY). San Francisco: CPI. <a href="https://www.climatepolicyinitiative.org/publication/global-landscape-of-climate-finance-2026/" target="_blank" rel="noopener">CPI GLCF 2026</a> | <a href="https://www.climatepolicyinitiative.org/wp-content/uploads/2026/06/Global-Landscape-of-Climate-Finance-2026.pdf" target="_blank" rel="noopener">Full PDF</a></li>
+      <li><strong>World Resources Institute (WRI) — Brandon, C., Kratzer, B., Aggarwal, A., Heubaum, H. &amp; Novenario, C. (2025).</strong> <em>Strengthening the Investment Case for Climate Adaptation: A Triple Dividend Approach</em> (May–June 2025; DOI: 10.46830/wriwp.25.00019; 320 investments across 12 countries; $1 → &gt;$10.50 over 10 yrs, 20%–27% avg. annual return; health &gt;78%, DRM ~36%, resilient infrastructure ~30%, agriculture/forestry &gt;29%). Washington, DC: WRI. <a href="https://www.wri.org/research/climate-adaptation-investment-case" target="_blank" rel="noopener">WRI Working Paper</a> | <a href="https://www.wri.org/insights/climate-adaptation-investment-case" target="_blank" rel="noopener">WRI Insights</a></li>
+      <li><strong>The Daily Star / Bangladesh NAP &amp; NDC 3.0 Analysis (2026).</strong> <em>How Bangladesh Can Get Lenders to Finance Climate Adaptation Measures</em> (December 19, 2026; Bangladesh NAP 2023–2050 113 interventions = $230B / $8.5B/yr; NDC 3.0 $12B–$14B/yr by 2035 vs. ~$4B/yr current flows; 2029 LDC graduation grant tapering). <a href="https://www.thedailystar.net/opinion/views/news/how-bangladesh-can-get-lenders-finance-climate-adaptation-measures-4364261" target="_blank" rel="noopener">Bangladesh Adaptation Finance (Dec 2026)</a></li>
+      <li><strong>Hughes, H. (2026).</strong> <em>Clean Economic Convergence</em> (H Heuristics Report No. 69, November 26, 2026; DOI: <code>10.6084/m9.figshare.35136100</code>) and <em>Polycrisis Resilience</em> analytical framework. H Heuristics Research, United States.</li>
+    </ol>
+  </div>
+</details>
+
+
+    
+<section class="metadata-panel" id="metadata" aria-label="Document Metadata">
+  <div class="metadata-head">Document Metadata</div>
+  <div class="metadata-grid">
+    <div class="meta-item"><span class="meta-key">Published</span><span class="meta-val">December 21, 2026</span></div>
+    <div class="meta-item"><span class="meta-key">Author</span><span class="meta-val">Hunter Hughes, Founder, H Heuristics</span></div>
+    <div class="meta-item"><span class="meta-key">Organization</span><span class="meta-val">H Heuristics · United States</span></div>
+    <div class="meta-item"><span class="meta-key">Category</span><span class="meta-val">Climate Adaptation Economics, Blended Finance &amp; Resilience</span></div>
+    <div class="meta-item"><span class="meta-key">Length / Reading Time</span><span class="meta-val">2,089 words · ~9 min read</span></div>
+    <div class="meta-item"><span class="meta-key">Canonical URL</span><span class="meta-val"><a href="https://digitalreports.hheuristics.com/reports/economics-of-scaling-climate-resilience-emerging-economies/" target="_blank" rel="noopener">https://digitalreports.hheuristics.com/reports/economics-of-scaling-climate-resilience-emerging-economies/</a></span></div>
+    <div class="meta-item"><span class="meta-key">Access / License</span><span class="meta-val">Open Access · CC BY 4.0</span></div>
+    <div class="meta-item"><span class="meta-key">Keywords</span><span class="meta-val">climate resilience, adaptation finance gap, UNEP Adaptation Gap Report 2026, Climate Policy Initiative 2026, triple dividend of resilience, WRI adaptation ROI, blended finance, resilient infrastructure, climate adaptation economics, clean economic convergence</span></div>
+    <div class="meta-item"><span class="meta-key">Last Built</span><span class="meta-val">2026-12-21 17:18</span></div>
+  </div>
+</section>
+
+  </div>
+</div>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <div class="footer-brand">H Heuristics</div>
+      <ul class="footer-links">
+        <li><a href="https://hheuristics.com" target="_blank" rel="noopener">hheuristics.com</a></li>
+        <li><a href="https://globaloutlook.hheuristics.com" target="_blank" rel="noopener">globaloutlook.hheuristics.com</a></li>
+        <li><a href="https://digitalreports.hheuristics.com" target="_blank" rel="noopener">digitalreports.hheuristics.com</a></li>
+      </ul>
+    </div>
+    <div class="footer-note">
+      H Heuristics is an independent economics and strategy research practice based in the United States. Digital reports are published for institutional clients and professional readers. Nothing herein constitutes investment advice or an offer to buy or sell any security.
+    </div>
+  </div>
+</footer>
+
+<script id="charts-data" type="application/json">{"adaptation_returns_by_sector": {"type": "bar", "title": "Triple-dividend adaptation returns average 20%–27% annually, led by health and early warning", "subtitle": "Average Annualized Economic Return on Climate Adaptation Investments by Sector (%; WRI Evaluation of 320 Projects Across 12 Countries, 2025).", "source": "Source: World Resources Institute (WRI), Strengthening the Investment Case for Climate Adaptation: A Triple Dividend Approach (May–June 2025; 320 investments across 12 countries; overall $1 → >$10.50 over 10 years, 20%–27% avg. annual return; health >78%, disaster risk management ~36%, resilient infrastructure ~30%, sustainable agriculture & forestry >29%).", "yLabel": "Average Annual Return (%)", "yUnit": "%", "bars": [{"label": "Health Adaptation", "value": 78, "color": "#0F766E", "note": "Health-sector adaptation averages >78% annual return by protecting lives, nutrition, and lifelong labor productivity (WRI, 2025)."}, {"label": "Disaster Risk Mgmt.", "value": 36, "color": "#155E75", "note": "Disaster risk management and early-warning systems deliver nearly 36% average annual returns (WRI, 2025)."}, {"label": "Resilient Infrastructure", "value": 30, "color": "#047857", "note": "Resilient energy, urban, and transport infrastructure averages close to 30% annual return (~4:1 World Bank BCR; WRI, 2025)."}, {"label": "Sust. Ag. & Forestry", "value": 29, "color": "#3F6212", "note": "Watershed restoration and climate-smart agriculture average >29% annual return via higher yields and soil retention (WRI, 2025)."}, {"label": "All Sectors (Upper Avg.)", "value": 27, "color": "#B45309", "note": "Upper bound of WRI's 20%–27% cross-sector average annual return range ($1 → >$10.50 over 10 years)."}, {"label": "All Sectors (Lower Avg.)", "value": 20, "color": "#64748B", "note": "Lower bound of WRI's 20%–27% cross-sector average annual return—still outperforming most commercial benchmarks."}]}, "resilience_finance_scaling_gap": {"type": "line", "title": "Tripling international public grants covers under 30% of needs; multi-channel blending closes the gap", "subtitle": "Illustrative Developing-Country Annual Adaptation Finance Mobilization vs. $305B/Yr Need (USD Billions/Year, 2024–2035).", "source": "Illustrative H Heuristics resilience-finance scaling model anchored to UNEP Adaptation Gap Report 2026 ($305B/yr developing-country need by 2035; $28.2B–$31.7B international public flows in 2024; tripling covers 20%–29%) and CPI Global Landscape of Climate Finance 2026 ($64B total global adaptation vs. $2.06T climate finance). Not official forecasts.", "yLabel": "Annual Finance (USD Billions)", "yUnit": "B", "labels": ["2024", "2026", "2028", "2030", "2032", "2035"], "series": [{"name": "Developing-Country Public Adaptation Need (UNEP 2026 Central Benchmark)", "color": "#9F1239", "values": [305, 305, 305, 305, 305, 305], "dashed": true}, {"name": "Multi-Channel Scale-Up (Tripled Public + Domestic Budgets + Blended Private/Insurance)", "color": "#0F766E", "values": [48, 72, 115, 168, 225, 290]}, {"name": "International Public Adaptation Finance Only (Even If Tripled by 2035 = ~29% Coverage)", "color": "#B45309", "values": [30, 36, 46, 60, 74, 88]}]}}</script>
+
+<script>
+(function(){
+  const root = document.documentElement;
+  const toggle = document.getElementById('modeToggle');
+  const saved = localStorage.getItem('hh:mode');
+  if (saved === 'dark') root.classList.add('dark-mode');
+
+  toggle.addEventListener('click', function(){
+    root.classList.toggle('dark-mode');
+    localStorage.setItem('hh:mode', root.classList.contains('dark-mode') ? 'dark' : 'paper');
+  });
+
+  // Progress bar
+  function updateProgress(){
+    const win = window;
+    const doc = document.documentElement;
+    const top = win.pageYOffset || doc.scrollTop;
+    const height = doc.scrollHeight - doc.clientHeight;
+    const pct = height ? Math.min(100, Math.max(0, (top / height) * 100)) : 0;
+    const bar = document.getElementById('progressBar');
+    const railFill = document.getElementById('railFill');
+    const railPct = document.getElementById('railProgress');
+    if (bar) bar.style.width = pct + '%';
+    if (railFill) railFill.style.width = pct + '%';
+    if (railPct) railPct.textContent = Math.round(pct) + '%';
+  }
+  window.addEventListener('scroll', updateProgress, {passive:true});
+  window.addEventListener('resize', updateProgress);
+  updateProgress();
+
+  // Scroll spy
+  const observer = new IntersectionObserver((entries)=>{
+    entries.forEach(entry=>{
+      if (entry.isIntersecting){
+        const id = entry.target.getAttribute('id');
+        if (!id) return;
+        document.querySelectorAll('.contents-nav a').forEach(a=>{
+          a.classList.toggle('active', a.getAttribute('href') === '#'+id);
+        });
+      }
+    });
+  }, {rootMargin: '-15% 0% -60% 0%', threshold: 0});
+
+  document.querySelectorAll('.report-section').forEach(sec=>{
+    if (sec.id) observer.observe(sec);
+  });
+
+  // Mobile contents toggle
+  const head = document.getElementById('contentsHead');
+  const nav = document.getElementById('contentsNav');
+  if (head && nav){
+    head.addEventListener('click', function(){
+      const open = nav.classList.toggle('open');
+      head.classList.toggle('open', open);
+      head.setAttribute('aria-expanded', open);
+    });
+  }
+
+  // Charts — Interactive publication-grade inline SVG renderer (zero external deps)
+  const dataEl = document.getElementById('charts-data');
+  let rawCharts = {};
+  try { rawCharts = dataEl ? JSON.parse(dataEl.textContent || '{}') : {}; } catch(e){ rawCharts = {}; }
+  const chartsList = Array.isArray(rawCharts)
+    ? rawCharts
+    : Object.entries(rawCharts).map(([id, cfg]) => Object.assign({id}, cfg));
+
+  function getPalette(){
+    const s = getComputedStyle(root);
+    return {
+      primary: s.getPropertyValue('--accent').trim() || '#8B1E2D',
+      secondary: s.getPropertyValue('--accent-2').trim() || '#0F4C5C',
+      tertiary: s.getPropertyValue('--accent-3').trim() || '#B57B2B',
+      muted: s.getPropertyValue('--ink-muted').trim() || '#6E7681',
+      ink: s.getPropertyValue('--ink').trim() || '#14181F',
+      surface: s.getPropertyValue('--bg-surface').trim() || '#FFFFFF',
+      grid: s.getPropertyValue('--rule').trim() || '#D8D3C8'
+    };
+  }
+
+  function fmtVal(n, unit){
+    const d = Number.isInteger(n) ? 0 : (Math.abs(n) < 10 ? 1 : 0);
+    const str = n.toLocaleString(undefined, {minimumFractionDigits: d, maximumFractionDigits: Math.max(d, 1)});
+    if (unit === '%') return str + '%';
+    if (unit === '$') return '$' + str;
+    return unit ? str + ' ' + unit : str;
+  }
+
+  function wrapLabel(text, maxChars){
+    const words = String(text).split(/\s+/);
+    const lines = [];
+    let cur = '';
+    words.forEach(w => {
+      if ((cur + ' ' + w).trim().length > maxChars && cur){
+        lines.push(cur);
+        cur = w;
+      } else {
+        cur = (cur + ' ' + w).trim();
+      }
+    });
+    if (cur) lines.push(cur);
+    return lines.slice(0, 4);
+  }
+
+  function renderChartCard(chart, activeScenario){
+    const mount = document.querySelector('.chart-mount[data-chart-id="'+chart.id+'"]');
+    if (!mount) return;
+    const palette = getPalette();
+    const svgNS = 'http://www.w3.org/2000/svg';
+    mount.innerHTML = '';
+
+    // Tooltip
+    const tooltip = document.createElement('div');
+    tooltip.className = 'tooltip';
+    mount.appendChild(tooltip);
+
+    const series = (activeScenario && chart.scenarios && chart.scenarios[activeScenario])
+      ? chart.scenarios[activeScenario].series
+      : (chart.series || []);
+    const labels = chart.labels || chart.categories || [];
+    const unit = chart.yUnit || '';
+
+    const containerW = Math.max(320, mount.getBoundingClientRect().width || 680);
+    const width = Math.min(760, Math.max(460, containerW));
+    const height = chart.type === 'line' ? 320 : 356;
+    const pad = {top: 22, right: chart.type === 'line' ? 36 : 24, bottom: chart.type === 'line' ? 48 : 74, left: 54};
+    const innerW = width - pad.left - pad.right;
+    const innerH = height - pad.top - pad.bottom;
+
+    const svg = document.createElementNS(svgNS, 'svg');
+    svg.setAttribute('viewBox', '0 0 '+width+' '+height);
+    svg.setAttribute('preserveAspectRatio', 'xMidYMid meet');
+    svg.className = 'chart-svg';
+    svg.style.width = '100%';
+    svg.style.height = 'auto';
+    svg.style.display = 'block';
+    mount.appendChild(svg);
+
+    const g = document.createElementNS(svgNS, 'g');
+    g.setAttribute('transform', 'translate('+pad.left+','+pad.top+')');
+    svg.appendChild(g);
+
+    const showTip = (e, html) => {
+      tooltip.textContent = html;
+      tooltip.classList.add('show');
+      const r = mount.getBoundingClientRect();
+      const tx = Math.min(r.width - 140, Math.max(60, e.clientX - r.left));
+      const ty = Math.max(24, e.clientY - r.top - 12);
+      tooltip.style.left = tx + 'px';
+      tooltip.style.top = ty + 'px';
+    };
+    const hideTip = () => tooltip.classList.remove('show');
+
+    // Compute Y range
+    let allVals = [];
+    if (chart.type === 'stacked_bar'){
+      const sums = labels.map((_, i) => series.reduce((acc, s) => acc + (Number(s.values[i]) || 0), 0));
+      allVals = [0, ...sums];
+    } else {
+      series.forEach(s => (s.values || []).forEach(v => allVals.push(Number(v) || 0)));
+    }
+    const rawMin = Math.min(...allVals);
+    const rawMax = Math.max(...allVals, 1);
+    const yMin = chart.type === 'line' && rawMin > 60 ? Math.floor(rawMin * 0.9 / 10) * 10 : Math.min(0, rawMin);
+    const yMax = Math.ceil((rawMax * 1.12) / (rawMax > 20 ? 5 : 1)) * (rawMax > 20 ? 5 : 1);
+    const yScale = y => innerH - ((y - yMin) / Math.max(1e-6, yMax - yMin)) * innerH;
+
+    // Horizontal gridlines & Y ticks
+    const tickCount = 5;
+    for (let i = 0; i <= tickCount; i++){
+      const t = yMin + (yMax - yMin) * (i / tickCount);
+      const y = yScale(t);
+      const line = document.createElementNS(svgNS, 'line');
+      line.setAttribute('x1', 0); line.setAttribute('x2', innerW);
+      line.setAttribute('y1', y); line.setAttribute('y2', y);
+      line.setAttribute('stroke', i === 0 ? palette.muted : palette.grid);
+      line.setAttribute('stroke-width', i === 0 ? '1.2' : '0.8');
+      line.setAttribute('stroke-dasharray', i === 0 ? '' : '2,3');
+      g.appendChild(line);
+
+      const txt = document.createElementNS(svgNS, 'text');
+      txt.setAttribute('x', -10); txt.setAttribute('y', y + 4);
+      txt.setAttribute('text-anchor', 'end');
+      txt.setAttribute('fill', palette.muted);
+      txt.setAttribute('font-family', 'IBM Plex Mono, monospace');
+      txt.setAttribute('font-size', '10.5');
+      txt.textContent = fmtVal(Math.round(t * 10) / 10, unit);
+      g.appendChild(txt);
+    }
+
+    const fallbackColors = [palette.secondary, palette.primary, palette.tertiary, palette.muted];
+
+    if (chart.type === 'line'){
+      const xStep = labels.length > 1 ? innerW / (labels.length - 1) : innerW;
+      const xScale = i => i * xStep;
+
+      labels.forEach((lab, i) => {
+        const tx = xScale(i);
+        const txt = document.createElementNS(svgNS, 'text');
+        txt.setAttribute('x', tx); txt.setAttribute('y', innerH + 22);
+        txt.setAttribute('text-anchor', 'middle');
+        txt.setAttribute('fill', palette.muted);
+        txt.setAttribute('font-family', 'IBM Plex Mono, monospace');
+        txt.setAttribute('font-size', '10.5');
+        txt.textContent = lab;
+        g.appendChild(txt);
+      });
+
+      series.forEach((s, si) => {
+        const color = s.color || fallbackColors[si % fallbackColors.length];
+        const vals = s.values || [];
+        let d = '';
+        vals.forEach((v, i) => {
+          d += (i === 0 ? 'M' : 'L') + xScale(i).toFixed(1) + ' ' + yScale(v).toFixed(1) + ' ';
+        });
+        const path = document.createElementNS(svgNS, 'path');
+        path.setAttribute('d', d);
+        path.setAttribute('fill', 'none');
+        path.setAttribute('stroke', color);
+        path.setAttribute('stroke-width', s.dashed ? '2' : '2.6');
+        if (s.dashed) path.setAttribute('stroke-dasharray', '6,4');
+        path.setAttribute('stroke-linecap', 'round');
+        path.setAttribute('stroke-linejoin', 'round');
+        g.appendChild(path);
+
+        vals.forEach((v, i) => {
+          const cx = xScale(i), cy = yScale(v);
+          const circle = document.createElementNS(svgNS, 'circle');
+          circle.setAttribute('cx', cx); circle.setAttribute('cy', cy);
+          circle.setAttribute('r', '4');
+          circle.setAttribute('fill', color);
+          circle.setAttribute('stroke', palette.surface);
+          circle.setAttribute('stroke-width', '1.6');
+          circle.style.cursor = 'pointer';
+          circle.addEventListener('mouseenter', e => {
+            circle.setAttribute('r', '6');
+            showTip(e, s.name + ' (' + labels[i] + '): ' + fmtVal(v, unit));
+          });
+          circle.addEventListener('mousemove', e => showTip(e, s.name + ' (' + labels[i] + '): ' + fmtVal(v, unit)));
+          circle.addEventListener('mouseleave', () => { circle.setAttribute('r', '4'); hideTip(); });
+          g.appendChild(circle);
+        });
+      });
+    } else if (chart.type === 'stacked_bar'){
+      const slotW = innerW / Math.max(1, labels.length);
+      const bw = Math.min(72, slotW * 0.56);
+      const bottoms = labels.map(() => 0);
+
+      series.forEach((s, si) => {
+        const color = s.color || fallbackColors[si % fallbackColors.length];
+        (s.values || []).forEach((v, i) => {
+          const val = Number(v) || 0;
+          if (val <= 0) return;
+          const x = i * slotW + (slotW - bw) / 2;
+          const yTop = yScale(bottoms[i] + val);
+          const yBot = yScale(bottoms[i]);
+          const h = Math.max(0, yBot - yTop);
+          const rect = document.createElementNS(svgNS, 'rect');
+          rect.setAttribute('x', x); rect.setAttribute('y', yTop);
+          rect.setAttribute('width', bw); rect.setAttribute('height', h);
+          rect.setAttribute('fill', color);
+          rect.setAttribute('rx', '1');
+          rect.style.cursor = 'pointer';
+          rect.addEventListener('mouseenter', e => {
+            rect.setAttribute('opacity', '0.85');
+            showTip(e, labels[i] + ' · ' + s.name + ': ' + fmtVal(val, unit));
+          });
+          rect.addEventListener('mousemove', e => showTip(e, labels[i] + ' · ' + s.name + ': ' + fmtVal(val, unit)));
+          rect.addEventListener('mouseleave', () => { rect.setAttribute('opacity', '1'); hideTip(); });
+          g.appendChild(rect);
+          bottoms[i] += val;
+        });
+      });
+
+      labels.forEach((lab, i) => {
+        const cx = i * slotW + slotW / 2;
+        const tot = document.createElementNS(svgNS, 'text');
+        tot.setAttribute('x', cx); tot.setAttribute('y', yScale(bottoms[i]) - 7);
+        tot.setAttribute('text-anchor', 'middle');
+        tot.setAttribute('fill', palette.ink);
+        tot.setAttribute('font-family', 'IBM Plex Mono, monospace');
+        tot.setAttribute('font-size', '11');
+        tot.setAttribute('font-weight', '600');
+        tot.textContent = fmtVal(Math.round(bottoms[i] * 10) / 10, unit);
+        g.appendChild(tot);
+
+        wrapLabel(lab, 16).forEach((ln, li) => {
+          const t = document.createElementNS(svgNS, 'text');
+          t.setAttribute('x', cx); t.setAttribute('y', innerH + 18 + li * 13);
+          t.setAttribute('text-anchor', 'middle');
+          t.setAttribute('fill', palette.muted);
+          t.setAttribute('font-family', 'Inter, sans-serif');
+          t.setAttribute('font-size', '10.5');
+          t.textContent = ln;
+          g.appendChild(t);
+        });
+      });
+    } else if (chart.type === 'bar'){
+      const slotW = innerW / Math.max(1, labels.length);
+      const groupW = Math.min(82, slotW * 0.68);
+      const bw = groupW / Math.max(1, series.length);
+
+      series.forEach((s, si) => {
+        const color = s.color || fallbackColors[si % fallbackColors.length];
+        (s.values || []).forEach((v, i) => {
+          const val = Number(v) || 0;
+          const x = i * slotW + (slotW - groupW) / 2 + si * bw + 1;
+          const yTop = yScale(val);
+          const h = Math.max(0, yScale(0) - yTop);
+          const rect = document.createElementNS(svgNS, 'rect');
+          rect.setAttribute('x', x); rect.setAttribute('y', yTop);
+          rect.setAttribute('width', Math.max(6, bw - 2)); rect.setAttribute('height', h);
+          rect.setAttribute('fill', color);
+          rect.setAttribute('rx', '1');
+          rect.style.cursor = 'pointer';
+          rect.addEventListener('mouseenter', e => {
+            rect.setAttribute('opacity', '0.85');
+            showTip(e, labels[i] + ' · ' + s.name + ': ' + fmtVal(val, unit));
+          });
+          rect.addEventListener('mousemove', e => showTip(e, labels[i] + ' · ' + s.name + ': ' + fmtVal(val, unit)));
+          rect.addEventListener('mouseleave', () => { rect.setAttribute('opacity', '1'); hideTip(); });
+          g.appendChild(rect);
+
+          const vl = document.createElementNS(svgNS, 'text');
+          vl.setAttribute('x', x + Math.max(6, bw - 2) / 2); vl.setAttribute('y', yTop - 5);
+          vl.setAttribute('text-anchor', 'middle');
+          vl.setAttribute('fill', palette.ink);
+          vl.setAttribute('font-family', 'IBM Plex Mono, monospace');
+          vl.setAttribute('font-size', '9.5');
+          vl.textContent = fmtVal(val, unit);
+          g.appendChild(vl);
+        });
+      });
+
+      labels.forEach((lab, i) => {
+        const cx = i * slotW + slotW / 2;
+        wrapLabel(lab, 17).forEach((ln, li) => {
+          const t = document.createElementNS(svgNS, 'text');
+          t.setAttribute('x', cx); t.setAttribute('y', innerH + 18 + li * 13);
+          t.setAttribute('text-anchor', 'middle');
+          t.setAttribute('fill', palette.muted);
+          t.setAttribute('font-family', 'Inter, sans-serif');
+          t.setAttribute('font-size', '10.2');
+          t.textContent = ln;
+          g.appendChild(t);
+        });
+      });
+    }
+
+    // Legend below SVG inside mount
+    const card = mount.closest('.chart-card');
+    const legendEl = card ? card.querySelector('.chart-legend') : null;
+    if (legendEl){
+      legendEl.innerHTML = series.map((s, si) => {
+        const c = s.color || fallbackColors[si % fallbackColors.length];
+        return '<span class="legend-item"><span class="legend-dot" style="background:' + c + '"></span>' + s.name + '</span>';
+      }).join('');
+    }
+  }
+
+  function renderAllCharts(){
+    chartsList.forEach(chart => {
+      const card = document.querySelector('.chart-card[data-chart-id="'+chart.id+'"]');
+      const activeBtn = card ? card.querySelector('.scenario-btn.active') : null;
+      const scenarioKey = activeBtn ? activeBtn.getAttribute('data-scenario') : '';
+      renderChartCard(chart, scenarioKey === 'all' ? '' : scenarioKey);
+    });
+  }
+
+  // Wire scenario buttons on cards
+  document.querySelectorAll('.chart-card .scenario-btn').forEach(btn => {
+    btn.addEventListener('click', function(){
+      const card = this.closest('.chart-card');
+      if (!card) return;
+      card.querySelectorAll('.scenario-btn').forEach(b => b.classList.remove('active'));
+      this.classList.add('active');
+      const id = card.getAttribute('data-chart-id');
+      const chart = chartsList.find(c => c.id === id);
+      const key = this.getAttribute('data-scenario');
+      if (chart) renderChartCard(chart, key === 'all' ? '' : key);
+    });
+  });
+
+  renderAllCharts();
+  let resizeTimer;
+  window.addEventListener('resize', () => {
+    clearTimeout(resizeTimer);
+    resizeTimer = setTimeout(renderAllCharts, 180);
+  });
+})();
+</script>
+</body>
+</html>
