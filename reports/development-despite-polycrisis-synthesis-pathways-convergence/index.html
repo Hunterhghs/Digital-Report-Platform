@@ -1,0 +1,1624 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Development Despite Polycrisis | H Heuristics Digital Reports</title>
+<meta name="description" content="With per-capita income convergence stalling across Latin America, the Middle East, and Sub-Saharan Africa, net aid falling 23% in real terms, developing debt interest nearing $1 trillion a year, and 4.5 billion people exposed to systemic climate hazards, twentieth-century development templates are breaking down. Synthesizing evidence across clean energy, digital public infrastructure, human capital continuity, and sovereign risk finance reveals a practical, high-leverage architecture for sustained convergence despite compounding global shocks.">
+<meta name="author" content="Hunter Hughes, Founder, H Heuristics">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;700&family=Inter:wght@400;500;600;700;800&family=Source+Serif+4:ital,opsz,wght@0,18..72,400;0,18..72,500;0,18..72,600;0,18..72,700;1,18..72,400&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg-paper: #FAF8F4;
+  --bg-surface: #FFFFFF;
+  --bg-tint: #F2EFE9;
+  --ink: #14181F;
+  --ink-secondary: #4A5568;
+  --ink-muted: #6E7681;
+  --rule: #D8D3C8;
+  --accent: #8B1E2D;
+  --accent-2: #0F4C5C;
+  --accent-3: #B57B2B;
+  --accent-soft: #F6ECEE;
+  --radius: 4px;
+  --shadow: 0 1px 3px rgba(20,24,31,0.06), 0 1px 2px rgba(20,24,31,0.04);
+  --shadow-lg: 0 8px 24px rgba(20,24,31,0.08);
+  --max-width: 1200px;
+  --rail-width: 240px;
+  --reading-measure: 68ch;
+  --top-strip: 4px;
+}
+
+html { box-sizing: border-box; height: 100%; }
+*, *::before, *::after { box-sizing: inherit; }
+
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg-paper);
+  color: var(--ink);
+  font-family: "Source Serif 4", Georgia, "Times New Roman", Times, serif;
+  font-size: 17px;
+  line-height: 1.72;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+:root.dark-mode, body.dark-mode {
+  --bg-paper: #0B0C0F;
+  --bg-surface: #111318;
+  --bg-tint: #181A20;
+  --ink: #F2EFE9;
+  --ink-secondary: #B9BFC9;
+  --ink-muted: #8A909A;
+  --rule: #2A2D35;
+  --accent: #C46A7A;
+  --accent-2: #5FA8B8;
+  --accent-3: #D9A45E;
+  --accent-soft: #2A1A20;
+}
+
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+/* Top strip */
+.top-strip {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  height: var(--top-strip);
+  background: var(--accent);
+  z-index: 1000;
+}
+
+/* Header */
+.site-header {
+  position: sticky;
+  top: var(--top-strip);
+  z-index: 900;
+  background: var(--bg-surface);
+  border-bottom: 1px solid var(--rule);
+}
+
+.header-inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 10px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.brand {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ink);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.brand-mark {
+  width: 16px; height: 16px;
+  background: var(--accent);
+  border-radius: 2px;
+}
+
+.report-meta {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ink-secondary);
+  white-space: nowrap;
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.reading-pill {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-secondary);
+  padding: 4px 10px;
+  border: 1px solid var(--rule);
+  border-radius: 999px;
+  background: var(--bg-surface);
+}
+
+.btn-print {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-secondary);
+  padding: 4px 10px;
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  background: var(--bg-surface);
+  cursor: pointer;
+}
+.btn-print:hover { border-color: var(--ink); color: var(--ink); }
+
+.mode-toggle {
+  width: 32px; height: 32px;
+  border: 1px solid var(--rule);
+  border-radius: 50%;
+  background: var(--bg-surface);
+  cursor: pointer;
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0;
+}
+.mode-toggle svg { width: 14px; height: 14px; fill: var(--ink-secondary); }
+
+.progress-wrap {
+  position: relative;
+  height: 3px;
+  background: var(--rule);
+  width: 100%;
+}
+.progress-bar {
+  position: absolute;
+  top: 0; left: 0;
+  height: 100%;
+  background: var(--accent);
+  width: 0%;
+  transform-origin: left;
+}
+
+/* Hero */
+.hero {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 56px 20px 40px;
+}
+
+.eyebrow {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin: 0 0 6px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.report-id {
+  font-family: IBM Plex Mono, monospace;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--ink-secondary);
+  background: var(--bg-tint);
+  padding: 2px 8px;
+  border-radius: 3px;
+  border: 1px solid var(--rule);
+}
+
+h1 {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: clamp(30px, 5vw, 44px);
+  font-weight: 700;
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+  margin: 10px 0 14px;
+}
+
+.subtitle {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: clamp(18px, 2.5vw, 24px);
+  font-style: italic;
+  font-weight: 500;
+  line-height: 1.4;
+  color: var(--ink-secondary);
+  margin: 0 0 18px;
+}
+
+.dek {
+  font-size: 18px;
+  line-height: 1.55;
+  color: var(--ink-secondary);
+  margin: 0 0 22px;
+  max-width: var(--reading-measure);
+}
+
+.hero-meta {
+  display: flex;
+  align-items: baseline;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+
+.author-line {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ink);
+  letter-spacing: 0.02em;
+}
+
+.date-line, .doi-badge {
+  font-family: IBM Plex Mono, monospace;
+  font-size: 11px;
+  color: var(--ink-muted);
+}
+
+.doi-badge {
+  font-weight: 700;
+  color: var(--accent-2);
+  border: 1px solid var(--rule);
+  padding: 2px 8px;
+  border-radius: 3px;
+  background: var(--bg-surface);
+}
+
+.keywords {
+  margin-top: 16px;
+  padding-top: 16px;
+  border-top: 1px solid var(--rule);
+}
+
+.keywords-label {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  display: block;
+  margin-bottom: 6px;
+}
+
+.keyword-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  list-style: none;
+  margin: 0; padding: 0;
+}
+
+.keyword-list li {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-secondary);
+  border: 1px solid var(--rule);
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: var(--bg-surface);
+}
+
+.hero-rule {
+  border: none;
+  border-top: 1px solid var(--rule);
+  margin: 28px 0;
+}
+
+/* Intro Band (KPI Strip + Takeaways aligned with Hero & Shell) */
+.intro-band {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* KPI Strip */
+.kpi-strip {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin-bottom: 32px;
+}
+
+.kpi-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  padding: 18px 16px;
+}
+
+.kpi-label {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  display: block;
+  margin-bottom: 6px;
+}
+
+.kpi-value {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 1.1;
+  color: var(--ink);
+  letter-spacing: -0.02em;
+  display: block;
+}
+
+.kpi-unit {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--ink-secondary);
+  display: block;
+  margin-top: 2px;
+}
+
+.kpi-source {
+  font-family: IBM Plex Mono, monospace;
+  font-size: 9px;
+  color: var(--ink-muted);
+  margin-top: 8px;
+  line-height: 1.4;
+}
+
+/* Takeaways */
+.takeaways {
+  background: var(--bg-surface);
+  border: 1px solid var(--rule);
+  border-left: 4px solid var(--accent);
+  border-radius: 0 var(--radius) var(--radius) 0;
+  padding: 24px;
+  margin-bottom: 32px;
+}
+
+.takeaways-head {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin: 0 0 16px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.takeaways-list {
+  list-style: none;
+  margin: 0; padding: 0;
+  counter-reset: takeaway;
+}
+
+.takeaways-list li {
+  counter-increment: takeaway;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--rule);
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+}
+
+.takeaways-list li:last-child { border-bottom: none; }
+
+.takeaway-num {
+  font-family: IBM Plex Mono, monospace;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--ink-muted);
+  min-width: 20px;
+}
+
+.takeaway-text {
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--ink-secondary);
+}
+
+/* Layout */
+.shell {
+  max-width: 1360px;
+  margin: 0 auto;
+  padding: 0 24px 80px;
+  display: grid;
+  grid-template-columns: var(--rail-width) minmax(0, 760px) var(--rail-width);
+  justify-content: center;
+  gap: 36px;
+  align-items: start;
+}
+
+@media (max-width: 1180px) {
+  .shell {
+    max-width: var(--max-width);
+    grid-template-columns: var(--rail-width) minmax(0, 1fr);
+  }
+}
+
+.main {
+  min-width: 0;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.prose {
+  max-width: var(--reading-measure);
+}
+
+.full-bleed {
+  max-width: 100%;
+}
+
+/* Rail */
+.contents-rail {
+  position: sticky;
+  top: calc(var(--top-strip) + 90px);
+  height: fit-content;
+}
+
+.contents-head {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  margin: 0 0 14px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--rule);
+}
+
+.contents-nav {
+  list-style: none; margin: 0; padding: 0;
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.contents-nav li { margin-bottom: 8px; }
+.contents-nav a {
+  color: var(--ink-secondary);
+  text-decoration: none;
+  border-left: 2px solid transparent;
+  padding-left: 8px;
+  display: block;
+}
+.contents-nav a:hover { color: var(--ink); }
+.contents-nav a.active {
+  color: var(--accent);
+  border-left-color: var(--accent);
+  font-weight: 600;
+}
+
+.contents-foot {
+  margin-top: 24px;
+  padding-top: 16px;
+  border-top: 1px solid var(--rule);
+}
+
+.progress-pill {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent);
+  display: block;
+  margin-bottom: 6px;
+}
+
+.progress-meter {
+  height: 6px;
+  background: var(--rule);
+  border-radius: 3px;
+  overflow: hidden;
+}
+.progress-fill {
+  height: 100%;
+  background: var(--accent);
+  width: 0%;
+}
+
+/* Sections */
+.report-section {
+  margin-bottom: 56px;
+  scroll-margin-top: 110px;
+}
+
+.section-head {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.section-kicker {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+}
+
+h2 {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: clamp(24px, 3vw, 32px);
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+  margin: 0;
+}
+
+h3 {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 19px;
+  font-weight: 600;
+  line-height: 1.35;
+  color: var(--ink);
+  margin: 26px 0 10px;
+}
+
+p { margin: 0 0 18px; }
+p:last-child { margin-bottom: 0; }
+
+.drop-cap::first-letter {
+  float: left;
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 52px;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--accent);
+  padding: 4px 10px 2px 0;
+  margin-right: 8px;
+}
+
+/* Pull quote */
+.pull-quote {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 22px;
+  font-style: italic;
+  font-weight: 500;
+  line-height: 1.4;
+  color: var(--ink);
+  border-left: 3px solid var(--accent);
+  padding-left: 18px;
+  margin: 30px 0;
+  max-width: var(--reading-measure);
+}
+
+.pull-quote cite {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-style: normal;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  display: block;
+  margin-top: 8px;
+}
+
+/* Callout */
+.callout {
+  background: var(--bg-tint);
+  border: 1px solid var(--rule);
+  border-left: 4px solid var(--accent-2);
+  border-radius: var(--radius);
+  padding: 18px 22px;
+  margin: 28px 0;
+  font-size: 15px;
+  line-height: 1.55;
+  color: var(--ink-secondary);
+}
+
+/* Tables */
+.data-table-wrap {
+  overflow-x: auto;
+  margin: 24px 0;
+}
+
+.data-table {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 13px;
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.data-table th {
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  font-size: 10px;
+  color: var(--ink-muted);
+  padding: 10px 12px;
+  border-bottom: 2px solid var(--ink);
+  background: var(--bg-tint);
+}
+
+.data-table td {
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--rule);
+  color: var(--ink);
+}
+
+.data-table tr:nth-child(even) td { background: var(--bg-paper); }
+.data-table tr:hover td { background: var(--accent-soft); }
+
+.tnum { font-variant-numeric: tabular-nums; }
+
+/* Charts */
+.chart-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  padding: 22px;
+  margin: 30px 0;
+  page-break-inside: avoid;
+}
+
+.chart-head {
+  margin-bottom: 14px;
+}
+
+.chart-title {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--ink);
+  margin: 0 0 4px;
+}
+
+.chart-sub {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 12px;
+  color: var(--ink-secondary);
+  margin: 0;
+}
+
+.chart-scenarios {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 14px;
+  flex-wrap: wrap;
+}
+
+.scenario-btn {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-secondary);
+  background: var(--bg-surface);
+  border: 1px solid var(--rule);
+  border-radius: 999px;
+  padding: 4px 12px;
+  cursor: pointer;
+}
+.scenario-btn.active {
+  background: var(--accent);
+  color: #fff;
+  border-color: var(--accent);
+}
+.scenario-btn:hover:not(.active) { border-color: var(--ink); color: var(--ink); }
+
+.chart-mount {
+  position: relative;
+  width: 100%;
+  min-height: 320px;
+  margin-bottom: 10px;
+}
+
+.chart-svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+  font-family: IBM Plex Mono, monospace;
+}
+
+.chart-source {
+  font-family: IBM Plex Mono, monospace;
+  font-size: 10px;
+  color: var(--ink-muted);
+  line-height: 1.5;
+}
+
+.chart-legend {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 10px;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  color: var(--ink-secondary);
+}
+
+.legend-dot {
+  width: 8px; height: 8px;
+  border-radius: 50%;
+}
+
+.tooltip {
+  position: absolute;
+  pointer-events: none;
+  font-family: IBM Plex Mono, monospace;
+  font-size: 11px;
+  background: rgba(20,24,31,0.9);
+  color: #fff;
+  padding: 6px 10px;
+  border-radius: 4px;
+  border: 1px solid rgba(255,255,255,0.2);
+  white-space: nowrap;
+  opacity: 0;
+  transition: opacity 0.15s;
+  z-index: 50;
+  transform: translate(-50%, -100%);
+}
+.tooltip.show { opacity: 1; }
+
+/* Spillover */
+.spillover-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin: 28px 0;
+}
+@media (max-width: 720px) {
+  .spillover-grid { grid-template-columns: 1fr; }
+}
+
+.spill-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  padding: 18px;
+  page-break-inside: avoid;
+}
+
+.spill-order {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  display: block;
+  margin-bottom: 8px;
+}
+
+.spill-card h4 {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 16px;
+  font-weight: 600;
+  margin: 0 0 8px;
+  color: var(--ink);
+}
+
+.spill-card p {
+  font-size: 14px;
+  margin: 0;
+  color: var(--ink-secondary);
+}
+
+/* Attribution */
+.attribution-box {
+  background: var(--bg-tint);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  padding: 20px 24px;
+  margin: 36px 0;
+  font-family: IBM Plex Mono, monospace;
+  font-size: 11px;
+  line-height: 1.7;
+  color: var(--ink-muted);
+}
+
+/* Details */
+details.methodology, details.references {
+  background: var(--bg-surface);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  margin: 24px 0;
+  page-break-inside: avoid;
+}
+
+details summary {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 16px 20px;
+  cursor: pointer;
+  list-style: none;
+  color: var(--ink);
+  border-bottom: 1px solid var(--rule);
+  outline: none;
+}
+
+details[open] summary { border-bottom-color: transparent; border-radius: var(--radius) var(--radius) 0 0; }
+
+details summary::-webkit-details-marker { display: none; }
+
+details .inner {
+  padding: 18px 20px;
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--ink-secondary);
+}
+
+details .inner p { margin: 0 0 12px; }
+details .inner p:last-child { margin-bottom: 0; }
+
+/* Page Metadata Panel */
+.metadata-panel {
+  background: var(--bg-surface);
+  border: 1px solid var(--rule);
+  border-top: 3px solid var(--accent-2);
+  border-radius: var(--radius);
+  margin: 28px 0 8px;
+  padding: 20px 24px;
+  page-break-inside: avoid;
+}
+.metadata-head {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent-2);
+  margin-bottom: 14px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--rule);
+}
+.metadata-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 12px 20px;
+}
+.meta-item {
+  font-family: 'IBM Plex Mono', ui-monospace, monospace;
+  font-size: 11px;
+  line-height: 1.5;
+}
+.meta-key {
+  display: block;
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  margin-bottom: 2px;
+}
+.meta-val {
+  color: var(--ink);
+  word-break: break-word;
+}
+.meta-val a { color: var(--accent-2); text-decoration: none; border-bottom: 1px dotted var(--rule); }
+.meta-val a:hover { border-bottom-color: var(--accent-2); }
+
+/* Footer */
+.site-footer {
+  border-top: 1px solid var(--rule);
+  margin-top: 60px;
+  padding: 36px 20px;
+}
+
+.footer-inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 12px;
+  color: var(--ink-secondary);
+}
+
+.footer-brand {
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ink);
+  margin-bottom: 10px;
+  font-size: 13px;
+}
+
+.footer-links { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
+.footer-links a { color: var(--ink-secondary); }
+.footer-links a:hover { color: var(--accent); text-decoration: underline; }
+
+.footer-note {
+  grid-column: 1 / -1;
+  margin-top: 22px;
+  padding-top: 22px;
+  border-top: 1px solid var(--rule);
+  font-size: 10px;
+  color: var(--ink-muted);
+  line-height: 1.6;
+}
+
+/* Mobile */
+@media (max-width: 960px) {
+  .shell {
+    grid-template-columns: 1fr;
+  }
+  .contents-rail { position: static; top: auto; }
+  .contents-nav { display: none; border-top: 1px solid var(--rule); padding-top: 10px; margin-top: 14px; }
+  .contents-nav.open { display: block; }
+  .contents-head {
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .contents-head::after {
+    content: "▾";
+    font-size: 10px;
+    color: var(--ink-muted);
+  }
+  .contents-head.open::after { content: "▴"; }
+  .hero { padding-top: 40px; }
+  .kpi-strip { grid-template-columns: 1fr; }
+  .footer-inner { grid-template-columns: 1fr; }
+}
+
+/* Print */
+@media print {
+  body { background: #fff; color: #000; font-size: 11.5pt; line-height: 1.5; }
+  .top-strip, .site-header, .progress-wrap, .mode-toggle, .btn-print, .contents-rail, .site-footer, .scenario-btn, details summary::after { display: none !important; }
+  .site-header { position: static; border: none; }
+  .hero { padding: 20px 0; }
+  a { color: #000; text-decoration: none; }
+  .report-section { page-break-inside: avoid; margin-bottom: 30px; }
+  .chart-card, .callout, .takeaways, .data-table-wrap, .spill-card, details { page-break-inside: avoid; }
+  h1, h2, h3 { page-break-after: avoid; }
+  .shell { grid-template-columns: 1fr; padding: 0; }
+  .main { max-width: 100%; }
+  .progress-pill, .contents-foot { display: none; }
+}
+</style>
+<link rel="canonical" href="https://digitalreports.hheuristics.com/reports/development-despite-polycrisis-synthesis-pathways-convergence/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Development Despite Polycrisis | H Heuristics Digital Reports">
+<meta property="og:description" content="With per-capita income convergence stalling across Latin America, the Middle East, and Sub-Saharan Africa, net aid falling 23% in real terms, developing debt interest nearing $1 trillion a year, and 4.5 billion people exposed to systemic climate hazards, twentieth-century development templates are breaking down. Synthesizing evidence across clean energy, digital public infrastructure, human capital continuity, and sovereign risk finance reveals a practical, high-leverage architecture for sustained convergence despite compounding global shocks.">
+<meta property="og:url" content="https://digitalreports.hheuristics.com/reports/development-despite-polycrisis-synthesis-pathways-convergence/">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Report", "headline": "Development Despite Polycrisis", "alternativeHeadline": "A Synthesis of Pathways, Constraints, and High-Leverage Interventions for Sustained Convergence Under Compounding Global Risks", "description": "With per-capita income convergence stalling across Latin America, the Middle East, and Sub-Saharan Africa, net aid falling 23% in real terms, developing debt interest nearing $1 trillion a year, and 4.5 billion people exposed to systemic climate hazards, twentieth-century development templates are breaking down. Synthesizing evidence across clean energy, digital public infrastructure, human capital continuity, and sovereign risk finance reveals a practical, high-leverage architecture for sustained convergence despite compounding global shocks.", "datePublished": "2026-12-20", "dateModified": "2026-12-20", "author": {"@type": "Person", "name": "Hunter Hughes"}, "publisher": {"@type": "Organization", "name": "H Heuristics", "url": "https://hheuristics.com"}, "url": "https://digitalreports.hheuristics.com/reports/development-despite-polycrisis-synthesis-pathways-convergence/", "keywords": "polycrisis resilience, clean economic convergence, global development synthesis, decentralized infrastructure, digital public infrastructure, education continuity, sovereign risk layering, preventive development economics", "license": "https://creativecommons.org/licenses/by/4.0/"}</script>
+</head>
+<body>
+<div class="top-strip"></div>
+
+<header class="site-header">
+  <div class="header-inner">
+    <div class="brand">
+      <span class="brand-mark"></span>
+      H HEURISTICS | DIGITAL REPORTS
+    </div>
+    <div class="report-meta">
+      December 20, 2026
+    </div>
+    <div class="header-actions">
+      <span class="reading-pill">13 min read &nbsp;·&nbsp; 2,910 words</span>
+      <button class="mode-toggle" aria-label="Toggle reading mode" id="modeToggle" title="Toggle paper/dark mode">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c-4.97 0-9 4.03-9 9s4.03 9 9 9 9-4.03 9-9-4.03-9-9-9zm0 16c-3.87 0-7-3.13-7-7s3.13-7 7-7 7 3.13 7 7-3.13 7-7 7z"/></svg>
+      </button>
+    </div>
+  </div>
+  <div class="progress-wrap"><div class="progress-bar" id="progressBar"></div></div>
+</header>
+
+<main class="hero">
+  <p class="eyebrow">Macroeconomics &amp; Global Development Synthesis</p>
+  <h1>Development Despite Polycrisis</h1>
+  <p class="subtitle">A Synthesis of Pathways, Constraints, and High-Leverage Interventions for Sustained Convergence Under Compounding Global Risks</p>
+  <p class="dek">With per-capita income convergence stalling across Latin America, the Middle East, and Sub-Saharan Africa, net aid falling 23% in real terms, developing debt interest nearing $1 trillion a year, and 4.5 billion people exposed to systemic climate hazards, twentieth-century development templates are breaking down. Synthesizing evidence across clean energy, digital public infrastructure, human capital continuity, and sovereign risk finance reveals a practical, high-leverage architecture for sustained convergence despite compounding global shocks.</p>
+  <div class="hero-meta">
+    <span class="author-line">Hunter Hughes, Founder, H Heuristics</span>
+    <span class="date-line">December 20, 2026</span>
+    
+  </div>
+  <div class="keywords">
+    <span class="keywords-label">Keywords</span>
+    <ul class="keyword-list"><li>polycrisis resilience</li><li>clean economic convergence</li><li>global development synthesis</li><li>decentralized infrastructure</li><li>digital public infrastructure</li><li>education continuity</li><li>sovereign risk layering</li><li>preventive development economics</li></ul>
+  </div>
+  <hr class="hero-rule">
+</main>
+
+<div class="intro-band">
+<section class="kpi-strip" aria-label="At a Glance"><div class="kpi-card"><span class="kpi-label">Climate Hazard Exposure</span><span class="kpi-value">4.5B</span><span class="kpi-unit">people globally</span><div class="kpi-source">Exposed to systemic droughts, floods, heatwaves, or cyclones; 1 in 5 globally at high risk (World Bank, 2026).</div></div><div class="kpi-card"><span class="kpi-label">Working-Age Youth Wave</span><span class="kpi-value">1.2B</span><span class="kpi-unit">EMDE youth (2025–35)</span><div class="kpi-source">Reaching working age as non-China/India per-capita growth slows to 1.3% in 2026 (World Bank GEP, June 2026).</div></div><div class="kpi-card"><span class="kpi-label">Real Aid Contraction</span><span class="kpi-value">-23%</span><span class="kpi-unit">net ODA (2025)</span><div class="kpi-source">Largest annual real ODA drop on record alongside ~$1T in developing public debt interest (World Bank / UNCTAD).</div></div><div class="kpi-card"><span class="kpi-label">Poverty–Emissions Myth</span><span class="kpi-value">&lt;5%</span><span class="kpi-unit">global GHG impact</span><div class="kpi-source">Eradicating extreme poverty would add less than 5% to global greenhouse gas emissions (World Bank, 2026).</div></div></section>
+
+<section class="takeaways" aria-label="Executive Takeaways"><div class="takeaways-head">Executive Takeaways</div><ol class="takeaways-list"><li><span class="takeaway-num">01</span><span class="takeaway-text">Conventional economic catch-up is under simultaneous macroeconomic, fiscal, and physical strain: World Bank June 2026 projections show per-capita convergence stalling across LAC, MNA, and SSA through 2028 (with non-China/India per-capita growth slipping to 1.3%), net ODA plunging 23% in 2025, and developing public debt interest nearing $1 trillion annually (UNCTAD, Oct 2026).</span></li><li><span class="takeaway-num">02</span><span class="takeaway-text">Poverty eradication and climate stability are not competing goals: World Bank Poverty, Prosperity, and Planet (2026) research confirms that ending extreme poverty would add less than 5% to global emissions, even as 4.5 billion people face systemic climate hazards and 1.2 billion EMDE youth enter working age between 2025 and 2035.</span></li><li><span class="takeaway-num">03</span><span class="takeaway-text">Sustained convergence under polycrisis requires replacing brittle, centralized silos with four interlocking resilience layers: (1) decentralized household stacks (solar + mobile money + community cold chains), (2) open-protocol Digital Public Infrastructure (DPI) for rapid crisis relief, (3) shock-proof human capital continuity (cool, flood-resilient schools + portable credentials), and (4) pre-arranged sovereign risk layering (Cat DDOs, CRDCs, and parametric pools).</span></li><li><span class="takeaway-num">04</span><span class="takeaway-text">Sequencing matters as much as capital volume: governments that front-load low-cost regulatory interoperability, passive thermal adaptation, open-source digital public goods, and blended local-currency hedging capture compounding cross-sector multipliers that outpace rising shock frequency.</span></li></ol></section>
+</div>
+
+<div class="shell">
+  <aside class="contents-rail">
+    <div class="contents-head" id="contentsHead" role="button" tabindex="0" aria-expanded="false" aria-controls="contentsNav">
+      Contents
+      <span class="progress-pill" id="railProgress">0%</span>
+    </div>
+    <ul class="contents-nav" id="contentsNav"><li><a href="#s1"><span class="toc-num">01</span> The Convergence Stall: Anatomy of the 2026 Polycrisis</a></li>
+<li><a href="#s2"><span class="toc-num">02</span> Why Twentieth-Century Development Templates Break Under Compound Shocks</a></li>
+<li><a href="#s3"><span class="toc-num">03</span> The Four-Pillar Resilience Architecture for Sustained Convergence</a></li>
+<li><a href="#s4"><span class="toc-num">04</span> Binding Constraints: Capital Costs, Absorptive Capacity, and Institutional Silos</a></li>
+<li><a href="#s5"><span class="toc-num">05</span> Sequencing High-Leverage Interventions Across Income Tiers</a></li>
+<li><a href="#s6"><span class="toc-num">06</span> A Strategic Compact for Development Despite Polycrisis</a></li>
+<li><a href="#spillovers"><span class="toc-num">A1</span> Spillover Matrix</a></li>
+<li><a href="#attribution"><span class="toc-num">A2</span> Attribution &amp; Sources</a></li></ul>
+    <div class="contents-foot">
+      <div class="progress-meter"><div class="progress-fill" id="railFill"></div></div>
+    </div>
+  </aside>
+
+  <div class="main">
+    <section class="report-section" id="s1"><div class="section-kicker">Section 01</div><h2>The Convergence Stall: Anatomy of the 2026 Polycrisis</h2><h3>When Convergence Meets Compounding Global Risk</h3>
+<p class="drop-cap">For four decades after 1980, development economics operated under a quietly reassuring baseline assumption: while recessions, droughts, and debt crises periodically interrupted growth, poorer nations that opened trade, built power grids, and expanded schooling would steadily catch up to advanced economies. In 2026, that baseline has fractured. According to the World Bank&#x27;s June 2026 <em>Global Economic Prospects</em>, real per-capita income convergence with advanced economies is projected to <strong>stall across Latin America and the Caribbean, the Middle East and North Africa, and Sub-Saharan Africa through 2028</strong>, leaving income gaps wider in 2028 than they were before the pandemic in 2019. Excluding China and India, per-capita income growth across the rest of the developing world slips to just <strong>1.3% in 2026</strong>—and <strong>zero percent</strong> in fragile and conflict-affected states.</p>
+<p>This slowdown is not the product of a single cyclical downturn. It is the signature of an overlapping <strong>polycrisis</strong>—where geopolitical conflict, elevated sovereign borrowing costs, shrinking concessional aid, and accelerating climate extremes collide simultaneously and amplify one another. Four empirical benchmarks capture the structural vise closing around developing-country policymakers:</p>
+<ul>
+<li><strong>Sovereign debt and aid compression:</strong> Developing economies paid <strong>nearly $1 trillion in net public debt interest</strong> in 2025 at an average rate of <strong>5.2%</strong> (versus <strong>2.2%</strong> in developed economies), leaving <strong>3.7 billion people</strong> in countries where debt interest surpasses health or education spending (UNCTAD, October 2026). Simultaneously, net Official Development Assistance (ODA) fell <strong>23% in real terms in 2025</strong>—the sharpest annual contraction on record.</li>
+<li><strong>Physical hazard escalation:</strong> World Bank <em>Poverty, Prosperity, and Planet</em> (2026) estimates show <strong>4.5 billion people</strong> globally are now exposed to systemic agricultural droughts, floods, heatwaves, or cyclones, with one in five people facing high risk due to limited coping capacity—and <strong>242 million students</strong> saw schooling disrupted by extreme weather in 2024 alone (UNICEF).</li>
+<li><strong>The demographic window:</strong> Between <strong>2025 and 2035</strong>, roughly <strong>1.2 billion young people</strong> in emerging market and developing economies will reach working age. Whether this cohort drives a historic productivity dividend or confronts chronic underemployment depends on whether convergence can be restarted <em>during</em>—not after—an era of permanent global volatility.</li>
+</ul>
+<h3>Reframing the Objective: Clean Economic Convergence Under Polycrisis</h3>
+<p>Crucially, World Bank 2026 modeling confirms a foundational truth often obscured in global climate debates: <strong>eradicating extreme poverty would add less than 5% to global greenhouse gas emissions</strong>. The poorest nations contribute the least to atmospheric warming yet absorb the steepest human-capital and fiscal penalties. The strategic challenge of the next quarter-century is therefore neither choosing between growth and climate stability nor waiting for global calm to return. It is operationalizing <strong>Clean Economic Convergence</strong> (<em>Clean Convergence</em>, originated by Hunter Hughes in H Heuristics Report No. 69, November 26, 2026; DOI: <code>10.6084/m9.figshare.35136100</code>) and <strong>Polycrisis Resilience</strong>—a named compound concept originated by H Heuristics building on Edgar Morin&#x27;s <em>polycrisis</em> and C.S. Holling&#x27;s <em>resilience</em>—so developing economies grow <em>through</em> shocks by building modular, low-carbon, shock-proof institutions.</p>
+<blockquote class="pull-quote">Waiting for geopolitical calm, cheap global capital, or stable weather before resuming development is a prescription for a lost generation; convergence now must be engineered to function inside permanent volatility.</blockquote></section>
+<section class="report-section" id="s2"><div class="section-kicker">Section 02</div><h2>Why Twentieth-Century Development Templates Break Under Compound Shocks</h2><h3>Four Structural Failure Modes of Legacy Development Models</h3>
+<p>Why did decades of conventional infrastructure lending and social-sector programming leave so many emerging economies brittle when overlapping shocks struck in the 2020s? Across H Heuristics&#x27; sectoral investigations—spanning energy-water-food systems, household resilience stacks, digital public infrastructure, education continuity, and sovereign risk finance—four recurring architectural flaws explain why twentieth-century development templates fracture under polycrisis:</p>
+<ol>
+<li><strong>Centralized single-point-of-failure monopolies:</strong> Relying exclusively on debt-laden national transmission grids, brick-and-mortar bank branches, and distant port-linked cold depots concentrates systemic risk. When a heatwave trips utility transformers or a diesel-import shock drains foreign reserves, households lose electricity, water pumping, refrigeration, and cash liquidity all at once.</li>
+<li><strong>Siloed ministerial optimization:</strong> Energy, water, agriculture, education, and finance ministries operate under separate legal mandates and incompatible data systems. An agriculture ministry subsidizes electric groundwater pumps without coordinating grid capacity; a finance ministry cuts school cooling retrofits to service emergency debt; a utility builds thermal plants in water-stressed basins. Under compound stress, one ministry&#x27;s adaptation becomes another sector&#x27;s crisis.</li>
+<li><strong>Ex-post crisis improvisation:</strong> Paper welfare registries, manual disaster damage surveys, and slow bilateral donor appeals routinely deliver cash and reconstruction funds three to nine months after impact—long after families have sold breeding livestock, pulled adolescents out of school, and abandoned smallholder plots.</li>
+<li><strong>Unhedged capital-cost and currency traps:</strong> Financing local-currency clean energy, cold chains, and public infrastructure with unhedged hard-currency debt exposes otherwise viable projects to balance-sheet collapse whenever global interest rates rise or local currencies depreciate.</li>
+</ol>
+<figure class="chart-card" id="chart-polycrisis_drag_decomposition" data-chart-id="polycrisis_drag_decomposition"><div class="chart-head"><h3 class="chart-title">Annualized GDP-growth drag under isolated vs. compounding shocks</h3><p class="chart-sub">Illustrative annual percentage-point growth drag in unadapted EMDEs. Modeled H Heuristics synthesis.</p></div><div class="chart-mount" data-chart-id="polycrisis_drag_decomposition"></div><div class="chart-legend" id="legend-polycrisis_drag_decomposition"></div><p class="chart-source">Illustrative H Heuristics synthesis model informed by World Bank GEP (June 2026), UNCTAD World of Debt (Oct 2026), UNICEF (2025), and SEforALL/FAO benchmarks. Not official statistics.</p></figure>
+<h3>The Compounding Ratchet Across Sectors</h3>
+<p>As the illustrative drag decomposition above demonstrates, polycrisis penalties are multiplicative rather than additive. A flood does not merely damage a rural road: it knocks out a diesel-backed cold room, forces 35% post-harvest spoilage, drives up urban food inflation, closes local schools for eight weeks, and triggers emergency sovereign borrowing at punitive spreads. Treating each symptom with a separate, slow humanitarian grant guarantees that every successive shock leaves the economy on a lower growth trajectory than the one before.</p>
+<blockquote class="pull-quote">Twentieth-century development assumed shocks were rare, isolated interruptions to a linear climb; twenty-first-century policy must assume shocks are correlated, recurring, and cross-sectoral by default.</blockquote></section>
+<section class="report-section" id="s3"><div class="section-kicker">Section 03</div><h2>The Four-Pillar Resilience Architecture for Sustained Convergence</h2><h3>Four Interlocking Pillars of Convergence Under Polycrisis</h3>
+<p>Synthesizing empirical evidence across emerging markets reveals that countries and communities that keep advancing through compound shocks do not rely on a single technological silver bullet. They assemble <strong>four interlocking resilience pillars</strong>—spanning the household, institutional, human-capital, and sovereign balance-sheet layers—that reinforce one another&#x27;s economics and continuity:</p>
+<div class="data-table-wrap"><table class="data-table"><thead><tr><th>Resilience Pillar</th><th>Core Technologies &amp; Institutions</th><th>Documented Empirical Benchmark</th><th>Cross-Sector Convergence Multiplier</th></tr></thead><tbody><tr><td>1. Decentralized Household &amp; Nexus Stack</td><td>Distributed solar-plus-storage, mobile money PAYGO rails, community solar cold rooms, WEF meshes</td><td>$2T+ mobile money volume (GSMA 2026); 526M tonnes food lost to absent cold chains (SEforALL/FAO); 217K mini-grids for 500M people (ESMAP)</td><td>Keeps power, liquidity, irrigation, and food preservation running in island mode when grids and diesel fail</td></tr><tr><td>2. Crisis-Ready Digital Public Infrastructure (DPI)</td><td>Foundational digital ID (MOSIP), interoperable instant payments, federated data exchange (X-Road), USSD fallbacks</td><td>641.9M digital crisis recipients across 80% of LMICs (World Bank G2Px); Togo Novissi 10-day launch (920K+ reached, 63% women)</td><td>Compresses emergency cash disbursement from months to days, halting distress asset sales and cutting leakage</td></tr><tr><td>3. Shock-Proof Human Capital Continuity</td><td>Passive/solar classroom cooling, flood-elevated schools, low-bandwidth remote learning, portable QR credentials, TaRL catch-up</td><td>242M students disrupted in 2024 (UNICEF); 18 vs. 2.4 days/yr LIC–HIC gap (World Bank); ~80% heat-learning loss offset by cooling (Park et al.)</td><td>Protects cognitive capital and secondary completion for 1.2B incoming EMDE youth entering working age</td></tr><tr><td>4. Pre-Arranged Sovereign Risk Layering</td><td>National reserves, World Bank Cat DDOs, Climate-Resilient Debt Clauses (CRDCs), CCRIF/regional parametric pools, cat bonds</td><td>$483M+ CCRIF payouts (100% in ≤14 days); $8.84B World Bank Cat DDO portfolio; first sovereign CRDC trigger after Hurricane Beryl</td><td>Shields multi-year health, school, and clean-energy capex from emergency budget raids and debt spirals</td></tr></tbody></table></div>
+<h3>Why Interlocking Pillars Outperform Isolated Projects</h3>
+<p>The defining insight of <strong>Development Multiplier Economics</strong> and <strong>Preventive Development Economics</strong> is that these four pillars multiply one another&#x27;s return when linked together. Consider a coastal agricultural region hit by a severe cyclone and heatwave:</p>
+<ul>
+<li><strong>Sovereign Risk Layering</strong> (Pillar 4) triggers a parametric CCRIF or Cat DDO payout into the treasury within 14 days—preventing the finance ministry from halting school and grid budgets.</li>
+<li><strong>Crisis-Ready DPI</strong> (Pillar 2) routes a portion of that liquidity straight into affected households&#x27; mobile-money wallets within days via pre-linked USSD registries—eliminating months of procurement delay.</li>
+<li><strong>Decentralized Household Stacks</strong> (Pillar 1) keep village solar mini-grids, telecom towers, mobile-money agents, and solar cold rooms operating in island mode so cash remains spendable and harvests do not spoil.</li>
+<li><strong>Human Capital Continuity</strong> (Pillar 3) reopens flood-elevated, cool-roof classrooms rapidly with portable learner records and structured catch-up blocks so children do not permanently drop out.</li>
+</ul>
+<p>Remove any one pillar, and the others leak value: a 14-day sovereign payout sits trapped in treasury accounts without DPI; mobile money freezes if solar power is absent; and physical infrastructure fails to yield long-run growth if heat and closures erode the workforce&#x27;s foundational skills.</p>
+<blockquote class="pull-quote">Resilience is not an overhead cost subtracted from growth—when household stacks, open DPI, cool classrooms, and sovereign risk layering interlock, they become the engine that lets growth compound uninterrupted.</blockquote></section>
+<section class="report-section" id="s4"><div class="section-kicker">Section 04</div><h2>Binding Constraints: Capital Costs, Absorptive Capacity, and Institutional Silos</h2><h3>Four Binding Constraints That Stall Execution</h3>
+<p>If the four-pillar architecture is grounded in proven technologies and live country benchmarks, why has adoption remained uneven across the developing world? Four binding constraints—not lack of technical blueprints—stand between pilot success and national convergence:</p>
+<ol>
+<li><strong>The sovereign and private cost-of-capital penalty:</strong> Developing countries pay more than double advanced-economy sovereign interest rates (5.2% versus 2.2%, costing an estimated $500 billion a year in excess interest according to UNCTAD), while private solar mini-grid and cold-chain developers face 12%–18%+ local capital costs and unhedged USD debt exposure. Even high-return clean infrastructure cannot clear commercial hurdle rates without blended local-currency risk sharing.</li>
+<li><strong>Absorptive-capacity bottlenecks:</strong> Falling global prices for solar PV, batteries, smartphones, and AI tools do not translate automatically into productivity convergence. Where foundational literacy lags (70% of ten-year-olds in LMICs below minimum proficiency), 800 million people lack official legal ID (World Bank ID4D 2025), and 2.8 billion lack government-recognized digital ID, hardware imports risk generating shallow consumption rather than deep capability building.</li>
+<li><strong>Institutional fragmentation and climate-finance blind spots:</strong> International climate finance overwhelmingly favors utility-scale generation while starving adaptation pillars with the highest human-capital multipliers—almost zero international climate finance reaches education resilience, and parametric insurance premiums remain unsubsidized for debt-distressed treasuries.</li>
+<li><strong>Governance, trust, and exclusion risks:</strong> Digital identity without statutory privacy safeguards, mobile money burdened by regressive micropayment taxes, or proprietary GovTech contracts that lock ministries into vendor fees erode citizen trust and exclude rural women, displaced families, and informal workers.</li>
+</ol>
+<figure class="chart-card" id="chart-intervention_leverage_cost_stack" data-chart-id="intervention_leverage_cost_stack"><div class="chart-head"><h3 class="chart-title">Illustrative resilience return &amp; fiscal composition by intervention tier</h3><p class="chart-sub">Modeled 10-year economic &amp; welfare benefit per $1 of public/concessional outlay (ratio). Modeled H Heuristics synthesis.</p></div><div class="chart-mount" data-chart-id="intervention_leverage_cost_stack"></div><div class="chart-legend" id="legend-intervention_leverage_cost_stack"></div><p class="chart-source">Illustrative H Heuristics synthesis model informed by World Bank, UNCTAD, GSMA, Park et al., and CCRIF risk-layering literature. Not official statistics.</p></figure>
+<h3>Separating High-Leverage Reforms From Capital-Heavy Traps</h3>
+<p>As the illustrative leverage-and-cost comparison above shows, not every intervention requires massive upfront fiscal outlays. Regulatory interoperability (zero-tax floors on resilience micropayments, clear mini-grid interconnection rules, zero-rated customs duties on solar-cooling equipment), open-protocol digital public goods (MOSIP, X-Road, Mojaloop), and passive school thermal retrofits deliver extraordinary resilience per public dollar—clearing the institutional runway so blended private capital can scale physical infrastructure afterward.</p>
+<blockquote class="pull-quote">Throwing concessional loans at fragmented, high-friction ministries rarely buys convergence; removing regulatory bottlenecks and compressing local-currency capital costs multiplies every public dollar invested.</blockquote></section>
+<section class="report-section" id="s5"><div class="section-kicker">Section 05</div><h2>Sequencing High-Leverage Interventions Across Income Tiers</h2><h3>Sequencing Interventions Across Country Contexts</h3>
+<p>A common mistake in global development policy is prescribing an identical checklist to a low-income fragile state, a climate-exposed small island economy, and an industrializing lower-middle-income nation. Effective <strong>Polycrisis Resilience</strong> requires matching the sequencing of the four pillars to each country&#x27;s fiscal space, institutional capacity, and hazard profile:</p>
+<div class="data-table-wrap"><table class="data-table"><thead><tr><th>Country Archetype</th><th>Primary Polycrisis Binding Constraint</th><th>Phase 1 Priorities (Years 1–3, Low Capex)</th><th>Phase 2 Priorities (Years 3–7, Blended Scale)</th></tr></thead><tbody><tr><td>Low-Income &amp; Fragile Economies</td><td>Near-zero fiscal buffers, high displacement, weak main grids</td><td>USSD-based mobile money + voter/civil ID anchors; passive cool-roof schools + radio/print continuity; concessional parametric pools</td><td>Solar-plus-storage mini-grids + pay-per-crate CaaS cold hubs; IDA/ECW multi-year host-school integration</td></tr><tr><td>Climate-Exposed Small States (SIDS)</td><td>Existential storm/sea-level hits (&gt;25% GDP); tight debt ratios</td><td>Universal CRDCs across official &amp; commercial debt; CCRIF/PCRIC dual-peril wind+rainfall coverage; elevated dual-use school shelters</td><td>Islandable solar-storage grids; sovereign resilience bonds paired with coastal &amp; thermal building codes</td></tr><tr><td>Lower-Middle-Income Growth Economies</td><td>High WACC, urban heat islands, informal-sector vulnerability</td><td>Open-API DPI (MOSIP + X-Road + instant payments); zero-duty solar-cooling rules; dynamic heat-wave school calendars &amp; TaRL catch-up</td><td>Local-currency FX hedging pools &amp; PAYGO/CaaS securitization; Cat DDOs linked to automated DPI social-protection triggers</td></tr></tbody></table></div>
+<figure class="chart-card" id="chart-convergence_under_polycrisis_paths" data-chart-id="convergence_under_polycrisis_paths"><div class="chart-head"><h3 class="chart-title">Four-pillar resilience restarts per-capita convergence under polycrisis</h3><p class="chart-sub">EMDE (ex-China/India) real per-capita income convergence index (2025 = 100). Modeled H Heuristics scenario.</p></div><div class="chart-scenarios"><button type="button" class="scenario-btn active" data-scenario="all">All Scenarios</button><button type="button" class="scenario-btn" data-scenario="stall">Polycrisis Stall</button><button type="button" class="scenario-btn" data-scenario="clean_convergence">4-Pillar Convergence</button></div><div class="chart-mount" data-chart-id="convergence_under_polycrisis_paths"></div><div class="chart-legend" id="legend-convergence_under_polycrisis_paths"></div><p class="chart-source">Illustrative H Heuristics scenario model anchored to World Bank GEP (June 2026) baseline stall and Clean Economic Convergence dynamics. Not official forecasts.</p></figure>
+<h3>Avoiding the Two Failure Traps</h3>
+<p>As the 25-year convergence trajectories above illustrate, emerging economies face two symmetrical traps. The first is <strong>unadapted inertia</strong>—continuing to fund centralized, fossil-dependent, paper-administered systems that lose ground every time a major heatwave, flood, or debt shock hits. The second is <strong>fragmented pilotism</strong>—funding isolated solar lamps, unlinked smartphone apps, or standalone hardware grants that plateau below the absorptive threshold. Only when physical decentralization, open DPI, human capital continuity, and sovereign risk layering are sequenced together does per-capita income catch-up resume and compound even under elevated twenty-first-century hazard frequency.</p>
+<blockquote class="pull-quote">Sequencing is the difference between a pilot that dies when donor funding ends and a national resilience architecture that compounds private investment and human capital for decades.</blockquote></section>
+<section class="report-section" id="s6"><div class="section-kicker">Section 06</div><h2>A Strategic Compact for Development Despite Polycrisis</h2><h3>A Five-Point Strategic Compact for the Next Decade</h3>
+<p>Restarting global economic convergence between 2026 and 2036—while absorbing 1.2 billion incoming young workers into productive, climate-resilient livelihoods—requires a pragmatic compact linking domestic fiscal and regulatory reform with reformed international <strong>Clean Development Finance</strong>. Five concrete commitments anchor that compact:</p>
+<ol>
+<li><strong>Shift public and concessional budgets from ex-post relief to pre-arranged resilience:</strong> Finance ministries and multilateral development banks should establish dedicated anticipatory-action windows—linking Cat DDOs, universalized CRDCs, and concessional parametric insurance pools directly to automated DPI disbursement rails so crises trigger liquidity in days rather than months.</li>
+<li><strong>Standardize open-protocol Digital Public Infrastructure with offline inclusion guarantees:</strong> Adopt open-source digital public goods (MOSIP, X-Road, Mojaloop) paired with statutory privacy laws, zero-fee mobile ID enrollment to close the 800-million ID gap, USSD feature-phone channels, and zero-tax floors on low-value resilience micropayments.</li>
+<li><strong>Deploy local-currency risk-sharing facilities to break the WACC trap:</strong> Expand DFI-backed FX hedging pools, IoT-verified Results-Based Financing (RBF), and receivables securitization conduits so distributed solar mini-grids, community cold chains, and school solar-cooling operators can borrow in domestic currency at single-digit real rates.</li>
+<li><strong>Bring education and cognitive-capital resilience inside global climate finance:</strong> Formally classify passive and solar classroom cooling, flood-elevated schools, portable digital learner credentials, and structured catch-up pedagogy as eligible adaptation assets under the Green Climate Fund, Adaptation Fund, and national NDCs.</li>
+<li><strong>Measure what matters—track resilience-adjusted convergence:</strong> Replace narrow quarterly GDP snapshots with joint dashboards monitoring Learning-Adjusted Years of Schooling under heat stress, 14-day crisis cash-transfer reach, Tier 3–5 clean energy reliability, and post-shock development-budget continuity.</li>
+</ol>
+<h3>Strategic Conclusion: Optimizing the Century Through Modularity</h3>
+<p>History offers no guarantee of automatic convergence—especially in a century marked by rising wet-bulb temperatures, sovereign debt strain, and geopolitical fragmentation. Yet despair is as analytically unfounded as complacency. Falling costs for solar power and thermal storage, two-trillion-dollar mobile money networks, open-source digital public goods, proven parametric risk pools, and low-cost classroom cooling give developing nations tools that no previous generation of policymakers possessed.</p>
+<p>When assembled into a coherent, interoperable system, these tools prove that development does not have to wait for global stability. By embedding decentralized resilience into households, public digital rails, classrooms, and sovereign balance sheets, emerging economies can realize <strong>Clean Economic Convergence</strong> (Hunter Hughes, H Heuristics Report No. 69, November 26, 2026; DOI: <code>10.6084/m9.figshare.35136100</code>) and institutionalize <strong>Polycrisis Resilience</strong>—sustaining broad-based human progress despite compounding global risks.</p></section>
+
+
+    
+<section class="report-section" id="spillovers">
+  <div class="section-kicker">Analytical Appendix</div>
+  <h2>Multidimensional Spillover Matrix: 2nd-, 3rd-, and 4th-Order Effects</h2>
+  <p>Synchronizing decentralized infrastructure, open DPI, education continuity, and sovereign risk layering generates compounding system-wide spillovers. Below is a concise mapping of cascading effects and implementation guardrails.</p>
+  <div class="spillover-grid">
+    <div class="spill-card">
+      <div class="spill-order">2nd-Order · Household Continuity</div>
+      <h4>Protected Consumption, Nutrition &amp; Schooling</h4>
+      <p>Fast DPI transfers paired with solar power, cold rooms, and cool classrooms keep families earning, children learning, and diets intact through compound heat, flood, and price shocks.</p>
+    </div>
+    <div class="spill-card">
+      <div class="spill-order">3rd-Order · Private Market Mobilization</div>
+      <h4>Bankable Local Ecosystems &amp; Job Creation</h4>
+      <p>Interoperable mobile rails, lower local-currency WACC, and predictable resilience demand crowd in domestic SMEs, solar-cooling technicians, and fintech lenders for the 1.2B incoming EMDE youth cohort.</p>
+    </div>
+    <div class="spill-card">
+      <div class="spill-order">4th-Order · Sovereign Stability</div>
+      <h4>Broken Climate-Debt Ratchet &amp; Credible Growth</h4>
+      <p>Pre-arranged risk layering plus physical adaptation halts emergency capex raids, moderates post-disaster sovereign spreads, and sustains multi-decade tax-base expansion.</p>
+    </div>
+    <div class="spill-card">
+      <div class="spill-order">Risk Guardrail · Coordination Check</div>
+      <h4>Siloed Execution &amp; Unhedged FX Exposure</h4>
+      <p>Deploying any single pillar in isolation—or financing local-currency resilience assets with unhedged USD debt and weak privacy/inclusion safeguards—recreates fragility under compound shocks.</p>
+    </div>
+  </div>
+</section>
+
+
+    <div class="attribution-box"><div id="attribution"><strong>Attribution &amp; Taxonomic Note:</strong> Clean Economic Convergence (Clean Convergence) was originated by Hunter Hughes in H Heuristics Report No. 69 (November 26, 2026; DOI: 10.6084/m9.figshare.35136100). Polycrisis Resilience is a named compound concept originated by H Heuristics building on Edgar Morin&#x27;s polycrisis and C.S. Holling&#x27;s resilience. Energy Access Economics, Cooling Access Economics, Water Security Economics, Digital Development Economics, Biological &amp; Cognitive Capital Economics, Human Exposure Economics, Preventive Development Economics, Development Multiplier Economics, and Clean Development Finance are formalized H Heuristics analytical subfields.</div></div>
+
+    
+<details class="references" open>
+  <summary>Methodology &amp; Foundational Open-Access Sources</summary>
+  <div class="inner">
+    <p><strong>Modeling Note:</strong> Growth-drag decompositions, 10-year intervention leverage ratios, per-capita convergence trajectories, and composite resilience-adjusted development indices displayed in this synthesis are <em>illustrative H Heuristics scenario models</em> constructed to illuminate cross-sector mechanisms. They are not official government statistics or point forecasts.</p>
+    <ol>
+      <li>World Bank Group (June 2026). <em>Global Economic Prospects</em> (2026–28 convergence stall in LAC, MNA, SSA; 1.3% non-China/India per-capita growth; 1.2B EMDE youth reaching working age 2025–35; -23% real ODA contraction in 2025).</li>
+      <li>World Bank Group (2026). <em>Poverty, Prosperity, and Planet Report 2026: Jobs at the Center of Poverty Eradication</em> &amp; Hill, R. (2026) (4.5B people exposed to systemic climate hazards; 1 in 5 at high risk; &lt;5% global emissions impact of eradicating extreme poverty).</li>
+      <li>UN Trade and Development (UNCTAD, Oct 2026). <em>A World of Debt</em> ($111T global debt, ~$1T developing net interest in 2025, 5.2% vs. 2.2% rates, 3.7B people where debt interest exceeds health or education spending).</li>
+      <li>GSMA (2026). <em>The State of the Industry Report on Mobile Money 2026</em> ($2T+ annual wallet volume) &amp; World Bank / ESMAP (<em>Mini Grids for Half a Billion People</em>; 217K mini-grids for 500M people).</li>
+      <li>World Bank (G2Px &amp; <em>2025 ID4D Global Dataset</em>; 800M without official ID, 2.8B without digital ID, 641.9M digital crisis recipients; Togo <em>Novissi</em> 10-day launch).</li>
+      <li>UNICEF (2025, <em>Learning Interrupted</em>: 242M students disrupted in 2024), World Bank (2024, <em>Choosing Our Future</em>), UNHCR (2025–26, 5.8M refugee children out of school), &amp; Park et al. (2020, <em>AEJ: Economic Policy</em>).</li>
+      <li>CCRIF SPC ($483M+ in 14-day parametric payouts) &amp; World Bank Group (Cat DDO $8.84B portfolio; CRDCs across 45 small states).</li>
+      <li>Hughes, H. (2026). <em>Clean Economic Convergence</em>. H Heuristics Report No. 69, November 26, 2026. Figshare DOI: 10.6084/m9.figshare.35136100.</li>
+    </ol>
+  </div>
+</details>
+
+
+    
+<section class="metadata-panel" id="metadata" aria-label="Document Metadata">
+  <div class="metadata-head">Document Metadata</div>
+  <div class="metadata-grid">
+    <div class="meta-item"><span class="meta-key">Published</span><span class="meta-val">December 20, 2026</span></div>
+    <div class="meta-item"><span class="meta-key">Author</span><span class="meta-val">Hunter Hughes, Founder, H Heuristics</span></div>
+    <div class="meta-item"><span class="meta-key">Organization</span><span class="meta-val">H Heuristics · United States</span></div>
+    <div class="meta-item"><span class="meta-key">Category</span><span class="meta-val">Macroeconomics &amp; Global Development Synthesis</span></div>
+    <div class="meta-item"><span class="meta-key">Length / Reading Time</span><span class="meta-val">2,910 words · ~13 min read</span></div>
+    <div class="meta-item"><span class="meta-key">Canonical URL</span><span class="meta-val"><a href="https://digitalreports.hheuristics.com/reports/development-despite-polycrisis-synthesis-pathways-convergence/" target="_blank" rel="noopener">https://digitalreports.hheuristics.com/reports/development-despite-polycrisis-synthesis-pathways-convergence/</a></span></div>
+    <div class="meta-item"><span class="meta-key">Access / License</span><span class="meta-val">Open Access · CC BY 4.0</span></div>
+    <div class="meta-item"><span class="meta-key">Keywords</span><span class="meta-val">polycrisis resilience, clean economic convergence, global development synthesis, decentralized infrastructure, digital public infrastructure, education continuity, sovereign risk layering, preventive development economics</span></div>
+    <div class="meta-item"><span class="meta-key">Last Built</span><span class="meta-val">2026-12-21 00:14</span></div>
+  </div>
+</section>
+
+  </div>
+</div>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <div class="footer-brand">H Heuristics</div>
+      <ul class="footer-links">
+        <li><a href="https://hheuristics.com" target="_blank" rel="noopener">hheuristics.com</a></li>
+        <li><a href="https://globaloutlook.hheuristics.com" target="_blank" rel="noopener">globaloutlook.hheuristics.com</a></li>
+        <li><a href="https://digitalreports.hheuristics.com" target="_blank" rel="noopener">digitalreports.hheuristics.com</a></li>
+      </ul>
+    </div>
+    <div class="footer-note">
+      H Heuristics is an independent economics and strategy research practice based in the United States. Digital reports are published for institutional clients and professional readers. Nothing herein constitutes investment advice or an offer to buy or sell any security.
+    </div>
+  </div>
+</footer>
+
+<script id="charts-data" type="application/json">{"polycrisis_drag_decomposition": {"type": "bar", "title": "Annualized GDP-growth drag under isolated vs. compounding shocks", "subtitle": "Illustrative annual percentage-point growth drag in unadapted EMDEs. Modeled H Heuristics synthesis.", "source": "Illustrative H Heuristics synthesis model informed by World Bank GEP (June 2026), UNCTAD World of Debt (Oct 2026), UNICEF (2025), and SEforALL/FAO benchmarks. Not official statistics.", "yLabel": "Annual growth drag (pp)", "yUnit": "pp", "labels": ["Debt & FX Spread Spike", "Extreme Heat & Floods", "Learning & Health Erosion", "Compounding Polycrisis Total"], "series": [{"name": "Unadapted Legacy Systems", "color": "#8B1E2D", "values": [0.9, 1.1, 0.8, 3.4]}, {"name": "4-Pillar Resilience Architecture", "color": "#0F4C5C", "values": [0.4, 0.4, 0.2, 1.1]}]}, "intervention_leverage_cost_stack": {"type": "stacked_bar", "title": "Illustrative resilience return & fiscal composition by intervention tier", "subtitle": "Modeled 10-year economic & welfare benefit per $1 of public/concessional outlay (ratio). Modeled H Heuristics synthesis.", "source": "Illustrative H Heuristics synthesis model informed by World Bank, UNCTAD, GSMA, Park et al., and CCRIF risk-layering literature. Not official statistics.", "yLabel": "10-year benefit ratio (x)", "yUnit": "x", "labels": ["Ex-Post Relief & Rebuild", "Isolated Hardware Grants", "Single-Pillar Reform", "Integrated 4-Pillar Compact"], "series": [{"name": "Direct Household Welfare Buffer", "color": "#0F4C5C", "values": [0.7, 1.1, 1.8, 2.9]}, {"name": "Preserved Human Capital & Capex", "color": "#B57B2B", "values": [0.2, 0.4, 0.9, 1.8]}, {"name": "Crowded-In Private & Fiscal Multiplier", "color": "#8B1E2D", "values": [0.1, 0.3, 0.6, 1.5]}]}, "convergence_under_polycrisis_paths": {"type": "line", "title": "Four-pillar resilience restarts per-capita convergence under polycrisis", "subtitle": "EMDE (ex-China/India) real per-capita income convergence index (2025 = 100). Modeled H Heuristics scenario.", "source": "Illustrative H Heuristics scenario model anchored to World Bank GEP (June 2026) baseline stall and Clean Economic Convergence dynamics. Not official forecasts.", "yLabel": "Per-capita convergence index", "yUnit": "", "labels": ["2025", "2030", "2035", "2040", "2045", "2050"], "series": [{"name": "Unadapted Inertia (Polycrisis Stall)", "color": "#8B1E2D", "values": [100, 104, 108, 111, 113, 115], "dashed": true}, {"name": "Fragmented Single-Sector Pilots", "color": "#B57B2B", "values": [100, 109, 119, 130, 141, 152]}, {"name": "Integrated 4-Pillar Clean Convergence", "color": "#0F4C5C", "values": [100, 116, 138, 166, 200, 240]}], "scenarios": {"stall": {"label": "Polycrisis Stall", "series": [{"name": "Unadapted Inertia (Polycrisis Stall)", "color": "#8B1E2D", "values": [100, 104, 108, 111, 113, 115], "dashed": true}]}, "clean_convergence": {"label": "4-Pillar Convergence", "series": [{"name": "Integrated 4-Pillar Clean Convergence", "color": "#0F4C5C", "values": [100, 116, 138, 166, 200, 240]}]}}}, "integrated_resilience_dividend": {"type": "line", "title": "Cumulative Polycrisis Resilience Dividend across household & fiscal layers", "subtitle": "Composite Resilience-Adjusted Development Index (2025 = 100). Modeled H Heuristics synthesis.", "source": "Illustrative H Heuristics synthesis model combining decentralized energy/cooling, DPI reach, cognitive capital, and sovereign fiscal space. Not official statistics.", "yLabel": "Resilience-adjusted index", "yUnit": "", "labels": ["2025", "2030", "2035", "2040", "2045", "2050"], "series": [{"name": "Reactive Crisis Management", "color": "#8B1E2D", "values": [100, 96, 92, 87, 82, 77], "dashed": true}, {"name": "Partial Financial + Tech Adoption", "color": "#B57B2B", "values": [100, 106, 113, 121, 129, 138]}, {"name": "Full 4-Pillar Strategic Compact", "color": "#0F4C5C", "values": [100, 115, 136, 162, 194, 232]}], "scenarios": {"reactive": {"label": "Reactive Baseline", "series": [{"name": "Reactive Crisis Management", "color": "#8B1E2D", "values": [100, 96, 92, 87, 82, 77], "dashed": true}]}, "compact": {"label": "4-Pillar Compact", "series": [{"name": "Full 4-Pillar Strategic Compact", "color": "#0F4C5C", "values": [100, 115, 136, 162, 194, 232]}]}}}}</script>
+
+<script>
+(function(){
+  const root = document.documentElement;
+  const toggle = document.getElementById('modeToggle');
+  const saved = localStorage.getItem('hh:mode');
+  if (saved === 'dark') root.classList.add('dark-mode');
+
+  toggle.addEventListener('click', function(){
+    root.classList.toggle('dark-mode');
+    localStorage.setItem('hh:mode', root.classList.contains('dark-mode') ? 'dark' : 'paper');
+  });
+
+  // Progress bar
+  function updateProgress(){
+    const win = window;
+    const doc = document.documentElement;
+    const top = win.pageYOffset || doc.scrollTop;
+    const height = doc.scrollHeight - doc.clientHeight;
+    const pct = height ? Math.min(100, Math.max(0, (top / height) * 100)) : 0;
+    const bar = document.getElementById('progressBar');
+    const railFill = document.getElementById('railFill');
+    const railPct = document.getElementById('railProgress');
+    if (bar) bar.style.width = pct + '%';
+    if (railFill) railFill.style.width = pct + '%';
+    if (railPct) railPct.textContent = Math.round(pct) + '%';
+  }
+  window.addEventListener('scroll', updateProgress, {passive:true});
+  window.addEventListener('resize', updateProgress);
+  updateProgress();
+
+  // Scroll spy
+  const observer = new IntersectionObserver((entries)=>{
+    entries.forEach(entry=>{
+      if (entry.isIntersecting){
+        const id = entry.target.getAttribute('id');
+        if (!id) return;
+        document.querySelectorAll('.contents-nav a').forEach(a=>{
+          a.classList.toggle('active', a.getAttribute('href') === '#'+id);
+        });
+      }
+    });
+  }, {rootMargin: '-15% 0% -60% 0%', threshold: 0});
+
+  document.querySelectorAll('.report-section').forEach(sec=>{
+    if (sec.id) observer.observe(sec);
+  });
+
+  // Mobile contents toggle
+  const head = document.getElementById('contentsHead');
+  const nav = document.getElementById('contentsNav');
+  if (head && nav){
+    head.addEventListener('click', function(){
+      const open = nav.classList.toggle('open');
+      head.classList.toggle('open', open);
+      head.setAttribute('aria-expanded', open);
+    });
+  }
+
+  // Charts — Interactive publication-grade inline SVG renderer (zero external deps)
+  const dataEl = document.getElementById('charts-data');
+  let rawCharts = {};
+  try { rawCharts = dataEl ? JSON.parse(dataEl.textContent || '{}') : {}; } catch(e){ rawCharts = {}; }
+  const chartsList = Array.isArray(rawCharts)
+    ? rawCharts
+    : Object.entries(rawCharts).map(([id, cfg]) => Object.assign({id}, cfg));
+
+  function getPalette(){
+    const s = getComputedStyle(root);
+    return {
+      primary: s.getPropertyValue('--accent').trim() || '#8B1E2D',
+      secondary: s.getPropertyValue('--accent-2').trim() || '#0F4C5C',
+      tertiary: s.getPropertyValue('--accent-3').trim() || '#B57B2B',
+      muted: s.getPropertyValue('--ink-muted').trim() || '#6E7681',
+      ink: s.getPropertyValue('--ink').trim() || '#14181F',
+      surface: s.getPropertyValue('--bg-surface').trim() || '#FFFFFF',
+      grid: s.getPropertyValue('--rule').trim() || '#D8D3C8'
+    };
+  }
+
+  function fmtVal(n, unit){
+    const d = Number.isInteger(n) ? 0 : (Math.abs(n) < 10 ? 1 : 0);
+    const str = n.toLocaleString(undefined, {minimumFractionDigits: d, maximumFractionDigits: Math.max(d, 1)});
+    if (unit === '%') return str + '%';
+    if (unit === '$') return '$' + str;
+    return unit ? str + ' ' + unit : str;
+  }
+
+  function wrapLabel(text, maxChars){
+    const words = String(text).split(/\s+/);
+    const lines = [];
+    let cur = '';
+    words.forEach(w => {
+      if ((cur + ' ' + w).trim().length > maxChars && cur){
+        lines.push(cur);
+        cur = w;
+      } else {
+        cur = (cur + ' ' + w).trim();
+      }
+    });
+    if (cur) lines.push(cur);
+    return lines.slice(0, 4);
+  }
+
+  function renderChartCard(chart, activeScenario){
+    const mount = document.querySelector('.chart-mount[data-chart-id="'+chart.id+'"]');
+    if (!mount) return;
+    const palette = getPalette();
+    const svgNS = 'http://www.w3.org/2000/svg';
+    mount.innerHTML = '';
+
+    // Tooltip
+    const tooltip = document.createElement('div');
+    tooltip.className = 'tooltip';
+    mount.appendChild(tooltip);
+
+    const series = (activeScenario && chart.scenarios && chart.scenarios[activeScenario])
+      ? chart.scenarios[activeScenario].series
+      : (chart.series || []);
+    const labels = chart.labels || chart.categories || [];
+    const unit = chart.yUnit || '';
+
+    const containerW = Math.max(320, mount.getBoundingClientRect().width || 680);
+    const width = Math.min(760, Math.max(460, containerW));
+    const height = chart.type === 'line' ? 320 : 356;
+    const pad = {top: 22, right: chart.type === 'line' ? 36 : 24, bottom: chart.type === 'line' ? 48 : 74, left: 54};
+    const innerW = width - pad.left - pad.right;
+    const innerH = height - pad.top - pad.bottom;
+
+    const svg = document.createElementNS(svgNS, 'svg');
+    svg.setAttribute('viewBox', '0 0 '+width+' '+height);
+    svg.setAttribute('preserveAspectRatio', 'xMidYMid meet');
+    svg.className = 'chart-svg';
+    svg.style.width = '100%';
+    svg.style.height = 'auto';
+    svg.style.display = 'block';
+    mount.appendChild(svg);
+
+    const g = document.createElementNS(svgNS, 'g');
+    g.setAttribute('transform', 'translate('+pad.left+','+pad.top+')');
+    svg.appendChild(g);
+
+    const showTip = (e, html) => {
+      tooltip.textContent = html;
+      tooltip.classList.add('show');
+      const r = mount.getBoundingClientRect();
+      const tx = Math.min(r.width - 140, Math.max(60, e.clientX - r.left));
+      const ty = Math.max(24, e.clientY - r.top - 12);
+      tooltip.style.left = tx + 'px';
+      tooltip.style.top = ty + 'px';
+    };
+    const hideTip = () => tooltip.classList.remove('show');
+
+    // Compute Y range
+    let allVals = [];
+    if (chart.type === 'stacked_bar'){
+      const sums = labels.map((_, i) => series.reduce((acc, s) => acc + (Number(s.values[i]) || 0), 0));
+      allVals = [0, ...sums];
+    } else {
+      series.forEach(s => (s.values || []).forEach(v => allVals.push(Number(v) || 0)));
+    }
+    const rawMin = Math.min(...allVals);
+    const rawMax = Math.max(...allVals, 1);
+    const yMin = chart.type === 'line' && rawMin > 60 ? Math.floor(rawMin * 0.9 / 10) * 10 : Math.min(0, rawMin);
+    const yMax = Math.ceil((rawMax * 1.12) / (rawMax > 20 ? 5 : 1)) * (rawMax > 20 ? 5 : 1);
+    const yScale = y => innerH - ((y - yMin) / Math.max(1e-6, yMax - yMin)) * innerH;
+
+    // Horizontal gridlines & Y ticks
+    const tickCount = 5;
+    for (let i = 0; i <= tickCount; i++){
+      const t = yMin + (yMax - yMin) * (i / tickCount);
+      const y = yScale(t);
+      const line = document.createElementNS(svgNS, 'line');
+      line.setAttribute('x1', 0); line.setAttribute('x2', innerW);
+      line.setAttribute('y1', y); line.setAttribute('y2', y);
+      line.setAttribute('stroke', i === 0 ? palette.muted : palette.grid);
+      line.setAttribute('stroke-width', i === 0 ? '1.2' : '0.8');
+      line.setAttribute('stroke-dasharray', i === 0 ? '' : '2,3');
+      g.appendChild(line);
+
+      const txt = document.createElementNS(svgNS, 'text');
+      txt.setAttribute('x', -10); txt.setAttribute('y', y + 4);
+      txt.setAttribute('text-anchor', 'end');
+      txt.setAttribute('fill', palette.muted);
+      txt.setAttribute('font-family', 'IBM Plex Mono, monospace');
+      txt.setAttribute('font-size', '10.5');
+      txt.textContent = fmtVal(Math.round(t * 10) / 10, unit);
+      g.appendChild(txt);
+    }
+
+    const fallbackColors = [palette.secondary, palette.primary, palette.tertiary, palette.muted];
+
+    if (chart.type === 'line'){
+      const xStep = labels.length > 1 ? innerW / (labels.length - 1) : innerW;
+      const xScale = i => i * xStep;
+
+      labels.forEach((lab, i) => {
+        const tx = xScale(i);
+        const txt = document.createElementNS(svgNS, 'text');
+        txt.setAttribute('x', tx); txt.setAttribute('y', innerH + 22);
+        txt.setAttribute('text-anchor', 'middle');
+        txt.setAttribute('fill', palette.muted);
+        txt.setAttribute('font-family', 'IBM Plex Mono, monospace');
+        txt.setAttribute('font-size', '10.5');
+        txt.textContent = lab;
+        g.appendChild(txt);
+      });
+
+      series.forEach((s, si) => {
+        const color = s.color || fallbackColors[si % fallbackColors.length];
+        const vals = s.values || [];
+        let d = '';
+        vals.forEach((v, i) => {
+          d += (i === 0 ? 'M' : 'L') + xScale(i).toFixed(1) + ' ' + yScale(v).toFixed(1) + ' ';
+        });
+        const path = document.createElementNS(svgNS, 'path');
+        path.setAttribute('d', d);
+        path.setAttribute('fill', 'none');
+        path.setAttribute('stroke', color);
+        path.setAttribute('stroke-width', s.dashed ? '2' : '2.6');
+        if (s.dashed) path.setAttribute('stroke-dasharray', '6,4');
+        path.setAttribute('stroke-linecap', 'round');
+        path.setAttribute('stroke-linejoin', 'round');
+        g.appendChild(path);
+
+        vals.forEach((v, i) => {
+          const cx = xScale(i), cy = yScale(v);
+          const circle = document.createElementNS(svgNS, 'circle');
+          circle.setAttribute('cx', cx); circle.setAttribute('cy', cy);
+          circle.setAttribute('r', '4');
+          circle.setAttribute('fill', color);
+          circle.setAttribute('stroke', palette.surface);
+          circle.setAttribute('stroke-width', '1.6');
+          circle.style.cursor = 'pointer';
+          circle.addEventListener('mouseenter', e => {
+            circle.setAttribute('r', '6');
+            showTip(e, s.name + ' (' + labels[i] + '): ' + fmtVal(v, unit));
+          });
+          circle.addEventListener('mousemove', e => showTip(e, s.name + ' (' + labels[i] + '): ' + fmtVal(v, unit)));
+          circle.addEventListener('mouseleave', () => { circle.setAttribute('r', '4'); hideTip(); });
+          g.appendChild(circle);
+        });
+      });
+    } else if (chart.type === 'stacked_bar'){
+      const slotW = innerW / Math.max(1, labels.length);
+      const bw = Math.min(72, slotW * 0.56);
+      const bottoms = labels.map(() => 0);
+
+      series.forEach((s, si) => {
+        const color = s.color || fallbackColors[si % fallbackColors.length];
+        (s.values || []).forEach((v, i) => {
+          const val = Number(v) || 0;
+          if (val <= 0) return;
+          const x = i * slotW + (slotW - bw) / 2;
+          const yTop = yScale(bottoms[i] + val);
+          const yBot = yScale(bottoms[i]);
+          const h = Math.max(0, yBot - yTop);
+          const rect = document.createElementNS(svgNS, 'rect');
+          rect.setAttribute('x', x); rect.setAttribute('y', yTop);
+          rect.setAttribute('width', bw); rect.setAttribute('height', h);
+          rect.setAttribute('fill', color);
+          rect.setAttribute('rx', '1');
+          rect.style.cursor = 'pointer';
+          rect.addEventListener('mouseenter', e => {
+            rect.setAttribute('opacity', '0.85');
+            showTip(e, labels[i] + ' · ' + s.name + ': ' + fmtVal(val, unit));
+          });
+          rect.addEventListener('mousemove', e => showTip(e, labels[i] + ' · ' + s.name + ': ' + fmtVal(val, unit)));
+          rect.addEventListener('mouseleave', () => { rect.setAttribute('opacity', '1'); hideTip(); });
+          g.appendChild(rect);
+          bottoms[i] += val;
+        });
+      });
+
+      labels.forEach((lab, i) => {
+        const cx = i * slotW + slotW / 2;
+        const tot = document.createElementNS(svgNS, 'text');
+        tot.setAttribute('x', cx); tot.setAttribute('y', yScale(bottoms[i]) - 7);
+        tot.setAttribute('text-anchor', 'middle');
+        tot.setAttribute('fill', palette.ink);
+        tot.setAttribute('font-family', 'IBM Plex Mono, monospace');
+        tot.setAttribute('font-size', '11');
+        tot.setAttribute('font-weight', '600');
+        tot.textContent = fmtVal(Math.round(bottoms[i] * 10) / 10, unit);
+        g.appendChild(tot);
+
+        wrapLabel(lab, 16).forEach((ln, li) => {
+          const t = document.createElementNS(svgNS, 'text');
+          t.setAttribute('x', cx); t.setAttribute('y', innerH + 18 + li * 13);
+          t.setAttribute('text-anchor', 'middle');
+          t.setAttribute('fill', palette.muted);
+          t.setAttribute('font-family', 'Inter, sans-serif');
+          t.setAttribute('font-size', '10.5');
+          t.textContent = ln;
+          g.appendChild(t);
+        });
+      });
+    } else if (chart.type === 'bar'){
+      const slotW = innerW / Math.max(1, labels.length);
+      const groupW = Math.min(82, slotW * 0.68);
+      const bw = groupW / Math.max(1, series.length);
+
+      series.forEach((s, si) => {
+        const color = s.color || fallbackColors[si % fallbackColors.length];
+        (s.values || []).forEach((v, i) => {
+          const val = Number(v) || 0;
+          const x = i * slotW + (slotW - groupW) / 2 + si * bw + 1;
+          const yTop = yScale(val);
+          const h = Math.max(0, yScale(0) - yTop);
+          const rect = document.createElementNS(svgNS, 'rect');
+          rect.setAttribute('x', x); rect.setAttribute('y', yTop);
+          rect.setAttribute('width', Math.max(6, bw - 2)); rect.setAttribute('height', h);
+          rect.setAttribute('fill', color);
+          rect.setAttribute('rx', '1');
+          rect.style.cursor = 'pointer';
+          rect.addEventListener('mouseenter', e => {
+            rect.setAttribute('opacity', '0.85');
+            showTip(e, labels[i] + ' · ' + s.name + ': ' + fmtVal(val, unit));
+          });
+          rect.addEventListener('mousemove', e => showTip(e, labels[i] + ' · ' + s.name + ': ' + fmtVal(val, unit)));
+          rect.addEventListener('mouseleave', () => { rect.setAttribute('opacity', '1'); hideTip(); });
+          g.appendChild(rect);
+
+          const vl = document.createElementNS(svgNS, 'text');
+          vl.setAttribute('x', x + Math.max(6, bw - 2) / 2); vl.setAttribute('y', yTop - 5);
+          vl.setAttribute('text-anchor', 'middle');
+          vl.setAttribute('fill', palette.ink);
+          vl.setAttribute('font-family', 'IBM Plex Mono, monospace');
+          vl.setAttribute('font-size', '9.5');
+          vl.textContent = fmtVal(val, unit);
+          g.appendChild(vl);
+        });
+      });
+
+      labels.forEach((lab, i) => {
+        const cx = i * slotW + slotW / 2;
+        wrapLabel(lab, 17).forEach((ln, li) => {
+          const t = document.createElementNS(svgNS, 'text');
+          t.setAttribute('x', cx); t.setAttribute('y', innerH + 18 + li * 13);
+          t.setAttribute('text-anchor', 'middle');
+          t.setAttribute('fill', palette.muted);
+          t.setAttribute('font-family', 'Inter, sans-serif');
+          t.setAttribute('font-size', '10.2');
+          t.textContent = ln;
+          g.appendChild(t);
+        });
+      });
+    }
+
+    // Legend below SVG inside mount
+    const card = mount.closest('.chart-card');
+    const legendEl = card ? card.querySelector('.chart-legend') : null;
+    if (legendEl){
+      legendEl.innerHTML = series.map((s, si) => {
+        const c = s.color || fallbackColors[si % fallbackColors.length];
+        return '<span class="legend-item"><span class="legend-dot" style="background:' + c + '"></span>' + s.name + '</span>';
+      }).join('');
+    }
+  }
+
+  function renderAllCharts(){
+    chartsList.forEach(chart => {
+      const card = document.querySelector('.chart-card[data-chart-id="'+chart.id+'"]');
+      const activeBtn = card ? card.querySelector('.scenario-btn.active') : null;
+      const scenarioKey = activeBtn ? activeBtn.getAttribute('data-scenario') : '';
+      renderChartCard(chart, scenarioKey === 'all' ? '' : scenarioKey);
+    });
+  }
+
+  // Wire scenario buttons on cards
+  document.querySelectorAll('.chart-card .scenario-btn').forEach(btn => {
+    btn.addEventListener('click', function(){
+      const card = this.closest('.chart-card');
+      if (!card) return;
+      card.querySelectorAll('.scenario-btn').forEach(b => b.classList.remove('active'));
+      this.classList.add('active');
+      const id = card.getAttribute('data-chart-id');
+      const chart = chartsList.find(c => c.id === id);
+      const key = this.getAttribute('data-scenario');
+      if (chart) renderChartCard(chart, key === 'all' ? '' : key);
+    });
+  });
+
+  renderAllCharts();
+  let resizeTimer;
+  window.addEventListener('resize', () => {
+    clearTimeout(resizeTimer);
+    resizeTimer = setTimeout(renderAllCharts, 180);
+  });
+})();
+</script>
+</body>
+</html>
