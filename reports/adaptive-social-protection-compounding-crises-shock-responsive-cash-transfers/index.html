@@ -1,0 +1,1597 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Adaptive Social Protection Across Compounding Crises | H Heuristics Digital Reports</title>
+<meta name="description" content="Over the past decade, low- and middle-income countries expanded social protection to a record 4.7 billion people—yet 2.0 billion still remain excluded or inadequately covered, including 1.6 billion with zero access and 400 million receiving transfers too meager to cushion shocks (World Bank, 2025). When floods, droughts, food-price spikes, and displacement strike in rapid succession, traditional humanitarian aid arrives months too late—after vulnerable families have already skipped meals, pulled children from school, and liquidated livestock or tools at distress prices. Adaptive Social Protection (ASP) transforms routine safety nets into shock-responsive lifelines: combining dynamic social registries, digital mobile-money rails, and pre-arranged anticipatory finance (where WFP evaluations show 9 in 10 studies improve food consumption and Bangladesh flood triggers cut full-day fasting by 36%) to preserve human capital and productive assets before poverty traps lock in.">
+<meta name="author" content="Hunter Hughes, Founder, H Heuristics">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;700&family=Inter:wght@400;500;600;700;800&family=Source+Serif+4:ital,opsz,wght@0,18..72,400;0,18..72,500;0,18..72,600;0,18..72,700;1,18..72,400&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg-paper: #FAF8F4;
+  --bg-surface: #FFFFFF;
+  --bg-tint: #F2EFE9;
+  --ink: #14181F;
+  --ink-secondary: #4A5568;
+  --ink-muted: #6E7681;
+  --rule: #D8D3C8;
+  --accent: #8B1E2D;
+  --accent-2: #0F4C5C;
+  --accent-3: #B57B2B;
+  --accent-soft: #F6ECEE;
+  --radius: 4px;
+  --shadow: 0 1px 3px rgba(20,24,31,0.06), 0 1px 2px rgba(20,24,31,0.04);
+  --shadow-lg: 0 8px 24px rgba(20,24,31,0.08);
+  --max-width: 1200px;
+  --rail-width: 240px;
+  --reading-measure: 68ch;
+  --top-strip: 4px;
+}
+
+html { box-sizing: border-box; height: 100%; }
+*, *::before, *::after { box-sizing: inherit; }
+
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg-paper);
+  color: var(--ink);
+  font-family: "Source Serif 4", Georgia, "Times New Roman", Times, serif;
+  font-size: 17px;
+  line-height: 1.72;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+:root.dark-mode, body.dark-mode {
+  --bg-paper: #0B0C0F;
+  --bg-surface: #111318;
+  --bg-tint: #181A20;
+  --ink: #F2EFE9;
+  --ink-secondary: #B9BFC9;
+  --ink-muted: #8A909A;
+  --rule: #2A2D35;
+  --accent: #C46A7A;
+  --accent-2: #5FA8B8;
+  --accent-3: #D9A45E;
+  --accent-soft: #2A1A20;
+}
+
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+/* Top strip */
+.top-strip {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  height: var(--top-strip);
+  background: var(--accent);
+  z-index: 1000;
+}
+
+/* Header */
+.site-header {
+  position: sticky;
+  top: var(--top-strip);
+  z-index: 900;
+  background: var(--bg-surface);
+  border-bottom: 1px solid var(--rule);
+}
+
+.header-inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 10px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.brand {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ink);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.brand-mark {
+  width: 16px; height: 16px;
+  background: var(--accent);
+  border-radius: 2px;
+}
+
+.report-meta {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ink-secondary);
+  white-space: nowrap;
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.reading-pill {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-secondary);
+  padding: 4px 10px;
+  border: 1px solid var(--rule);
+  border-radius: 999px;
+  background: var(--bg-surface);
+}
+
+.btn-print {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-secondary);
+  padding: 4px 10px;
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  background: var(--bg-surface);
+  cursor: pointer;
+}
+.btn-print:hover { border-color: var(--ink); color: var(--ink); }
+
+.mode-toggle {
+  width: 32px; height: 32px;
+  border: 1px solid var(--rule);
+  border-radius: 50%;
+  background: var(--bg-surface);
+  cursor: pointer;
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0;
+}
+.mode-toggle svg { width: 14px; height: 14px; fill: var(--ink-secondary); }
+
+.progress-wrap {
+  position: relative;
+  height: 3px;
+  background: var(--rule);
+  width: 100%;
+}
+.progress-bar {
+  position: absolute;
+  top: 0; left: 0;
+  height: 100%;
+  background: var(--accent);
+  width: 0%;
+  transform-origin: left;
+}
+
+/* Hero */
+.hero {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 56px 20px 40px;
+}
+
+.eyebrow {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin: 0 0 6px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.report-id {
+  font-family: IBM Plex Mono, monospace;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--ink-secondary);
+  background: var(--bg-tint);
+  padding: 2px 8px;
+  border-radius: 3px;
+  border: 1px solid var(--rule);
+}
+
+h1 {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: clamp(30px, 5vw, 44px);
+  font-weight: 700;
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+  margin: 10px 0 14px;
+}
+
+.subtitle {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: clamp(18px, 2.5vw, 24px);
+  font-style: italic;
+  font-weight: 500;
+  line-height: 1.4;
+  color: var(--ink-secondary);
+  margin: 0 0 18px;
+}
+
+.dek {
+  font-size: 18px;
+  line-height: 1.55;
+  color: var(--ink-secondary);
+  margin: 0 0 22px;
+  max-width: var(--reading-measure);
+}
+
+.hero-meta {
+  display: flex;
+  align-items: baseline;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+
+.author-line {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ink);
+  letter-spacing: 0.02em;
+}
+
+.date-line, .doi-badge {
+  font-family: IBM Plex Mono, monospace;
+  font-size: 11px;
+  color: var(--ink-muted);
+}
+
+.doi-badge {
+  font-weight: 700;
+  color: var(--accent-2);
+  border: 1px solid var(--rule);
+  padding: 2px 8px;
+  border-radius: 3px;
+  background: var(--bg-surface);
+}
+
+.keywords {
+  margin-top: 16px;
+  padding-top: 16px;
+  border-top: 1px solid var(--rule);
+}
+
+.keywords-label {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  display: block;
+  margin-bottom: 6px;
+}
+
+.keyword-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  list-style: none;
+  margin: 0; padding: 0;
+}
+
+.keyword-list li {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-secondary);
+  border: 1px solid var(--rule);
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: var(--bg-surface);
+}
+
+.hero-rule {
+  border: none;
+  border-top: 1px solid var(--rule);
+  margin: 28px 0;
+}
+
+/* Intro Band (KPI Strip + Takeaways aligned with Hero & Shell) */
+.intro-band {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* KPI Strip */
+.kpi-strip {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin-bottom: 32px;
+}
+
+.kpi-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  padding: 18px 16px;
+}
+
+.kpi-label {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  display: block;
+  margin-bottom: 6px;
+}
+
+.kpi-value {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 1.1;
+  color: var(--ink);
+  letter-spacing: -0.02em;
+  display: block;
+}
+
+.kpi-unit {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--ink-secondary);
+  display: block;
+  margin-top: 2px;
+}
+
+.kpi-source {
+  font-family: IBM Plex Mono, monospace;
+  font-size: 9px;
+  color: var(--ink-muted);
+  margin-top: 8px;
+  line-height: 1.4;
+}
+
+/* Takeaways */
+.takeaways {
+  background: var(--bg-surface);
+  border: 1px solid var(--rule);
+  border-left: 4px solid var(--accent);
+  border-radius: 0 var(--radius) var(--radius) 0;
+  padding: 24px;
+  margin-bottom: 32px;
+}
+
+.takeaways-head {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin: 0 0 16px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.takeaways-list {
+  list-style: none;
+  margin: 0; padding: 0;
+  counter-reset: takeaway;
+}
+
+.takeaways-list li {
+  counter-increment: takeaway;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--rule);
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+}
+
+.takeaways-list li:last-child { border-bottom: none; }
+
+.takeaway-num {
+  font-family: IBM Plex Mono, monospace;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--ink-muted);
+  min-width: 20px;
+}
+
+.takeaway-text {
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--ink-secondary);
+}
+
+/* Layout */
+.shell {
+  max-width: 1360px;
+  margin: 0 auto;
+  padding: 0 24px 80px;
+  display: grid;
+  grid-template-columns: var(--rail-width) minmax(0, 760px) var(--rail-width);
+  justify-content: center;
+  gap: 36px;
+  align-items: start;
+}
+
+@media (max-width: 1180px) {
+  .shell {
+    max-width: var(--max-width);
+    grid-template-columns: var(--rail-width) minmax(0, 1fr);
+  }
+}
+
+.main {
+  min-width: 0;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.prose {
+  max-width: var(--reading-measure);
+}
+
+.full-bleed {
+  max-width: 100%;
+}
+
+/* Rail */
+.contents-rail {
+  position: sticky;
+  top: calc(var(--top-strip) + 90px);
+  height: fit-content;
+}
+
+.contents-head {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  margin: 0 0 14px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--rule);
+}
+
+.contents-nav {
+  list-style: none; margin: 0; padding: 0;
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.contents-nav li { margin-bottom: 8px; }
+.contents-nav a {
+  color: var(--ink-secondary);
+  text-decoration: none;
+  border-left: 2px solid transparent;
+  padding-left: 8px;
+  display: block;
+}
+.contents-nav a:hover { color: var(--ink); }
+.contents-nav a.active {
+  color: var(--accent);
+  border-left-color: var(--accent);
+  font-weight: 600;
+}
+
+.contents-foot {
+  margin-top: 24px;
+  padding-top: 16px;
+  border-top: 1px solid var(--rule);
+}
+
+.progress-pill {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent);
+  display: block;
+  margin-bottom: 6px;
+}
+
+.progress-meter {
+  height: 6px;
+  background: var(--rule);
+  border-radius: 3px;
+  overflow: hidden;
+}
+.progress-fill {
+  height: 100%;
+  background: var(--accent);
+  width: 0%;
+}
+
+/* Sections */
+.report-section {
+  margin-bottom: 56px;
+  scroll-margin-top: 110px;
+}
+
+.section-head {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.section-kicker {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+}
+
+h2 {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: clamp(24px, 3vw, 32px);
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+  margin: 0;
+}
+
+h3 {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 19px;
+  font-weight: 600;
+  line-height: 1.35;
+  color: var(--ink);
+  margin: 26px 0 10px;
+}
+
+p { margin: 0 0 18px; }
+p:last-child { margin-bottom: 0; }
+
+.drop-cap::first-letter {
+  float: left;
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 52px;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--accent);
+  padding: 4px 10px 2px 0;
+  margin-right: 8px;
+}
+
+/* Pull quote */
+.pull-quote {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 22px;
+  font-style: italic;
+  font-weight: 500;
+  line-height: 1.4;
+  color: var(--ink);
+  border-left: 3px solid var(--accent);
+  padding-left: 18px;
+  margin: 30px 0;
+  max-width: var(--reading-measure);
+}
+
+.pull-quote cite {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-style: normal;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  display: block;
+  margin-top: 8px;
+}
+
+/* Callout */
+.callout {
+  background: var(--bg-tint);
+  border: 1px solid var(--rule);
+  border-left: 4px solid var(--accent-2);
+  border-radius: var(--radius);
+  padding: 18px 22px;
+  margin: 28px 0;
+  font-size: 15px;
+  line-height: 1.55;
+  color: var(--ink-secondary);
+}
+
+/* Tables */
+.data-table-wrap {
+  overflow-x: auto;
+  margin: 24px 0;
+}
+
+.data-table {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 13px;
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.data-table th {
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  font-size: 10px;
+  color: var(--ink-muted);
+  padding: 10px 12px;
+  border-bottom: 2px solid var(--ink);
+  background: var(--bg-tint);
+}
+
+.data-table td {
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--rule);
+  color: var(--ink);
+}
+
+.data-table tr:nth-child(even) td { background: var(--bg-paper); }
+.data-table tr:hover td { background: var(--accent-soft); }
+
+.tnum { font-variant-numeric: tabular-nums; }
+
+/* Charts */
+.chart-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  padding: 22px;
+  margin: 30px 0;
+  page-break-inside: avoid;
+}
+
+.chart-head {
+  margin-bottom: 14px;
+}
+
+.chart-title {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--ink);
+  margin: 0 0 4px;
+}
+
+.chart-sub {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 12px;
+  color: var(--ink-secondary);
+  margin: 0;
+}
+
+.chart-scenarios {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 14px;
+  flex-wrap: wrap;
+}
+
+.scenario-btn {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-secondary);
+  background: var(--bg-surface);
+  border: 1px solid var(--rule);
+  border-radius: 999px;
+  padding: 4px 12px;
+  cursor: pointer;
+}
+.scenario-btn.active {
+  background: var(--accent);
+  color: #fff;
+  border-color: var(--accent);
+}
+.scenario-btn:hover:not(.active) { border-color: var(--ink); color: var(--ink); }
+
+.chart-mount {
+  position: relative;
+  width: 100%;
+  min-height: 320px;
+  margin-bottom: 10px;
+}
+
+.chart-svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+  font-family: IBM Plex Mono, monospace;
+}
+
+.chart-source {
+  font-family: IBM Plex Mono, monospace;
+  font-size: 10px;
+  color: var(--ink-muted);
+  line-height: 1.5;
+}
+
+.chart-legend {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 10px;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  color: var(--ink-secondary);
+}
+
+.legend-dot {
+  width: 8px; height: 8px;
+  border-radius: 50%;
+}
+
+.tooltip {
+  position: absolute;
+  pointer-events: none;
+  font-family: IBM Plex Mono, monospace;
+  font-size: 11px;
+  background: rgba(20,24,31,0.9);
+  color: #fff;
+  padding: 6px 10px;
+  border-radius: 4px;
+  border: 1px solid rgba(255,255,255,0.2);
+  white-space: nowrap;
+  opacity: 0;
+  transition: opacity 0.15s;
+  z-index: 50;
+  transform: translate(-50%, -100%);
+}
+.tooltip.show { opacity: 1; }
+
+/* Spillover */
+.spillover-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin: 28px 0;
+}
+@media (max-width: 720px) {
+  .spillover-grid { grid-template-columns: 1fr; }
+}
+
+.spill-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  padding: 18px;
+  page-break-inside: avoid;
+}
+
+.spill-order {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  display: block;
+  margin-bottom: 8px;
+}
+
+.spill-card h4 {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 16px;
+  font-weight: 600;
+  margin: 0 0 8px;
+  color: var(--ink);
+}
+
+.spill-card p {
+  font-size: 14px;
+  margin: 0;
+  color: var(--ink-secondary);
+}
+
+/* Attribution */
+.attribution-box {
+  background: var(--bg-tint);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  padding: 20px 24px;
+  margin: 36px 0;
+  font-family: IBM Plex Mono, monospace;
+  font-size: 11px;
+  line-height: 1.7;
+  color: var(--ink-muted);
+}
+
+/* Details */
+details.methodology, details.references {
+  background: var(--bg-surface);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  margin: 24px 0;
+  page-break-inside: avoid;
+}
+
+details summary {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 16px 20px;
+  cursor: pointer;
+  list-style: none;
+  color: var(--ink);
+  border-bottom: 1px solid var(--rule);
+  outline: none;
+}
+
+details[open] summary { border-bottom-color: transparent; border-radius: var(--radius) var(--radius) 0 0; }
+
+details summary::-webkit-details-marker { display: none; }
+
+details .inner {
+  padding: 18px 20px;
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--ink-secondary);
+}
+
+details .inner p { margin: 0 0 12px; }
+details .inner p:last-child { margin-bottom: 0; }
+
+/* Page Metadata Panel */
+.metadata-panel {
+  background: var(--bg-surface);
+  border: 1px solid var(--rule);
+  border-top: 3px solid var(--accent-2);
+  border-radius: var(--radius);
+  margin: 28px 0 8px;
+  padding: 20px 24px;
+  page-break-inside: avoid;
+}
+.metadata-head {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent-2);
+  margin-bottom: 14px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--rule);
+}
+.metadata-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 12px 20px;
+}
+.meta-item {
+  font-family: 'IBM Plex Mono', ui-monospace, monospace;
+  font-size: 11px;
+  line-height: 1.5;
+}
+.meta-key {
+  display: block;
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  margin-bottom: 2px;
+}
+.meta-val {
+  color: var(--ink);
+  word-break: break-word;
+}
+.meta-val a { color: var(--accent-2); text-decoration: none; border-bottom: 1px dotted var(--rule); }
+.meta-val a:hover { border-bottom-color: var(--accent-2); }
+
+/* Footer */
+.site-footer {
+  border-top: 1px solid var(--rule);
+  margin-top: 60px;
+  padding: 36px 20px;
+}
+
+.footer-inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 12px;
+  color: var(--ink-secondary);
+}
+
+.footer-brand {
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ink);
+  margin-bottom: 10px;
+  font-size: 13px;
+}
+
+.footer-links { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
+.footer-links a { color: var(--ink-secondary); }
+.footer-links a:hover { color: var(--accent); text-decoration: underline; }
+
+.footer-note {
+  grid-column: 1 / -1;
+  margin-top: 22px;
+  padding-top: 22px;
+  border-top: 1px solid var(--rule);
+  font-size: 10px;
+  color: var(--ink-muted);
+  line-height: 1.6;
+}
+
+/* Mobile */
+@media (max-width: 960px) {
+  .shell {
+    grid-template-columns: 1fr;
+  }
+  .contents-rail { position: static; top: auto; }
+  .contents-nav { display: none; border-top: 1px solid var(--rule); padding-top: 10px; margin-top: 14px; }
+  .contents-nav.open { display: block; }
+  .contents-head {
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .contents-head::after {
+    content: "▾";
+    font-size: 10px;
+    color: var(--ink-muted);
+  }
+  .contents-head.open::after { content: "▴"; }
+  .hero { padding-top: 40px; }
+  .kpi-strip { grid-template-columns: 1fr; }
+  .footer-inner { grid-template-columns: 1fr; }
+}
+
+/* Print */
+@media print {
+  body { background: #fff; color: #000; font-size: 11.5pt; line-height: 1.5; }
+  .top-strip, .site-header, .progress-wrap, .mode-toggle, .btn-print, .contents-rail, .site-footer, .scenario-btn, details summary::after { display: none !important; }
+  .site-header { position: static; border: none; }
+  .hero { padding: 20px 0; }
+  a { color: #000; text-decoration: none; }
+  .report-section { page-break-inside: avoid; margin-bottom: 30px; }
+  .chart-card, .callout, .takeaways, .data-table-wrap, .spill-card, details { page-break-inside: avoid; }
+  h1, h2, h3 { page-break-after: avoid; }
+  .shell { grid-template-columns: 1fr; padding: 0; }
+  .main { max-width: 100%; }
+  .progress-pill, .contents-foot { display: none; }
+}
+</style>
+<link rel="canonical" href="https://digitalreports.hheuristics.com/reports/adaptive-social-protection-compounding-crises-shock-responsive-cash-transfers/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Adaptive Social Protection Across Compounding Crises | H Heuristics Digital Reports">
+<meta property="og:description" content="Over the past decade, low- and middle-income countries expanded social protection to a record 4.7 billion people—yet 2.0 billion still remain excluded or inadequately covered, including 1.6 billion with zero access and 400 million receiving transfers too meager to cushion shocks (World Bank, 2025). When floods, droughts, food-price spikes, and displacement strike in rapid succession, traditional humanitarian aid arrives months too late—after vulnerable families have already skipped meals, pulled children from school, and liquidated livestock or tools at distress prices. Adaptive Social Protection (ASP) transforms routine safety nets into shock-responsive lifelines: combining dynamic social registries, digital mobile-money rails, and pre-arranged anticipatory finance (where WFP evaluations show 9 in 10 studies improve food consumption and Bangladesh flood triggers cut full-day fasting by 36%) to preserve human capital and productive assets before poverty traps lock in.">
+<meta property="og:url" content="https://digitalreports.hheuristics.com/reports/adaptive-social-protection-compounding-crises-shock-responsive-cash-transfers/">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Report", "headline": "Adaptive Social Protection Across Compounding Crises", "alternativeHeadline": "How Shock-Responsive Cash Transfers Preserve Health, Nutrition, and Assets for Vulnerable Households", "description": "Over the past decade, low- and middle-income countries expanded social protection to a record 4.7 billion people—yet 2.0 billion still remain excluded or inadequately covered, including 1.6 billion with zero access and 400 million receiving transfers too meager to cushion shocks (World Bank, 2025). When floods, droughts, food-price spikes, and displacement strike in rapid succession, traditional humanitarian aid arrives months too late—after vulnerable families have already skipped meals, pulled children from school, and liquidated livestock or tools at distress prices. Adaptive Social Protection (ASP) transforms routine safety nets into shock-responsive lifelines: combining dynamic social registries, digital mobile-money rails, and pre-arranged anticipatory finance (where WFP evaluations show 9 in 10 studies improve food consumption and Bangladesh flood triggers cut full-day fasting by 36%) to preserve human capital and productive assets before poverty traps lock in.", "datePublished": "2026-12-20", "dateModified": "2026-12-20", "author": {"@type": "Person", "name": "Hunter Hughes"}, "publisher": {"@type": "Organization", "name": "H Heuristics", "url": "https://hheuristics.com"}, "url": "https://digitalreports.hheuristics.com/reports/adaptive-social-protection-compounding-crises-shock-responsive-cash-transfers/", "keywords": "adaptive social protection, shock-responsive cash transfers, anticipatory action, World Bank State of Social Protection 2025, WFP anticipatory action, ODI shock-responsive social protection, dynamic social registries, Kenya HSNP, preventive development economics, polycrisis resilience", "license": "https://creativecommons.org/licenses/by/4.0/"}</script>
+</head>
+<body>
+<div class="top-strip"></div>
+
+<header class="site-header">
+  <div class="header-inner">
+    <div class="brand">
+      <span class="brand-mark"></span>
+      H HEURISTICS | DIGITAL REPORTS
+    </div>
+    <div class="report-meta">
+      December 21, 2026
+    </div>
+    <div class="header-actions">
+      <span class="reading-pill">9 min read &nbsp;·&nbsp; 2,019 words</span>
+      <button class="mode-toggle" aria-label="Toggle reading mode" id="modeToggle" title="Toggle paper/dark mode">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c-4.97 0-9 4.03-9 9s4.03 9 9 9 9-4.03 9-9-4.03-9-9-9zm0 16c-3.87 0-7-3.13-7-7s3.13-7 7-7 7 3.13 7 7-3.13 7-7 7z"/></svg>
+      </button>
+    </div>
+  </div>
+  <div class="progress-wrap"><div class="progress-bar" id="progressBar"></div></div>
+</header>
+
+<main class="hero">
+  <p class="eyebrow">Social Protection, Human Capital &amp; Polycrisis Resilience</p>
+  <h1>Adaptive Social Protection Across Compounding Crises</h1>
+  <p class="subtitle">How Shock-Responsive Cash Transfers Preserve Health, Nutrition, and Assets for Vulnerable Households</p>
+  <p class="dek">Over the past decade, low- and middle-income countries expanded social protection to a record 4.7 billion people—yet 2.0 billion still remain excluded or inadequately covered, including 1.6 billion with zero access and 400 million receiving transfers too meager to cushion shocks (World Bank, 2025). When floods, droughts, food-price spikes, and displacement strike in rapid succession, traditional humanitarian aid arrives months too late—after vulnerable families have already skipped meals, pulled children from school, and liquidated livestock or tools at distress prices. Adaptive Social Protection (ASP) transforms routine safety nets into shock-responsive lifelines: combining dynamic social registries, digital mobile-money rails, and pre-arranged anticipatory finance (where WFP evaluations show 9 in 10 studies improve food consumption and Bangladesh flood triggers cut full-day fasting by 36%) to preserve human capital and productive assets before poverty traps lock in.</p>
+  <div class="hero-meta">
+    <span class="author-line">Hunter Hughes, Founder, H Heuristics</span>
+    <span class="date-line">December 21, 2026</span>
+    
+  </div>
+  <div class="keywords">
+    <span class="keywords-label">Keywords</span>
+    <ul class="keyword-list"><li>adaptive social protection</li><li>shock-responsive cash transfers</li><li>anticipatory action</li><li>World Bank State of Social Protection 2025</li><li>WFP anticipatory action</li><li>ODI shock-responsive social protection</li><li>dynamic social registries</li><li>Kenya HSNP</li><li>preventive development economics</li><li>polycrisis resilience</li></ul>
+  </div>
+  <hr class="hero-rule">
+</main>
+
+<div class="intro-band">
+<section class="kpi-strip" aria-label="At a Glance"><div class="kpi-card"><span class="kpi-label">LMIC Coverage Gap</span><span class="kpi-value">2.0B</span><span class="kpi-unit">missed or under-covered</span><div class="kpi-source">1.6B with zero access + 400M with inadequate benefits, despite record 4.7B total LMIC coverage (World Bank, 2025).</div></div><div class="kpi-card"><span class="kpi-label">Flood Fasting Reduction</span><span class="kpi-value">-36%</span><span class="kpi-unit">fewer full-day fasts</span><div class="kpi-source">WFP Bangladesh anticipatory cash (disbursed in as little as 4 hours); 9 of 10 WFP AA studies raised Food Consumption Scores.</div></div><div class="kpi-card"><span class="kpi-label">Local Cash Multiplier</span><span class="kpi-value">$1.30</span><span class="kpi-unit">local output per $1 spent</span><div class="kpi-source">Cash transfers stimulate local demand and cut poverty gaps by ~36% across robust national programs (World Bank, 2025).</div></div><div class="kpi-card"><span class="kpi-label">WFP AA Global Reach</span><span class="kpi-value">6.2M</span><span class="kpi-unit">people across 44 countries</span><div class="kpi-source">Covered by 31 active Anticipatory Action Plans ahead of forecast droughts, floods, and cyclones (WFP, 2025).</div></div></section>
+
+<section class="takeaways" aria-label="Executive Takeaways"><div class="takeaways-head">Executive Takeaways</div><ol class="takeaways-list"><li><span class="takeaway-num">01</span><span class="takeaway-text">Two billion people remain exposed to compounding shocks despite historic expansion: the World Bank&#x27;s State of Social Protection Report 2025 documents record coverage of 4.7 billion people in LMICs, yet 1.6 billion still have zero access and 400 million receive benefits too small to prevent crisis-induced poverty—while upper-middle-income countries spend &gt;6% of GDP compared with far tighter fiscal envelopes in low-income states.</span></li><li><span class="takeaway-num">02</span><span class="takeaway-text">Anticipatory cash transfers protect nutrition and prevent distress asset sales: WFP&#x27;s 2015–2024 meta-analysis across 44 countries (31 active Anticipatory Action Plans covering 6.2 million people) finds positive Food Consumption Score impacts in 9 of 10 studies and lower negative coping strategies in 9 of 12 studies—including 36% fewer people going a full day without eating during Bangladesh floods.</span></li><li><span class="takeaway-num">03</span><span class="takeaway-text">Cash transfers act as a local economic shock absorber, not just welfare: World Bank (2025) synthesis shows every $1.00 delivered via cash transfers generates roughly $1.30 in local economic activity while robust social protection cuts poverty gaps by an average of 36%—keeping village food markets and micro-enterprises liquid during crises.</span></li><li><span class="takeaway-num">04</span><span class="takeaway-text">Scaling shock-responsive systems hinges on overcoming fiscal (65%) and delivery (55%) bottlenecks: unlocking rapid vertical and horizontal expansion (ODI framework) requires interoperable dynamic social registries, mobile-money payment rails, pre-arranged contingent financing, and alignment with the June 2025 Compromiso de Sevilla target of +2 percentage points in annual coverage growth.</span></li></ol></section>
+</div>
+
+<div class="shell">
+  <aside class="contents-rail">
+    <div class="contents-head" id="contentsHead" role="button" tabindex="0" aria-expanded="false" aria-controls="contentsNav">
+      Contents
+      <span class="progress-pill" id="railProgress">0%</span>
+    </div>
+    <ul class="contents-nav" id="contentsNav"><li><a href="#s1"><span class="toc-num">01</span> The 2-Billion-Person Gap: Why Static Safety Nets Fail Under Compounding Crises</a></li>
+<li><a href="#s2"><span class="toc-num">02</span> From Reactive Relief to Adaptive Social Protection: The Five Scaling Mechanisms</a></li>
+<li><a href="#s3"><span class="toc-num">03</span> Delivery Rails and Fiscal Bottlenecks: Dynamic Registries, Mobile Money, and Pre-Arranged Finance</a></li>
+<li><a href="#s4"><span class="toc-num">04</span> Evidence From the Field: Preserving Nutrition, Health, and Assets Before Poverty Traps Lock In</a></li>
+<li><a href="#s5"><span class="toc-num">05</span> Macroeconomic Multipliers and Fiscal Sustainability: Why Cash Pays Back Locally</a></li>
+<li><a href="#s6"><span class="toc-num">06</span> A Five-Point Policy Playbook for Shock-Proof National Social Protection Systems</a></li>
+<li><a href="#spillovers"><span class="toc-num">A1</span> Spillover Matrix</a></li>
+<li><a href="#attribution"><span class="toc-num">A2</span> Attribution &amp; Sources</a></li></ul>
+    <div class="contents-foot">
+      <div class="progress-meter"><div class="progress-fill" id="railFill"></div></div>
+    </div>
+  </aside>
+
+  <div class="main">
+    <section class="report-section" id="s1"><div class="section-kicker">Section 01</div><h2>The 2-Billion-Person Gap: Why Static Safety Nets Fail Under Compounding Crises</h2><p class="drop-cap">Low- and middle-income countries (LMICs) have achieved a historic expansion in social safety nets over the past decade, extending coverage to a record <strong>4.7 billion people</strong>—roughly three out of four residents in developing economies (<strong>World Bank, State of Social Protection Report 2025: The 2-Billion-Person Challenge</strong>). Yet beneath that aggregate milestone lies a stark vulnerability divide: <strong>1.6 billion people in LMICs still have zero access to social protection</strong>, and an additional <strong>400 million</strong> receive transfers so small that they fail to lift families out of poverty or cushion unexpected shocks.</p>
+<p>When climate extremes, food-price spikes, and conflict strike simultaneously, traditional static safety nets break down in two ways. First, they are calibrated for chronic poverty rather than covariant shocks—meaning near-poor informal workers, pastoralists, and smallholder farmers who sit just above the eligibility line have no rapid on-ramp when a drought or cyclone wipes out their harvest. Second, conventional humanitarian appeals take months to fund, procure, and distribute. By the time emergency food trucks arrive, vulnerable households have already resorted to <strong>irreversible negative coping strategies</strong>: skipping meals (stunting infant cognitive development), pulling adolescents out of school, borrowing from predatory moneylenders, or selling breeding livestock and farm tools at fire-sale prices.</p>
+<p>As the <strong>International Labour Organization&#x27;s World Social Protection Report 2024–26</strong> emphasizes, protecting <strong>Biological &amp; Cognitive Capital</strong> across a volatile century requires turning social protection from an ex-post charity into an <strong>adaptive, shock-responsive macroeconomic stabilizer</strong>.</p>
+<blockquote class="pull-quote">In a compounding crisis, a $100 transfer delivered 72 hours before a flood peak preserves more lifetime earnings and child nutrition than $300 in emergency relief delivered three months after the livestock are sold.</blockquote></section>
+<section class="report-section" id="s2"><div class="section-kicker">Section 02</div><h2>From Reactive Relief to Adaptive Social Protection: The Five Scaling Mechanisms</h2><p><strong>Adaptive Social Protection (ASP)</strong> bridges routine national safety nets, disaster risk management, and climate adaptation. Drawing on the <strong>Overseas Development Institute (ODI)</strong> shock-responsive social protection framework and World Bank operational practice (exemplified by <strong>Kenya&#x27;s Hunger Safety Net Programme [HSNP]</strong> and <strong>Somalia&#x27;s Baxnaano</strong>), governments use five distinct design mechanisms to flex systems under crisis pressure:</p>
+<ol>
+<li><strong>Vertical Expansion:</strong> Temporarily increasing the transfer value or frequency for existing chronically poor beneficiaries—immediately offsetting sudden food or fuel inflation without needing new enrollment.</li>
+<li><strong>Horizontal Expansion:</strong> Rapidly enrolling newly affected near-poor households into an existing program using pre-registered, dynamic social registries that hold data on non-beneficiary households in hazard-prone districts.</li>
+<li><strong>Piggybacking:</strong> Allowing humanitarian agencies (such as WFP or UNICEF) to deliver emergency cash directly through a government&#x27;s existing national payment rails, ID verification, and grievance mechanisms rather than building parallel delivery silos.</li>
+<li><strong>Design Tweaks:</strong> Temporarily waiving work requirements (as in public works programs like India&#x27;s NREGA) or health/schooling conditionalities during cyclones, heatwaves, or epidemics so transfers flow uninterrupted.</li>
+<li><strong>Alignment:</strong> Standardizing transfer values, targeting criteria, and data schemas between humanitarian cash-and-voucher assistance (CVA) and national social registries so crisis pilots graduate seamlessly into permanent domestic systems.</li>
+</ol>
+<p>Kenya&#x27;s HSNP demonstrated the power of pre-registration early: by banking and issuing accounts to nearly all households in arid northern counties <em>before</em> drought hit—even those not receiving routine monthly payments—authorities could trigger automated satellite-indexed cash top-ups within days once vegetation indices crossed drought thresholds.</p></section>
+<section class="report-section" id="s3"><div class="section-kicker">Section 03</div><h2>Delivery Rails and Fiscal Bottlenecks: Dynamic Registries, Mobile Money, and Pre-Arranged Finance</h2><p>If the operational blueprint for shock-responsive cash is well established, why do 2 billion people remain unreached or under-protected? A <strong>2025 World Bank global survey on Financing, Political Economy, and Delivery in Social Assistance</strong> reveals the precise hierarchy of bottlenecks cited by policymakers and practitioners: <strong>65%</strong> point to <strong>limited fiscal space</strong>, <strong>55%</strong> cite <strong>inadequate delivery capabilities</strong>, <strong>35.2%</strong> highlight <strong>political incentives</strong>, <strong>34.0%</strong> report <strong>skepticism toward cash transfers</strong>, and <strong>27.9%</strong> identify <strong>competing sectoral priorities</strong>.</p>
+<figure class="chart-card" id="chart-asp_scale_constraints_2025" data-chart-id="asp_scale_constraints_2025"><div class="chart-head"><h3 class="chart-title">Limited fiscal space (65%) and weak delivery systems (55%) top barriers to scaling cash transfers</h3><p class="chart-sub">Share of Policymakers and Practitioners Citing Core Constraints to Scaling Social Assistance Programs (%, Multiple Responses Allowed).</p></div><div class="chart-mount" data-chart-id="asp_scale_constraints_2025"></div><div class="chart-legend" id="legend-asp_scale_constraints_2025"></div><p class="chart-source">World Bank (2025), Financing, Political Economy, and Delivery in Social Assistance (global survey of policymakers and practitioners: 65.0% limited fiscal space, 55.0% inadequate delivery capabilities, 35.2% political incentives, 34.0% skepticism toward cash transfers, 27.9% competing priorities with other sectors).</p></figure>
+<p>Solving the <strong>55% delivery bottleneck</strong> is increasingly a <strong>Digital Public Infrastructure (DPI)</strong> challenge. Static registries updated only once every five years via expensive paper censuses go stale long before a shock hits. Modern ASP architectures replace static lists with <strong>dynamic, interoperable social registries</strong> linked to civil IDs, mobile-money wallets, and satellite early-warning systems—allowing households to update their status via mobile phones or local kiosks while cutting inclusion/exclusion errors and fraud.</p>
+<p>Solving the <strong>65% fiscal-space bottleneck</strong> requires shifting from ad hoc budget raids to <strong>layered disaster risk financing</strong>. Upper-middle-income economies spend over <strong>6% of GDP</strong> on social protection (World Bank, 2025), whereas low-income and fragile states rely heavily on unpredictable external grants. Pre-arranging tiered liquidity—combining domestic contingency funds for minor annual floods, multilateral contingent credit lines for medium droughts, and parametric catastrophe insurance or Climate-Resilient Debt Clauses (CRDCs) for extreme tail shocks—ensures cash flows on day one without cannibalizing health or education budgets.</p></section>
+<section class="report-section" id="s4"><div class="section-kicker">Section 04</div><h2>Evidence From the Field: Preserving Nutrition, Health, and Assets Before Poverty Traps Lock In</h2><p>A decade of rigorous field evaluations confirms that <strong>timing</strong> is the decisive multiplier in crisis cash transfers. In <strong>WFP&#x27;s Evidence Base on Anticipatory Action (2015–2024)</strong> (published April 2025), covering <strong>44 countries</strong>, <strong>31 active Anticipatory Action Plans</strong>, and <strong>6.2 million people</strong> protected ahead of forecast droughts, floods, and cyclones (with household transfers ranging from <strong>$50 to $268</strong>), the meta-analysis reveals consistent gains:</p>
+<ul>
+<li><strong>Food Security &amp; Nutrition:</strong> <strong>9 out of 10 studies</strong> reporting average Food Consumption Scores (FCS) found positive effects from anticipatory cash transfers, while <strong>8 out of 10</strong> recorded higher shares of households maintaining &quot;acceptable&quot; food consumption (up to an <strong>18% increase</strong> relative to control households in Tete, Mozambique in 2024).</li>
+<li><strong>Preventing Distress Coping:</strong> <strong>9 out of 12 studies</strong> showed that anticipatory cash lowered the reduced Coping Strategies Index (rCSI)—directly curbing meal skipping, high-interest borrowing, and forced liquidation of productive assets.</li>
+<li><strong>Speed &amp; Household Agency:</strong> In <strong>Bangladesh</strong>, anticipatory flood assistance resulted in <strong>36% fewer people</strong> going a full day without eating during severe flooding. In a landmark flash-flood activation, WFP disbursed mobile cash in just <strong>four hours</strong>; <strong>92%</strong> of recipients judged the assistance prompt and used it to buy food and water (<strong>77%</strong>), fund safe evacuation (<strong>42%</strong>), and reinforce homes (<strong>37%</strong>). In <strong>Somalia</strong>, integrating anticipatory triggers directly into the national <strong>Baxnaano</strong> social protection platform reached <strong>117,612 individuals</strong> across Hudur and Wajiid districts ahead of peak drought stress.</li>
+</ul>
+<figure class="chart-card" id="chart-anticipatory_vs_late_relief_assets" data-chart-id="anticipatory_vs_late_relief_assets"><div class="chart-head"><h3 class="chart-title">Anticipatory cash before shock peak preserves productive assets and avoids multi-year poverty traps</h3><p class="chart-sub">Illustrative Vulnerable Household Productive Asset &amp; Nutrition Index (Pre-Shock Baseline = 100) Across a 24-Month Shock Cycle.</p></div><div class="chart-mount" data-chart-id="anticipatory_vs_late_relief_assets"></div><div class="chart-legend" id="legend-anticipatory_vs_late_relief_assets"></div><p class="chart-source">Illustrative H Heuristics household-resilience model informed by WFP Anticipatory Action meta-analysis (2015–2024; 36% fewer full-day fasts in Bangladesh, 9/10 positive FCS, 9/12 lower rCSI), Kenya HSNP evaluations, and World Bank State of Social Protection 2025. Not official forecasts.</p></figure>
+<p>As the modeled household trajectory illustrates, the economic divergence between anticipatory ASP and late humanitarian relief is <strong>structural, not temporary</strong>. Families forced to sell livestock or pull children from school during a shock peak suffer multi-year asset hysteresis—whereas pre-peak cash keeps productive assets intact, allowing households to rebound above baseline once rains or markets normalize.</p></section>
+<section class="report-section" id="s5"><div class="section-kicker">Section 05</div><h2>Macroeconomic Multipliers and Fiscal Sustainability: Why Cash Pays Back Locally</h2><p>A persistent misconception among fiscal conservatives—reflected in the <strong>34% practitioner skepticism toward cash transfers</strong> documented by the World Bank—is that shock-responsive transfers are pure consumption drains. Empirical macroeconomic evidence shows the exact opposite.</p>
+<p>According to <strong>World Bank (2025)</strong> synthesis across developing economies, <strong>every $1.00 injected as a cash transfer generates approximately $1.30 in local economic output</strong> as recipient households spend immediately on local grains, vegetables, transport, and village shopkeepers—stabilizing rural commerce and preventing secondary business failures among informal MSMEs. Across countries implementing robust social protection systems, targeted programs reduce <strong>poverty gaps by an average of 36%</strong> while measurably raising school attendance and preventive healthcare utilization.</p>
+<p>When paired with efficient digital delivery and progressive domestic taxation, these local demand multipliers partially self-finance the safety net while reducing far costlier downstream fiscal liabilities: emergency malnutrition treatment, urban distress migration, and lost lifetime productivity from childhood stunting. Reflecting this macro-critical role, the <strong>June 2025 Compromiso de Sevilla</strong> (Fourth International Conference on Financing for Development) called for adequate, uninterrupted funding to <strong>expand global social protection coverage by at least 2 percentage points per year</strong>.</p></section>
+<section class="report-section" id="s6"><div class="section-kicker">Section 06</div><h2>A Five-Point Policy Playbook for Shock-Proof National Social Protection Systems</h2><p>Closing the 2-billion-person protection gap and insulating vulnerable households from compounding polycrisis shocks requires five coordinated reforms from finance ministries, social-welfare agencies, and development partners:</p>
+<ol>
+<li><strong>Build Dynamic, Interoperable Social Registries Covering Near-Poor Hazard Zones:</strong> Expand national registries beyond the chronically poor to pre-register vulnerable informal workers and rural households across flood-, drought-, and heat-exposed districts—enabling 72-hour horizontal expansion without slow crisis-time enumeration.</li>
+<li><strong>Digitize Last-Mile Payments With Multi-Channel Fallbacks:</strong> Deliver transfers via interoperable mobile-money wallets and basic bank accounts to slash leakage and achieve sub-24-hour disbursement, while maintaining offline-capable smart cards and local cash-out agents for areas hit by power or telecom outages.</li>
+<li><strong>Link Early-Warning Forecasts to Pre-Agreed Anticipatory Release Triggers:</strong> Embed objective hydrometeorological thresholds (satellite rainfall, river-gauge flood levels, heat-index alerts) directly into national ASP operating manuals—scaling the Bangladesh and Somalia <em>Baxnaano</em> model so cash disburses <em>before</em> peak distress.</li>
+<li><strong>Ring-Fence Layered Disaster Risk Financing Ahead of Crisis Seasons:</strong> Pair domestic contingency budget lines with multilateral contingent credit (World Bank Cat DDOs), regional parametric insurance pools (ARC, CCRIF, SEADRIF), and Climate-Resilient Debt Clauses so crisis top-ups never force cuts to routine health, nutrition, or education spending.</li>
+<li><strong>Pair Crisis Cash With &quot;Cash-Plus&quot; Nutrition, School Feeding, and Livelihood Links:</strong> Follow ILO and World Bank guidance by bundling shock-responsive cash with maternal-child nutrition counseling, universal school meals, and climate-resilient livelihood grants—converting short-term survival transfers into durable <strong>Clean Economic Convergence</strong>.</li>
+</ol>
+<p>In a world of recurring, overlapping shocks, adaptive social protection is no longer a discretionary social-sector add-on—it is the foundational human-capital shock absorber that keeps vulnerable households healthy, nourished, and economically intact.</p></section>
+
+
+    
+<section class="spillover-panel" id="spillovers" aria-label="Cross-Sector Adaptive Social Protection Spillovers">
+  <div class="spillover-head">
+    <h2>Cross-Sector Adaptive Social Protection Spillover Matrix</h2>
+    <p>How shock-responsive cash transfers and dynamic registries protect child nutrition, household assets, local MSME demand, and sovereign fiscal stability.</p>
+  </div>
+  <div class="spillover-grid">
+    <div class="spill-card">
+      <h4>Child Nutrition &amp; Cognitive Capital</h4>
+      <p>Preventing meal skipping during the first 1,000 days (as seen in Bangladesh's 36% drop in full-day fasting) avoids irreversible childhood stunting and lifetime earnings losses.</p>
+    </div>
+    <div class="spill-card">
+      <h4>Productive Asset Preservation</h4>
+      <p>Timely cash stops vulnerable farmers and pastoralists from liquidating breeding livestock, seeds, or tools at distress prices—accelerating post-shock recovery.</p>
+    </div>
+    <div class="spill-card">
+      <h4>Local Market &amp; MSME Demand</h4>
+      <p>With a ~$1.30 local economic multiplier per dollar disbursed, cash transfers keep village food traders, transport operators, and small workshops solvent during downturns.</p>
+    </div>
+    <div class="spill-card">
+      <h4>Educational Continuity</h4>
+      <p>Shielding household income during floods and droughts prevents distress school withdrawals and child labor, preserving long-run human-capital convergence.</p>
+    </div>
+    <div class="spill-card">
+      <h4>Women's Financial Inclusion</h4>
+      <p>Direct mobile-money transfers into women's accounts strengthen intrahousehold bargaining power, food-expenditure shares, and formal financial onboarding.</p>
+    </div>
+    <div class="spill-card">
+      <h4>Lower Downstream Fiscal Cost</h4>
+      <p>Pre-arranged anticipatory triggers cost a fraction of late emergency food imports, malnutrition hospitalization, and unmanaged climate-distress displacement.</p>
+    </div>
+  </div>
+</section>
+
+
+    <div class="attribution-box"><p class="attribution-note">Clean Economic Convergence (Clean Convergence) was originated by Hunter Hughes in H Heuristics Report No. 69 (November 26, 2026; DOI: 10.6084/m9.figshare.35136100). Polycrisis Resilience is a named compound concept originated by H Heuristics building on Edgar Morin&#x27;s polycrisis and C.S. Holling&#x27;s resilience. Preventive Development Economics, Biological &amp; Cognitive Capital Economics, and Development Multiplier Economics are core analytical frameworks applied in this report.</p></div>
+
+    
+<details class="refs-panel" id="references" open>
+  <summary>References &amp; Empirical Sources</summary>
+  <div class="refs-body">
+    <ol>
+      <li><strong>World Bank (2025).</strong> <em>State of Social Protection Report 2025: The 2-Billion-Person Challenge</em> (ASPIRE database; 4.7B covered, 1.6B unreached, 400M inadequately covered). Washington, DC: World Bank Group. <a href="https://openknowledge.worldbank.org/server/api/core/bitstreams/3a191516-270b-40c9-acdf-79e3f382c708/content" target="_blank" rel="noopener">State of Social Protection Report 2025</a></li>
+      <li><strong>World Bank (2025).</strong> <em>Financing, Political Economy, and Delivery in Social Assistance</em> ($1.30 local cash multiplier; practitioner constraint survey; Compromiso de Sevilla +2pp/yr target). Washington, DC: World Bank Group. <a href="https://documents1.worldbank.org/curated/en/099082825150531902/pdf/P176435-62bc3103-ac50-4f88-b01e-6b5e04242120.pdf" target="_blank" rel="noopener">Financing &amp; Delivery in Social Assistance (2025)</a></li>
+      <li><strong>World Food Programme (2025).</strong> <em>WFP's Evidence Base on Anticipatory Action 2015–2024</em> (April 2025; 44 countries, 31 active AAPs, 6.2M people, 9/10 positive FCS, 9/12 lower rCSI). Rome: WFP / Anticipation Hub. <a href="https://www.anticipation-hub.org/Documents/Reports/WFP_evidence_base_Anticipatory_Action_2015-2024.pdf" target="_blank" rel="noopener">WFP_evidence_base_Anticipatory_Action_2015-2024.pdf</a></li>
+      <li><strong>World Food Programme (2024–2025).</strong> <em>Anticipatory Action for Climate Shocks</em> (Bangladesh 36% reduction in full-day fasting &amp; 4-hour flash-flood cash disbursement; Somalia Baxnaano 117,612 beneficiaries). <a href="https://www.wfp.org/anticipatory-actions" target="_blank" rel="noopener">wfp.org/anticipatory-actions</a></li>
+      <li><strong>International Labour Organization (2024).</strong> <em>World Social Protection Report 2024–26: Universal Social Protection for Climate Action and a Just Transition</em>. Geneva: ILO. <a href="https://www.ilo.org/sites/default/files/2024-09/WSPR_2024_EN_WEB_1.pdf" target="_blank" rel="noopener">WSPR_2024_EN_WEB_1.pdf</a></li>
+      <li><strong>Overseas Development Institute (ODI) &amp; Oxford Policy Management (OPM).</strong> <em>Shock-Responsive Social Protection Systems Research</em> (Vertical/Horizontal Expansion, Piggybacking, Design Tweaks, Alignment) &amp; Kenya HSNP / India NREGA evaluations. <a href="https://socialprotection.org/publications/shock-responsive-social-protection-systems-research-working-paper-1-conceptualising-shock-responsive-social-protection" target="_blank" rel="noopener">ODI/OPM Shock-Responsive SP Framework</a></li>
+      <li><strong>Hughes, H. (2026).</strong> <em>Clean Economic Convergence</em> (H Heuristics Report No. 69, November 26, 2026; DOI: <code>10.6084/m9.figshare.35136100</code>) and <em>Polycrisis Resilience</em> analytical framework. H Heuristics Research, United States.</li>
+    </ol>
+  </div>
+</details>
+
+
+    
+<section class="metadata-panel" id="metadata" aria-label="Document Metadata">
+  <div class="metadata-head">Document Metadata</div>
+  <div class="metadata-grid">
+    <div class="meta-item"><span class="meta-key">Published</span><span class="meta-val">December 21, 2026</span></div>
+    <div class="meta-item"><span class="meta-key">Author</span><span class="meta-val">Hunter Hughes, Founder, H Heuristics</span></div>
+    <div class="meta-item"><span class="meta-key">Organization</span><span class="meta-val">H Heuristics · United States</span></div>
+    <div class="meta-item"><span class="meta-key">Category</span><span class="meta-val">Social Protection, Human Capital &amp; Polycrisis Resilience</span></div>
+    <div class="meta-item"><span class="meta-key">Length / Reading Time</span><span class="meta-val">2,019 words · ~9 min read</span></div>
+    <div class="meta-item"><span class="meta-key">Canonical URL</span><span class="meta-val"><a href="https://digitalreports.hheuristics.com/reports/adaptive-social-protection-compounding-crises-shock-responsive-cash-transfers/" target="_blank" rel="noopener">https://digitalreports.hheuristics.com/reports/adaptive-social-protection-compounding-crises-shock-responsive-cash-transfers/</a></span></div>
+    <div class="meta-item"><span class="meta-key">Access / License</span><span class="meta-val">Open Access · CC BY 4.0</span></div>
+    <div class="meta-item"><span class="meta-key">Keywords</span><span class="meta-val">adaptive social protection, shock-responsive cash transfers, anticipatory action, World Bank State of Social Protection 2025, WFP anticipatory action, ODI shock-responsive social protection, dynamic social registries, Kenya HSNP, preventive development economics, polycrisis resilience</span></div>
+    <div class="meta-item"><span class="meta-key">Last Built</span><span class="meta-val">2026-12-21 14:06</span></div>
+  </div>
+</section>
+
+  </div>
+</div>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <div class="footer-brand">H Heuristics</div>
+      <ul class="footer-links">
+        <li><a href="https://hheuristics.com" target="_blank" rel="noopener">hheuristics.com</a></li>
+        <li><a href="https://globaloutlook.hheuristics.com" target="_blank" rel="noopener">globaloutlook.hheuristics.com</a></li>
+        <li><a href="https://digitalreports.hheuristics.com" target="_blank" rel="noopener">digitalreports.hheuristics.com</a></li>
+      </ul>
+    </div>
+    <div class="footer-note">
+      H Heuristics is an independent economics and strategy research practice based in the United States. Digital reports are published for institutional clients and professional readers. Nothing herein constitutes investment advice or an offer to buy or sell any security.
+    </div>
+  </div>
+</footer>
+
+<script id="charts-data" type="application/json">{"asp_scale_constraints_2025": {"type": "bar", "title": "Limited fiscal space (65%) and weak delivery systems (55%) top barriers to scaling cash transfers", "subtitle": "Share of Policymakers and Practitioners Citing Core Constraints to Scaling Social Assistance Programs (%, Multiple Responses Allowed).", "source": "World Bank (2025), Financing, Political Economy, and Delivery in Social Assistance (global survey of policymakers and practitioners: 65.0% limited fiscal space, 55.0% inadequate delivery capabilities, 35.2% political incentives, 34.0% skepticism toward cash transfers, 27.9% competing priorities with other sectors).", "yLabel": "Share Citing Constraint (%)", "yUnit": "%", "labels": ["Limited Fiscal Space", "Inadequate Delivery Capabilities", "Political Incentives", "Skepticism Toward Cash", "Competing Sector Priorities"], "series": [{"name": "Policymakers Citing Constraint (%)", "color": "#0F766E", "values": [65.0, 55.0, 35.2, 34.0, 27.9]}]}, "anticipatory_vs_late_relief_assets": {"type": "line", "title": "Anticipatory cash before shock peak preserves productive assets and avoids multi-year poverty traps", "subtitle": "Illustrative Vulnerable Household Productive Asset & Nutrition Index (Pre-Shock Baseline = 100) Across a 24-Month Shock Cycle.", "source": "Illustrative H Heuristics household-resilience model informed by WFP Anticipatory Action meta-analysis (2015–2024; 36% fewer full-day fasts in Bangladesh, 9/10 positive FCS, 9/12 lower rCSI), Kenya HSNP evaluations, and World Bank State of Social Protection 2025. Not official forecasts.", "yLabel": "Asset & Nutrition Index (Base = 100)", "yUnit": "", "labels": ["T-1 Mo (Forecast)", "T0 (Shock Peak)", "T+3 Mo", "T+6 Mo", "T+12 Mo", "T+24 Mo"], "series": [{"name": "No Safety Net / Late Humanitarian Relief (Distress Asset Sales)", "color": "#9F1239", "values": [100, 74, 62, 66, 72, 78], "dashed": true}, {"name": "Post-Shock Reactive Cash (Arrives 2–3 Months After Peak)", "color": "#B45309", "values": [100, 76, 80, 86, 91, 95]}, {"name": "Anticipatory + Shock-Responsive ASP (Triggered Pre-Peak)", "color": "#0F766E", "values": [100, 92, 95, 98, 102, 106]}]}}</script>
+
+<script>
+(function(){
+  const root = document.documentElement;
+  const toggle = document.getElementById('modeToggle');
+  const saved = localStorage.getItem('hh:mode');
+  if (saved === 'dark') root.classList.add('dark-mode');
+
+  toggle.addEventListener('click', function(){
+    root.classList.toggle('dark-mode');
+    localStorage.setItem('hh:mode', root.classList.contains('dark-mode') ? 'dark' : 'paper');
+  });
+
+  // Progress bar
+  function updateProgress(){
+    const win = window;
+    const doc = document.documentElement;
+    const top = win.pageYOffset || doc.scrollTop;
+    const height = doc.scrollHeight - doc.clientHeight;
+    const pct = height ? Math.min(100, Math.max(0, (top / height) * 100)) : 0;
+    const bar = document.getElementById('progressBar');
+    const railFill = document.getElementById('railFill');
+    const railPct = document.getElementById('railProgress');
+    if (bar) bar.style.width = pct + '%';
+    if (railFill) railFill.style.width = pct + '%';
+    if (railPct) railPct.textContent = Math.round(pct) + '%';
+  }
+  window.addEventListener('scroll', updateProgress, {passive:true});
+  window.addEventListener('resize', updateProgress);
+  updateProgress();
+
+  // Scroll spy
+  const observer = new IntersectionObserver((entries)=>{
+    entries.forEach(entry=>{
+      if (entry.isIntersecting){
+        const id = entry.target.getAttribute('id');
+        if (!id) return;
+        document.querySelectorAll('.contents-nav a').forEach(a=>{
+          a.classList.toggle('active', a.getAttribute('href') === '#'+id);
+        });
+      }
+    });
+  }, {rootMargin: '-15% 0% -60% 0%', threshold: 0});
+
+  document.querySelectorAll('.report-section').forEach(sec=>{
+    if (sec.id) observer.observe(sec);
+  });
+
+  // Mobile contents toggle
+  const head = document.getElementById('contentsHead');
+  const nav = document.getElementById('contentsNav');
+  if (head && nav){
+    head.addEventListener('click', function(){
+      const open = nav.classList.toggle('open');
+      head.classList.toggle('open', open);
+      head.setAttribute('aria-expanded', open);
+    });
+  }
+
+  // Charts — Interactive publication-grade inline SVG renderer (zero external deps)
+  const dataEl = document.getElementById('charts-data');
+  let rawCharts = {};
+  try { rawCharts = dataEl ? JSON.parse(dataEl.textContent || '{}') : {}; } catch(e){ rawCharts = {}; }
+  const chartsList = Array.isArray(rawCharts)
+    ? rawCharts
+    : Object.entries(rawCharts).map(([id, cfg]) => Object.assign({id}, cfg));
+
+  function getPalette(){
+    const s = getComputedStyle(root);
+    return {
+      primary: s.getPropertyValue('--accent').trim() || '#8B1E2D',
+      secondary: s.getPropertyValue('--accent-2').trim() || '#0F4C5C',
+      tertiary: s.getPropertyValue('--accent-3').trim() || '#B57B2B',
+      muted: s.getPropertyValue('--ink-muted').trim() || '#6E7681',
+      ink: s.getPropertyValue('--ink').trim() || '#14181F',
+      surface: s.getPropertyValue('--bg-surface').trim() || '#FFFFFF',
+      grid: s.getPropertyValue('--rule').trim() || '#D8D3C8'
+    };
+  }
+
+  function fmtVal(n, unit){
+    const d = Number.isInteger(n) ? 0 : (Math.abs(n) < 10 ? 1 : 0);
+    const str = n.toLocaleString(undefined, {minimumFractionDigits: d, maximumFractionDigits: Math.max(d, 1)});
+    if (unit === '%') return str + '%';
+    if (unit === '$') return '$' + str;
+    return unit ? str + ' ' + unit : str;
+  }
+
+  function wrapLabel(text, maxChars){
+    const words = String(text).split(/\s+/);
+    const lines = [];
+    let cur = '';
+    words.forEach(w => {
+      if ((cur + ' ' + w).trim().length > maxChars && cur){
+        lines.push(cur);
+        cur = w;
+      } else {
+        cur = (cur + ' ' + w).trim();
+      }
+    });
+    if (cur) lines.push(cur);
+    return lines.slice(0, 4);
+  }
+
+  function renderChartCard(chart, activeScenario){
+    const mount = document.querySelector('.chart-mount[data-chart-id="'+chart.id+'"]');
+    if (!mount) return;
+    const palette = getPalette();
+    const svgNS = 'http://www.w3.org/2000/svg';
+    mount.innerHTML = '';
+
+    // Tooltip
+    const tooltip = document.createElement('div');
+    tooltip.className = 'tooltip';
+    mount.appendChild(tooltip);
+
+    const series = (activeScenario && chart.scenarios && chart.scenarios[activeScenario])
+      ? chart.scenarios[activeScenario].series
+      : (chart.series || []);
+    const labels = chart.labels || chart.categories || [];
+    const unit = chart.yUnit || '';
+
+    const containerW = Math.max(320, mount.getBoundingClientRect().width || 680);
+    const width = Math.min(760, Math.max(460, containerW));
+    const height = chart.type === 'line' ? 320 : 356;
+    const pad = {top: 22, right: chart.type === 'line' ? 36 : 24, bottom: chart.type === 'line' ? 48 : 74, left: 54};
+    const innerW = width - pad.left - pad.right;
+    const innerH = height - pad.top - pad.bottom;
+
+    const svg = document.createElementNS(svgNS, 'svg');
+    svg.setAttribute('viewBox', '0 0 '+width+' '+height);
+    svg.setAttribute('preserveAspectRatio', 'xMidYMid meet');
+    svg.className = 'chart-svg';
+    svg.style.width = '100%';
+    svg.style.height = 'auto';
+    svg.style.display = 'block';
+    mount.appendChild(svg);
+
+    const g = document.createElementNS(svgNS, 'g');
+    g.setAttribute('transform', 'translate('+pad.left+','+pad.top+')');
+    svg.appendChild(g);
+
+    const showTip = (e, html) => {
+      tooltip.textContent = html;
+      tooltip.classList.add('show');
+      const r = mount.getBoundingClientRect();
+      const tx = Math.min(r.width - 140, Math.max(60, e.clientX - r.left));
+      const ty = Math.max(24, e.clientY - r.top - 12);
+      tooltip.style.left = tx + 'px';
+      tooltip.style.top = ty + 'px';
+    };
+    const hideTip = () => tooltip.classList.remove('show');
+
+    // Compute Y range
+    let allVals = [];
+    if (chart.type === 'stacked_bar'){
+      const sums = labels.map((_, i) => series.reduce((acc, s) => acc + (Number(s.values[i]) || 0), 0));
+      allVals = [0, ...sums];
+    } else {
+      series.forEach(s => (s.values || []).forEach(v => allVals.push(Number(v) || 0)));
+    }
+    const rawMin = Math.min(...allVals);
+    const rawMax = Math.max(...allVals, 1);
+    const yMin = chart.type === 'line' && rawMin > 60 ? Math.floor(rawMin * 0.9 / 10) * 10 : Math.min(0, rawMin);
+    const yMax = Math.ceil((rawMax * 1.12) / (rawMax > 20 ? 5 : 1)) * (rawMax > 20 ? 5 : 1);
+    const yScale = y => innerH - ((y - yMin) / Math.max(1e-6, yMax - yMin)) * innerH;
+
+    // Horizontal gridlines & Y ticks
+    const tickCount = 5;
+    for (let i = 0; i <= tickCount; i++){
+      const t = yMin + (yMax - yMin) * (i / tickCount);
+      const y = yScale(t);
+      const line = document.createElementNS(svgNS, 'line');
+      line.setAttribute('x1', 0); line.setAttribute('x2', innerW);
+      line.setAttribute('y1', y); line.setAttribute('y2', y);
+      line.setAttribute('stroke', i === 0 ? palette.muted : palette.grid);
+      line.setAttribute('stroke-width', i === 0 ? '1.2' : '0.8');
+      line.setAttribute('stroke-dasharray', i === 0 ? '' : '2,3');
+      g.appendChild(line);
+
+      const txt = document.createElementNS(svgNS, 'text');
+      txt.setAttribute('x', -10); txt.setAttribute('y', y + 4);
+      txt.setAttribute('text-anchor', 'end');
+      txt.setAttribute('fill', palette.muted);
+      txt.setAttribute('font-family', 'IBM Plex Mono, monospace');
+      txt.setAttribute('font-size', '10.5');
+      txt.textContent = fmtVal(Math.round(t * 10) / 10, unit);
+      g.appendChild(txt);
+    }
+
+    const fallbackColors = [palette.secondary, palette.primary, palette.tertiary, palette.muted];
+
+    if (chart.type === 'line'){
+      const xStep = labels.length > 1 ? innerW / (labels.length - 1) : innerW;
+      const xScale = i => i * xStep;
+
+      labels.forEach((lab, i) => {
+        const tx = xScale(i);
+        const txt = document.createElementNS(svgNS, 'text');
+        txt.setAttribute('x', tx); txt.setAttribute('y', innerH + 22);
+        txt.setAttribute('text-anchor', 'middle');
+        txt.setAttribute('fill', palette.muted);
+        txt.setAttribute('font-family', 'IBM Plex Mono, monospace');
+        txt.setAttribute('font-size', '10.5');
+        txt.textContent = lab;
+        g.appendChild(txt);
+      });
+
+      series.forEach((s, si) => {
+        const color = s.color || fallbackColors[si % fallbackColors.length];
+        const vals = s.values || [];
+        let d = '';
+        vals.forEach((v, i) => {
+          d += (i === 0 ? 'M' : 'L') + xScale(i).toFixed(1) + ' ' + yScale(v).toFixed(1) + ' ';
+        });
+        const path = document.createElementNS(svgNS, 'path');
+        path.setAttribute('d', d);
+        path.setAttribute('fill', 'none');
+        path.setAttribute('stroke', color);
+        path.setAttribute('stroke-width', s.dashed ? '2' : '2.6');
+        if (s.dashed) path.setAttribute('stroke-dasharray', '6,4');
+        path.setAttribute('stroke-linecap', 'round');
+        path.setAttribute('stroke-linejoin', 'round');
+        g.appendChild(path);
+
+        vals.forEach((v, i) => {
+          const cx = xScale(i), cy = yScale(v);
+          const circle = document.createElementNS(svgNS, 'circle');
+          circle.setAttribute('cx', cx); circle.setAttribute('cy', cy);
+          circle.setAttribute('r', '4');
+          circle.setAttribute('fill', color);
+          circle.setAttribute('stroke', palette.surface);
+          circle.setAttribute('stroke-width', '1.6');
+          circle.style.cursor = 'pointer';
+          circle.addEventListener('mouseenter', e => {
+            circle.setAttribute('r', '6');
+            showTip(e, s.name + ' (' + labels[i] + '): ' + fmtVal(v, unit));
+          });
+          circle.addEventListener('mousemove', e => showTip(e, s.name + ' (' + labels[i] + '): ' + fmtVal(v, unit)));
+          circle.addEventListener('mouseleave', () => { circle.setAttribute('r', '4'); hideTip(); });
+          g.appendChild(circle);
+        });
+      });
+    } else if (chart.type === 'stacked_bar'){
+      const slotW = innerW / Math.max(1, labels.length);
+      const bw = Math.min(72, slotW * 0.56);
+      const bottoms = labels.map(() => 0);
+
+      series.forEach((s, si) => {
+        const color = s.color || fallbackColors[si % fallbackColors.length];
+        (s.values || []).forEach((v, i) => {
+          const val = Number(v) || 0;
+          if (val <= 0) return;
+          const x = i * slotW + (slotW - bw) / 2;
+          const yTop = yScale(bottoms[i] + val);
+          const yBot = yScale(bottoms[i]);
+          const h = Math.max(0, yBot - yTop);
+          const rect = document.createElementNS(svgNS, 'rect');
+          rect.setAttribute('x', x); rect.setAttribute('y', yTop);
+          rect.setAttribute('width', bw); rect.setAttribute('height', h);
+          rect.setAttribute('fill', color);
+          rect.setAttribute('rx', '1');
+          rect.style.cursor = 'pointer';
+          rect.addEventListener('mouseenter', e => {
+            rect.setAttribute('opacity', '0.85');
+            showTip(e, labels[i] + ' · ' + s.name + ': ' + fmtVal(val, unit));
+          });
+          rect.addEventListener('mousemove', e => showTip(e, labels[i] + ' · ' + s.name + ': ' + fmtVal(val, unit)));
+          rect.addEventListener('mouseleave', () => { rect.setAttribute('opacity', '1'); hideTip(); });
+          g.appendChild(rect);
+          bottoms[i] += val;
+        });
+      });
+
+      labels.forEach((lab, i) => {
+        const cx = i * slotW + slotW / 2;
+        const tot = document.createElementNS(svgNS, 'text');
+        tot.setAttribute('x', cx); tot.setAttribute('y', yScale(bottoms[i]) - 7);
+        tot.setAttribute('text-anchor', 'middle');
+        tot.setAttribute('fill', palette.ink);
+        tot.setAttribute('font-family', 'IBM Plex Mono, monospace');
+        tot.setAttribute('font-size', '11');
+        tot.setAttribute('font-weight', '600');
+        tot.textContent = fmtVal(Math.round(bottoms[i] * 10) / 10, unit);
+        g.appendChild(tot);
+
+        wrapLabel(lab, 16).forEach((ln, li) => {
+          const t = document.createElementNS(svgNS, 'text');
+          t.setAttribute('x', cx); t.setAttribute('y', innerH + 18 + li * 13);
+          t.setAttribute('text-anchor', 'middle');
+          t.setAttribute('fill', palette.muted);
+          t.setAttribute('font-family', 'Inter, sans-serif');
+          t.setAttribute('font-size', '10.5');
+          t.textContent = ln;
+          g.appendChild(t);
+        });
+      });
+    } else if (chart.type === 'bar'){
+      const slotW = innerW / Math.max(1, labels.length);
+      const groupW = Math.min(82, slotW * 0.68);
+      const bw = groupW / Math.max(1, series.length);
+
+      series.forEach((s, si) => {
+        const color = s.color || fallbackColors[si % fallbackColors.length];
+        (s.values || []).forEach((v, i) => {
+          const val = Number(v) || 0;
+          const x = i * slotW + (slotW - groupW) / 2 + si * bw + 1;
+          const yTop = yScale(val);
+          const h = Math.max(0, yScale(0) - yTop);
+          const rect = document.createElementNS(svgNS, 'rect');
+          rect.setAttribute('x', x); rect.setAttribute('y', yTop);
+          rect.setAttribute('width', Math.max(6, bw - 2)); rect.setAttribute('height', h);
+          rect.setAttribute('fill', color);
+          rect.setAttribute('rx', '1');
+          rect.style.cursor = 'pointer';
+          rect.addEventListener('mouseenter', e => {
+            rect.setAttribute('opacity', '0.85');
+            showTip(e, labels[i] + ' · ' + s.name + ': ' + fmtVal(val, unit));
+          });
+          rect.addEventListener('mousemove', e => showTip(e, labels[i] + ' · ' + s.name + ': ' + fmtVal(val, unit)));
+          rect.addEventListener('mouseleave', () => { rect.setAttribute('opacity', '1'); hideTip(); });
+          g.appendChild(rect);
+
+          const vl = document.createElementNS(svgNS, 'text');
+          vl.setAttribute('x', x + Math.max(6, bw - 2) / 2); vl.setAttribute('y', yTop - 5);
+          vl.setAttribute('text-anchor', 'middle');
+          vl.setAttribute('fill', palette.ink);
+          vl.setAttribute('font-family', 'IBM Plex Mono, monospace');
+          vl.setAttribute('font-size', '9.5');
+          vl.textContent = fmtVal(val, unit);
+          g.appendChild(vl);
+        });
+      });
+
+      labels.forEach((lab, i) => {
+        const cx = i * slotW + slotW / 2;
+        wrapLabel(lab, 17).forEach((ln, li) => {
+          const t = document.createElementNS(svgNS, 'text');
+          t.setAttribute('x', cx); t.setAttribute('y', innerH + 18 + li * 13);
+          t.setAttribute('text-anchor', 'middle');
+          t.setAttribute('fill', palette.muted);
+          t.setAttribute('font-family', 'Inter, sans-serif');
+          t.setAttribute('font-size', '10.2');
+          t.textContent = ln;
+          g.appendChild(t);
+        });
+      });
+    }
+
+    // Legend below SVG inside mount
+    const card = mount.closest('.chart-card');
+    const legendEl = card ? card.querySelector('.chart-legend') : null;
+    if (legendEl){
+      legendEl.innerHTML = series.map((s, si) => {
+        const c = s.color || fallbackColors[si % fallbackColors.length];
+        return '<span class="legend-item"><span class="legend-dot" style="background:' + c + '"></span>' + s.name + '</span>';
+      }).join('');
+    }
+  }
+
+  function renderAllCharts(){
+    chartsList.forEach(chart => {
+      const card = document.querySelector('.chart-card[data-chart-id="'+chart.id+'"]');
+      const activeBtn = card ? card.querySelector('.scenario-btn.active') : null;
+      const scenarioKey = activeBtn ? activeBtn.getAttribute('data-scenario') : '';
+      renderChartCard(chart, scenarioKey === 'all' ? '' : scenarioKey);
+    });
+  }
+
+  // Wire scenario buttons on cards
+  document.querySelectorAll('.chart-card .scenario-btn').forEach(btn => {
+    btn.addEventListener('click', function(){
+      const card = this.closest('.chart-card');
+      if (!card) return;
+      card.querySelectorAll('.scenario-btn').forEach(b => b.classList.remove('active'));
+      this.classList.add('active');
+      const id = card.getAttribute('data-chart-id');
+      const chart = chartsList.find(c => c.id === id);
+      const key = this.getAttribute('data-scenario');
+      if (chart) renderChartCard(chart, key === 'all' ? '' : key);
+    });
+  });
+
+  renderAllCharts();
+  let resizeTimer;
+  window.addEventListener('resize', () => {
+    clearTimeout(resizeTimer);
+    resizeTimer = setTimeout(renderAllCharts, 180);
+  });
+})();
+</script>
+</body>
+</html>
