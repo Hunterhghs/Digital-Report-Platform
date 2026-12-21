@@ -1,0 +1,1597 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Supply Chain Diversification and Digital Trade Tools | H Heuristics Digital Reports</title>
+<meta name="description" content="Global manufacturing supply chains have been buffeted by consecutive maritime chokepoint crises, tariff realignments, and geopolitical fragmentation—absorbing 8.4% of global container fleet capacity through Red Sea and Panama Canal rerouting and inflicting double the maritime transport work intensity per trade dollar on developing economies compared with developed peers (UNCTAD, 2024–2025). While &#x27;connector economies&#x27; such as Vietnam, Mexico, Poland, Morocco, and Indonesia are capturing new export assembly and outward FDI, geographic diversification alone leaves factories exposed if their borders and balance sheets remain trapped in paper customs and a $2.5 trillion global trade finance gap. Adopting comprehensive digital trade facilitation—electronic bills of lading (eBLs), automated customs single windows, and cloud supply-chain visibility—cuts average global trade costs by 11% (and up to 24% in Pacific Island economies) while turning emerging-economy factories into shock-absorbing nodes of global trade.">
+<meta name="author" content="Hunter Hughes, Founder, H Heuristics">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;700&family=Inter:wght@400;500;600;700;800&family=Source+Serif+4:ital,opsz,wght@0,18..72,400;0,18..72,500;0,18..72,600;0,18..72,700;1,18..72,400&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg-paper: #FAF8F4;
+  --bg-surface: #FFFFFF;
+  --bg-tint: #F2EFE9;
+  --ink: #14181F;
+  --ink-secondary: #4A5568;
+  --ink-muted: #6E7681;
+  --rule: #D8D3C8;
+  --accent: #8B1E2D;
+  --accent-2: #0F4C5C;
+  --accent-3: #B57B2B;
+  --accent-soft: #F6ECEE;
+  --radius: 4px;
+  --shadow: 0 1px 3px rgba(20,24,31,0.06), 0 1px 2px rgba(20,24,31,0.04);
+  --shadow-lg: 0 8px 24px rgba(20,24,31,0.08);
+  --max-width: 1200px;
+  --rail-width: 240px;
+  --reading-measure: 68ch;
+  --top-strip: 4px;
+}
+
+html { box-sizing: border-box; height: 100%; }
+*, *::before, *::after { box-sizing: inherit; }
+
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg-paper);
+  color: var(--ink);
+  font-family: "Source Serif 4", Georgia, "Times New Roman", Times, serif;
+  font-size: 17px;
+  line-height: 1.72;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+:root.dark-mode, body.dark-mode {
+  --bg-paper: #0B0C0F;
+  --bg-surface: #111318;
+  --bg-tint: #181A20;
+  --ink: #F2EFE9;
+  --ink-secondary: #B9BFC9;
+  --ink-muted: #8A909A;
+  --rule: #2A2D35;
+  --accent: #C46A7A;
+  --accent-2: #5FA8B8;
+  --accent-3: #D9A45E;
+  --accent-soft: #2A1A20;
+}
+
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+/* Top strip */
+.top-strip {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  height: var(--top-strip);
+  background: var(--accent);
+  z-index: 1000;
+}
+
+/* Header */
+.site-header {
+  position: sticky;
+  top: var(--top-strip);
+  z-index: 900;
+  background: var(--bg-surface);
+  border-bottom: 1px solid var(--rule);
+}
+
+.header-inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 10px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.brand {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ink);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.brand-mark {
+  width: 16px; height: 16px;
+  background: var(--accent);
+  border-radius: 2px;
+}
+
+.report-meta {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ink-secondary);
+  white-space: nowrap;
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.reading-pill {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-secondary);
+  padding: 4px 10px;
+  border: 1px solid var(--rule);
+  border-radius: 999px;
+  background: var(--bg-surface);
+}
+
+.btn-print {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-secondary);
+  padding: 4px 10px;
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  background: var(--bg-surface);
+  cursor: pointer;
+}
+.btn-print:hover { border-color: var(--ink); color: var(--ink); }
+
+.mode-toggle {
+  width: 32px; height: 32px;
+  border: 1px solid var(--rule);
+  border-radius: 50%;
+  background: var(--bg-surface);
+  cursor: pointer;
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0;
+}
+.mode-toggle svg { width: 14px; height: 14px; fill: var(--ink-secondary); }
+
+.progress-wrap {
+  position: relative;
+  height: 3px;
+  background: var(--rule);
+  width: 100%;
+}
+.progress-bar {
+  position: absolute;
+  top: 0; left: 0;
+  height: 100%;
+  background: var(--accent);
+  width: 0%;
+  transform-origin: left;
+}
+
+/* Hero */
+.hero {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 56px 20px 40px;
+}
+
+.eyebrow {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin: 0 0 6px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.report-id {
+  font-family: IBM Plex Mono, monospace;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--ink-secondary);
+  background: var(--bg-tint);
+  padding: 2px 8px;
+  border-radius: 3px;
+  border: 1px solid var(--rule);
+}
+
+h1 {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: clamp(30px, 5vw, 44px);
+  font-weight: 700;
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+  margin: 10px 0 14px;
+}
+
+.subtitle {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: clamp(18px, 2.5vw, 24px);
+  font-style: italic;
+  font-weight: 500;
+  line-height: 1.4;
+  color: var(--ink-secondary);
+  margin: 0 0 18px;
+}
+
+.dek {
+  font-size: 18px;
+  line-height: 1.55;
+  color: var(--ink-secondary);
+  margin: 0 0 22px;
+  max-width: var(--reading-measure);
+}
+
+.hero-meta {
+  display: flex;
+  align-items: baseline;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+
+.author-line {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ink);
+  letter-spacing: 0.02em;
+}
+
+.date-line, .doi-badge {
+  font-family: IBM Plex Mono, monospace;
+  font-size: 11px;
+  color: var(--ink-muted);
+}
+
+.doi-badge {
+  font-weight: 700;
+  color: var(--accent-2);
+  border: 1px solid var(--rule);
+  padding: 2px 8px;
+  border-radius: 3px;
+  background: var(--bg-surface);
+}
+
+.keywords {
+  margin-top: 16px;
+  padding-top: 16px;
+  border-top: 1px solid var(--rule);
+}
+
+.keywords-label {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  display: block;
+  margin-bottom: 6px;
+}
+
+.keyword-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  list-style: none;
+  margin: 0; padding: 0;
+}
+
+.keyword-list li {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-secondary);
+  border: 1px solid var(--rule);
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: var(--bg-surface);
+}
+
+.hero-rule {
+  border: none;
+  border-top: 1px solid var(--rule);
+  margin: 28px 0;
+}
+
+/* Intro Band (KPI Strip + Takeaways aligned with Hero & Shell) */
+.intro-band {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* KPI Strip */
+.kpi-strip {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin-bottom: 32px;
+}
+
+.kpi-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  padding: 18px 16px;
+}
+
+.kpi-label {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  display: block;
+  margin-bottom: 6px;
+}
+
+.kpi-value {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 1.1;
+  color: var(--ink);
+  letter-spacing: -0.02em;
+  display: block;
+}
+
+.kpi-unit {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--ink-secondary);
+  display: block;
+  margin-top: 2px;
+}
+
+.kpi-source {
+  font-family: IBM Plex Mono, monospace;
+  font-size: 9px;
+  color: var(--ink-muted);
+  margin-top: 8px;
+  line-height: 1.4;
+}
+
+/* Takeaways */
+.takeaways {
+  background: var(--bg-surface);
+  border: 1px solid var(--rule);
+  border-left: 4px solid var(--accent);
+  border-radius: 0 var(--radius) var(--radius) 0;
+  padding: 24px;
+  margin-bottom: 32px;
+}
+
+.takeaways-head {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin: 0 0 16px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.takeaways-list {
+  list-style: none;
+  margin: 0; padding: 0;
+  counter-reset: takeaway;
+}
+
+.takeaways-list li {
+  counter-increment: takeaway;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--rule);
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+}
+
+.takeaways-list li:last-child { border-bottom: none; }
+
+.takeaway-num {
+  font-family: IBM Plex Mono, monospace;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--ink-muted);
+  min-width: 20px;
+}
+
+.takeaway-text {
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--ink-secondary);
+}
+
+/* Layout */
+.shell {
+  max-width: 1360px;
+  margin: 0 auto;
+  padding: 0 24px 80px;
+  display: grid;
+  grid-template-columns: var(--rail-width) minmax(0, 760px) var(--rail-width);
+  justify-content: center;
+  gap: 36px;
+  align-items: start;
+}
+
+@media (max-width: 1180px) {
+  .shell {
+    max-width: var(--max-width);
+    grid-template-columns: var(--rail-width) minmax(0, 1fr);
+  }
+}
+
+.main {
+  min-width: 0;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.prose {
+  max-width: var(--reading-measure);
+}
+
+.full-bleed {
+  max-width: 100%;
+}
+
+/* Rail */
+.contents-rail {
+  position: sticky;
+  top: calc(var(--top-strip) + 90px);
+  height: fit-content;
+}
+
+.contents-head {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  margin: 0 0 14px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--rule);
+}
+
+.contents-nav {
+  list-style: none; margin: 0; padding: 0;
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.contents-nav li { margin-bottom: 8px; }
+.contents-nav a {
+  color: var(--ink-secondary);
+  text-decoration: none;
+  border-left: 2px solid transparent;
+  padding-left: 8px;
+  display: block;
+}
+.contents-nav a:hover { color: var(--ink); }
+.contents-nav a.active {
+  color: var(--accent);
+  border-left-color: var(--accent);
+  font-weight: 600;
+}
+
+.contents-foot {
+  margin-top: 24px;
+  padding-top: 16px;
+  border-top: 1px solid var(--rule);
+}
+
+.progress-pill {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent);
+  display: block;
+  margin-bottom: 6px;
+}
+
+.progress-meter {
+  height: 6px;
+  background: var(--rule);
+  border-radius: 3px;
+  overflow: hidden;
+}
+.progress-fill {
+  height: 100%;
+  background: var(--accent);
+  width: 0%;
+}
+
+/* Sections */
+.report-section {
+  margin-bottom: 56px;
+  scroll-margin-top: 110px;
+}
+
+.section-head {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.section-kicker {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+}
+
+h2 {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: clamp(24px, 3vw, 32px);
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+  margin: 0;
+}
+
+h3 {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 19px;
+  font-weight: 600;
+  line-height: 1.35;
+  color: var(--ink);
+  margin: 26px 0 10px;
+}
+
+p { margin: 0 0 18px; }
+p:last-child { margin-bottom: 0; }
+
+.drop-cap::first-letter {
+  float: left;
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 52px;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--accent);
+  padding: 4px 10px 2px 0;
+  margin-right: 8px;
+}
+
+/* Pull quote */
+.pull-quote {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 22px;
+  font-style: italic;
+  font-weight: 500;
+  line-height: 1.4;
+  color: var(--ink);
+  border-left: 3px solid var(--accent);
+  padding-left: 18px;
+  margin: 30px 0;
+  max-width: var(--reading-measure);
+}
+
+.pull-quote cite {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-style: normal;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  display: block;
+  margin-top: 8px;
+}
+
+/* Callout */
+.callout {
+  background: var(--bg-tint);
+  border: 1px solid var(--rule);
+  border-left: 4px solid var(--accent-2);
+  border-radius: var(--radius);
+  padding: 18px 22px;
+  margin: 28px 0;
+  font-size: 15px;
+  line-height: 1.55;
+  color: var(--ink-secondary);
+}
+
+/* Tables */
+.data-table-wrap {
+  overflow-x: auto;
+  margin: 24px 0;
+}
+
+.data-table {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 13px;
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.data-table th {
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  font-size: 10px;
+  color: var(--ink-muted);
+  padding: 10px 12px;
+  border-bottom: 2px solid var(--ink);
+  background: var(--bg-tint);
+}
+
+.data-table td {
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--rule);
+  color: var(--ink);
+}
+
+.data-table tr:nth-child(even) td { background: var(--bg-paper); }
+.data-table tr:hover td { background: var(--accent-soft); }
+
+.tnum { font-variant-numeric: tabular-nums; }
+
+/* Charts */
+.chart-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  padding: 22px;
+  margin: 30px 0;
+  page-break-inside: avoid;
+}
+
+.chart-head {
+  margin-bottom: 14px;
+}
+
+.chart-title {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--ink);
+  margin: 0 0 4px;
+}
+
+.chart-sub {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 12px;
+  color: var(--ink-secondary);
+  margin: 0;
+}
+
+.chart-scenarios {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 14px;
+  flex-wrap: wrap;
+}
+
+.scenario-btn {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-secondary);
+  background: var(--bg-surface);
+  border: 1px solid var(--rule);
+  border-radius: 999px;
+  padding: 4px 12px;
+  cursor: pointer;
+}
+.scenario-btn.active {
+  background: var(--accent);
+  color: #fff;
+  border-color: var(--accent);
+}
+.scenario-btn:hover:not(.active) { border-color: var(--ink); color: var(--ink); }
+
+.chart-mount {
+  position: relative;
+  width: 100%;
+  min-height: 320px;
+  margin-bottom: 10px;
+}
+
+.chart-svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+  font-family: IBM Plex Mono, monospace;
+}
+
+.chart-source {
+  font-family: IBM Plex Mono, monospace;
+  font-size: 10px;
+  color: var(--ink-muted);
+  line-height: 1.5;
+}
+
+.chart-legend {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 10px;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  color: var(--ink-secondary);
+}
+
+.legend-dot {
+  width: 8px; height: 8px;
+  border-radius: 50%;
+}
+
+.tooltip {
+  position: absolute;
+  pointer-events: none;
+  font-family: IBM Plex Mono, monospace;
+  font-size: 11px;
+  background: rgba(20,24,31,0.9);
+  color: #fff;
+  padding: 6px 10px;
+  border-radius: 4px;
+  border: 1px solid rgba(255,255,255,0.2);
+  white-space: nowrap;
+  opacity: 0;
+  transition: opacity 0.15s;
+  z-index: 50;
+  transform: translate(-50%, -100%);
+}
+.tooltip.show { opacity: 1; }
+
+/* Spillover */
+.spillover-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin: 28px 0;
+}
+@media (max-width: 720px) {
+  .spillover-grid { grid-template-columns: 1fr; }
+}
+
+.spill-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  padding: 18px;
+  page-break-inside: avoid;
+}
+
+.spill-order {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  display: block;
+  margin-bottom: 8px;
+}
+
+.spill-card h4 {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 16px;
+  font-weight: 600;
+  margin: 0 0 8px;
+  color: var(--ink);
+}
+
+.spill-card p {
+  font-size: 14px;
+  margin: 0;
+  color: var(--ink-secondary);
+}
+
+/* Attribution */
+.attribution-box {
+  background: var(--bg-tint);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  padding: 20px 24px;
+  margin: 36px 0;
+  font-family: IBM Plex Mono, monospace;
+  font-size: 11px;
+  line-height: 1.7;
+  color: var(--ink-muted);
+}
+
+/* Details */
+details.methodology, details.references {
+  background: var(--bg-surface);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  margin: 24px 0;
+  page-break-inside: avoid;
+}
+
+details summary {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 16px 20px;
+  cursor: pointer;
+  list-style: none;
+  color: var(--ink);
+  border-bottom: 1px solid var(--rule);
+  outline: none;
+}
+
+details[open] summary { border-bottom-color: transparent; border-radius: var(--radius) var(--radius) 0 0; }
+
+details summary::-webkit-details-marker { display: none; }
+
+details .inner {
+  padding: 18px 20px;
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--ink-secondary);
+}
+
+details .inner p { margin: 0 0 12px; }
+details .inner p:last-child { margin-bottom: 0; }
+
+/* Page Metadata Panel */
+.metadata-panel {
+  background: var(--bg-surface);
+  border: 1px solid var(--rule);
+  border-top: 3px solid var(--accent-2);
+  border-radius: var(--radius);
+  margin: 28px 0 8px;
+  padding: 20px 24px;
+  page-break-inside: avoid;
+}
+.metadata-head {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent-2);
+  margin-bottom: 14px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--rule);
+}
+.metadata-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 12px 20px;
+}
+.meta-item {
+  font-family: 'IBM Plex Mono', ui-monospace, monospace;
+  font-size: 11px;
+  line-height: 1.5;
+}
+.meta-key {
+  display: block;
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  margin-bottom: 2px;
+}
+.meta-val {
+  color: var(--ink);
+  word-break: break-word;
+}
+.meta-val a { color: var(--accent-2); text-decoration: none; border-bottom: 1px dotted var(--rule); }
+.meta-val a:hover { border-bottom-color: var(--accent-2); }
+
+/* Footer */
+.site-footer {
+  border-top: 1px solid var(--rule);
+  margin-top: 60px;
+  padding: 36px 20px;
+}
+
+.footer-inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 12px;
+  color: var(--ink-secondary);
+}
+
+.footer-brand {
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ink);
+  margin-bottom: 10px;
+  font-size: 13px;
+}
+
+.footer-links { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
+.footer-links a { color: var(--ink-secondary); }
+.footer-links a:hover { color: var(--accent); text-decoration: underline; }
+
+.footer-note {
+  grid-column: 1 / -1;
+  margin-top: 22px;
+  padding-top: 22px;
+  border-top: 1px solid var(--rule);
+  font-size: 10px;
+  color: var(--ink-muted);
+  line-height: 1.6;
+}
+
+/* Mobile */
+@media (max-width: 960px) {
+  .shell {
+    grid-template-columns: 1fr;
+  }
+  .contents-rail { position: static; top: auto; }
+  .contents-nav { display: none; border-top: 1px solid var(--rule); padding-top: 10px; margin-top: 14px; }
+  .contents-nav.open { display: block; }
+  .contents-head {
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .contents-head::after {
+    content: "▾";
+    font-size: 10px;
+    color: var(--ink-muted);
+  }
+  .contents-head.open::after { content: "▴"; }
+  .hero { padding-top: 40px; }
+  .kpi-strip { grid-template-columns: 1fr; }
+  .footer-inner { grid-template-columns: 1fr; }
+}
+
+/* Print */
+@media print {
+  body { background: #fff; color: #000; font-size: 11.5pt; line-height: 1.5; }
+  .top-strip, .site-header, .progress-wrap, .mode-toggle, .btn-print, .contents-rail, .site-footer, .scenario-btn, details summary::after { display: none !important; }
+  .site-header { position: static; border: none; }
+  .hero { padding: 20px 0; }
+  a { color: #000; text-decoration: none; }
+  .report-section { page-break-inside: avoid; margin-bottom: 30px; }
+  .chart-card, .callout, .takeaways, .data-table-wrap, .spill-card, details { page-break-inside: avoid; }
+  h1, h2, h3 { page-break-after: avoid; }
+  .shell { grid-template-columns: 1fr; padding: 0; }
+  .main { max-width: 100%; }
+  .progress-pill, .contents-foot { display: none; }
+}
+</style>
+<link rel="canonical" href="https://digitalreports.hheuristics.com/reports/supply-chain-diversification-digital-trade-tools-emerging-economy-factories/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Supply Chain Diversification and Digital Trade Tools | H Heuristics Digital Reports">
+<meta property="og:description" content="Global manufacturing supply chains have been buffeted by consecutive maritime chokepoint crises, tariff realignments, and geopolitical fragmentation—absorbing 8.4% of global container fleet capacity through Red Sea and Panama Canal rerouting and inflicting double the maritime transport work intensity per trade dollar on developing economies compared with developed peers (UNCTAD, 2024–2025). While &#x27;connector economies&#x27; such as Vietnam, Mexico, Poland, Morocco, and Indonesia are capturing new export assembly and outward FDI, geographic diversification alone leaves factories exposed if their borders and balance sheets remain trapped in paper customs and a $2.5 trillion global trade finance gap. Adopting comprehensive digital trade facilitation—electronic bills of lading (eBLs), automated customs single windows, and cloud supply-chain visibility—cuts average global trade costs by 11% (and up to 24% in Pacific Island economies) while turning emerging-economy factories into shock-absorbing nodes of global trade.">
+<meta property="og:url" content="https://digitalreports.hheuristics.com/reports/supply-chain-diversification-digital-trade-tools-emerging-economy-factories/">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Report", "headline": "Supply Chain Diversification and Digital Trade Tools", "alternativeHeadline": "How Technology Adoption Helps Emerging-Economy Factories Absorb Trade and Logistics Shocks", "description": "Global manufacturing supply chains have been buffeted by consecutive maritime chokepoint crises, tariff realignments, and geopolitical fragmentation—absorbing 8.4% of global container fleet capacity through Red Sea and Panama Canal rerouting and inflicting double the maritime transport work intensity per trade dollar on developing economies compared with developed peers (UNCTAD, 2024–2025). While 'connector economies' such as Vietnam, Mexico, Poland, Morocco, and Indonesia are capturing new export assembly and outward FDI, geographic diversification alone leaves factories exposed if their borders and balance sheets remain trapped in paper customs and a $2.5 trillion global trade finance gap. Adopting comprehensive digital trade facilitation—electronic bills of lading (eBLs), automated customs single windows, and cloud supply-chain visibility—cuts average global trade costs by 11% (and up to 24% in Pacific Island economies) while turning emerging-economy factories into shock-absorbing nodes of global trade.", "datePublished": "2026-12-20", "dateModified": "2026-12-20", "author": {"@type": "Person", "name": "Hunter Hughes"}, "publisher": {"@type": "Organization", "name": "H Heuristics", "url": "https://hheuristics.com"}, "url": "https://digitalreports.hheuristics.com/reports/supply-chain-diversification-digital-trade-tools-emerging-economy-factories/", "keywords": "supply chain diversification, digital trade facilitation, connector economies, electronic bill of lading, UNCITRAL MLETR, UNCTAD Review of Maritime Transport, World Bank Logistics Performance Index, trade finance gap, emerging economy manufacturing, polycrisis resilience", "license": "https://creativecommons.org/licenses/by/4.0/"}</script>
+</head>
+<body>
+<div class="top-strip"></div>
+
+<header class="site-header">
+  <div class="header-inner">
+    <div class="brand">
+      <span class="brand-mark"></span>
+      H HEURISTICS | DIGITAL REPORTS
+    </div>
+    <div class="report-meta">
+      December 21, 2026
+    </div>
+    <div class="header-actions">
+      <span class="reading-pill">10 min read &nbsp;·&nbsp; 2,186 words</span>
+      <button class="mode-toggle" aria-label="Toggle reading mode" id="modeToggle" title="Toggle paper/dark mode">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c-4.97 0-9 4.03-9 9s4.03 9 9 9 9-4.03 9-9-4.03-9-9-9zm0 16c-3.87 0-7-3.13-7-7s3.13-7 7-7 7 3.13 7 7-3.13 7-7 7z"/></svg>
+      </button>
+    </div>
+  </div>
+  <div class="progress-wrap"><div class="progress-bar" id="progressBar"></div></div>
+</header>
+
+<main class="hero">
+  <p class="eyebrow">Trade Infrastructure, Supply Chains &amp; Digital Resilience</p>
+  <h1>Supply Chain Diversification and Digital Trade Tools</h1>
+  <p class="subtitle">How Technology Adoption Helps Emerging-Economy Factories Absorb Trade and Logistics Shocks</p>
+  <p class="dek">Global manufacturing supply chains have been buffeted by consecutive maritime chokepoint crises, tariff realignments, and geopolitical fragmentation—absorbing 8.4% of global container fleet capacity through Red Sea and Panama Canal rerouting and inflicting double the maritime transport work intensity per trade dollar on developing economies compared with developed peers (UNCTAD, 2024–2025). While &#x27;connector economies&#x27; such as Vietnam, Mexico, Poland, Morocco, and Indonesia are capturing new export assembly and outward FDI, geographic diversification alone leaves factories exposed if their borders and balance sheets remain trapped in paper customs and a $2.5 trillion global trade finance gap. Adopting comprehensive digital trade facilitation—electronic bills of lading (eBLs), automated customs single windows, and cloud supply-chain visibility—cuts average global trade costs by 11% (and up to 24% in Pacific Island economies) while turning emerging-economy factories into shock-absorbing nodes of global trade.</p>
+  <div class="hero-meta">
+    <span class="author-line">Hunter Hughes, Founder, H Heuristics</span>
+    <span class="date-line">December 21, 2026</span>
+    
+  </div>
+  <div class="keywords">
+    <span class="keywords-label">Keywords</span>
+    <ul class="keyword-list"><li>supply chain diversification</li><li>digital trade facilitation</li><li>connector economies</li><li>electronic bill of lading</li><li>UNCITRAL MLETR</li><li>UNCTAD Review of Maritime Transport</li><li>World Bank Logistics Performance Index</li><li>trade finance gap</li><li>emerging economy manufacturing</li><li>polycrisis resilience</li></ul>
+  </div>
+  <hr class="hero-rule">
+</main>
+
+<div class="intro-band">
+<section class="kpi-strip" aria-label="At a Glance"><div class="kpi-card"><span class="kpi-label">Digital TF Cost Savings</span><span class="kpi-value">11%</span><span class="kpi-unit">global avg trade cost cut</span><div class="kpi-source">Ranges from ~5% in developed economies to 24% in Pacific Islands under full digital trade facilitation (UN ESCAP / UNCTAD, 2025).</div></div><div class="kpi-card"><span class="kpi-label">Fleet Capacity Diverted</span><span class="kpi-value">8.4%</span><span class="kpi-unit">of global maritime fleet</span><div class="kpi-source">Absorbed by longer Red Sea / Cape of Good Hope routes; developing economies face 2x transport work intensity per trade dollar (UNCTAD).</div></div><div class="kpi-card"><span class="kpi-label">Global Trade Finance Gap</span><span class="kpi-value">$2.5T</span><span class="kpi-unit">~10% of world trade</span><div class="kpi-source">Heavily concentrated among emerging-economy SMEs locked in slow paper letters of credit and bills of lading (ADB).</div></div><div class="kpi-card"><span class="kpi-label">Core TF Implementation</span><span class="kpi-value">70.4%</span><span class="kpi-unit">global average (2025)</span><div class="kpi-source">Across 170+ economies; yet global paperless trade (62%) and SME sustainable TF (57%) lag APEC leaders at 89% and 68% (UN / APEC, 2025).</div></div></section>
+
+<section class="takeaways" aria-label="Executive Takeaways"><div class="takeaways-head">Executive Takeaways</div><ol class="takeaways-list"><li><span class="takeaway-num">01</span><span class="takeaway-text">Maritime chokepoints and rerouting hit developing-economy factories hardest: UNCTAD&#x27;s Review of Maritime Transport (2024–2025) shows Red Sea and Panama Canal disruptions absorbed 8.4% of global fleet capacity, pushed sailing speeds up ~25% (tripling bunker fuel burn), and exposed developing economies whose transport work intensity per dollar of maritime trade is double that of developed economies.</span></li><li><span class="takeaway-num">02</span><span class="takeaway-text">Connector economies are winning diversified assembly, but face deeper input complexity: Vietnam, Mexico, Poland, Morocco, and Indonesia have absorbed rapid supply-chain reallocation—with Chinese outward FDI into export-control-affected industries in connector economies rising an estimated ~120.8% on the extensive margin (NUS ACI, 2026)—lengthening cross-border intermediate chains that demand tighter digital coordination.</span></li><li><span class="takeaway-num">03</span><span class="takeaway-text">Digital trade facilitation delivers immediate, measurable cost compression: the 2025 UN Global Survey on Digital and Sustainable Trade Facilitation (170+ economies) finds that comprehensive paperless trade measures cut global average trade costs by 11%—from ~5% in developed economies to 24% in Pacific Islands—yet global cross-border paperless digitalization (62%) and SME sustainable TF (57%) still trail APEC benchmarks (89% and 68%).</span></li><li><span class="takeaway-num">04</span><span class="takeaway-text">Paper documentation locks small exporters out of a $2.5 trillion trade finance market: paper processing adds roughly 20% to container shipping costs, while the ADB estimates a $2.5 trillion global trade finance gap (~10% of world trade) concentrated among emerging-market SMEs—making UNCITRAL MLETR legal reform and eBL adoption essential to factory shock absorption.</span></li></ol></section>
+</div>
+
+<div class="shell">
+  <aside class="contents-rail">
+    <div class="contents-head" id="contentsHead" role="button" tabindex="0" aria-expanded="false" aria-controls="contentsNav">
+      Contents
+      <span class="progress-pill" id="railProgress">0%</span>
+    </div>
+    <ul class="contents-nav" id="contentsNav"><li><a href="#s1"><span class="toc-num">01</span> The Compounding Logistics Shock: Why Emerging-Economy Factories Pay Double</a></li>
+<li><a href="#s2"><span class="toc-num">02</span> Connector Economies and the New Geography of Diversified Manufacturing</a></li>
+<li><a href="#s3"><span class="toc-num">03</span> The Paperless Trade Dividend: Cutting Costs 11%–24% Through Digital Borders</a></li>
+<li><a href="#s4"><span class="toc-num">04</span> Unlocking the $2.5 Trillion Trade Finance Gap With eBLs and MLETR Reform</a></li>
+<li><a href="#s5"><span class="toc-num">05</span> Inside the Shock-Absorbing Factory: Cloud Visibility, ERP, and Multi-Corridor Agility</a></li>
+<li><a href="#s6"><span class="toc-num">06</span> A Five-Point Policy Playbook for Digitally Resilient Export Manufacturing</a></li>
+<li><a href="#spillovers"><span class="toc-num">A1</span> Spillover Matrix</a></li>
+<li><a href="#attribution"><span class="toc-num">A2</span> Attribution &amp; Sources</a></li></ul>
+    <div class="contents-foot">
+      <div class="progress-meter"><div class="progress-fill" id="railFill"></div></div>
+    </div>
+  </aside>
+
+  <div class="main">
+    <section class="report-section" id="s1"><div class="section-kicker">Section 01</div><h2>The Compounding Logistics Shock: Why Emerging-Economy Factories Pay Double</h2><p class="drop-cap">For three decades, export-oriented industrialization in emerging economies rested on a quiet assumption: container shipping was cheap, predictable, and fast enough to support lean, just-in-time factory schedules. Between late 2023 and 2026, that assumption broke. Simultaneous disruptions across the <strong>Red Sea and Suez Canal</strong> (driven by security crises) and the <strong>Panama Canal</strong> (driven by climate-induced drought and low water levels) forced global liner networks onto longer voyages around the Cape of Good Hope, pushing global maritime ton-mile growth to a record high in 2024 (<strong>UNCTAD Review of Maritime Transport 2024 &amp; 2025</strong>).</p>
+<p>The operational toll cascaded straight onto factory floors. Longer rerouted voyages absorbed <strong>8.4% of global container fleet capacity</strong>, compelled carriers to raise sailing speeds by roughly <strong>25%</strong> (from 16 to 20 knots)—which tripled bunker fuel consumption—and triggered violent spot freight rate spikes, including a record <strong>$500 single-week jump</strong> on Asia–Europe lanes in late December 2023 as the Shanghai Containerized Freight Index averaged <strong>2,130</strong> in January 2024. Crucially, UNCTAD documents a structural asymmetry: <strong>transport work intensity per dollar of maritime trade in developing economies is double that of developed economies</strong>. When freight rates surge or vessel schedules slip by 10 to 14 days, thin-margin garment, electronics, and auto-parts factories in low- and middle-income economies absorb disproportionately severe working-capital squeezes, delayed input deliveries, and cancelled buyer orders.</p>
+<p>In an era of <strong>Polycrisis Resilience</strong>, physical port capacity alone cannot insulate emerging-market exporters from maritime volatility and tariff shocks. The factories that survive—and gain market share—are those pairing <strong>geographic supply-chain diversification</strong> with <strong>digital trade tools</strong> that slash border friction, accelerate trade finance, and provide real-time visibility across multi-corridor logistics.</p>
+<blockquote class="pull-quote">Geography determines which shocks hit an exporting factory; digital trade infrastructure determines whether that factory stalls at the port or reroutes before working capital runs dry.</blockquote></section>
+<section class="report-section" id="s2"><div class="section-kicker">Section 02</div><h2>Connector Economies and the New Geography of Diversified Manufacturing</h2><p>As multinational corporations hedge against geopolitical fragmentation, export controls, and single-country concentration, global manufacturing has not de-globalized—it has <strong>re-routed through longer, multi-stage value chains</strong>. While global foreign direct investment remained uneven and recovered only modestly to roughly <strong>$1.6 trillion in 2025</strong> (UNCTAD), capital and export assembly have concentrated sharply in a cohort of strategically positioned <strong>&quot;connector economies&quot;</strong>—most prominently <strong>Vietnam, Mexico, Poland, Morocco, Indonesia, and Türkiye</strong> (WTO Global Value Chain Development Report, 2025; IMF).</p>
+<p>These economies bridge Chinese intermediate-goods manufacturing with North American and European final demand. Recent empirical analysis (NUS Asia Competitiveness Institute, 2026) estimates that when foreign export controls target Chinese firms at home, the likelihood of Chinese outward FDI entering those industries in connector economies increases by roughly <strong>120.8%</strong> on the extensive margin. Special economic zones (SEZs) and regional trade pacts have accelerated this shift by offering predictable investment rules and rapid market access.</p>
+<p>Yet diversification creates a subtle operational paradox for local factories. Moving from a simple bilateral trade lane to a <strong>multi-node connector supply chain</strong> multiplies the number of customs borders, rules-of-origin certificates, intermediate component suppliers, and ocean-plus-trucking handoffs required to deliver a single finished product. As the <strong>World Bank&#x27;s Logistics Performance Index (LPI 2023)</strong> underscores, &quot;gateway economies&quot; sustain competitiveness only when port connectivity is matched by <strong>customs efficiency and shipment reliability</strong>. Without digital trade rails, diversified supply chains simply trade concentration risk for administrative and port-dwell congestion.</p></section>
+<section class="report-section" id="s3"><div class="section-kicker">Section 03</div><h2>The Paperless Trade Dividend: Cutting Costs 11%–24% Through Digital Borders</h2><p>The highest-return shock absorber available to emerging-economy trade ministries and factories is <strong>digital trade facilitation</strong>—replacing manual stamps, physical manifests, and fragmented agency inspections with automated customs single windows, pre-arrival electronic processing, and cross-border paperless data exchange.</p>
+<p>The <strong>2025 UN Global Survey on Digital and Sustainable Trade Facilitation</strong> (UN ESCAP / UNCTAD, covering <strong>170+ economies</strong> across 62 WTO TFA++ measures) confirms steady progress alongside a widening frontier gap. Global average implementation of 31 core trade facilitation measures reached <strong>70.4% in 2025</strong> (with Asia-Pacific reaching <strong>70%</strong>, up 5 percentage points since 2023, and 12 Asia-Pacific economies exceeding <strong>90%</strong>). Yet implementation of <strong>paperless trade digitalization (62% globally)</strong>, <strong>SME and sustainable trade facilitation (57%)</strong>, and <strong>broader cross-border paperless exchange (49%)</strong> lags well behind <strong>APEC benchmarks</strong>—where core trade facilitation averages <strong>87%</strong>, paperless trade reaches <strong>89%</strong> (led by New Zealand at 96% and Australia, Korea, Singapore, and the United States at 93%), and SME/agricultural facilitation stands at <strong>68%</strong> (APEC, 2025).</p>
+<figure class="chart-card" id="chart-digital_trade_facilitation_2025" data-chart-id="digital_trade_facilitation_2025"><div class="chart-head"><h3 class="chart-title">Global paperless trade and SME facilitation still trail APEC digital leaders by 11–27 points</h3><p class="chart-sub">Implementation Rate (%) Across Core, Paperless, and SME/Sustainable Trade Facilitation Dimensions (2025).</p></div><div class="chart-mount" data-chart-id="digital_trade_facilitation_2025"></div><div class="chart-legend" id="legend-digital_trade_facilitation_2025"></div><p class="chart-source">UN Global Survey on Digital and Sustainable Trade Facilitation 2025 (UN ESCAP / UNCTAD, 170+ economies) and APEC, The Digital Transformation of Trade Facilitation in APEC (2025).</p></figure>
+<p>Closing this gap yields immediate macroeconomic dividends. UN ESCAP and UNCTAD estimate that adopting comprehensive digital trade facilitation measures cuts <strong>global average trade costs by 11%</strong>, with savings scaling inversely with remoteness and income—from roughly <strong>5% in developed economies to 24% in Pacific Island states</strong>. At the operational level, paper processing adds roughly <strong>20% to container shipping costs</strong>, whereas interoperable electronic freight platforms and digital single windows compress transaction clearance times by <strong>up to 90%</strong> (from 48 hours to under 10 minutes in leading implementations, with EU eFTI alone projected to generate <strong>EUR 20–27 billion</strong> in administrative savings over 2020–2040). When maritime chokepoints delay vessel arrivals by two weeks, reclaiming 2 to 5 days of port dwell and customs clearance time directly preserves factory delivery windows.</p></section>
+<section class="report-section" id="s4"><div class="section-kicker">Section 04</div><h2>Unlocking the $2.5 Trillion Trade Finance Gap With eBLs and MLETR Reform</h2><p>When a shipping shock hits, emerging-economy factories rarely fail because demand disappears—they fail because <strong>cash gets trapped in transit</strong>. Under traditional paper-based trade, a small electronics assembler in Johor or a textile exporter in Casablanca cannot draw payment on a letter of credit until physical ink-signed bills of lading, certificates of origin, and inspection forms are couriered across continents, checked manually by correspondent banks, and reconciled for discrepancies.</p>
+<p>This paper bottleneck fuels a massive structural financing deficit. The <strong>Asian Development Bank (ADB)</strong> estimates the global <strong>trade finance gap at roughly $2.5 trillion—nearly 10% of world trade</strong>—disproportionately rationing credit to emerging-economy SMEs whose compliance costs and perceived documentation risks lead international banks to reject applications outright. During container freight spikes or port congestion, extended transit times stretch working-capital cycles precisely when factories need liquidity to purchase backup raw materials or switch shipping lines.</p>
+<p>Two complementary digital trade reforms directly unlock this bottleneck:</p>
+<ol>
+<li><strong>Electronic Bills of Lading (eBLs):</strong> Replacing physical paper title documents with cryptographically verifiable digital bills of lading eliminates courier delays, slashes document discrepancy rates, and allows title transfer and bank financing within hours rather than weeks.</li>
+<li><strong>UNCITRAL MLETR Legal Alignment:</strong> Because electronic title documents require statutory recognition to be enforceable as collateral by banks, enacting domestic legislation aligned with the <strong>UNCITRAL Model Law on Electronic Transferable Records (MLETR)</strong> gives local and international lenders legal certainty to discount eBLs and digital warehouse receipts for SME exporters at competitive spreads.</li>
+</ol>
+<p>When a factory can pledge a verified digital bill of lading the moment a container clears the gate, working capital turns over faster—providing an automatic liquidity buffer against maritime delays.</p></section>
+<section class="report-section" id="s5"><div class="section-kicker">Section 05</div><h2>Inside the Shock-Absorbing Factory: Cloud Visibility, ERP, and Multi-Corridor Agility</h2><p>National digital customs and eBL laws create the highway, but factory-level technology adoption determines how quickly a plant can steer around disruptions. Across emerging-economy light manufacturing—apparel, footwear, consumer electronics, food processing, and automotive components—shock absorption depends on three affordable, cloud-native operational tools:</p>
+<ol>
+<li><strong>Cloud ERP &amp; Multi-Supplier Inventory Visibility:</strong> Modern SaaS enterprise resource planning (ERP) and material requirements planning (MRP) suites let mid-sized factories track Tier-1 and Tier-2 input lead times in real time, flagging component bottlenecks weeks before an assembly line halts and automating purchase-order shifts to secondary domestic or regional suppliers.</li>
+<li><strong>Real-Time Container &amp; Port Telemetry:</strong> API-connected freight-visibility platforms combine vessel AIS tracking, port-congestion indices, and customs status feeds—allowing factory logistics managers to dynamically re-book space on alternative ports, split urgent shipments onto sea-air hybrids, or notify downstream buyers proactively before late-delivery penalties trigger.</li>
+<li><strong>Automated Rules-of-Origin &amp; ESG Compliance Engines:</strong> Because connector-economy exports face strict rules-of-origin audits and emerging border carbon and traceability mandates (such as the EU&#x27;s CBAM and supply-chain due diligence rules), digital bill-of-materials ledgers cut compliance overhead while preventing border holds that disproportionately penalize paper-bound SMEs.</li>
+</ol>
+<figure class="chart-card" id="chart-factory_shock_absorption_scenarios" data-chart-id="factory_shock_absorption_scenarios"><div class="chart-head"><h3 class="chart-title">Combining multi-corridor diversification with digital trade tools halves peak shock lead-time spikes</h3><p class="chart-sub">Illustrative Export Order-to-Cash Lead Time (Days) for an Emerging-Economy Factory During a Major Maritime Chokepoint Shock.</p></div><div class="chart-mount" data-chart-id="factory_shock_absorption_scenarios"></div><div class="chart-legend" id="legend-factory_shock_absorption_scenarios"></div><p class="chart-source">Illustrative H Heuristics factory-resilience model informed by UNCTAD Review of Maritime Transport (2024–2025), UN ESCAP 2025 digital trade-cost savings (11% global avg, up to 24% in Pacific Islands), and paperless customs clearance benchmarks. Not official forecasts.</p></figure>
+<p>As the modeled order-to-cash trajectories illustrate, geographic diversification without digital tools yields only partial relief during a major chokepoint crisis: factories still lose weeks to manual re-documentation and delayed letter-of-credit clearance. Combining multi-corridor buyer diversification with eBLs, digital single windows, and cloud ERP compresses peak shock lead times dramatically and accelerates return to normal working-capital velocity.</p></section>
+<section class="report-section" id="s6"><div class="section-kicker">Section 06</div><h2>A Five-Point Policy Playbook for Digitally Resilient Export Manufacturing</h2><p>To ensure that supply-chain diversification translates into durable <strong>Clean Economic Convergence</strong> rather than brittle, low-margin assembly, trade ministries, port authorities, and multilateral development banks should execute five coordinated priorities:</p>
+<ol>
+<li><strong>Enact UNCITRAL MLETR Legal Frameworks for Electronic Transferable Records:</strong> Parliaments and central banks should pass MLETR-aligned legislation recognizing eBLs, electronic promissory notes, and digital warehouse receipts as legally equivalent to paper—unlocking lower-cost working-capital finance for SME factories facing the $2.5 trillion trade finance gap.</li>
+<li><strong>Mandate Interoperable National Single Windows and Pre-Arrival Digital Clearance:</strong> Customs and port authorities should integrate all border agencies (tax, phytosanitary, standards, port security) onto one API-first digital single window with mandatory electronic pre-arrival filing—targeting the 11%–24% trade-cost savings documented by UN ESCAP and UNCTAD.</li>
+<li><strong>Negotiate Mutual Recognition of Cross-Border Paperless Trade Credentials:</strong> Regional blocs (ASEAN, AfCFTA, Mercosur, Pacific Alliance) should link national single windows through mutual recognition of electronic certificates of origin, e-phytosanitary permits, and trusted-trader (Authorized Economic Operator) status so connector-economy intermediate inputs flow seamlessly across borders.</li>
+<li><strong>Co-Finance SME Factory Digitalization Vouchers for Cloud ERP and Traceability:</strong> Industrial ministries and DFIs (IFC, ADB, AfDB, IDB) should pair export-credit guarantees with matching grants helping Tier-2 and Tier-3 domestic suppliers adopt cloud ERP, e-invoicing, and automated rules-of-origin/carbon reporting—preventing multinational buyers from dropping smaller local vendors during compliance tightenings.</li>
+<li><strong>Invest in Multi-Modal Corridor Redundancy Paired with Open Port Data:</strong> Governments should complement physical port, rail, and dry-port upgrades with mandatory open-data publication of vessel waiting times, container dwell times, and crane productivity—enabling factories and logistics platforms to route cargo dynamically whenever primary maritime lanes face climate or geopolitical disruption.</li>
+</ol>
+<p>In a world where maritime chokepoints and tariff realignments are recurring features rather than rare anomalies, digital trade infrastructure is no longer a back-office efficiency upgrade—it is the core shock absorber that keeps emerging-economy factories competitive, liquid, and connected to global growth.</p></section>
+
+
+    
+<section class="spillover-panel" id="spillovers" aria-label="Cross-Sector Digital Trade Spillovers">
+  <div class="spillover-head">
+    <h2>Cross-Sector Digital Trade &amp; Supply Chain Spillover Matrix</h2>
+    <p>How paperless borders, eBL legal reform, and factory-level cloud visibility compound resilience across working capital, export jobs, customs revenue, and decarbonization.</p>
+  </div>
+  <div class="spillover-grid">
+    <div class="spill-card">
+      <h4>SME Export Working Capital</h4>
+      <p>MLETR-aligned electronic bills of lading turn verified shipments into instant collateral, helping close the $2.5 trillion global trade finance gap for small factories.</p>
+    </div>
+    <div class="spill-card">
+      <h4>Port Dwell &amp; Freight Cost Relief</h4>
+      <p>Digital single windows and pre-arrival clearance cut average trade costs by 11% globally (up to 24% in Pacific Islands), offsetting longer rerouted maritime voyages.</p>
+    </div>
+    <div class="spill-card">
+      <h4>Connector-Economy Upgrading</h4>
+      <p>Automated rules-of-origin and cloud ERP tools let local Tier-2 and Tier-3 suppliers plug into diversified multinational value chains in Vietnam, Mexico, Morocco, and Poland.</p>
+    </div>
+    <div class="spill-card">
+      <h4>Customs Integrity &amp; Fiscal Revenue</h4>
+      <p>End-to-end electronic manifests reduce manual discretion, under-invoicing, and border leakage—strengthening sovereign trade tax collection during fiscal squeezes.</p>
+    </div>
+    <div class="spill-card">
+      <h4>Lower-Carbon Maritime Logistics</h4>
+      <p>Better port-call scheduling and real-time arrival telemetry curb congestion and the 25% speed surges that triple vessel bunker fuel burn during chokepoint crises.</p>
+    </div>
+    <div class="spill-card">
+      <h4>Manufacturing Employment Stability</h4>
+      <p>Shorter order-to-cash cycles and multi-corridor buyer access prevent abrupt factory layoffs when single export lanes face tariffs, drought, or geopolitical disruption.</p>
+    </div>
+  </div>
+</section>
+
+
+    <div class="attribution-box"><p class="attribution-note">Clean Economic Convergence (Clean Convergence) was originated by Hunter Hughes in H Heuristics Report No. 69 (November 26, 2026; DOI: 10.6084/m9.figshare.35136100). Polycrisis Resilience is a named compound concept originated by H Heuristics building on Edgar Morin&#x27;s polycrisis and C.S. Holling&#x27;s resilience. Digital Development Economics, Technology Diffusion Economics, and Development Multiplier Economics are core analytical frameworks applied in this report.</p></div>
+
+    
+<details class="refs-panel" id="references" open>
+  <summary>References &amp; Empirical Sources</summary>
+  <div class="refs-body">
+    <ol>
+      <li><strong>UNCTAD (2024 &amp; 2025).</strong> <em>Review of Maritime Transport 2024: Navigating Maritime Chokepoints</em> &amp; <em>Review of Maritime Transport 2025</em>. United Nations Conference on Trade and Development, Geneva. <a href="https://unctad.org/system/files/official-document/rmt2024_en.pdf" target="_blank" rel="noopener">rmt2024_en.pdf</a> | <a href="https://unctad.org/system/files/official-document/rmt2025_en.pdf" target="_blank" rel="noopener">rmt2025_en.pdf</a></li>
+      <li><strong>UN ESCAP &amp; UNCTAD (2025/2026).</strong> <em>UN Global Survey on Digital and Sustainable Trade Facilitation 2025</em> (170+ economies, 62 WTO TFA++ measures). United Nations Economic and Social Commission for Asia and the Pacific. <a href="https://www.unescap.org/sites/default/d8files/event-documents/UNTF%20Survey%202025%20Global%20ESCAP.pdf" target="_blank" rel="noopener">UNTF Survey 2025 Global ESCAP</a></li>
+      <li><strong>APEC Policy Support Unit (2025).</strong> <em>The Digital Transformation of Trade Facilitation in APEC</em>. Asia-Pacific Economic Cooperation Secretariat, Singapore. <a href="https://www.apec.org/apecapi/publication/getfile?publicationId=75b4b343-5f5f-40ef-885a-81d73bfc2081" target="_blank" rel="noopener">APEC Digital Trade Facilitation 2025</a></li>
+      <li><strong>World Trade Organization &amp; Partners (2025).</strong> <em>Global Value Chain Development Report 2025</em>. WTO, Geneva. <a href="https://www.wto.org/english/res_e/booksp_e/gvcreport2025_e.pdf" target="_blank" rel="noopener">gvcreport2025_e.pdf</a></li>
+      <li><strong>World Bank (2023).</strong> <em>Connecting to Compete 2023: Trade Logistics in an Uncertain Global Economy (Logistics Performance Index)</em>. World Bank Group, Washington, DC.</li>
+      <li><strong>Asia Competitiveness Institute, National University of Singapore (2026).</strong> <em>How Export Controls Reshape China's Outward FDI</em> (Connector Economies Evidence: Vietnam, Poland, Mexico, Morocco, Indonesia). <a href="https://lkyspp.nus.edu.sg/docs/default-source/aci/acirp202617.pdf" target="_blank" rel="noopener">acirp202617.pdf</a></li>
+      <li><strong>Asian Development Bank (ADB) &amp; UNCITRAL.</strong> <em>Trade Finance Gaps, Growth, and Jobs Survey</em> ($2.5 trillion global trade finance gap) &amp; <em>UNCITRAL Model Law on Electronic Transferable Records (MLETR)</em>.</li>
+      <li><strong>Hughes, H. (2026).</strong> <em>Clean Economic Convergence</em> (H Heuristics Report No. 69, November 26, 2026; DOI: <code>10.6084/m9.figshare.35136100</code>) and <em>Polycrisis Resilience</em> analytical framework. H Heuristics Research, United States.</li>
+    </ol>
+  </div>
+</details>
+
+
+    
+<section class="metadata-panel" id="metadata" aria-label="Document Metadata">
+  <div class="metadata-head">Document Metadata</div>
+  <div class="metadata-grid">
+    <div class="meta-item"><span class="meta-key">Published</span><span class="meta-val">December 21, 2026</span></div>
+    <div class="meta-item"><span class="meta-key">Author</span><span class="meta-val">Hunter Hughes, Founder, H Heuristics</span></div>
+    <div class="meta-item"><span class="meta-key">Organization</span><span class="meta-val">H Heuristics · United States</span></div>
+    <div class="meta-item"><span class="meta-key">Category</span><span class="meta-val">Trade Infrastructure, Supply Chains &amp; Digital Resilience</span></div>
+    <div class="meta-item"><span class="meta-key">Length / Reading Time</span><span class="meta-val">2,186 words · ~10 min read</span></div>
+    <div class="meta-item"><span class="meta-key">Canonical URL</span><span class="meta-val"><a href="https://digitalreports.hheuristics.com/reports/supply-chain-diversification-digital-trade-tools-emerging-economy-factories/" target="_blank" rel="noopener">https://digitalreports.hheuristics.com/reports/supply-chain-diversification-digital-trade-tools-emerging-economy-factories/</a></span></div>
+    <div class="meta-item"><span class="meta-key">Access / License</span><span class="meta-val">Open Access · CC BY 4.0</span></div>
+    <div class="meta-item"><span class="meta-key">Keywords</span><span class="meta-val">supply chain diversification, digital trade facilitation, connector economies, electronic bill of lading, UNCITRAL MLETR, UNCTAD Review of Maritime Transport, World Bank Logistics Performance Index, trade finance gap, emerging economy manufacturing, polycrisis resilience</span></div>
+    <div class="meta-item"><span class="meta-key">Last Built</span><span class="meta-val">2026-12-21 13:11</span></div>
+  </div>
+</section>
+
+  </div>
+</div>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <div class="footer-brand">H Heuristics</div>
+      <ul class="footer-links">
+        <li><a href="https://hheuristics.com" target="_blank" rel="noopener">hheuristics.com</a></li>
+        <li><a href="https://globaloutlook.hheuristics.com" target="_blank" rel="noopener">globaloutlook.hheuristics.com</a></li>
+        <li><a href="https://digitalreports.hheuristics.com" target="_blank" rel="noopener">digitalreports.hheuristics.com</a></li>
+      </ul>
+    </div>
+    <div class="footer-note">
+      H Heuristics is an independent economics and strategy research practice based in the United States. Digital reports are published for institutional clients and professional readers. Nothing herein constitutes investment advice or an offer to buy or sell any security.
+    </div>
+  </div>
+</footer>
+
+<script id="charts-data" type="application/json">{"digital_trade_facilitation_2025": {"type": "bar", "title": "Global paperless trade and SME facilitation still trail APEC digital leaders by 11–27 points", "subtitle": "Implementation Rate (%) Across Core, Paperless, and SME/Sustainable Trade Facilitation Dimensions (2025).", "source": "UN Global Survey on Digital and Sustainable Trade Facilitation 2025 (UN ESCAP / UNCTAD, 170+ economies) and APEC, The Digital Transformation of Trade Facilitation in APEC (2025).", "yLabel": "Implementation Rate (%)", "yUnit": "%", "labels": ["Core Trade Facilitation (31 Measures)", "Paperless Trade & Digitalization", "SME & Sustainable Trade Facilitation"], "series": [{"name": "Global Average (2025, %)", "color": "#64748B", "values": [70.4, 62.0, 57.0]}, {"name": "APEC Regional Benchmark (2025, %)", "color": "#0F4C81", "values": [87.0, 89.0, 68.0]}]}, "factory_shock_absorption_scenarios": {"type": "line", "title": "Combining multi-corridor diversification with digital trade tools halves peak shock lead-time spikes", "subtitle": "Illustrative Export Order-to-Cash Lead Time (Days) for an Emerging-Economy Factory During a Major Maritime Chokepoint Shock.", "source": "Illustrative H Heuristics factory-resilience model informed by UNCTAD Review of Maritime Transport (2024–2025), UN ESCAP 2025 digital trade-cost savings (11% global avg, up to 24% in Pacific Islands), and paperless customs clearance benchmarks. Not official forecasts.", "yLabel": "Order-to-Cash Lead Time (Days)", "yUnit": " days", "labels": ["Pre-Shock Baseline", "Shock Month 1", "Shock Month 3", "Shock Month 6", "Post-Shock Normal"], "series": [{"name": "Paper Customs + Single-Corridor Buyer (No Digital Visibility)", "color": "#8B1E2D", "values": [32, 64, 58, 52, 36], "dashed": true}, {"name": "Diversified Buyers Only (Manual Paper Docs & Trade Finance)", "color": "#B45309", "values": [30, 52, 46, 40, 31]}, {"name": "Digital Trade Stack (eBL + Single Window + Cloud ERP)", "color": "#0F4C81", "values": [22, 33, 27, 24, 21]}]}}</script>
+
+<script>
+(function(){
+  const root = document.documentElement;
+  const toggle = document.getElementById('modeToggle');
+  const saved = localStorage.getItem('hh:mode');
+  if (saved === 'dark') root.classList.add('dark-mode');
+
+  toggle.addEventListener('click', function(){
+    root.classList.toggle('dark-mode');
+    localStorage.setItem('hh:mode', root.classList.contains('dark-mode') ? 'dark' : 'paper');
+  });
+
+  // Progress bar
+  function updateProgress(){
+    const win = window;
+    const doc = document.documentElement;
+    const top = win.pageYOffset || doc.scrollTop;
+    const height = doc.scrollHeight - doc.clientHeight;
+    const pct = height ? Math.min(100, Math.max(0, (top / height) * 100)) : 0;
+    const bar = document.getElementById('progressBar');
+    const railFill = document.getElementById('railFill');
+    const railPct = document.getElementById('railProgress');
+    if (bar) bar.style.width = pct + '%';
+    if (railFill) railFill.style.width = pct + '%';
+    if (railPct) railPct.textContent = Math.round(pct) + '%';
+  }
+  window.addEventListener('scroll', updateProgress, {passive:true});
+  window.addEventListener('resize', updateProgress);
+  updateProgress();
+
+  // Scroll spy
+  const observer = new IntersectionObserver((entries)=>{
+    entries.forEach(entry=>{
+      if (entry.isIntersecting){
+        const id = entry.target.getAttribute('id');
+        if (!id) return;
+        document.querySelectorAll('.contents-nav a').forEach(a=>{
+          a.classList.toggle('active', a.getAttribute('href') === '#'+id);
+        });
+      }
+    });
+  }, {rootMargin: '-15% 0% -60% 0%', threshold: 0});
+
+  document.querySelectorAll('.report-section').forEach(sec=>{
+    if (sec.id) observer.observe(sec);
+  });
+
+  // Mobile contents toggle
+  const head = document.getElementById('contentsHead');
+  const nav = document.getElementById('contentsNav');
+  if (head && nav){
+    head.addEventListener('click', function(){
+      const open = nav.classList.toggle('open');
+      head.classList.toggle('open', open);
+      head.setAttribute('aria-expanded', open);
+    });
+  }
+
+  // Charts — Interactive publication-grade inline SVG renderer (zero external deps)
+  const dataEl = document.getElementById('charts-data');
+  let rawCharts = {};
+  try { rawCharts = dataEl ? JSON.parse(dataEl.textContent || '{}') : {}; } catch(e){ rawCharts = {}; }
+  const chartsList = Array.isArray(rawCharts)
+    ? rawCharts
+    : Object.entries(rawCharts).map(([id, cfg]) => Object.assign({id}, cfg));
+
+  function getPalette(){
+    const s = getComputedStyle(root);
+    return {
+      primary: s.getPropertyValue('--accent').trim() || '#8B1E2D',
+      secondary: s.getPropertyValue('--accent-2').trim() || '#0F4C5C',
+      tertiary: s.getPropertyValue('--accent-3').trim() || '#B57B2B',
+      muted: s.getPropertyValue('--ink-muted').trim() || '#6E7681',
+      ink: s.getPropertyValue('--ink').trim() || '#14181F',
+      surface: s.getPropertyValue('--bg-surface').trim() || '#FFFFFF',
+      grid: s.getPropertyValue('--rule').trim() || '#D8D3C8'
+    };
+  }
+
+  function fmtVal(n, unit){
+    const d = Number.isInteger(n) ? 0 : (Math.abs(n) < 10 ? 1 : 0);
+    const str = n.toLocaleString(undefined, {minimumFractionDigits: d, maximumFractionDigits: Math.max(d, 1)});
+    if (unit === '%') return str + '%';
+    if (unit === '$') return '$' + str;
+    return unit ? str + ' ' + unit : str;
+  }
+
+  function wrapLabel(text, maxChars){
+    const words = String(text).split(/\s+/);
+    const lines = [];
+    let cur = '';
+    words.forEach(w => {
+      if ((cur + ' ' + w).trim().length > maxChars && cur){
+        lines.push(cur);
+        cur = w;
+      } else {
+        cur = (cur + ' ' + w).trim();
+      }
+    });
+    if (cur) lines.push(cur);
+    return lines.slice(0, 4);
+  }
+
+  function renderChartCard(chart, activeScenario){
+    const mount = document.querySelector('.chart-mount[data-chart-id="'+chart.id+'"]');
+    if (!mount) return;
+    const palette = getPalette();
+    const svgNS = 'http://www.w3.org/2000/svg';
+    mount.innerHTML = '';
+
+    // Tooltip
+    const tooltip = document.createElement('div');
+    tooltip.className = 'tooltip';
+    mount.appendChild(tooltip);
+
+    const series = (activeScenario && chart.scenarios && chart.scenarios[activeScenario])
+      ? chart.scenarios[activeScenario].series
+      : (chart.series || []);
+    const labels = chart.labels || chart.categories || [];
+    const unit = chart.yUnit || '';
+
+    const containerW = Math.max(320, mount.getBoundingClientRect().width || 680);
+    const width = Math.min(760, Math.max(460, containerW));
+    const height = chart.type === 'line' ? 320 : 356;
+    const pad = {top: 22, right: chart.type === 'line' ? 36 : 24, bottom: chart.type === 'line' ? 48 : 74, left: 54};
+    const innerW = width - pad.left - pad.right;
+    const innerH = height - pad.top - pad.bottom;
+
+    const svg = document.createElementNS(svgNS, 'svg');
+    svg.setAttribute('viewBox', '0 0 '+width+' '+height);
+    svg.setAttribute('preserveAspectRatio', 'xMidYMid meet');
+    svg.className = 'chart-svg';
+    svg.style.width = '100%';
+    svg.style.height = 'auto';
+    svg.style.display = 'block';
+    mount.appendChild(svg);
+
+    const g = document.createElementNS(svgNS, 'g');
+    g.setAttribute('transform', 'translate('+pad.left+','+pad.top+')');
+    svg.appendChild(g);
+
+    const showTip = (e, html) => {
+      tooltip.textContent = html;
+      tooltip.classList.add('show');
+      const r = mount.getBoundingClientRect();
+      const tx = Math.min(r.width - 140, Math.max(60, e.clientX - r.left));
+      const ty = Math.max(24, e.clientY - r.top - 12);
+      tooltip.style.left = tx + 'px';
+      tooltip.style.top = ty + 'px';
+    };
+    const hideTip = () => tooltip.classList.remove('show');
+
+    // Compute Y range
+    let allVals = [];
+    if (chart.type === 'stacked_bar'){
+      const sums = labels.map((_, i) => series.reduce((acc, s) => acc + (Number(s.values[i]) || 0), 0));
+      allVals = [0, ...sums];
+    } else {
+      series.forEach(s => (s.values || []).forEach(v => allVals.push(Number(v) || 0)));
+    }
+    const rawMin = Math.min(...allVals);
+    const rawMax = Math.max(...allVals, 1);
+    const yMin = chart.type === 'line' && rawMin > 60 ? Math.floor(rawMin * 0.9 / 10) * 10 : Math.min(0, rawMin);
+    const yMax = Math.ceil((rawMax * 1.12) / (rawMax > 20 ? 5 : 1)) * (rawMax > 20 ? 5 : 1);
+    const yScale = y => innerH - ((y - yMin) / Math.max(1e-6, yMax - yMin)) * innerH;
+
+    // Horizontal gridlines & Y ticks
+    const tickCount = 5;
+    for (let i = 0; i <= tickCount; i++){
+      const t = yMin + (yMax - yMin) * (i / tickCount);
+      const y = yScale(t);
+      const line = document.createElementNS(svgNS, 'line');
+      line.setAttribute('x1', 0); line.setAttribute('x2', innerW);
+      line.setAttribute('y1', y); line.setAttribute('y2', y);
+      line.setAttribute('stroke', i === 0 ? palette.muted : palette.grid);
+      line.setAttribute('stroke-width', i === 0 ? '1.2' : '0.8');
+      line.setAttribute('stroke-dasharray', i === 0 ? '' : '2,3');
+      g.appendChild(line);
+
+      const txt = document.createElementNS(svgNS, 'text');
+      txt.setAttribute('x', -10); txt.setAttribute('y', y + 4);
+      txt.setAttribute('text-anchor', 'end');
+      txt.setAttribute('fill', palette.muted);
+      txt.setAttribute('font-family', 'IBM Plex Mono, monospace');
+      txt.setAttribute('font-size', '10.5');
+      txt.textContent = fmtVal(Math.round(t * 10) / 10, unit);
+      g.appendChild(txt);
+    }
+
+    const fallbackColors = [palette.secondary, palette.primary, palette.tertiary, palette.muted];
+
+    if (chart.type === 'line'){
+      const xStep = labels.length > 1 ? innerW / (labels.length - 1) : innerW;
+      const xScale = i => i * xStep;
+
+      labels.forEach((lab, i) => {
+        const tx = xScale(i);
+        const txt = document.createElementNS(svgNS, 'text');
+        txt.setAttribute('x', tx); txt.setAttribute('y', innerH + 22);
+        txt.setAttribute('text-anchor', 'middle');
+        txt.setAttribute('fill', palette.muted);
+        txt.setAttribute('font-family', 'IBM Plex Mono, monospace');
+        txt.setAttribute('font-size', '10.5');
+        txt.textContent = lab;
+        g.appendChild(txt);
+      });
+
+      series.forEach((s, si) => {
+        const color = s.color || fallbackColors[si % fallbackColors.length];
+        const vals = s.values || [];
+        let d = '';
+        vals.forEach((v, i) => {
+          d += (i === 0 ? 'M' : 'L') + xScale(i).toFixed(1) + ' ' + yScale(v).toFixed(1) + ' ';
+        });
+        const path = document.createElementNS(svgNS, 'path');
+        path.setAttribute('d', d);
+        path.setAttribute('fill', 'none');
+        path.setAttribute('stroke', color);
+        path.setAttribute('stroke-width', s.dashed ? '2' : '2.6');
+        if (s.dashed) path.setAttribute('stroke-dasharray', '6,4');
+        path.setAttribute('stroke-linecap', 'round');
+        path.setAttribute('stroke-linejoin', 'round');
+        g.appendChild(path);
+
+        vals.forEach((v, i) => {
+          const cx = xScale(i), cy = yScale(v);
+          const circle = document.createElementNS(svgNS, 'circle');
+          circle.setAttribute('cx', cx); circle.setAttribute('cy', cy);
+          circle.setAttribute('r', '4');
+          circle.setAttribute('fill', color);
+          circle.setAttribute('stroke', palette.surface);
+          circle.setAttribute('stroke-width', '1.6');
+          circle.style.cursor = 'pointer';
+          circle.addEventListener('mouseenter', e => {
+            circle.setAttribute('r', '6');
+            showTip(e, s.name + ' (' + labels[i] + '): ' + fmtVal(v, unit));
+          });
+          circle.addEventListener('mousemove', e => showTip(e, s.name + ' (' + labels[i] + '): ' + fmtVal(v, unit)));
+          circle.addEventListener('mouseleave', () => { circle.setAttribute('r', '4'); hideTip(); });
+          g.appendChild(circle);
+        });
+      });
+    } else if (chart.type === 'stacked_bar'){
+      const slotW = innerW / Math.max(1, labels.length);
+      const bw = Math.min(72, slotW * 0.56);
+      const bottoms = labels.map(() => 0);
+
+      series.forEach((s, si) => {
+        const color = s.color || fallbackColors[si % fallbackColors.length];
+        (s.values || []).forEach((v, i) => {
+          const val = Number(v) || 0;
+          if (val <= 0) return;
+          const x = i * slotW + (slotW - bw) / 2;
+          const yTop = yScale(bottoms[i] + val);
+          const yBot = yScale(bottoms[i]);
+          const h = Math.max(0, yBot - yTop);
+          const rect = document.createElementNS(svgNS, 'rect');
+          rect.setAttribute('x', x); rect.setAttribute('y', yTop);
+          rect.setAttribute('width', bw); rect.setAttribute('height', h);
+          rect.setAttribute('fill', color);
+          rect.setAttribute('rx', '1');
+          rect.style.cursor = 'pointer';
+          rect.addEventListener('mouseenter', e => {
+            rect.setAttribute('opacity', '0.85');
+            showTip(e, labels[i] + ' · ' + s.name + ': ' + fmtVal(val, unit));
+          });
+          rect.addEventListener('mousemove', e => showTip(e, labels[i] + ' · ' + s.name + ': ' + fmtVal(val, unit)));
+          rect.addEventListener('mouseleave', () => { rect.setAttribute('opacity', '1'); hideTip(); });
+          g.appendChild(rect);
+          bottoms[i] += val;
+        });
+      });
+
+      labels.forEach((lab, i) => {
+        const cx = i * slotW + slotW / 2;
+        const tot = document.createElementNS(svgNS, 'text');
+        tot.setAttribute('x', cx); tot.setAttribute('y', yScale(bottoms[i]) - 7);
+        tot.setAttribute('text-anchor', 'middle');
+        tot.setAttribute('fill', palette.ink);
+        tot.setAttribute('font-family', 'IBM Plex Mono, monospace');
+        tot.setAttribute('font-size', '11');
+        tot.setAttribute('font-weight', '600');
+        tot.textContent = fmtVal(Math.round(bottoms[i] * 10) / 10, unit);
+        g.appendChild(tot);
+
+        wrapLabel(lab, 16).forEach((ln, li) => {
+          const t = document.createElementNS(svgNS, 'text');
+          t.setAttribute('x', cx); t.setAttribute('y', innerH + 18 + li * 13);
+          t.setAttribute('text-anchor', 'middle');
+          t.setAttribute('fill', palette.muted);
+          t.setAttribute('font-family', 'Inter, sans-serif');
+          t.setAttribute('font-size', '10.5');
+          t.textContent = ln;
+          g.appendChild(t);
+        });
+      });
+    } else if (chart.type === 'bar'){
+      const slotW = innerW / Math.max(1, labels.length);
+      const groupW = Math.min(82, slotW * 0.68);
+      const bw = groupW / Math.max(1, series.length);
+
+      series.forEach((s, si) => {
+        const color = s.color || fallbackColors[si % fallbackColors.length];
+        (s.values || []).forEach((v, i) => {
+          const val = Number(v) || 0;
+          const x = i * slotW + (slotW - groupW) / 2 + si * bw + 1;
+          const yTop = yScale(val);
+          const h = Math.max(0, yScale(0) - yTop);
+          const rect = document.createElementNS(svgNS, 'rect');
+          rect.setAttribute('x', x); rect.setAttribute('y', yTop);
+          rect.setAttribute('width', Math.max(6, bw - 2)); rect.setAttribute('height', h);
+          rect.setAttribute('fill', color);
+          rect.setAttribute('rx', '1');
+          rect.style.cursor = 'pointer';
+          rect.addEventListener('mouseenter', e => {
+            rect.setAttribute('opacity', '0.85');
+            showTip(e, labels[i] + ' · ' + s.name + ': ' + fmtVal(val, unit));
+          });
+          rect.addEventListener('mousemove', e => showTip(e, labels[i] + ' · ' + s.name + ': ' + fmtVal(val, unit)));
+          rect.addEventListener('mouseleave', () => { rect.setAttribute('opacity', '1'); hideTip(); });
+          g.appendChild(rect);
+
+          const vl = document.createElementNS(svgNS, 'text');
+          vl.setAttribute('x', x + Math.max(6, bw - 2) / 2); vl.setAttribute('y', yTop - 5);
+          vl.setAttribute('text-anchor', 'middle');
+          vl.setAttribute('fill', palette.ink);
+          vl.setAttribute('font-family', 'IBM Plex Mono, monospace');
+          vl.setAttribute('font-size', '9.5');
+          vl.textContent = fmtVal(val, unit);
+          g.appendChild(vl);
+        });
+      });
+
+      labels.forEach((lab, i) => {
+        const cx = i * slotW + slotW / 2;
+        wrapLabel(lab, 17).forEach((ln, li) => {
+          const t = document.createElementNS(svgNS, 'text');
+          t.setAttribute('x', cx); t.setAttribute('y', innerH + 18 + li * 13);
+          t.setAttribute('text-anchor', 'middle');
+          t.setAttribute('fill', palette.muted);
+          t.setAttribute('font-family', 'Inter, sans-serif');
+          t.setAttribute('font-size', '10.2');
+          t.textContent = ln;
+          g.appendChild(t);
+        });
+      });
+    }
+
+    // Legend below SVG inside mount
+    const card = mount.closest('.chart-card');
+    const legendEl = card ? card.querySelector('.chart-legend') : null;
+    if (legendEl){
+      legendEl.innerHTML = series.map((s, si) => {
+        const c = s.color || fallbackColors[si % fallbackColors.length];
+        return '<span class="legend-item"><span class="legend-dot" style="background:' + c + '"></span>' + s.name + '</span>';
+      }).join('');
+    }
+  }
+
+  function renderAllCharts(){
+    chartsList.forEach(chart => {
+      const card = document.querySelector('.chart-card[data-chart-id="'+chart.id+'"]');
+      const activeBtn = card ? card.querySelector('.scenario-btn.active') : null;
+      const scenarioKey = activeBtn ? activeBtn.getAttribute('data-scenario') : '';
+      renderChartCard(chart, scenarioKey === 'all' ? '' : scenarioKey);
+    });
+  }
+
+  // Wire scenario buttons on cards
+  document.querySelectorAll('.chart-card .scenario-btn').forEach(btn => {
+    btn.addEventListener('click', function(){
+      const card = this.closest('.chart-card');
+      if (!card) return;
+      card.querySelectorAll('.scenario-btn').forEach(b => b.classList.remove('active'));
+      this.classList.add('active');
+      const id = card.getAttribute('data-chart-id');
+      const chart = chartsList.find(c => c.id === id);
+      const key = this.getAttribute('data-scenario');
+      if (chart) renderChartCard(chart, key === 'all' ? '' : key);
+    });
+  });
+
+  renderAllCharts();
+  let resizeTimer;
+  window.addEventListener('resize', () => {
+    clearTimeout(resizeTimer);
+    resizeTimer = setTimeout(renderAllCharts, 180);
+  });
+})();
+</script>
+</body>
+</html>
