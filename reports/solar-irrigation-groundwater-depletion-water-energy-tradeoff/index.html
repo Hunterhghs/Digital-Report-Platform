@@ -1,0 +1,1605 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Solar Irrigation, Groundwater Depletion, and the Water-Energy Tradeoff | H Heuristics Digital Reports</title>
+<meta name="description" content="Solar-powered irrigation pumps are one of the fastest-scaling clean technologies in rural development: India&#x27;s PM-KUSUM program alone had installed 1.19 million standalone solar pumps and solarised over 1.72 million grid-connected pumps by September 2026. By replacing costly diesel and unreliable night-time power with zero-marginal-cost daytime electricity, cheap pumps lift smallholder yields and incomes immediately. Yet in water-stressed basins—where global aquifer declines have accelerated in 30% of monitored systems and Punjab&#x27;s extraction exceeds recharge by over 150%—free sunshine removes the last economic brake on pumping. Turning solar irrigation into durable resilience requires pricing the opportunity cost of water through grid feed-in buybacks, feeder-level caps, and strict hydro-geological zoning.">
+<meta name="author" content="Hunter Hughes, Founder, H Heuristics">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;700&family=Inter:wght@400;500;600;700;800&family=Source+Serif+4:ital,opsz,wght@0,18..72,400;0,18..72,500;0,18..72,600;0,18..72,700;1,18..72,400&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg-paper: #FAF8F4;
+  --bg-surface: #FFFFFF;
+  --bg-tint: #F2EFE9;
+  --ink: #14181F;
+  --ink-secondary: #4A5568;
+  --ink-muted: #6E7681;
+  --rule: #D8D3C8;
+  --accent: #8B1E2D;
+  --accent-2: #0F4C5C;
+  --accent-3: #B57B2B;
+  --accent-soft: #F6ECEE;
+  --radius: 4px;
+  --shadow: 0 1px 3px rgba(20,24,31,0.06), 0 1px 2px rgba(20,24,31,0.04);
+  --shadow-lg: 0 8px 24px rgba(20,24,31,0.08);
+  --max-width: 1200px;
+  --rail-width: 240px;
+  --reading-measure: 68ch;
+  --top-strip: 4px;
+}
+
+html { box-sizing: border-box; height: 100%; }
+*, *::before, *::after { box-sizing: inherit; }
+
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg-paper);
+  color: var(--ink);
+  font-family: "Source Serif 4", Georgia, "Times New Roman", Times, serif;
+  font-size: 17px;
+  line-height: 1.72;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+:root.dark-mode, body.dark-mode {
+  --bg-paper: #0B0C0F;
+  --bg-surface: #111318;
+  --bg-tint: #181A20;
+  --ink: #F2EFE9;
+  --ink-secondary: #B9BFC9;
+  --ink-muted: #8A909A;
+  --rule: #2A2D35;
+  --accent: #C46A7A;
+  --accent-2: #5FA8B8;
+  --accent-3: #D9A45E;
+  --accent-soft: #2A1A20;
+}
+
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+/* Top strip */
+.top-strip {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  height: var(--top-strip);
+  background: var(--accent);
+  z-index: 1000;
+}
+
+/* Header */
+.site-header {
+  position: sticky;
+  top: var(--top-strip);
+  z-index: 900;
+  background: var(--bg-surface);
+  border-bottom: 1px solid var(--rule);
+}
+
+.header-inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 10px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.brand {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ink);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.brand-mark {
+  width: 16px; height: 16px;
+  background: var(--accent);
+  border-radius: 2px;
+}
+
+.report-meta {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ink-secondary);
+  white-space: nowrap;
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.reading-pill {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-secondary);
+  padding: 4px 10px;
+  border: 1px solid var(--rule);
+  border-radius: 999px;
+  background: var(--bg-surface);
+}
+
+.btn-print {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-secondary);
+  padding: 4px 10px;
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  background: var(--bg-surface);
+  cursor: pointer;
+}
+.btn-print:hover { border-color: var(--ink); color: var(--ink); }
+
+.mode-toggle {
+  width: 32px; height: 32px;
+  border: 1px solid var(--rule);
+  border-radius: 50%;
+  background: var(--bg-surface);
+  cursor: pointer;
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0;
+}
+.mode-toggle svg { width: 14px; height: 14px; fill: var(--ink-secondary); }
+
+.progress-wrap {
+  position: relative;
+  height: 3px;
+  background: var(--rule);
+  width: 100%;
+}
+.progress-bar {
+  position: absolute;
+  top: 0; left: 0;
+  height: 100%;
+  background: var(--accent);
+  width: 0%;
+  transform-origin: left;
+}
+
+/* Hero */
+.hero {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 56px 20px 40px;
+}
+
+.eyebrow {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin: 0 0 6px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.report-id {
+  font-family: IBM Plex Mono, monospace;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--ink-secondary);
+  background: var(--bg-tint);
+  padding: 2px 8px;
+  border-radius: 3px;
+  border: 1px solid var(--rule);
+}
+
+h1 {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: clamp(30px, 5vw, 44px);
+  font-weight: 700;
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+  margin: 10px 0 14px;
+}
+
+.subtitle {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: clamp(18px, 2.5vw, 24px);
+  font-style: italic;
+  font-weight: 500;
+  line-height: 1.4;
+  color: var(--ink-secondary);
+  margin: 0 0 18px;
+}
+
+.dek {
+  font-size: 18px;
+  line-height: 1.55;
+  color: var(--ink-secondary);
+  margin: 0 0 22px;
+  max-width: var(--reading-measure);
+}
+
+.hero-meta {
+  display: flex;
+  align-items: baseline;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+
+.author-line {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ink);
+  letter-spacing: 0.02em;
+}
+
+.date-line, .doi-badge {
+  font-family: IBM Plex Mono, monospace;
+  font-size: 11px;
+  color: var(--ink-muted);
+}
+
+.doi-badge {
+  font-weight: 700;
+  color: var(--accent-2);
+  border: 1px solid var(--rule);
+  padding: 2px 8px;
+  border-radius: 3px;
+  background: var(--bg-surface);
+}
+
+.keywords {
+  margin-top: 16px;
+  padding-top: 16px;
+  border-top: 1px solid var(--rule);
+}
+
+.keywords-label {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  display: block;
+  margin-bottom: 6px;
+}
+
+.keyword-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  list-style: none;
+  margin: 0; padding: 0;
+}
+
+.keyword-list li {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-secondary);
+  border: 1px solid var(--rule);
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: var(--bg-surface);
+}
+
+.hero-rule {
+  border: none;
+  border-top: 1px solid var(--rule);
+  margin: 28px 0;
+}
+
+/* Intro Band (KPI Strip + Takeaways aligned with Hero & Shell) */
+.intro-band {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* KPI Strip */
+.kpi-strip {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin-bottom: 32px;
+}
+
+.kpi-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  padding: 18px 16px;
+}
+
+.kpi-label {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  display: block;
+  margin-bottom: 6px;
+}
+
+.kpi-value {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 1.1;
+  color: var(--ink);
+  letter-spacing: -0.02em;
+  display: block;
+}
+
+.kpi-unit {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--ink-secondary);
+  display: block;
+  margin-top: 2px;
+}
+
+.kpi-source {
+  font-family: IBM Plex Mono, monospace;
+  font-size: 9px;
+  color: var(--ink-muted);
+  margin-top: 8px;
+  line-height: 1.4;
+}
+
+/* Takeaways */
+.takeaways {
+  background: var(--bg-surface);
+  border: 1px solid var(--rule);
+  border-left: 4px solid var(--accent);
+  border-radius: 0 var(--radius) var(--radius) 0;
+  padding: 24px;
+  margin-bottom: 32px;
+}
+
+.takeaways-head {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin: 0 0 16px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.takeaways-list {
+  list-style: none;
+  margin: 0; padding: 0;
+  counter-reset: takeaway;
+}
+
+.takeaways-list li {
+  counter-increment: takeaway;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--rule);
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+}
+
+.takeaways-list li:last-child { border-bottom: none; }
+
+.takeaway-num {
+  font-family: IBM Plex Mono, monospace;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--ink-muted);
+  min-width: 20px;
+}
+
+.takeaway-text {
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--ink-secondary);
+}
+
+/* Layout */
+.shell {
+  max-width: 1360px;
+  margin: 0 auto;
+  padding: 0 24px 80px;
+  display: grid;
+  grid-template-columns: var(--rail-width) minmax(0, 760px) var(--rail-width);
+  justify-content: center;
+  gap: 36px;
+  align-items: start;
+}
+
+@media (max-width: 1180px) {
+  .shell {
+    max-width: var(--max-width);
+    grid-template-columns: var(--rail-width) minmax(0, 1fr);
+  }
+}
+
+.main {
+  min-width: 0;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.prose {
+  max-width: var(--reading-measure);
+}
+
+.full-bleed {
+  max-width: 100%;
+}
+
+/* Rail */
+.contents-rail {
+  position: sticky;
+  top: calc(var(--top-strip) + 90px);
+  height: fit-content;
+}
+
+.contents-head {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  margin: 0 0 14px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--rule);
+}
+
+.contents-nav {
+  list-style: none; margin: 0; padding: 0;
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.contents-nav li { margin-bottom: 8px; }
+.contents-nav a {
+  color: var(--ink-secondary);
+  text-decoration: none;
+  border-left: 2px solid transparent;
+  padding-left: 8px;
+  display: block;
+}
+.contents-nav a:hover { color: var(--ink); }
+.contents-nav a.active {
+  color: var(--accent);
+  border-left-color: var(--accent);
+  font-weight: 600;
+}
+
+.contents-foot {
+  margin-top: 24px;
+  padding-top: 16px;
+  border-top: 1px solid var(--rule);
+}
+
+.progress-pill {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent);
+  display: block;
+  margin-bottom: 6px;
+}
+
+.progress-meter {
+  height: 6px;
+  background: var(--rule);
+  border-radius: 3px;
+  overflow: hidden;
+}
+.progress-fill {
+  height: 100%;
+  background: var(--accent);
+  width: 0%;
+}
+
+/* Sections */
+.report-section {
+  margin-bottom: 56px;
+  scroll-margin-top: 110px;
+}
+
+.section-head {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.section-kicker {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+}
+
+h2 {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: clamp(24px, 3vw, 32px);
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+  margin: 0;
+}
+
+h3 {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 19px;
+  font-weight: 600;
+  line-height: 1.35;
+  color: var(--ink);
+  margin: 26px 0 10px;
+}
+
+p { margin: 0 0 18px; }
+p:last-child { margin-bottom: 0; }
+
+.drop-cap::first-letter {
+  float: left;
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 52px;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--accent);
+  padding: 4px 10px 2px 0;
+  margin-right: 8px;
+}
+
+/* Pull quote */
+.pull-quote {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 22px;
+  font-style: italic;
+  font-weight: 500;
+  line-height: 1.4;
+  color: var(--ink);
+  border-left: 3px solid var(--accent);
+  padding-left: 18px;
+  margin: 30px 0;
+  max-width: var(--reading-measure);
+}
+
+.pull-quote cite {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-style: normal;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  display: block;
+  margin-top: 8px;
+}
+
+/* Callout */
+.callout {
+  background: var(--bg-tint);
+  border: 1px solid var(--rule);
+  border-left: 4px solid var(--accent-2);
+  border-radius: var(--radius);
+  padding: 18px 22px;
+  margin: 28px 0;
+  font-size: 15px;
+  line-height: 1.55;
+  color: var(--ink-secondary);
+}
+
+/* Tables */
+.data-table-wrap {
+  overflow-x: auto;
+  margin: 24px 0;
+}
+
+.data-table {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 13px;
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.data-table th {
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  font-size: 10px;
+  color: var(--ink-muted);
+  padding: 10px 12px;
+  border-bottom: 2px solid var(--ink);
+  background: var(--bg-tint);
+}
+
+.data-table td {
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--rule);
+  color: var(--ink);
+}
+
+.data-table tr:nth-child(even) td { background: var(--bg-paper); }
+.data-table tr:hover td { background: var(--accent-soft); }
+
+.tnum { font-variant-numeric: tabular-nums; }
+
+/* Charts */
+.chart-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  padding: 22px;
+  margin: 30px 0;
+  page-break-inside: avoid;
+}
+
+.chart-head {
+  margin-bottom: 14px;
+}
+
+.chart-title {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--ink);
+  margin: 0 0 4px;
+}
+
+.chart-sub {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 12px;
+  color: var(--ink-secondary);
+  margin: 0;
+}
+
+.chart-scenarios {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 14px;
+  flex-wrap: wrap;
+}
+
+.scenario-btn {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-secondary);
+  background: var(--bg-surface);
+  border: 1px solid var(--rule);
+  border-radius: 999px;
+  padding: 4px 12px;
+  cursor: pointer;
+}
+.scenario-btn.active {
+  background: var(--accent);
+  color: #fff;
+  border-color: var(--accent);
+}
+.scenario-btn:hover:not(.active) { border-color: var(--ink); color: var(--ink); }
+
+.chart-mount {
+  position: relative;
+  width: 100%;
+  min-height: 320px;
+  margin-bottom: 10px;
+}
+
+.chart-svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+  font-family: IBM Plex Mono, monospace;
+}
+
+.chart-source {
+  font-family: IBM Plex Mono, monospace;
+  font-size: 10px;
+  color: var(--ink-muted);
+  line-height: 1.5;
+}
+
+.chart-legend {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 10px;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  color: var(--ink-secondary);
+}
+
+.legend-dot {
+  width: 8px; height: 8px;
+  border-radius: 50%;
+}
+
+.tooltip {
+  position: absolute;
+  pointer-events: none;
+  font-family: IBM Plex Mono, monospace;
+  font-size: 11px;
+  background: rgba(20,24,31,0.9);
+  color: #fff;
+  padding: 6px 10px;
+  border-radius: 4px;
+  border: 1px solid rgba(255,255,255,0.2);
+  white-space: nowrap;
+  opacity: 0;
+  transition: opacity 0.15s;
+  z-index: 50;
+  transform: translate(-50%, -100%);
+}
+.tooltip.show { opacity: 1; }
+
+/* Spillover */
+.spillover-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin: 28px 0;
+}
+@media (max-width: 720px) {
+  .spillover-grid { grid-template-columns: 1fr; }
+}
+
+.spill-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  padding: 18px;
+  page-break-inside: avoid;
+}
+
+.spill-order {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  display: block;
+  margin-bottom: 8px;
+}
+
+.spill-card h4 {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 16px;
+  font-weight: 600;
+  margin: 0 0 8px;
+  color: var(--ink);
+}
+
+.spill-card p {
+  font-size: 14px;
+  margin: 0;
+  color: var(--ink-secondary);
+}
+
+/* Attribution */
+.attribution-box {
+  background: var(--bg-tint);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  padding: 20px 24px;
+  margin: 36px 0;
+  font-family: IBM Plex Mono, monospace;
+  font-size: 11px;
+  line-height: 1.7;
+  color: var(--ink-muted);
+}
+
+/* Details */
+details.methodology, details.references {
+  background: var(--bg-surface);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  margin: 24px 0;
+  page-break-inside: avoid;
+}
+
+details summary {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 16px 20px;
+  cursor: pointer;
+  list-style: none;
+  color: var(--ink);
+  border-bottom: 1px solid var(--rule);
+  outline: none;
+}
+
+details[open] summary { border-bottom-color: transparent; border-radius: var(--radius) var(--radius) 0 0; }
+
+details summary::-webkit-details-marker { display: none; }
+
+details .inner {
+  padding: 18px 20px;
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--ink-secondary);
+}
+
+details .inner p { margin: 0 0 12px; }
+details .inner p:last-child { margin-bottom: 0; }
+
+/* Page Metadata Panel */
+.metadata-panel {
+  background: var(--bg-surface);
+  border: 1px solid var(--rule);
+  border-top: 3px solid var(--accent-2);
+  border-radius: var(--radius);
+  margin: 28px 0 8px;
+  padding: 20px 24px;
+  page-break-inside: avoid;
+}
+.metadata-head {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent-2);
+  margin-bottom: 14px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--rule);
+}
+.metadata-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 12px 20px;
+}
+.meta-item {
+  font-family: 'IBM Plex Mono', ui-monospace, monospace;
+  font-size: 11px;
+  line-height: 1.5;
+}
+.meta-key {
+  display: block;
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  margin-bottom: 2px;
+}
+.meta-val {
+  color: var(--ink);
+  word-break: break-word;
+}
+.meta-val a { color: var(--accent-2); text-decoration: none; border-bottom: 1px dotted var(--rule); }
+.meta-val a:hover { border-bottom-color: var(--accent-2); }
+
+/* Footer */
+.site-footer {
+  border-top: 1px solid var(--rule);
+  margin-top: 60px;
+  padding: 36px 20px;
+}
+
+.footer-inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 12px;
+  color: var(--ink-secondary);
+}
+
+.footer-brand {
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ink);
+  margin-bottom: 10px;
+  font-size: 13px;
+}
+
+.footer-links { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
+.footer-links a { color: var(--ink-secondary); }
+.footer-links a:hover { color: var(--accent); text-decoration: underline; }
+
+.footer-note {
+  grid-column: 1 / -1;
+  margin-top: 22px;
+  padding-top: 22px;
+  border-top: 1px solid var(--rule);
+  font-size: 10px;
+  color: var(--ink-muted);
+  line-height: 1.6;
+}
+
+/* Mobile */
+@media (max-width: 960px) {
+  .shell {
+    grid-template-columns: 1fr;
+  }
+  .contents-rail { position: static; top: auto; }
+  .contents-nav { display: none; border-top: 1px solid var(--rule); padding-top: 10px; margin-top: 14px; }
+  .contents-nav.open { display: block; }
+  .contents-head {
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .contents-head::after {
+    content: "▾";
+    font-size: 10px;
+    color: var(--ink-muted);
+  }
+  .contents-head.open::after { content: "▴"; }
+  .hero { padding-top: 40px; }
+  .kpi-strip { grid-template-columns: 1fr; }
+  .footer-inner { grid-template-columns: 1fr; }
+}
+
+/* Print */
+@media print {
+  body { background: #fff; color: #000; font-size: 11.5pt; line-height: 1.5; }
+  .top-strip, .site-header, .progress-wrap, .mode-toggle, .btn-print, .contents-rail, .site-footer, .scenario-btn, details summary::after { display: none !important; }
+  .site-header { position: static; border: none; }
+  .hero { padding: 20px 0; }
+  a { color: #000; text-decoration: none; }
+  .report-section { page-break-inside: avoid; margin-bottom: 30px; }
+  .chart-card, .callout, .takeaways, .data-table-wrap, .spill-card, details { page-break-inside: avoid; }
+  h1, h2, h3 { page-break-after: avoid; }
+  .shell { grid-template-columns: 1fr; padding: 0; }
+  .main { max-width: 100%; }
+  .progress-pill, .contents-foot { display: none; }
+}
+</style>
+<link rel="canonical" href="https://digitalreports.hheuristics.com/reports/solar-irrigation-groundwater-depletion-water-energy-tradeoff/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Solar Irrigation, Groundwater Depletion, and the Water-Energy Tradeoff | H Heuristics Digital Reports">
+<meta property="og:description" content="Solar-powered irrigation pumps are one of the fastest-scaling clean technologies in rural development: India&#x27;s PM-KUSUM program alone had installed 1.19 million standalone solar pumps and solarised over 1.72 million grid-connected pumps by September 2026. By replacing costly diesel and unreliable night-time power with zero-marginal-cost daytime electricity, cheap pumps lift smallholder yields and incomes immediately. Yet in water-stressed basins—where global aquifer declines have accelerated in 30% of monitored systems and Punjab&#x27;s extraction exceeds recharge by over 150%—free sunshine removes the last economic brake on pumping. Turning solar irrigation into durable resilience requires pricing the opportunity cost of water through grid feed-in buybacks, feeder-level caps, and strict hydro-geological zoning.">
+<meta property="og:url" content="https://digitalreports.hheuristics.com/reports/solar-irrigation-groundwater-depletion-water-energy-tradeoff/">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Report", "headline": "Solar Irrigation, Groundwater Depletion, and the Water-Energy Tradeoff", "alternativeHeadline": "Whether Cheap Pumps Raise Productivity Now at the Cost of Resilience Later", "description": "Solar-powered irrigation pumps are one of the fastest-scaling clean technologies in rural development: India's PM-KUSUM program alone had installed 1.19 million standalone solar pumps and solarised over 1.72 million grid-connected pumps by September 2026. By replacing costly diesel and unreliable night-time power with zero-marginal-cost daytime electricity, cheap pumps lift smallholder yields and incomes immediately. Yet in water-stressed basins—where global aquifer declines have accelerated in 30% of monitored systems and Punjab's extraction exceeds recharge by over 150%—free sunshine removes the last economic brake on pumping. Turning solar irrigation into durable resilience requires pricing the opportunity cost of water through grid feed-in buybacks, feeder-level caps, and strict hydro-geological zoning.", "datePublished": "2026-12-20", "dateModified": "2026-12-20", "author": {"@type": "Person", "name": "Hunter Hughes"}, "publisher": {"@type": "Organization", "name": "H Heuristics", "url": "https://hheuristics.com"}, "url": "https://digitalreports.hheuristics.com/reports/solar-irrigation-groundwater-depletion-water-energy-tradeoff/", "keywords": "solar irrigation, groundwater depletion, water-energy-food nexus, PM-KUSUM, aquifer resilience, feed-in tariff buyback, IWMI, water security economics, polycrisis resilience, clean economic convergence", "license": "https://creativecommons.org/licenses/by/4.0/"}</script>
+</head>
+<body>
+<div class="top-strip"></div>
+
+<header class="site-header">
+  <div class="header-inner">
+    <div class="brand">
+      <span class="brand-mark"></span>
+      H HEURISTICS | DIGITAL REPORTS
+    </div>
+    <div class="report-meta">
+      December 20, 2026
+    </div>
+    <div class="header-actions">
+      <span class="reading-pill">9 min read &nbsp;·&nbsp; 2,110 words</span>
+      <button class="mode-toggle" aria-label="Toggle reading mode" id="modeToggle" title="Toggle paper/dark mode">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c-4.97 0-9 4.03-9 9s4.03 9 9 9 9-4.03 9-9-4.03-9-9-9zm0 16c-3.87 0-7-3.13-7-7s3.13-7 7-7 7 3.13 7 7-3.13 7-7 7z"/></svg>
+      </button>
+    </div>
+  </div>
+  <div class="progress-wrap"><div class="progress-bar" id="progressBar"></div></div>
+</header>
+
+<main class="hero">
+  <p class="eyebrow">Water Security Economics, Clean Agriculture &amp; Nexus Policy</p>
+  <h1>Solar Irrigation, Groundwater Depletion, and the Water-Energy Tradeoff</h1>
+  <p class="subtitle">Whether Cheap Pumps Raise Productivity Now at the Cost of Resilience Later</p>
+  <p class="dek">Solar-powered irrigation pumps are one of the fastest-scaling clean technologies in rural development: India&#x27;s PM-KUSUM program alone had installed 1.19 million standalone solar pumps and solarised over 1.72 million grid-connected pumps by September 2026. By replacing costly diesel and unreliable night-time power with zero-marginal-cost daytime electricity, cheap pumps lift smallholder yields and incomes immediately. Yet in water-stressed basins—where global aquifer declines have accelerated in 30% of monitored systems and Punjab&#x27;s extraction exceeds recharge by over 150%—free sunshine removes the last economic brake on pumping. Turning solar irrigation into durable resilience requires pricing the opportunity cost of water through grid feed-in buybacks, feeder-level caps, and strict hydro-geological zoning.</p>
+  <div class="hero-meta">
+    <span class="author-line">Hunter Hughes, Founder, H Heuristics</span>
+    <span class="date-line">December 20, 2026</span>
+    
+  </div>
+  <div class="keywords">
+    <span class="keywords-label">Keywords</span>
+    <ul class="keyword-list"><li>solar irrigation</li><li>groundwater depletion</li><li>water-energy-food nexus</li><li>PM-KUSUM</li><li>aquifer resilience</li><li>feed-in tariff buyback</li><li>IWMI</li><li>water security economics</li><li>polycrisis resilience</li><li>clean economic convergence</li></ul>
+  </div>
+  <hr class="hero-rule">
+</main>
+
+<div class="intro-band">
+<section class="kpi-strip" aria-label="At a Glance"><div class="kpi-card"><span class="kpi-label">Accelerating Depletion</span><span class="kpi-value">30%</span><span class="kpi-unit">of global aquifers</span><div class="kpi-source">Aquifer declines accelerated in 30% of monitored systems (5:2 vs. decelerating); 36% of 1,693 aquifers drop &gt;0.1 m/yr (Nature, 2024).</div></div><div class="kpi-card"><span class="kpi-label">India PM-KUSUM Scale</span><span class="kpi-value">2.91M</span><span class="kpi-unit">solar pumps (Sept &#x27;26)</span><div class="kpi-source">1.19M standalone off-grid pumps + 1.72M feeder-solarised pumps installed by Sept 30, 2026; 7.6 GW added in 2025–26 (MNRE).</div></div><div class="kpi-card"><span class="kpi-label">Off-Grid Solar Waste</span><span class="kpi-value">67%</span><span class="kpi-unit">unused generation</span><div class="kpi-source">Standalone off-grid solar pumps waste two-thirds of generated electricity without grid buyback, incentivizing over-pumping (IWMI-Tata, 2025).</div></div><div class="kpi-card"><span class="kpi-label">Agriculture Water Share</span><span class="kpi-value">~70%</span><span class="kpi-unit">of global withdrawals</span><div class="kpi-source">Agriculture accounts for ~70% of global freshwater withdrawals; &gt;60% of Indian irrigation relies on groundwater (UN WWDR / CGWB).</div></div></section>
+
+<section class="takeaways" aria-label="Executive Takeaways"><div class="takeaways-head">Executive Takeaways</div><ol class="takeaways-list"><li><span class="takeaway-num">01</span><span class="takeaway-text">Global groundwater buffers are already shrinking fast beneath irrigated croplands: Jasechko et al. (Nature, 2024) analyzed 1,693 aquifer systems covering ~75% of global withdrawals and found 36% are deepening faster than 0.1 m/year, with depletion accelerating in 30% of long-term monitored aquifers—outnumbering decelerating declines by 5 to 2.</span></li><li><span class="takeaway-num">02</span><span class="takeaway-text">Zero-marginal-cost solar pumping creates a classic rebound paradox in over-extracted basins: India&#x27;s PM-KUSUM reached 1.19 million off-grid pumps and &gt;1.72 million feeder-solarised pumps by September 2026 (7.6 GW added in 2025–26 alone), yet IWMI-Tata research warns off-grid pumps waste two-thirds of generated electricity and incentivize farmers to pump aquifers dry when sunshine is free.</span></li><li><span class="takeaway-num">03</span><span class="takeaway-text">Hydro-geological context splits the developing world into two opposite realities: in northwestern India (where &gt;60% of irrigation and ~85% of rural drinking water rely on groundwater and Punjab extracts &gt;150% of annual recharge), unmanaged standalone pumps accelerate aquifer collapse; across much of Sub-Saharan Africa (such as Ethiopia&#x27;s 1.9M ha of non-irrigated groundwater hotspots), solar pumps safely unlock under-utilized dry-season yields.</span></li><li><span class="takeaway-num">04</span><span class="takeaway-text">Grid-connected solar buybacks (modeled on Gujarat&#x27;s SKY) and solarised agricultural feeders resolve the water-energy tradeoff: allowing farmers to sell surplus solar electricity back to utilities creates a positive opportunity cost for pumping water, while feeder segregation cuts rural voltage complaints from 80% to 6% and gives DISCOMs and lenders real-time pumping telemetry.</span></li></ol></section>
+</div>
+
+<div class="shell">
+  <aside class="contents-rail">
+    <div class="contents-head" id="contentsHead" role="button" tabindex="0" aria-expanded="false" aria-controls="contentsNav">
+      Contents
+      <span class="progress-pill" id="railProgress">0%</span>
+    </div>
+    <ul class="contents-nav" id="contentsNav"><li><a href="#s1"><span class="toc-num">01</span> The Solar Irrigation Paradox: When Clean Energy Diffusion Accelerates Resource Depletion</a></li>
+<li><a href="#s2"><span class="toc-num">02</span> Global Aquifer Stress: The Empirical Baseline Behind the Water-Energy Tradeoff</a></li>
+<li><a href="#s3"><span class="toc-num">03</span> Inside India&#x27;s PM-KUSUM Surge: Standalone Pumps Versus Feeder-Level Solarisation</a></li>
+<li><a href="#s4"><span class="toc-num">04</span> Two Geographies of Risk: Over-Extracted South Asia Versus Under-Irrigated Sub-Saharan Africa</a></li>
+<li><a href="#s5"><span class="toc-num">05</span> Comparing Solar Irrigation Architectures Across Productivity, Energy Waste, and Aquifer Risk</a></li>
+<li><a href="#s6"><span class="toc-num">06</span> A Five-Point Nexus Playbook to Align Cheap Solar with Aquifer Longevity</a></li>
+<li><a href="#spillovers"><span class="toc-num">A1</span> Spillover Matrix</a></li>
+<li><a href="#attribution"><span class="toc-num">A2</span> Attribution &amp; Sources</a></li></ul>
+    <div class="contents-foot">
+      <div class="progress-meter"><div class="progress-fill" id="railFill"></div></div>
+    </div>
+  </aside>
+
+  <div class="main">
+    <section class="report-section" id="s1"><div class="section-kicker">Section 01</div><h2>The Solar Irrigation Paradox: When Clean Energy Diffusion Accelerates Resource Depletion</h2><h3>A Diffusion Success with a Built-In Sustainability Trap</h3>
+<p class="drop-cap">In development economics, clean technology diffusion is usually celebrated as an unmitigated win-win: cheaper solar modules replace dirty diesel, cut farmer operating expenses, and boost rural incomes. <strong>Solar-powered irrigation pumps (SIPs)</strong> complicate that narrative. Because agriculture already accounts for roughly <strong>70% of global freshwater withdrawals</strong> (UN World Water Development Report / FAO, 2024), collapsing the marginal cost of lifting water from underground aquifers to <strong>zero</strong> introduces a classic <strong>Jevons rebound effect</strong>.</p>
+<p>When a smallholder farmer runs a diesel pump, every extra hour of irrigation burns expensive fuel—creating a natural financial brake on groundwater extraction. When that same farmer switches to a subsidized standalone solar pump, sunshine is free: the marginal cost of pumping the 1,001st cubic meter of groundwater is identical to the first (Ideas for India, June 2026). Without a mechanism to monetize surplus electricity or cap withdrawals, rational farmers expand water-intensive crops (such as paddy rice or sugarcane), pump during low-value periods, or sell water to neighbors—raising farm income today while silently liquidating the underground aquifer that serves as their ultimate buffer against multi-year drought.</p>
+<p>Within <strong>Water Security Economics</strong> and <strong>Polycrisis Resilience</strong>, solar irrigation is therefore the quintessential <strong>nexus technology</strong>: deployed without hydrological guardrails, it trades short-term productivity gains for long-term ecological collapse; deployed with smart grid-buyback incentives and micro-irrigation, it simultaneously decarbonizes farming, rescues insolvent rural utilities, and stabilizes groundwater tables.</p>
+<blockquote class="pull-quote">Solar pumps slash the farmer&#x27;s power bill to zero—but without a price on surplus electricity or a cap on extraction, they remove the last brake on aquifer depletion.</blockquote></section>
+<section class="report-section" id="s2"><div class="section-kicker">Section 02</div><h2>Global Aquifer Stress: The Empirical Baseline Behind the Water-Energy Tradeoff</h2><h3>Global Aquifer Stress: The Empirical Baseline</h3>
+<p>The urgency of the solar irrigation tradeoff rests on the precarious physical state of the world&#x27;s aquifers. In a landmark global assessment published in <em>Nature</em> (January 2024), <strong>Scott Jasechko and colleagues</strong> compiled monitoring-well records across <strong>1,693 aquifer systems</strong> in countries accounting for roughly <strong>75% of global groundwater withdrawals</strong>. Their findings establish a stark baseline:</p>
+<ul>
+<li><strong>Widespread Deepening:</strong> Groundwater levels are dropping faster than <strong>0.1 meters per year in 36% of global aquifer systems (617 of 1,693)</strong>, with rapid declines (&gt;0.5 m/year) concentrated beneath dryland croplands heavily reliant on irrigation.</li>
+<li><strong>Accelerating Depletion:</strong> Across 542 aquifer systems with continuous four-decade records (comparing 1980–2000 against the early 21st century), groundwater-level declines <strong>accelerated in 30% of aquifers</strong>—outnumbering decelerating declines by a statistically decisive <strong>5-to-2 ratio</strong>. Crucially, <strong>more than 80%</strong> of aquifers experiencing accelerating depletion also recorded lower early-21st-century precipitation, demonstrating how climate-driven drought and intensive pumping compound one another.</li>
+<li><strong>Proof That Policy Works:</strong> Equally important for policymakers, aquifer collapse is <strong>neither universal nor inevitable</strong>. Across those same 542 monitored systems, <strong>49%</strong> saw declines <strong>decelerate (20%)</strong>, <strong>reverse completely (16%)</strong>, or <strong>rise continuously (13%)</strong>—often following targeted agricultural water-demand reforms, energy-pricing changes, or managed aquifer recharge (Jasechko et al., <em>Nature</em>, 2024).</li>
+</ul>
+<figure class="chart-card" id="chart-global_aquifer_trends_nature" data-chart-id="global_aquifer_trends_nature"><div class="chart-head"><h3 class="chart-title">Depletion accelerated in 30% of monitored aquifers—yet 49% slowed, reversed, or rose</h3><p class="chart-sub">Long-Term Groundwater-Level Trajectory Breakdown Across 542 Global Aquifer Systems Comparing 1980–2000 vs. Early 21st Century (%).</p></div><div class="chart-mount" data-chart-id="global_aquifer_trends_nature"></div><div class="chart-legend" id="legend-global_aquifer_trends_nature"></div><p class="chart-source">Jasechko et al. (January 2024), Nature 625:715–721 (&#x27;Rapid groundwater decline and some cases of recovery in aquifers globally&#x27;). Remaining ~21% showed steady/unchanged decline rates within ±0.1 m/yr.</p></figure></section>
+<section class="report-section" id="s3"><div class="section-kicker">Section 03</div><h2>Inside India&#x27;s PM-KUSUM Surge: Standalone Pumps Versus Feeder-Level Solarisation</h2><h3>Inside India&#x27;s PM-KUSUM Surge: Off-Grid Waste Versus Grid-Connected Discipline</h3>
+<p>Nowhere is the solar-groundwater tradeoff playing out at greater scale than in India, where <strong>more than 60% of irrigation</strong> and nearly <strong>85% of rural drinking water</strong> depend on groundwater, and where extraction in breadbasket states like <strong>Punjab exceeds annual recharge by more than 150%</strong>, driving water tables down <strong>1 to 2 meters every year</strong> (CGWB / Ideas for India, June 2026).</p>
+<p>Launched in 2019 with a target of <strong>34,800 MW</strong> by 2026–27 and ₹34,422 crore in central support, India&#x27;s <strong>PM-KUSUM</strong> program has reached massive scale. By <strong>September 30, 2026</strong>, the program had installed <strong>1.19 million (11.91 lakh) standalone off-grid solar pumps</strong> under Component B, covered <strong>more than 1.72 million (17.18 lakh) grid-connected pumps</strong> through feeder-level solarisation under Component C, and commissioned <strong>2,426 MW</strong> of decentralized farmland solar capacity—accounting for <strong>7.6 GW</strong> of India&#x27;s new solar additions in 2025–26 alone (MNRE / FarmIOC, December 2026).</p>
+<figure class="chart-card" id="chart-pm_kusum_deployment_split" data-chart-id="pm_kusum_deployment_split"><div class="chart-head"><h3 class="chart-title">India&#x27;s PM-KUSUM topped 2.91 million solarised pumps by September 2026</h3><p class="chart-sub">Cumulative Installed Solar Irrigation Pumps in India Under PM-KUSUM Components B and C (Millions of Pumps, as of September 30, 2026).</p></div><div class="chart-mount" data-chart-id="pm_kusum_deployment_split"></div><div class="chart-legend" id="legend-pm_kusum_deployment_split"></div><p class="chart-source">India Ministry of New and Renewable Energy (MNRE) backgrounder summarized via FarmIOC (December 5, 2026): 11.91 lakh (1.19M) standalone off-grid pumps + 17.18 lakh (1.72M) feeder-level solarised pumps.</p></figure>
+<p>Yet empirical evaluations by <strong>Tushaar Shah and the IWMI-Tata Water Policy Program (2025)</strong> reveal a dramatic design divergence inside this rollout:</p>
+<ol>
+<li><strong>The Off-Grid Trap (Standalone Pumps):</strong> Because irrigation is seasonal, standalone off-grid solar pumps <strong>waste roughly two-thirds (67%) of the electricity they generate</strong> over a year—and because excess solar power cannot be sold, farmers have every incentive to keep pumps running to extract free water, turning generous 30%–50% capital subsidies into an engine of aquifer depletion.</li>
+<li><strong>Feeder-Level Solarisation (5,655 Solarised Feeders by Feb 2026):</strong> Connecting dedicated daytime agricultural feeders to decentralized utility-scale solar plants eliminates night-time irrigation, shifts supply to a predictable <strong>7-to-8-hour daytime window</strong>, cuts rural voltage complaints dramatically (from <strong>80% down to 6%</strong> in segregated feeders across Gujarat and Rajasthan), and creates a transparent district-level power and pumping telemetry trail for utilities and agricultural lenders.</li>
+<li><strong>The Gold Standard — Remunerative Solar Buybacks (Gujarat SKY):</strong> Under Gujarat&#x27;s <strong>Suryashakti Kisan Yojana (SKY)</strong>, farmers with grid-connected solar pumps can sell unused solar electricity directly back to the distribution utility at a guaranteed feed-in tariff. By making <strong>&quot;solar as a cash crop&quot;</strong> compete directly against pumping water, SKY creates a positive <strong>opportunity cost for groundwater extraction</strong>—giving farmers a direct cash payout for conserving water and adopting drip irrigation.</li>
+</ol></section>
+<section class="report-section" id="s4"><div class="section-kicker">Section 04</div><h2>Two Geographies of Risk: Over-Extracted South Asia Versus Under-Irrigated Sub-Saharan Africa</h2><h3>Two Geographies of Risk: South Asia Over-Extraction Versus Sub-Saharan Africa Opportunity</h3>
+<p>Applying a single blanket policy to solar irrigation across the developing world is a major analytical mistake. The water-energy tradeoff is governed strictly by <strong>local aquifer hydrology</strong>:</p>
+<ul>
+<li><strong>Over-Exploited Basins (Northwest India, Pakistan Punjab, North China Plain, MENA):</strong> In these regions, groundwater abstraction already exceeds natural recharge, water tables are deep (often 30–100+ meters), and heavily subsidized grid power or diesel pumps have mined fossil or slow-recharging aquifers for decades. Here, <strong>unmetered standalone solar pumps are ecologically dangerous</strong> and should be banned from public subsidy unless tied to mandatory grid buyback, volumetric smart metering, or verified micro-irrigation.</li>
+<li><strong>Under-Irrigated, High-Recharge Basins (Much of Sub-Saharan Africa and Eastern India):</strong> Across large parts of Sub-Saharan Africa, less than 6% of cultivated land is irrigated, and abundant shallow renewable aquifers remain largely untapped. Geospatial analysis by <strong>RTI International and the World Bank</strong> identifies roughly <strong>1.9 million hectares of non-irrigated groundwater hotspots in Ethiopia alone</strong>—nearly <strong>12% of the country&#x27;s 16 million hectares of arable land</strong>—where off-grid solar pumps can safely extend growing seasons, double dry-season maize and vegetable yields, and eliminate farmer exposure to volatile diesel prices (RTI Press).</li>
+</ul>
+<p>Even in water-abundant African basins, however, <strong>preventive governance cannot wait until wells run dry</strong>. World Bank groundwater-risk mapping (September 2024) demonstrates that combining solar irradiance (GHI), renewable recharge rates, aquifer storage, and population density allows governments to zone districts into <strong>green (safe expansion)</strong>, <strong>amber (conditional on drip/metering)</strong>, and <strong>red (grid-buyback / no standalone subsidy)</strong> corridors before unmanaged pump booms lock in unsustainable extraction.</p>
+<figure class="chart-card" id="chart-feeder_segregation_voltage_impact" data-chart-id="feeder_segregation_voltage_impact"><div class="chart-head"><h3 class="chart-title">Segregating solar agricultural feeders cuts rural voltage complaints from 80% to 6%</h3><p class="chart-sub">Empirical Service-Quality and Energy-Utilization Benchmarks Across Rural Solar Irrigation Architectures (%).</p></div><div class="chart-mount" data-chart-id="feeder_segregation_voltage_impact"></div><div class="chart-legend" id="legend-feeder_segregation_voltage_impact"></div><p class="chart-source">PM-KUSUM / Ideas for India (June 2026) reporting Gujarat &amp; Rajasthan feeder segregation (voltage complaints down from 80% to 6%) and IWMI-Tata / Tushaar Shah (March 2025) documenting 67% unused energy waste in off-grid pumps.</p></figure></section>
+<section class="report-section" id="s5"><div class="section-kicker">Section 05</div><h2>Comparing Solar Irrigation Architectures Across Productivity, Energy Waste, and Aquifer Risk</h2><p>The design of a solar irrigation deployment—off-grid standalone, segregated feeder, or grid-buyback with micro-irrigation—determines whether cheap pumps strengthen or erode long-term agricultural resilience.</p>
+<div class="data-table-wrap"><table class="data-table"><thead><tr><th>Deployment Model</th><th>Farmer Marginal Pumping Cost</th><th>Solar Energy Utilization</th><th>Aquifer Depletion Risk</th><th>Fiscal &amp; Utility Impact</th></tr></thead><tbody><tr><td><strong>Diesel Pump (Legacy Baseline)</strong></td><td>High ($0.25–$0.50+/kWh fuel)</td><td>N/A (imported fossil fuel)</td><td>Low–Moderate (fuel cost acts as brake)</td><td>High FX fuel drain; low smallholder dry-season yields</td></tr><tr><td><strong>Standalone Off-Grid Solar Pump</strong></td><td><strong>Zero</strong> (no outlet for surplus power)</td><td><strong>Low (~33% used; ~67% wasted)</strong></td><td><strong>Very High</strong> in water-stressed basins</td><td>High CapEx subsidy; zero pumping visibility for lenders</td></tr><tr><td><strong>Segregated Solarised Ag Feeder</strong></td><td>Zero (but capped to 7–8 hr daytime window)</td><td><strong>High</strong> (utility dispatches surplus)</td><td><strong>Moderate</strong> (time-capped; requires crop/water rules)</td><td>Cuts DISCOM subsidy burden &amp; slashes voltage faults (80%→6%)</td></tr><tr><td><strong>Grid-Connected Buyback (SKY) + Drip</strong></td><td><strong>Positive opportunity cost</strong> (foregone FiT income)</td><td><strong>Near 100%</strong> (surplus exported to grid)</td><td><strong>Low / Sustainable</strong> (incentivizes water conservation)</td><td>Farmers earn dual crop + solar income; stabilizes rural grids</td></tr></tbody></table></div>
+<p>This comparison highlights a critical lesson for ministries of agriculture and energy: <strong>energy ministries cannot design solar pump subsidies in isolation from water ministries</strong>. Financing standalone off-grid pumps in red-zone aquifers saves diesel in Year 1 while creating stranded farm loans and dry borewells by Year 10.</p></section>
+<section class="report-section" id="s6"><div class="section-kicker">Section 06</div><h2>A Five-Point Nexus Playbook to Align Cheap Solar with Aquifer Longevity</h2><p>Resolving the water-energy tradeoff does not require halting solar irrigation diffusion; it requires restructuring subsidies and hardware standards so that farmer incentives align with hydrological limits.</p>
+<figure class="chart-card" id="chart-aquifer_productivity_tradeoff_scenarios" data-chart-id="aquifer_productivity_tradeoff_scenarios"><div class="chart-head"><h3 class="chart-title">Unmanaged solar pumps boost short-term farm income before aquifer depletion erodes resilience</h3><p class="chart-sub">Illustrative 10-Year Net Smallholder Farm Income &amp; Resilience Index (Year 1 Diesel Baseline = 100) in a Water-Stressed Basin by Governance Regime.</p></div><div class="chart-mount" data-chart-id="aquifer_productivity_tradeoff_scenarios"></div><div class="chart-legend" id="legend-aquifer_productivity_tradeoff_scenarios"></div><p class="chart-source">Illustrative H Heuristics water-energy nexus scenario informed by IWMI-Tata Gujarat SKY evidence, Punjab groundwater extraction (&gt;150% recharge), and drip-irrigation efficiency benchmarks. Not official forecasts.</p></figure>
+<ol>
+<li><strong>Enforce Hydro-Geological Red/Amber/Green Zoning on All Pump Subsidies:</strong> Ministries of water and agriculture should publish district-level aquifer recharge maps—restricting standalone off-grid solar pump subsidies strictly to verified <strong>green zones</strong> (shallow, high-recharge basins in Sub-Saharan Africa and eastern South Asia) while prohibiting standalone subsidies in over-exploited <strong>red zones</strong>.</li>
+<li><strong>Make Grid-Connected Solar Buybacks (SKY Model) the Default in Electrified Stressed Basins:</strong> Wherever rural distribution feeders exist, redirect capital grants from standalone pumps toward <strong>grid-connected solar pumps and segregated agricultural feeders</strong> paired with transparent, timely <strong>feed-in tariffs (FiTs)</strong>—paying farmers directly via mobile money or bank transfer for every kilowatt-hour exported instead of pumped.</li>
+<li><strong>Bundle Solar Pump Finance with Mandatory Micro-Irrigation and Soil-Moisture Sensors:</strong> Development banks and agri-lenders should condition concessional solar-pump credit on pairing pumps with <strong>drip or sprinkler kits</strong> and low-cost IoT moisture sensors, cutting water extraction per kilogram of crop by <strong>35%–50%</strong> while lifting marketable yields.</li>
+<li><strong>Integrate IoT Flow Telemetry into Agricultural Credit and Insurance Underwriting:</strong> Because solarised feeders and IoT-enabled solar pump controllers generate automatic runtime and extraction logs, banks should incorporate district groundwater-table trends and feeder telemetry into agricultural loan risk pricing—preventing credit bubbles built on collapsing aquifers.</li>
+<li><strong>Co-Invest in Managed Aquifer Recharge (MAR) Alongside Solarisation:</strong> Pairing solar irrigation rollouts with watershed check-dams, percolation ponds, and monsoon recharge shafts directly boosts local aquifer replenishment—ensuring that groundwater remains the climate-resilient savings account that Jasechko et al. (<em>Nature</em>, 2024) identify as essential for 21st-century food security.</li>
+</ol>
+<p>Handled with nexus discipline, solar irrigation avoids the tragedy of the commons and fulfills its true promise under <strong>Clean Economic Convergence</strong>: higher rural incomes today backed by deeper, healthier aquifers tomorrow.</p></section>
+
+
+    
+<section class="spillover-panel" id="spillovers" aria-label="Cross-Sector Water-Energy Spillovers">
+  <div class="spillover-head">
+    <h2>Cross-Sector Water–Energy–Food Nexus Spillover Matrix</h2>
+    <p>How governing solar irrigation through buyback tariffs, feeder segregation, and recharge zoning protects rural livelihoods and public finances.</p>
+  </div>
+  <div class="spillover-grid">
+    <div class="spill-card">
+      <h4>Rural Drinking Water Security</h4>
+      <p>Preventing unmanaged agricultural over-pumping safeguards the shallow aquifers that supply nearly 85% of rural drinking water across India and large swathes of rural South Asia.</p>
+    </div>
+    <div class="spill-card">
+      <h4>Distribution Utility (DISCOM) Solvency</h4>
+      <p>Shifting subsidized farm loads onto daytime solarised feeders replaces crippling state power-subsidy deficits with predictable, low-cost decentralized generation.</p>
+    </div>
+    <div class="spill-card">
+      <h4>Farmer Climate-Income Diversification</h4>
+      <p>Grid-connected solar buybacks (SKY model) turn sunlight into a drought-proof cash crop, paying farmers steady utility revenue even during crop-failure seasons.</p>
+    </div>
+    <div class="spill-card">
+      <h4>Agricultural Lending &amp; Asset Quality</h4>
+      <p>District feeder telemetry and hydro-geological zoning prevent rural banks from underwriting multi-year farm loans on borewells that go dry mid-repayment.</p>
+    </div>
+    <div class="spill-card">
+      <h4>Dry-Season Nutrition in Sub-Saharan Africa</h4>
+      <p>Targeted solar pumps in under-utilized African groundwater hotspots (e.g., Ethiopia's 1.9M ha) unlock high-value dry-season horticulture and cut reliance on volatile diesel.</p>
+    </div>
+    <div class="spill-card">
+      <h4>Land Subsidence &amp; Infrastructure</h4>
+      <p>Stabilizing declining aquifer levels curbs irreversible ground compaction and land subsidence, protecting rural roads, canals, and municipal water mains from structural damage.</p>
+    </div>
+  </div>
+</section>
+
+
+    <div class="attribution-box"><p class="attribution-note">Clean Economic Convergence (Clean Convergence) was originated by Hunter Hughes in H Heuristics Report No. 69 (November 26, 2026; DOI: 10.6084/m9.figshare.35136100). Polycrisis Resilience is a named compound concept originated by H Heuristics building on Edgar Morin&#x27;s polycrisis and C.S. Holling&#x27;s resilience. Water Security Economics, Energy Access Economics, and Clean Transition Economics are core analytical frameworks applied in this report.</p></div>
+
+    
+<details class="refs-panel" id="references" open>
+  <summary>References &amp; Empirical Sources</summary>
+  <div class="refs-body">
+    <ol>
+      <li>Jasechko, S., Seybold, H., Perrone, D., Fan, Y., Shamsudduha, M., Taylor, R. G., Fallatah, O., &amp; Kirchner, J. W. (2024). Rapid groundwater decline and some cases of recovery in aquifers globally. <em>Nature</em>, 625(7996), 715–721. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10808077/" target="_blank" rel="noopener">pmc.ncbi.nlm.nih.gov/PMC10808077</a></li>
+      <li>Shah, T. / IWMI-Tata Water Policy Program. (2025). <em>The Case for Grid-Connected Solar Irrigation Pumps: Evidence from Gujarat's Suryashakti Kisan Yojana (SKY)</em>. Colombo: International Water Management Institute (IWMI), March 2025. <a href="https://cgspace.cgiar.org/collections/f071326c-ee27-4df6-9738-8a136bb58286/search" target="_blank" rel="noopener">cgspace.cgiar.org/iwmi-tata</a></li>
+      <li>Ideas for India. (2026). <em>Solar Irrigation and Groundwater Conservation: Can Electricity Markets Change Farmer Incentives?</em> June 29, 2026. <a href="https://www.ideasforindia.in/topics/environment/solar-irrigation-and-groundwater-conservation-can-electricity-markets-change-farmer-incentives" target="_blank" rel="noopener">ideasforindia.in/solar-irrigation-groundwater</a></li>
+      <li>FarmIOC / MNRE PM-KUSUM Synthesis. (2026). <em>Solar Pumps Cut the Power Bill, They Do Not Cut the Water Bill: What PM-KUSUM Means for Groundwater and Agri-Lending Risk</em>. December 5, 2026. <a href="https://farmioc.com/blog/solar-pumps-cut-the-power-bill-they-do-not-cut-the-water-bill-what-pm-kusum-means-for-groundwater-an" target="_blank" rel="noopener">farmioc.com/pm-kusum-groundwater-2026</a></li>
+      <li>UNESCO / UN-Water. (2024). <em>The United Nations World Water Development Report 2024: Water for Prosperity and Peace</em>. Paris: UNESCO. <a href="https://www.unesco.org/reports/wwdr/en/2024/s" target="_blank" rel="noopener">unesco.org/reports/wwdr/2024</a></li>
+      <li>RTI International. (2022). <em>The Potential for Solar-Powered Groundwater Irrigation in Sub-Saharan Africa: An Exploratory Analysis</em>. Research Triangle Park, NC: RTI Press (OP-0079-2211). <a href="https://www.rti.org/rti-press-publication/the-potential-for-solar-powered-groundwater-irrigation-in-sub-saharan-africa-an-exploratory-analysis/fulltext.pdf" target="_blank" rel="noopener">rti.org/solar-groundwater-ssa.pdf</a></li>
+      <li>World Bank Group. (2024). <em>Mapping the Risk Posed to Groundwater-Dependent Ecosystems by Solar Irrigation Expansion</em>. Washington, DC: World Bank, September 2024. <a href="https://documents1.worldbank.org/curated/en/099419309302454145/pdf/IDU17970fd3c1b6c4148521940c1908ba81aeae1.pdf" target="_blank" rel="noopener">documents1.worldbank.org/groundwater-risk-mapping</a></li>
+      <li>Hughes, H. (2026). <em>Clean Economic Convergence</em>. H Heuristics Report No. 69, November 26, 2026. Figshare DOI: 10.6084/m9.figshare.35136100.</li>
+    </ol>
+  </div>
+</details>
+
+
+    
+<section class="metadata-panel" id="metadata" aria-label="Document Metadata">
+  <div class="metadata-head">Document Metadata</div>
+  <div class="metadata-grid">
+    <div class="meta-item"><span class="meta-key">Published</span><span class="meta-val">December 20, 2026</span></div>
+    <div class="meta-item"><span class="meta-key">Author</span><span class="meta-val">Hunter Hughes, Founder, H Heuristics</span></div>
+    <div class="meta-item"><span class="meta-key">Organization</span><span class="meta-val">H Heuristics · United States</span></div>
+    <div class="meta-item"><span class="meta-key">Category</span><span class="meta-val">Water Security Economics, Clean Agriculture &amp; Nexus Policy</span></div>
+    <div class="meta-item"><span class="meta-key">Length / Reading Time</span><span class="meta-val">2,110 words · ~9 min read</span></div>
+    <div class="meta-item"><span class="meta-key">Canonical URL</span><span class="meta-val"><a href="https://digitalreports.hheuristics.com/reports/solar-irrigation-groundwater-depletion-water-energy-tradeoff/" target="_blank" rel="noopener">https://digitalreports.hheuristics.com/reports/solar-irrigation-groundwater-depletion-water-energy-tradeoff/</a></span></div>
+    <div class="meta-item"><span class="meta-key">Access / License</span><span class="meta-val">Open Access · CC BY 4.0</span></div>
+    <div class="meta-item"><span class="meta-key">Keywords</span><span class="meta-val">solar irrigation, groundwater depletion, water-energy-food nexus, PM-KUSUM, aquifer resilience, feed-in tariff buyback, IWMI, water security economics, polycrisis resilience, clean economic convergence</span></div>
+    <div class="meta-item"><span class="meta-key">Last Built</span><span class="meta-val">2026-12-21 02:23</span></div>
+  </div>
+</section>
+
+  </div>
+</div>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <div class="footer-brand">H Heuristics</div>
+      <ul class="footer-links">
+        <li><a href="https://hheuristics.com" target="_blank" rel="noopener">hheuristics.com</a></li>
+        <li><a href="https://globaloutlook.hheuristics.com" target="_blank" rel="noopener">globaloutlook.hheuristics.com</a></li>
+        <li><a href="https://digitalreports.hheuristics.com" target="_blank" rel="noopener">digitalreports.hheuristics.com</a></li>
+      </ul>
+    </div>
+    <div class="footer-note">
+      H Heuristics is an independent economics and strategy research practice based in the United States. Digital reports are published for institutional clients and professional readers. Nothing herein constitutes investment advice or an offer to buy or sell any security.
+    </div>
+  </div>
+</footer>
+
+<script id="charts-data" type="application/json">{"global_aquifer_trends_nature": {"type": "bar", "title": "Depletion accelerated in 30% of monitored aquifers—yet 49% slowed, reversed, or rose", "subtitle": "Long-Term Groundwater-Level Trajectory Breakdown Across 542 Global Aquifer Systems Comparing 1980–2000 vs. Early 21st Century (%).", "source": "Jasechko et al. (January 2024), Nature 625:715–721 ('Rapid groundwater decline and some cases of recovery in aquifers globally'). Remaining ~21% showed steady/unchanged decline rates within ±0.1 m/yr.", "yLabel": "Share of Monitored Aquifers (%)", "yUnit": "%", "labels": ["Accelerating Decline", "Steady / Unchanged Trend", "Decelerating Decline", "Decline Reversed to Rise", "Continued Rising Levels"], "series": [{"name": "Share of 542 Long-Term Monitored Aquifers (%)", "color": "#166534", "values": [30, 21, 20, 16, 13]}]}, "pm_kusum_deployment_split": {"type": "bar", "title": "India's PM-KUSUM topped 2.91 million solarised pumps by September 2026", "subtitle": "Cumulative Installed Solar Irrigation Pumps in India Under PM-KUSUM Components B and C (Millions of Pumps, as of September 30, 2026).", "source": "India Ministry of New and Renewable Energy (MNRE) backgrounder summarized via FarmIOC (December 5, 2026): 11.91 lakh (1.19M) standalone off-grid pumps + 17.18 lakh (1.72M) feeder-level solarised pumps.", "yLabel": "Installed Pumps (Millions)", "yUnit": "M", "labels": ["Feeder-Level Solarised (Comp. C)", "Standalone Off-Grid (Comp. B)", "Total Solarised Pumps"], "series": [{"name": "Cumulative Installations (Millions, Sept 2026)", "color": "#0F4C5C", "values": [1.72, 1.19, 2.91]}]}, "feeder_segregation_voltage_impact": {"type": "bar", "title": "Segregating solar agricultural feeders cuts rural voltage complaints from 80% to 6%", "subtitle": "Empirical Service-Quality and Energy-Utilization Benchmarks Across Rural Solar Irrigation Architectures (%).", "source": "PM-KUSUM / Ideas for India (June 2026) reporting Gujarat & Rajasthan feeder segregation (voltage complaints down from 80% to 6%) and IWMI-Tata / Tushaar Shah (March 2025) documenting 67% unused energy waste in off-grid pumps.", "yLabel": "Share (%)", "yUnit": "%", "labels": ["Pre-Segregation Voltage Complaints", "Post-Segregation Voltage Complaints", "Off-Grid Solar Energy Wasted", "Off-Grid Solar Energy Used"], "series": [{"name": "Empirical Benchmark (%)", "color": "#B45309", "values": [80, 6, 67, 33]}]}, "aquifer_productivity_tradeoff_scenarios": {"type": "line", "title": "Unmanaged solar pumps boost short-term farm income before aquifer depletion erodes resilience", "subtitle": "Illustrative 10-Year Net Smallholder Farm Income & Resilience Index (Year 1 Diesel Baseline = 100) in a Water-Stressed Basin by Governance Regime.", "source": "Illustrative H Heuristics water-energy nexus scenario informed by IWMI-Tata Gujarat SKY evidence, Punjab groundwater extraction (>150% recharge), and drip-irrigation efficiency benchmarks. Not official forecasts.", "yLabel": "Net Farm Resilience & Income Index (Yr 1 = 100)", "yUnit": "", "labels": ["Yr 1", "Yr 3", "Yr 5", "Yr 7", "Yr 10"], "series": [{"name": "Grid-Connected Solar Buyback (SKY) + Drip + Recharge", "color": "#166534", "values": [100, 128, 148, 165, 185]}, {"name": "Unmanaged Standalone Off-Grid Solar (Stressed Basin)", "color": "#8B1E2D", "values": [100, 134, 126, 102, 74], "dashed": true}, {"name": "Legacy Diesel Pump Baseline (Fuel-Price Constrained)", "color": "#64748B", "values": [100, 102, 103, 101, 98]}]}}</script>
+
+<script>
+(function(){
+  const root = document.documentElement;
+  const toggle = document.getElementById('modeToggle');
+  const saved = localStorage.getItem('hh:mode');
+  if (saved === 'dark') root.classList.add('dark-mode');
+
+  toggle.addEventListener('click', function(){
+    root.classList.toggle('dark-mode');
+    localStorage.setItem('hh:mode', root.classList.contains('dark-mode') ? 'dark' : 'paper');
+  });
+
+  // Progress bar
+  function updateProgress(){
+    const win = window;
+    const doc = document.documentElement;
+    const top = win.pageYOffset || doc.scrollTop;
+    const height = doc.scrollHeight - doc.clientHeight;
+    const pct = height ? Math.min(100, Math.max(0, (top / height) * 100)) : 0;
+    const bar = document.getElementById('progressBar');
+    const railFill = document.getElementById('railFill');
+    const railPct = document.getElementById('railProgress');
+    if (bar) bar.style.width = pct + '%';
+    if (railFill) railFill.style.width = pct + '%';
+    if (railPct) railPct.textContent = Math.round(pct) + '%';
+  }
+  window.addEventListener('scroll', updateProgress, {passive:true});
+  window.addEventListener('resize', updateProgress);
+  updateProgress();
+
+  // Scroll spy
+  const observer = new IntersectionObserver((entries)=>{
+    entries.forEach(entry=>{
+      if (entry.isIntersecting){
+        const id = entry.target.getAttribute('id');
+        if (!id) return;
+        document.querySelectorAll('.contents-nav a').forEach(a=>{
+          a.classList.toggle('active', a.getAttribute('href') === '#'+id);
+        });
+      }
+    });
+  }, {rootMargin: '-15% 0% -60% 0%', threshold: 0});
+
+  document.querySelectorAll('.report-section').forEach(sec=>{
+    if (sec.id) observer.observe(sec);
+  });
+
+  // Mobile contents toggle
+  const head = document.getElementById('contentsHead');
+  const nav = document.getElementById('contentsNav');
+  if (head && nav){
+    head.addEventListener('click', function(){
+      const open = nav.classList.toggle('open');
+      head.classList.toggle('open', open);
+      head.setAttribute('aria-expanded', open);
+    });
+  }
+
+  // Charts — Interactive publication-grade inline SVG renderer (zero external deps)
+  const dataEl = document.getElementById('charts-data');
+  let rawCharts = {};
+  try { rawCharts = dataEl ? JSON.parse(dataEl.textContent || '{}') : {}; } catch(e){ rawCharts = {}; }
+  const chartsList = Array.isArray(rawCharts)
+    ? rawCharts
+    : Object.entries(rawCharts).map(([id, cfg]) => Object.assign({id}, cfg));
+
+  function getPalette(){
+    const s = getComputedStyle(root);
+    return {
+      primary: s.getPropertyValue('--accent').trim() || '#8B1E2D',
+      secondary: s.getPropertyValue('--accent-2').trim() || '#0F4C5C',
+      tertiary: s.getPropertyValue('--accent-3').trim() || '#B57B2B',
+      muted: s.getPropertyValue('--ink-muted').trim() || '#6E7681',
+      ink: s.getPropertyValue('--ink').trim() || '#14181F',
+      surface: s.getPropertyValue('--bg-surface').trim() || '#FFFFFF',
+      grid: s.getPropertyValue('--rule').trim() || '#D8D3C8'
+    };
+  }
+
+  function fmtVal(n, unit){
+    const d = Number.isInteger(n) ? 0 : (Math.abs(n) < 10 ? 1 : 0);
+    const str = n.toLocaleString(undefined, {minimumFractionDigits: d, maximumFractionDigits: Math.max(d, 1)});
+    if (unit === '%') return str + '%';
+    if (unit === '$') return '$' + str;
+    return unit ? str + ' ' + unit : str;
+  }
+
+  function wrapLabel(text, maxChars){
+    const words = String(text).split(/\s+/);
+    const lines = [];
+    let cur = '';
+    words.forEach(w => {
+      if ((cur + ' ' + w).trim().length > maxChars && cur){
+        lines.push(cur);
+        cur = w;
+      } else {
+        cur = (cur + ' ' + w).trim();
+      }
+    });
+    if (cur) lines.push(cur);
+    return lines.slice(0, 4);
+  }
+
+  function renderChartCard(chart, activeScenario){
+    const mount = document.querySelector('.chart-mount[data-chart-id="'+chart.id+'"]');
+    if (!mount) return;
+    const palette = getPalette();
+    const svgNS = 'http://www.w3.org/2000/svg';
+    mount.innerHTML = '';
+
+    // Tooltip
+    const tooltip = document.createElement('div');
+    tooltip.className = 'tooltip';
+    mount.appendChild(tooltip);
+
+    const series = (activeScenario && chart.scenarios && chart.scenarios[activeScenario])
+      ? chart.scenarios[activeScenario].series
+      : (chart.series || []);
+    const labels = chart.labels || chart.categories || [];
+    const unit = chart.yUnit || '';
+
+    const containerW = Math.max(320, mount.getBoundingClientRect().width || 680);
+    const width = Math.min(760, Math.max(460, containerW));
+    const height = chart.type === 'line' ? 320 : 356;
+    const pad = {top: 22, right: chart.type === 'line' ? 36 : 24, bottom: chart.type === 'line' ? 48 : 74, left: 54};
+    const innerW = width - pad.left - pad.right;
+    const innerH = height - pad.top - pad.bottom;
+
+    const svg = document.createElementNS(svgNS, 'svg');
+    svg.setAttribute('viewBox', '0 0 '+width+' '+height);
+    svg.setAttribute('preserveAspectRatio', 'xMidYMid meet');
+    svg.className = 'chart-svg';
+    svg.style.width = '100%';
+    svg.style.height = 'auto';
+    svg.style.display = 'block';
+    mount.appendChild(svg);
+
+    const g = document.createElementNS(svgNS, 'g');
+    g.setAttribute('transform', 'translate('+pad.left+','+pad.top+')');
+    svg.appendChild(g);
+
+    const showTip = (e, html) => {
+      tooltip.textContent = html;
+      tooltip.classList.add('show');
+      const r = mount.getBoundingClientRect();
+      const tx = Math.min(r.width - 140, Math.max(60, e.clientX - r.left));
+      const ty = Math.max(24, e.clientY - r.top - 12);
+      tooltip.style.left = tx + 'px';
+      tooltip.style.top = ty + 'px';
+    };
+    const hideTip = () => tooltip.classList.remove('show');
+
+    // Compute Y range
+    let allVals = [];
+    if (chart.type === 'stacked_bar'){
+      const sums = labels.map((_, i) => series.reduce((acc, s) => acc + (Number(s.values[i]) || 0), 0));
+      allVals = [0, ...sums];
+    } else {
+      series.forEach(s => (s.values || []).forEach(v => allVals.push(Number(v) || 0)));
+    }
+    const rawMin = Math.min(...allVals);
+    const rawMax = Math.max(...allVals, 1);
+    const yMin = chart.type === 'line' && rawMin > 60 ? Math.floor(rawMin * 0.9 / 10) * 10 : Math.min(0, rawMin);
+    const yMax = Math.ceil((rawMax * 1.12) / (rawMax > 20 ? 5 : 1)) * (rawMax > 20 ? 5 : 1);
+    const yScale = y => innerH - ((y - yMin) / Math.max(1e-6, yMax - yMin)) * innerH;
+
+    // Horizontal gridlines & Y ticks
+    const tickCount = 5;
+    for (let i = 0; i <= tickCount; i++){
+      const t = yMin + (yMax - yMin) * (i / tickCount);
+      const y = yScale(t);
+      const line = document.createElementNS(svgNS, 'line');
+      line.setAttribute('x1', 0); line.setAttribute('x2', innerW);
+      line.setAttribute('y1', y); line.setAttribute('y2', y);
+      line.setAttribute('stroke', i === 0 ? palette.muted : palette.grid);
+      line.setAttribute('stroke-width', i === 0 ? '1.2' : '0.8');
+      line.setAttribute('stroke-dasharray', i === 0 ? '' : '2,3');
+      g.appendChild(line);
+
+      const txt = document.createElementNS(svgNS, 'text');
+      txt.setAttribute('x', -10); txt.setAttribute('y', y + 4);
+      txt.setAttribute('text-anchor', 'end');
+      txt.setAttribute('fill', palette.muted);
+      txt.setAttribute('font-family', 'IBM Plex Mono, monospace');
+      txt.setAttribute('font-size', '10.5');
+      txt.textContent = fmtVal(Math.round(t * 10) / 10, unit);
+      g.appendChild(txt);
+    }
+
+    const fallbackColors = [palette.secondary, palette.primary, palette.tertiary, palette.muted];
+
+    if (chart.type === 'line'){
+      const xStep = labels.length > 1 ? innerW / (labels.length - 1) : innerW;
+      const xScale = i => i * xStep;
+
+      labels.forEach((lab, i) => {
+        const tx = xScale(i);
+        const txt = document.createElementNS(svgNS, 'text');
+        txt.setAttribute('x', tx); txt.setAttribute('y', innerH + 22);
+        txt.setAttribute('text-anchor', 'middle');
+        txt.setAttribute('fill', palette.muted);
+        txt.setAttribute('font-family', 'IBM Plex Mono, monospace');
+        txt.setAttribute('font-size', '10.5');
+        txt.textContent = lab;
+        g.appendChild(txt);
+      });
+
+      series.forEach((s, si) => {
+        const color = s.color || fallbackColors[si % fallbackColors.length];
+        const vals = s.values || [];
+        let d = '';
+        vals.forEach((v, i) => {
+          d += (i === 0 ? 'M' : 'L') + xScale(i).toFixed(1) + ' ' + yScale(v).toFixed(1) + ' ';
+        });
+        const path = document.createElementNS(svgNS, 'path');
+        path.setAttribute('d', d);
+        path.setAttribute('fill', 'none');
+        path.setAttribute('stroke', color);
+        path.setAttribute('stroke-width', s.dashed ? '2' : '2.6');
+        if (s.dashed) path.setAttribute('stroke-dasharray', '6,4');
+        path.setAttribute('stroke-linecap', 'round');
+        path.setAttribute('stroke-linejoin', 'round');
+        g.appendChild(path);
+
+        vals.forEach((v, i) => {
+          const cx = xScale(i), cy = yScale(v);
+          const circle = document.createElementNS(svgNS, 'circle');
+          circle.setAttribute('cx', cx); circle.setAttribute('cy', cy);
+          circle.setAttribute('r', '4');
+          circle.setAttribute('fill', color);
+          circle.setAttribute('stroke', palette.surface);
+          circle.setAttribute('stroke-width', '1.6');
+          circle.style.cursor = 'pointer';
+          circle.addEventListener('mouseenter', e => {
+            circle.setAttribute('r', '6');
+            showTip(e, s.name + ' (' + labels[i] + '): ' + fmtVal(v, unit));
+          });
+          circle.addEventListener('mousemove', e => showTip(e, s.name + ' (' + labels[i] + '): ' + fmtVal(v, unit)));
+          circle.addEventListener('mouseleave', () => { circle.setAttribute('r', '4'); hideTip(); });
+          g.appendChild(circle);
+        });
+      });
+    } else if (chart.type === 'stacked_bar'){
+      const slotW = innerW / Math.max(1, labels.length);
+      const bw = Math.min(72, slotW * 0.56);
+      const bottoms = labels.map(() => 0);
+
+      series.forEach((s, si) => {
+        const color = s.color || fallbackColors[si % fallbackColors.length];
+        (s.values || []).forEach((v, i) => {
+          const val = Number(v) || 0;
+          if (val <= 0) return;
+          const x = i * slotW + (slotW - bw) / 2;
+          const yTop = yScale(bottoms[i] + val);
+          const yBot = yScale(bottoms[i]);
+          const h = Math.max(0, yBot - yTop);
+          const rect = document.createElementNS(svgNS, 'rect');
+          rect.setAttribute('x', x); rect.setAttribute('y', yTop);
+          rect.setAttribute('width', bw); rect.setAttribute('height', h);
+          rect.setAttribute('fill', color);
+          rect.setAttribute('rx', '1');
+          rect.style.cursor = 'pointer';
+          rect.addEventListener('mouseenter', e => {
+            rect.setAttribute('opacity', '0.85');
+            showTip(e, labels[i] + ' · ' + s.name + ': ' + fmtVal(val, unit));
+          });
+          rect.addEventListener('mousemove', e => showTip(e, labels[i] + ' · ' + s.name + ': ' + fmtVal(val, unit)));
+          rect.addEventListener('mouseleave', () => { rect.setAttribute('opacity', '1'); hideTip(); });
+          g.appendChild(rect);
+          bottoms[i] += val;
+        });
+      });
+
+      labels.forEach((lab, i) => {
+        const cx = i * slotW + slotW / 2;
+        const tot = document.createElementNS(svgNS, 'text');
+        tot.setAttribute('x', cx); tot.setAttribute('y', yScale(bottoms[i]) - 7);
+        tot.setAttribute('text-anchor', 'middle');
+        tot.setAttribute('fill', palette.ink);
+        tot.setAttribute('font-family', 'IBM Plex Mono, monospace');
+        tot.setAttribute('font-size', '11');
+        tot.setAttribute('font-weight', '600');
+        tot.textContent = fmtVal(Math.round(bottoms[i] * 10) / 10, unit);
+        g.appendChild(tot);
+
+        wrapLabel(lab, 16).forEach((ln, li) => {
+          const t = document.createElementNS(svgNS, 'text');
+          t.setAttribute('x', cx); t.setAttribute('y', innerH + 18 + li * 13);
+          t.setAttribute('text-anchor', 'middle');
+          t.setAttribute('fill', palette.muted);
+          t.setAttribute('font-family', 'Inter, sans-serif');
+          t.setAttribute('font-size', '10.5');
+          t.textContent = ln;
+          g.appendChild(t);
+        });
+      });
+    } else if (chart.type === 'bar'){
+      const slotW = innerW / Math.max(1, labels.length);
+      const groupW = Math.min(82, slotW * 0.68);
+      const bw = groupW / Math.max(1, series.length);
+
+      series.forEach((s, si) => {
+        const color = s.color || fallbackColors[si % fallbackColors.length];
+        (s.values || []).forEach((v, i) => {
+          const val = Number(v) || 0;
+          const x = i * slotW + (slotW - groupW) / 2 + si * bw + 1;
+          const yTop = yScale(val);
+          const h = Math.max(0, yScale(0) - yTop);
+          const rect = document.createElementNS(svgNS, 'rect');
+          rect.setAttribute('x', x); rect.setAttribute('y', yTop);
+          rect.setAttribute('width', Math.max(6, bw - 2)); rect.setAttribute('height', h);
+          rect.setAttribute('fill', color);
+          rect.setAttribute('rx', '1');
+          rect.style.cursor = 'pointer';
+          rect.addEventListener('mouseenter', e => {
+            rect.setAttribute('opacity', '0.85');
+            showTip(e, labels[i] + ' · ' + s.name + ': ' + fmtVal(val, unit));
+          });
+          rect.addEventListener('mousemove', e => showTip(e, labels[i] + ' · ' + s.name + ': ' + fmtVal(val, unit)));
+          rect.addEventListener('mouseleave', () => { rect.setAttribute('opacity', '1'); hideTip(); });
+          g.appendChild(rect);
+
+          const vl = document.createElementNS(svgNS, 'text');
+          vl.setAttribute('x', x + Math.max(6, bw - 2) / 2); vl.setAttribute('y', yTop - 5);
+          vl.setAttribute('text-anchor', 'middle');
+          vl.setAttribute('fill', palette.ink);
+          vl.setAttribute('font-family', 'IBM Plex Mono, monospace');
+          vl.setAttribute('font-size', '9.5');
+          vl.textContent = fmtVal(val, unit);
+          g.appendChild(vl);
+        });
+      });
+
+      labels.forEach((lab, i) => {
+        const cx = i * slotW + slotW / 2;
+        wrapLabel(lab, 17).forEach((ln, li) => {
+          const t = document.createElementNS(svgNS, 'text');
+          t.setAttribute('x', cx); t.setAttribute('y', innerH + 18 + li * 13);
+          t.setAttribute('text-anchor', 'middle');
+          t.setAttribute('fill', palette.muted);
+          t.setAttribute('font-family', 'Inter, sans-serif');
+          t.setAttribute('font-size', '10.2');
+          t.textContent = ln;
+          g.appendChild(t);
+        });
+      });
+    }
+
+    // Legend below SVG inside mount
+    const card = mount.closest('.chart-card');
+    const legendEl = card ? card.querySelector('.chart-legend') : null;
+    if (legendEl){
+      legendEl.innerHTML = series.map((s, si) => {
+        const c = s.color || fallbackColors[si % fallbackColors.length];
+        return '<span class="legend-item"><span class="legend-dot" style="background:' + c + '"></span>' + s.name + '</span>';
+      }).join('');
+    }
+  }
+
+  function renderAllCharts(){
+    chartsList.forEach(chart => {
+      const card = document.querySelector('.chart-card[data-chart-id="'+chart.id+'"]');
+      const activeBtn = card ? card.querySelector('.scenario-btn.active') : null;
+      const scenarioKey = activeBtn ? activeBtn.getAttribute('data-scenario') : '';
+      renderChartCard(chart, scenarioKey === 'all' ? '' : scenarioKey);
+    });
+  }
+
+  // Wire scenario buttons on cards
+  document.querySelectorAll('.chart-card .scenario-btn').forEach(btn => {
+    btn.addEventListener('click', function(){
+      const card = this.closest('.chart-card');
+      if (!card) return;
+      card.querySelectorAll('.scenario-btn').forEach(b => b.classList.remove('active'));
+      this.classList.add('active');
+      const id = card.getAttribute('data-chart-id');
+      const chart = chartsList.find(c => c.id === id);
+      const key = this.getAttribute('data-scenario');
+      if (chart) renderChartCard(chart, key === 'all' ? '' : key);
+    });
+  });
+
+  renderAllCharts();
+  let resizeTimer;
+  window.addEventListener('resize', () => {
+    clearTimeout(resizeTimer);
+    resizeTimer = setTimeout(renderAllCharts, 180);
+  });
+})();
+</script>
+</body>
+</html>
