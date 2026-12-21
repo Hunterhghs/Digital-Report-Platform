@@ -1,0 +1,87 @@
+{
+  "number": "2026-315",
+  "title": "Conflict-Sensitive Technology Deployment in Fragile States",
+  "subtitle": "How Digital and Energy Tools Hold Up Under Insecurity and Institutional Weakness",
+  "dek": "By 2030, up to two-thirds of the world's extreme poor will live in fragile and conflict-affected settings (World Bank), where 117.3 million people were forcibly displaced by mid-2025 (UNHCR) and average electricity access stalls at 47%. Conventional development infrastructure\u2014centralized power grids, brick-and-mortar bank branches, and top-down registries\u2014routinely collapses under armed violence, fiscal breakdown, and territorial fragmentation. Yet real-world evidence from Yemen and Somalia proves that modular, decentralized technologies can keep essential services running even when central state capacity vanishes: up to 75% of urban Yemeni households adopted off-grid solar after grid collapse (complemented by World Bank and UNDP solar installations serving ~800,000 people and 98 schools), while over 80% of Somali adults use basic-phone mobile money (EVC-Plus) to transact and receive humanitarian cash where traditional banking does not exist. At the same time, fragile environments expose acute digital failure modes: authorities imposed a record 313 internet shutdowns across 52 countries in 2025 (Access Now, March 2026), and the 2022 targeted cyberattack on ICRC servers compromised personal records of more than 515,000 vulnerable people. Conflict-sensitive deployment requires engineering for modularity, offline-first operation, quality verification, and strict data minimization from day one.",
+  "abstract": [
+    "By 2030, up to two-thirds of the world's extreme poor will live in fragile and conflict-affected settings (World Bank), where 117.3 million people were forcibly displaced by mid-2025 (UNHCR) and average electricity access stalls at 47%. Conventional development infrastructure\u2014centralized power grids, brick-and-mortar bank branches, and top-down registries\u2014routinely collapses under armed violence, fiscal breakdown, and territorial fragmentation. Yet real-world evidence from Yemen and Somalia proves that modular, decentralized technologies can keep essential services running even when central state capacity vanishes: up to 75% of urban Yemeni households adopted off-grid solar after grid collapse (complemented by World Bank and UNDP solar installations serving ~800,000 people and 98 schools), while over 80% of Somali adults use basic-phone mobile money (EVC-Plus) to transact and receive humanitarian cash where traditional banking does not exist. At the same time, fragile environments expose acute digital failure modes: authorities imposed a record 313 internet shutdowns across 52 countries in 2025 (Access Now, March 2026), and the 2022 targeted cyberattack on ICRC servers compromised personal records of more than 515,000 vulnerable people. Conflict-sensitive deployment requires engineering for modularity, offline-first operation, quality verification, and strict data minimization from day one.",
+    "Synthesizing World Bank FCV diagnostics (up to two-thirds of extreme poor by 2030, 117.3M displaced, 47% electricity access), Yemen's decentralized solar survival (~75% urban uptake, YEEAP ~800k served, UNDP 98 schools), Somalia's EVC-Plus mobile money (>80% adult adoption), Access Now's 2025 record of 313 internet shutdowns, and the ICRC's >515,000-person data breach, this report establishes a five-point playbook for conflict-sensitive, offline-first, and modular technology deployment."
+  ],
+  "jel": [
+    "O17",
+    "O33",
+    "H56",
+    "Q42",
+    "F51"
+  ],
+  "method": "Fragile-State Systems Analysis, Field-Case Synthesis & Conflict-Sensitive Engineering",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-21",
+  "updated": "2026-12-21",
+  "readingTime": 8,
+  "charts": false,
+  "themeColor": "#334155",
+  "topics": [
+    "Fragile States (FCV)",
+    "Distributed Solar Energy",
+    "Humanitarian Mobile Money",
+    "Digital Security & Resilience"
+  ],
+  "keywords": [
+    "conflict-sensitive technology",
+    "fragile states",
+    "World Bank FCV",
+    "distributed solar Yemen",
+    "Somalia mobile money",
+    "ICRC data protection",
+    "internet shutdowns",
+    "offline-first digital tools",
+    "polycrisis resilience",
+    "clean economic convergence"
+  ],
+  "sections": [
+    {
+      "id": "s1",
+      "label": "1. The FCV Stress Test: When State Capacity Vanishes"
+    },
+    {
+      "id": "s2",
+      "label": "2. Distributed Solar Under Fire: Lessons from Yemen's Energy Survival"
+    },
+    {
+      "id": "s3",
+      "label": "3. Mobile Money Without a Central Bank: Somalia's Humanitarian Cash Backbone"
+    },
+    {
+      "id": "s4",
+      "label": "4. Weaponized Blackouts and Cyber Risk: Internet Shutdowns and the ICRC Warning"
+    },
+    {
+      "id": "s5",
+      "label": "5. Which Technologies Hold Up\u2014and Which Fail\u2014Under Insecurity"
+    },
+    {
+      "id": "s6",
+      "label": "6. A Five-Point Playbook for Conflict-Sensitive Technology Deployment"
+    }
+  ],
+  "highlights": [
+    {
+      "value": "Up to 67% extreme poor by 2030",
+      "label": "FCV Poverty Share"
+    },
+    {
+      "value": "~75% urban household uptake",
+      "label": "Yemen Off-Grid Solar"
+    },
+    {
+      "value": ">80% adult adoption rate",
+      "label": "Somalia Mobile Money"
+    },
+    {
+      "value": "313 internet shutdowns",
+      "label": "2025 Blackouts"
+    }
+  ]
+}
