@@ -1,0 +1,1609 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>When Diffusion Fails to Raise Productivity | H Heuristics Digital Reports</title>
+<meta name="description" content="Falling hardware prices do not automatically produce productivity booms. World Bank firm-level surveys across developing economies expose a wide chasm between owning a technology and using it daily—while a $5.7 trillion formal MSME credit gap ($8 trillion including informal firms), a 35%–39% Sub-Saharan African equipment cost penalty, and thin managerial capacity stall adoption at the intensive margin. Raising emerging-firm output requires bundling cheap hardware with working-capital finance, practical digital skills, and durable management routines.">
+<meta name="author" content="Hunter Hughes, Founder, H Heuristics">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;700&family=Inter:wght@400;500;600;700;800&family=Source+Serif+4:ital,opsz,wght@0,18..72,400;0,18..72,500;0,18..72,600;0,18..72,700;1,18..72,400&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg-paper: #FAF8F4;
+  --bg-surface: #FFFFFF;
+  --bg-tint: #F2EFE9;
+  --ink: #14181F;
+  --ink-secondary: #4A5568;
+  --ink-muted: #6E7681;
+  --rule: #D8D3C8;
+  --accent: #8B1E2D;
+  --accent-2: #0F4C5C;
+  --accent-3: #B57B2B;
+  --accent-soft: #F6ECEE;
+  --radius: 4px;
+  --shadow: 0 1px 3px rgba(20,24,31,0.06), 0 1px 2px rgba(20,24,31,0.04);
+  --shadow-lg: 0 8px 24px rgba(20,24,31,0.08);
+  --max-width: 1200px;
+  --rail-width: 240px;
+  --reading-measure: 68ch;
+  --top-strip: 4px;
+}
+
+html { box-sizing: border-box; height: 100%; }
+*, *::before, *::after { box-sizing: inherit; }
+
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg-paper);
+  color: var(--ink);
+  font-family: "Source Serif 4", Georgia, "Times New Roman", Times, serif;
+  font-size: 17px;
+  line-height: 1.72;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+:root.dark-mode, body.dark-mode {
+  --bg-paper: #0B0C0F;
+  --bg-surface: #111318;
+  --bg-tint: #181A20;
+  --ink: #F2EFE9;
+  --ink-secondary: #B9BFC9;
+  --ink-muted: #8A909A;
+  --rule: #2A2D35;
+  --accent: #C46A7A;
+  --accent-2: #5FA8B8;
+  --accent-3: #D9A45E;
+  --accent-soft: #2A1A20;
+}
+
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+/* Top strip */
+.top-strip {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  height: var(--top-strip);
+  background: var(--accent);
+  z-index: 1000;
+}
+
+/* Header */
+.site-header {
+  position: sticky;
+  top: var(--top-strip);
+  z-index: 900;
+  background: var(--bg-surface);
+  border-bottom: 1px solid var(--rule);
+}
+
+.header-inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 10px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.brand {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ink);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.brand-mark {
+  width: 16px; height: 16px;
+  background: var(--accent);
+  border-radius: 2px;
+}
+
+.report-meta {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ink-secondary);
+  white-space: nowrap;
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.reading-pill {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-secondary);
+  padding: 4px 10px;
+  border: 1px solid var(--rule);
+  border-radius: 999px;
+  background: var(--bg-surface);
+}
+
+.btn-print {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-secondary);
+  padding: 4px 10px;
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  background: var(--bg-surface);
+  cursor: pointer;
+}
+.btn-print:hover { border-color: var(--ink); color: var(--ink); }
+
+.mode-toggle {
+  width: 32px; height: 32px;
+  border: 1px solid var(--rule);
+  border-radius: 50%;
+  background: var(--bg-surface);
+  cursor: pointer;
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0;
+}
+.mode-toggle svg { width: 14px; height: 14px; fill: var(--ink-secondary); }
+
+.progress-wrap {
+  position: relative;
+  height: 3px;
+  background: var(--rule);
+  width: 100%;
+}
+.progress-bar {
+  position: absolute;
+  top: 0; left: 0;
+  height: 100%;
+  background: var(--accent);
+  width: 0%;
+  transform-origin: left;
+}
+
+/* Hero */
+.hero {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 56px 20px 40px;
+}
+
+.eyebrow {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin: 0 0 6px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.report-id {
+  font-family: IBM Plex Mono, monospace;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--ink-secondary);
+  background: var(--bg-tint);
+  padding: 2px 8px;
+  border-radius: 3px;
+  border: 1px solid var(--rule);
+}
+
+h1 {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: clamp(30px, 5vw, 44px);
+  font-weight: 700;
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+  margin: 10px 0 14px;
+}
+
+.subtitle {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: clamp(18px, 2.5vw, 24px);
+  font-style: italic;
+  font-weight: 500;
+  line-height: 1.4;
+  color: var(--ink-secondary);
+  margin: 0 0 18px;
+}
+
+.dek {
+  font-size: 18px;
+  line-height: 1.55;
+  color: var(--ink-secondary);
+  margin: 0 0 22px;
+  max-width: var(--reading-measure);
+}
+
+.hero-meta {
+  display: flex;
+  align-items: baseline;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+
+.author-line {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ink);
+  letter-spacing: 0.02em;
+}
+
+.date-line, .doi-badge {
+  font-family: IBM Plex Mono, monospace;
+  font-size: 11px;
+  color: var(--ink-muted);
+}
+
+.doi-badge {
+  font-weight: 700;
+  color: var(--accent-2);
+  border: 1px solid var(--rule);
+  padding: 2px 8px;
+  border-radius: 3px;
+  background: var(--bg-surface);
+}
+
+.keywords {
+  margin-top: 16px;
+  padding-top: 16px;
+  border-top: 1px solid var(--rule);
+}
+
+.keywords-label {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  display: block;
+  margin-bottom: 6px;
+}
+
+.keyword-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  list-style: none;
+  margin: 0; padding: 0;
+}
+
+.keyword-list li {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-secondary);
+  border: 1px solid var(--rule);
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: var(--bg-surface);
+}
+
+.hero-rule {
+  border: none;
+  border-top: 1px solid var(--rule);
+  margin: 28px 0;
+}
+
+/* Intro Band (KPI Strip + Takeaways aligned with Hero & Shell) */
+.intro-band {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* KPI Strip */
+.kpi-strip {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin-bottom: 32px;
+}
+
+.kpi-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  padding: 18px 16px;
+}
+
+.kpi-label {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  display: block;
+  margin-bottom: 6px;
+}
+
+.kpi-value {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 1.1;
+  color: var(--ink);
+  letter-spacing: -0.02em;
+  display: block;
+}
+
+.kpi-unit {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--ink-secondary);
+  display: block;
+  margin-top: 2px;
+}
+
+.kpi-source {
+  font-family: IBM Plex Mono, monospace;
+  font-size: 9px;
+  color: var(--ink-muted);
+  margin-top: 8px;
+  line-height: 1.4;
+}
+
+/* Takeaways */
+.takeaways {
+  background: var(--bg-surface);
+  border: 1px solid var(--rule);
+  border-left: 4px solid var(--accent);
+  border-radius: 0 var(--radius) var(--radius) 0;
+  padding: 24px;
+  margin-bottom: 32px;
+}
+
+.takeaways-head {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin: 0 0 16px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.takeaways-list {
+  list-style: none;
+  margin: 0; padding: 0;
+  counter-reset: takeaway;
+}
+
+.takeaways-list li {
+  counter-increment: takeaway;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--rule);
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+}
+
+.takeaways-list li:last-child { border-bottom: none; }
+
+.takeaway-num {
+  font-family: IBM Plex Mono, monospace;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--ink-muted);
+  min-width: 20px;
+}
+
+.takeaway-text {
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--ink-secondary);
+}
+
+/* Layout */
+.shell {
+  max-width: 1360px;
+  margin: 0 auto;
+  padding: 0 24px 80px;
+  display: grid;
+  grid-template-columns: var(--rail-width) minmax(0, 760px) var(--rail-width);
+  justify-content: center;
+  gap: 36px;
+  align-items: start;
+}
+
+@media (max-width: 1180px) {
+  .shell {
+    max-width: var(--max-width);
+    grid-template-columns: var(--rail-width) minmax(0, 1fr);
+  }
+}
+
+.main {
+  min-width: 0;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.prose {
+  max-width: var(--reading-measure);
+}
+
+.full-bleed {
+  max-width: 100%;
+}
+
+/* Rail */
+.contents-rail {
+  position: sticky;
+  top: calc(var(--top-strip) + 90px);
+  height: fit-content;
+}
+
+.contents-head {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  margin: 0 0 14px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--rule);
+}
+
+.contents-nav {
+  list-style: none; margin: 0; padding: 0;
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.contents-nav li { margin-bottom: 8px; }
+.contents-nav a {
+  color: var(--ink-secondary);
+  text-decoration: none;
+  border-left: 2px solid transparent;
+  padding-left: 8px;
+  display: block;
+}
+.contents-nav a:hover { color: var(--ink); }
+.contents-nav a.active {
+  color: var(--accent);
+  border-left-color: var(--accent);
+  font-weight: 600;
+}
+
+.contents-foot {
+  margin-top: 24px;
+  padding-top: 16px;
+  border-top: 1px solid var(--rule);
+}
+
+.progress-pill {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent);
+  display: block;
+  margin-bottom: 6px;
+}
+
+.progress-meter {
+  height: 6px;
+  background: var(--rule);
+  border-radius: 3px;
+  overflow: hidden;
+}
+.progress-fill {
+  height: 100%;
+  background: var(--accent);
+  width: 0%;
+}
+
+/* Sections */
+.report-section {
+  margin-bottom: 56px;
+  scroll-margin-top: 110px;
+}
+
+.section-head {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.section-kicker {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+}
+
+h2 {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: clamp(24px, 3vw, 32px);
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+  margin: 0;
+}
+
+h3 {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 19px;
+  font-weight: 600;
+  line-height: 1.35;
+  color: var(--ink);
+  margin: 26px 0 10px;
+}
+
+p { margin: 0 0 18px; }
+p:last-child { margin-bottom: 0; }
+
+.drop-cap::first-letter {
+  float: left;
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 52px;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--accent);
+  padding: 4px 10px 2px 0;
+  margin-right: 8px;
+}
+
+/* Pull quote */
+.pull-quote {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 22px;
+  font-style: italic;
+  font-weight: 500;
+  line-height: 1.4;
+  color: var(--ink);
+  border-left: 3px solid var(--accent);
+  padding-left: 18px;
+  margin: 30px 0;
+  max-width: var(--reading-measure);
+}
+
+.pull-quote cite {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-style: normal;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  display: block;
+  margin-top: 8px;
+}
+
+/* Callout */
+.callout {
+  background: var(--bg-tint);
+  border: 1px solid var(--rule);
+  border-left: 4px solid var(--accent-2);
+  border-radius: var(--radius);
+  padding: 18px 22px;
+  margin: 28px 0;
+  font-size: 15px;
+  line-height: 1.55;
+  color: var(--ink-secondary);
+}
+
+/* Tables */
+.data-table-wrap {
+  overflow-x: auto;
+  margin: 24px 0;
+}
+
+.data-table {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 13px;
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.data-table th {
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  font-size: 10px;
+  color: var(--ink-muted);
+  padding: 10px 12px;
+  border-bottom: 2px solid var(--ink);
+  background: var(--bg-tint);
+}
+
+.data-table td {
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--rule);
+  color: var(--ink);
+}
+
+.data-table tr:nth-child(even) td { background: var(--bg-paper); }
+.data-table tr:hover td { background: var(--accent-soft); }
+
+.tnum { font-variant-numeric: tabular-nums; }
+
+/* Charts */
+.chart-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  padding: 22px;
+  margin: 30px 0;
+  page-break-inside: avoid;
+}
+
+.chart-head {
+  margin-bottom: 14px;
+}
+
+.chart-title {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--ink);
+  margin: 0 0 4px;
+}
+
+.chart-sub {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 12px;
+  color: var(--ink-secondary);
+  margin: 0;
+}
+
+.chart-scenarios {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 14px;
+  flex-wrap: wrap;
+}
+
+.scenario-btn {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-secondary);
+  background: var(--bg-surface);
+  border: 1px solid var(--rule);
+  border-radius: 999px;
+  padding: 4px 12px;
+  cursor: pointer;
+}
+.scenario-btn.active {
+  background: var(--accent);
+  color: #fff;
+  border-color: var(--accent);
+}
+.scenario-btn:hover:not(.active) { border-color: var(--ink); color: var(--ink); }
+
+.chart-mount {
+  position: relative;
+  width: 100%;
+  min-height: 320px;
+  margin-bottom: 10px;
+}
+
+.chart-svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+  font-family: IBM Plex Mono, monospace;
+}
+
+.chart-source {
+  font-family: IBM Plex Mono, monospace;
+  font-size: 10px;
+  color: var(--ink-muted);
+  line-height: 1.5;
+}
+
+.chart-legend {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 10px;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  color: var(--ink-secondary);
+}
+
+.legend-dot {
+  width: 8px; height: 8px;
+  border-radius: 50%;
+}
+
+.tooltip {
+  position: absolute;
+  pointer-events: none;
+  font-family: IBM Plex Mono, monospace;
+  font-size: 11px;
+  background: rgba(20,24,31,0.9);
+  color: #fff;
+  padding: 6px 10px;
+  border-radius: 4px;
+  border: 1px solid rgba(255,255,255,0.2);
+  white-space: nowrap;
+  opacity: 0;
+  transition: opacity 0.15s;
+  z-index: 50;
+  transform: translate(-50%, -100%);
+}
+.tooltip.show { opacity: 1; }
+
+/* Spillover */
+.spillover-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin: 28px 0;
+}
+@media (max-width: 720px) {
+  .spillover-grid { grid-template-columns: 1fr; }
+}
+
+.spill-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  padding: 18px;
+  page-break-inside: avoid;
+}
+
+.spill-order {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  display: block;
+  margin-bottom: 8px;
+}
+
+.spill-card h4 {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 16px;
+  font-weight: 600;
+  margin: 0 0 8px;
+  color: var(--ink);
+}
+
+.spill-card p {
+  font-size: 14px;
+  margin: 0;
+  color: var(--ink-secondary);
+}
+
+/* Attribution */
+.attribution-box {
+  background: var(--bg-tint);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  padding: 20px 24px;
+  margin: 36px 0;
+  font-family: IBM Plex Mono, monospace;
+  font-size: 11px;
+  line-height: 1.7;
+  color: var(--ink-muted);
+}
+
+/* Details */
+details.methodology, details.references {
+  background: var(--bg-surface);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  margin: 24px 0;
+  page-break-inside: avoid;
+}
+
+details summary {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 16px 20px;
+  cursor: pointer;
+  list-style: none;
+  color: var(--ink);
+  border-bottom: 1px solid var(--rule);
+  outline: none;
+}
+
+details[open] summary { border-bottom-color: transparent; border-radius: var(--radius) var(--radius) 0 0; }
+
+details summary::-webkit-details-marker { display: none; }
+
+details .inner {
+  padding: 18px 20px;
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--ink-secondary);
+}
+
+details .inner p { margin: 0 0 12px; }
+details .inner p:last-child { margin-bottom: 0; }
+
+/* Page Metadata Panel */
+.metadata-panel {
+  background: var(--bg-surface);
+  border: 1px solid var(--rule);
+  border-top: 3px solid var(--accent-2);
+  border-radius: var(--radius);
+  margin: 28px 0 8px;
+  padding: 20px 24px;
+  page-break-inside: avoid;
+}
+.metadata-head {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent-2);
+  margin-bottom: 14px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--rule);
+}
+.metadata-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 12px 20px;
+}
+.meta-item {
+  font-family: 'IBM Plex Mono', ui-monospace, monospace;
+  font-size: 11px;
+  line-height: 1.5;
+}
+.meta-key {
+  display: block;
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  margin-bottom: 2px;
+}
+.meta-val {
+  color: var(--ink);
+  word-break: break-word;
+}
+.meta-val a { color: var(--accent-2); text-decoration: none; border-bottom: 1px dotted var(--rule); }
+.meta-val a:hover { border-bottom-color: var(--accent-2); }
+
+/* Footer */
+.site-footer {
+  border-top: 1px solid var(--rule);
+  margin-top: 60px;
+  padding: 36px 20px;
+}
+
+.footer-inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 12px;
+  color: var(--ink-secondary);
+}
+
+.footer-brand {
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ink);
+  margin-bottom: 10px;
+  font-size: 13px;
+}
+
+.footer-links { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
+.footer-links a { color: var(--ink-secondary); }
+.footer-links a:hover { color: var(--accent); text-decoration: underline; }
+
+.footer-note {
+  grid-column: 1 / -1;
+  margin-top: 22px;
+  padding-top: 22px;
+  border-top: 1px solid var(--rule);
+  font-size: 10px;
+  color: var(--ink-muted);
+  line-height: 1.6;
+}
+
+/* Mobile */
+@media (max-width: 960px) {
+  .shell {
+    grid-template-columns: 1fr;
+  }
+  .contents-rail { position: static; top: auto; }
+  .contents-nav { display: none; border-top: 1px solid var(--rule); padding-top: 10px; margin-top: 14px; }
+  .contents-nav.open { display: block; }
+  .contents-head {
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .contents-head::after {
+    content: "▾";
+    font-size: 10px;
+    color: var(--ink-muted);
+  }
+  .contents-head.open::after { content: "▴"; }
+  .hero { padding-top: 40px; }
+  .kpi-strip { grid-template-columns: 1fr; }
+  .footer-inner { grid-template-columns: 1fr; }
+}
+
+/* Print */
+@media print {
+  body { background: #fff; color: #000; font-size: 11.5pt; line-height: 1.5; }
+  .top-strip, .site-header, .progress-wrap, .mode-toggle, .btn-print, .contents-rail, .site-footer, .scenario-btn, details summary::after { display: none !important; }
+  .site-header { position: static; border: none; }
+  .hero { padding: 20px 0; }
+  a { color: #000; text-decoration: none; }
+  .report-section { page-break-inside: avoid; margin-bottom: 30px; }
+  .chart-card, .callout, .takeaways, .data-table-wrap, .spill-card, details { page-break-inside: avoid; }
+  h1, h2, h3 { page-break-after: avoid; }
+  .shell { grid-template-columns: 1fr; padding: 0; }
+  .main { max-width: 100%; }
+  .progress-pill, .contents-foot { display: none; }
+}
+</style>
+<link rel="canonical" href="https://digitalreports.hheuristics.com/reports/when-diffusion-fails-skills-credit-management-emerging-firms/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="When Diffusion Fails to Raise Productivity | H Heuristics Digital Reports">
+<meta property="og:description" content="Falling hardware prices do not automatically produce productivity booms. World Bank firm-level surveys across developing economies expose a wide chasm between owning a technology and using it daily—while a $5.7 trillion formal MSME credit gap ($8 trillion including informal firms), a 35%–39% Sub-Saharan African equipment cost penalty, and thin managerial capacity stall adoption at the intensive margin. Raising emerging-firm output requires bundling cheap hardware with working-capital finance, practical digital skills, and durable management routines.">
+<meta property="og:url" content="https://digitalreports.hheuristics.com/reports/when-diffusion-fails-skills-credit-management-emerging-firms/">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Report", "headline": "When Diffusion Fails to Raise Productivity", "alternativeHeadline": "Complementary Skills, Credit, and Management Practices as the Missing Inputs Behind Stalled Technology Adoption in Emerging Firms", "description": "Falling hardware prices do not automatically produce productivity booms. World Bank firm-level surveys across developing economies expose a wide chasm between owning a technology and using it daily—while a $5.7 trillion formal MSME credit gap ($8 trillion including informal firms), a 35%–39% Sub-Saharan African equipment cost penalty, and thin managerial capacity stall adoption at the intensive margin. Raising emerging-firm output requires bundling cheap hardware with working-capital finance, practical digital skills, and durable management routines.", "datePublished": "2026-12-20", "dateModified": "2026-12-20", "author": {"@type": "Person", "name": "Hunter Hughes"}, "publisher": {"@type": "Organization", "name": "H Heuristics", "url": "https://hheuristics.com"}, "url": "https://digitalreports.hheuristics.com/reports/when-diffusion-fails-skills-credit-management-emerging-firms/", "keywords": "technology diffusion, firm productivity, intensive margin adoption, management practices, MSME finance gap, complementary skills, emerging firms, technology absorption economics, digital development economics, clean economic convergence", "license": "https://creativecommons.org/licenses/by/4.0/"}</script>
+</head>
+<body>
+<div class="top-strip"></div>
+
+<header class="site-header">
+  <div class="header-inner">
+    <div class="brand">
+      <span class="brand-mark"></span>
+      H HEURISTICS | DIGITAL REPORTS
+    </div>
+    <div class="report-meta">
+      December 20, 2026
+    </div>
+    <div class="header-actions">
+      <span class="reading-pill">12 min read &nbsp;·&nbsp; 2,759 words</span>
+      <button class="mode-toggle" aria-label="Toggle reading mode" id="modeToggle" title="Toggle paper/dark mode">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c-4.97 0-9 4.03-9 9s4.03 9 9 9 9-4.03 9-9-4.03-9-9-9zm0 16c-3.87 0-7-3.13-7-7s3.13-7 7-7 7 3.13 7 7-3.13 7-7 7z"/></svg>
+      </button>
+    </div>
+  </div>
+  <div class="progress-wrap"><div class="progress-bar" id="progressBar"></div></div>
+</header>
+
+<main class="hero">
+  <p class="eyebrow">Technology Diffusion, Firm Productivity &amp; Development Finance</p>
+  <h1>When Diffusion Fails to Raise Productivity</h1>
+  <p class="subtitle">Complementary Skills, Credit, and Management Practices as the Missing Inputs Behind Stalled Technology Adoption in Emerging Firms</p>
+  <p class="dek">Falling hardware prices do not automatically produce productivity booms. World Bank firm-level surveys across developing economies expose a wide chasm between owning a technology and using it daily—while a $5.7 trillion formal MSME credit gap ($8 trillion including informal firms), a 35%–39% Sub-Saharan African equipment cost penalty, and thin managerial capacity stall adoption at the intensive margin. Raising emerging-firm output requires bundling cheap hardware with working-capital finance, practical digital skills, and durable management routines.</p>
+  <div class="hero-meta">
+    <span class="author-line">Hunter Hughes, Founder, H Heuristics</span>
+    <span class="date-line">December 20, 2026</span>
+    
+  </div>
+  <div class="keywords">
+    <span class="keywords-label">Keywords</span>
+    <ul class="keyword-list"><li>technology diffusion</li><li>firm productivity</li><li>intensive margin adoption</li><li>management practices</li><li>MSME finance gap</li><li>complementary skills</li><li>emerging firms</li><li>technology absorption economics</li><li>digital development economics</li><li>clean economic convergence</li></ul>
+  </div>
+  <hr class="hero-rule">
+</main>
+
+<div class="intro-band">
+<section class="kpi-strip" aria-label="At a Glance"><div class="kpi-card"><span class="kpi-label">MSME Credit Gap</span><span class="kpi-value">$5.7T</span><span class="kpi-unit">formal ($8T w/ informal)</span><div class="kpi-source">MSMEs represent &gt;90% of firms, 70% of jobs, and 50% of GDP globally, yet remain severely credit-rationed (IFC / World Bank).</div></div><div class="kpi-card"><span class="kpi-label">Management Lift</span><span class="kpi-value">+17%</span><span class="kpi-unit">Yr-1 TFP (+35.3% LR)</span><div class="kpi-source">Basic management practices raised Indian textile profits ~$325K/plant (130% Yr-1 ROI); gains persisted 9 years later (Bloom et al.).</div></div><div class="kpi-card"><span class="kpi-label">Equipment Penalty</span><span class="kpi-value">+35–39%</span><span class="kpi-unit">SSA price premium vs. US</span><div class="kpi-source">Sub-Saharan African firms pay 35%–39% more in absolute terms for machinery and digital hardware than US firms (ITC, June 2025).</div></div><div class="kpi-card"><span class="kpi-label">Skills Multiplier</span><span class="kpi-value">50% vs 20%</span><span class="kpi-unit">expert digital firm share</span><div class="kpi-source">Half of firms in strong-skill countries become expert users vs. 20% in low-skill countries; urban/rural online gap is 81% vs. 50% (ITC, 2025).</div></div></section>
+
+<section class="takeaways" aria-label="Executive Takeaways"><div class="takeaways-head">Executive Takeaways</div><ol class="takeaways-list"><li><span class="takeaway-num">01</span><span class="takeaway-text">Owning technology is not the same as using it productively: World Bank Firm-Level Adoption of Technology (FAT) surveys (Cirera, Comin &amp; Cruz) reveal that even where emerging firms report 43.5%–47.3% cloud adoption (Ceará, Brazil and Kenya) and 99% internet access (Ceará), intensive daily operations remain anchored in manual legacy methods—with Industry 4.0 manufacturing stuck at 11.4% for 3D printing and 3.9% for advanced machinery in Kenya.</span></li><li><span class="takeaway-num">02</span><span class="takeaway-text">Management practices are a high-return, severely under-supplied complementary input: Bloom et al.&#x27;s landmark Indian textile RCT found that five months of structured consulting on 38 basic operational routines raised plant productivity by 17% and annual profit by ~$325,000 (a 130% one-year return), with 9-year follow-ups showing +26.7% looms per employee (+51.0% long-run) and +19.0% imputed labor productivity (+35.3% long-run)—yet manager turnover accounted for 9.9 of 16.7 percentage points of all abandoned practices.</span></li><li><span class="takeaway-num">03</span><span class="takeaway-text">Credit scarcity and physical cost penalties choke small-firm scaling: IFC and World Bank data show MSMEs account for &gt;90% of firms, 70% of employment, and 50% of GDP worldwide, yet face a $5.7 trillion formal finance gap ($8 trillion including informal enterprises), while Sub-Saharan African firms pay 35%–39% more in absolute terms than US counterparts for identical analog and digital equipment (ITC, June 2025).</span></li><li><span class="takeaway-num">04</span><span class="takeaway-text">Skills multiply hardware returns: Nearly 50% of businesses in countries with strong digital skills operate as expert digital users compared with just 20% in weaker-skill economies (ITC, 2025), and 71% of managers with post-secondary education advance digital adoption—proving that technology policy must shift from standalone hardware subsidies to bundled credit, management coaching, and applied workforce training.</span></li></ol></section>
+</div>
+
+<div class="shell">
+  <aside class="contents-rail">
+    <div class="contents-head" id="contentsHead" role="button" tabindex="0" aria-expanded="false" aria-controls="contentsNav">
+      Contents
+      <span class="progress-pill" id="railProgress">0%</span>
+    </div>
+    <ul class="contents-nav" id="contentsNav"><li><a href="#s1"><span class="toc-num">01</span> The Diffusion Paradox: Why Cheap Hardware Alone Leaves Emerging-Firm Productivity Flat</a></li>
+<li><a href="#s2"><span class="toc-num">02</span> Extensive Versus Intensive Adoption: Inside the World Bank Firm-Level Technology Gap</a></li>
+<li><a href="#s3"><span class="toc-num">03</span> Management as a Complementary Technology: Evidence From Nine-Year Plant Experiments</a></li>
+<li><a href="#s4"><span class="toc-num">04</span> The $5.7 Trillion Credit Wall and the 35%–39% Developing-Country Equipment Penalty</a></li>
+<li><a href="#s5"><span class="toc-num">05</span> Skills, Managerial Turnover, and Why Unbundled Technology Programs Decay</a></li>
+<li><a href="#s6"><span class="toc-num">06</span> A Five-Point Complementarity Agenda for Turning Diffusion Into Durable Productivity</a></li>
+<li><a href="#spillovers"><span class="toc-num">A1</span> Spillover Matrix</a></li>
+<li><a href="#attribution"><span class="toc-num">A2</span> Attribution &amp; Sources</a></li></ul>
+    <div class="contents-foot">
+      <div class="progress-meter"><div class="progress-fill" id="railFill"></div></div>
+    </div>
+  </aside>
+
+  <div class="main">
+    <section class="report-section" id="s1"><div class="section-kicker">Section 01</div><h2>The Diffusion Paradox: Why Cheap Hardware Alone Leaves Emerging-Firm Productivity Flat</h2><h3>When Falling Hardware Prices Meet Flat Factory Output</h3>
+<p class="drop-cap">Across emerging economies, the past decade has shattered the old assumption that physical scarcity of modern technology is the sole barrier to industrial catch-up. Smartphones, cloud software, modular solar inverters, digital payment rails, and compact automated tools have plunged in price—bringing frontier capabilities within nominal reach of small workshops, regional logistics firms, and mid-sized factories from Nairobi to Fortaleza.</p>
+<p>Yet aggregate productivity data tells a far more sobering story. In country after country, rapid headline diffusion of connectivity and basic digital hardware has <strong>failed to generate proportional gains in value added per worker</strong>. Small and medium-sized enterprises (MSMEs)—which account for <strong>over 90% of all firms, 70% of total employment, and 50% of GDP worldwide</strong> according to the International Finance Corporation (IFC)—frequently purchase a computer, subscribe to mobile internet, or acquire a piece of semi-automated equipment, only to see output per worker barely budge.</p>
+<p>The reason is structural, not mysterious. Technology is rarely a standalone productivity switch; it is a <strong>complementarity-dependent production input</strong>. A cloud enterprise resource planning (ERP) subscription yields little value inside a workshop that lacks standardized inventory logging. A variable-frequency drive or CNC lathe stalls when working-capital credit cannot finance spare parts or preventative maintenance. And digital sales tools fail to raise margins when shop-floor supervisors lack basic analytical literacy or leave the firm six months after training. Understanding why diffusion fails to lift productivity—and how to supply the missing inputs of <strong>complementary skills, credit, and management practices</strong>—is the central microeconomic problem of modern development.</p>
+<blockquote class="pull-quote">Buying a modern machine is an accounting event; integrating it into daily workflow, quality control, and working-capital turnover is a capability transformation.</blockquote></section>
+<section class="report-section" id="s2"><div class="section-kicker">Section 02</div><h2>Extensive Versus Intensive Adoption: Inside the World Bank Firm-Level Technology Gap</h2><h3>The Chasm Between Owning a Tool and Running a Business on It</h3>
+<p>The clearest empirical window into stalled technology absorption comes from the <strong>World Bank&#x27;s Firm-Level Adoption of Technology (FAT) surveys</strong>, led by Xavier Cirera, Diego Comin, and Marcio Cruz. Rather than relying on crude national averages like broadband subscriptions per capita, the FAT methodology measures <strong>more than 300 specific technologies across roughly 50 general and sector-specific business functions</strong> on a <strong>1-to-5 sophistication index</strong>—and crucially separates adoption into two distinct margins:</p>
+<ul>
+<li><strong>The Extensive Margin:</strong> Whether a firm owns or uses a given technology <em>at all</em> inside a business function.</li>
+<li><strong>The Intensive Margin:</strong> Which technology the firm relies on <em>most intensively</em> in day-to-day operations.</li>
+</ul>
+<p>That distinction exposes why headline adoption statistics consistently overstate productive transformation. In <strong>Ceará, Brazil</strong>, <strong>99% of surveyed firms had internet access</strong> and <strong>43.5% reported some adoption of cloud computing</strong>; in <strong>Kenya</strong>, <strong>47.3% of firms adopted cloud computing</strong>. Yet when researchers measured the <strong>intensive margin</strong>, daily workflows in sales, marketing, customer management, production planning, and quality control remained overwhelmingly anchored in <strong>basic manual and legacy methods</strong>—handwritten ledgers, verbal scheduling, and visual inspection.</p>
+<p>The gap widens sharply as technologies move from general office connectivity into core industrial production. In Kenya&#x27;s manufacturing sector, adoption of Industry 4.0 tools stood at just <strong>11.4% for 3D printing</strong> and <strong>3.9% for other advanced manufacturing technologies</strong>. Simultaneously, the hardware endowment gap by firm size remains cavernous: <strong>large Kenyan firms averaged 40 computers</strong>, compared with <strong>7 in medium-sized firms</strong> and just <strong>2 in small firms</strong>, while social media presence stepped down from <strong>89% (large)</strong> to <strong>81% (medium)</strong> and <strong>63.4% (small)</strong>.</p>
+<figure class="chart-card" id="chart-firm_size_digital_divide" data-chart-id="firm_size_digital_divide"><div class="chart-head"><h3 class="chart-title">Large emerging firms hold 20x more computers than small firms—and Industry 4.0 remains rare</h3><p class="chart-sub">Empirical firm-level digital &amp; hardware adoption benchmarks in Kenya (World Bank FAT Survey): social media &amp; cloud adoption (%) vs. Industry 4.0 manufacturing (%), plus computer endowments.</p></div><div class="chart-mount" data-chart-id="firm_size_digital_divide"></div><div class="chart-legend" id="legend-firm_size_digital_divide"></div><p class="chart-source">Compiled from World Bank Firm-Level Adoption of Technology (FAT) Survey — Kenya (Cirera, Comin &amp; Cruz): Social media presence 89% (large), 81% (medium), 63.4% (small); Cloud computing 47.3%; 3D printing 11.4%; Other advanced manufacturing 3.9%. Average computers: 40 (large), 7 (medium), 2 (small).</p></figure>
+<p>Crucially, the World Bank FAT data also proves that when firms <em>do</em> cross the intensive-margin threshold, the productivity payoff is massive. In Ceará, the <strong>elasticity of the general business function (GBF) technology index with respect to value added per worker reached 0.77 on the extensive margin and 0.74 on the intensive margin</strong>. Firms that actually reorganize core functions around more sophisticated tools pull far ahead of peers—while firms trapped in superficial extensive-margin ownership capture almost none of the dividend. Across all surveyed economies, firms themselves identified the same <strong>three binding barriers</strong> behind this stall: <strong>access to finance, firm capabilities (information, skills, and management), and access to markets and competition</strong>.</p></section>
+<section class="report-section" id="s3"><div class="section-kicker">Section 03</div><h2>Management as a Complementary Technology: Evidence From Nine-Year Plant Experiments</h2><h3>Management Practices as an Intangible Production Technology</h3>
+<p>If technology hardware sits idle or underused across emerging firms, what unlocks its productive potential? Over the past decade, empirical development economics has established that <strong>structured management practices operate as a core complementary technology</strong>—and one that is severely under-supplied across low- and middle-income economies.</p>
+<p>The landmark proof comes from <strong>Nicholas Bloom, Benn Eifert, Aprajit Mahajan, David McKenzie, and John Roberts</strong>, who conducted a randomized controlled trial across <strong>28 weaving plants belonging to 17 multi-plant woven-cotton textile firms near Mumbai, India</strong>, followed by a rigorous <strong>nine-year follow-up study</strong>. Treatment plants received five months of free, intensive operational consulting focused on <strong>38 basic, well-established management practices</strong>—covering systematic defect recording, standardized inventory organization, daily production monitoring, and preventative loom maintenance. None of these practices required frontier software or exotic machinery.</p>
+<p>The productivity impact was immediate and dramatic:</p>
+<ul>
+<li><strong>17% First-Year Productivity Surge:</strong> Within the first year, treated plants raised total factor productivity by <strong>17%</strong>—driven by sharp reductions in quality defects, lower raw-material inventory buffers, and fewer unplanned machine breakdowns.</li>
+<li><strong>$325,000 Annual Profit Gain (130% One-Year ROI):</strong> Higher efficiency boosted annual profits by roughly <strong>$325,000 per plant</strong>, implying a <strong>130% one-year return</strong> on the full market cost of the consulting intervention. Treated firms subsequently expanded faster, opened additional plants within three years, and voluntarily replicated the practices across their non-experimental sister plants.</li>
+<li><strong>Durable Nine-Year Persistence:</strong> When the research team returned <strong>eight to nine years later</strong>, the management advantage had not evaporated. <strong>Looms operated per employee rose 26.7% on average (and 51.0% in the long run)</strong>, while <strong>imputed labor productivity climbed 19.0% (and 35.3% in the long run)</strong>—closely matching the study&#x27;s structural estimates of 15.3% one-year and 31.2% ten-year productivity gains.</li>
+</ul>
+<figure class="chart-card" id="chart-msme_adoption_barriers_benchmarks" data-chart-id="msme_adoption_barriers_benchmarks"><div class="chart-head"><h3 class="chart-title">Management upgrades lift productivity 17%–35%, while skills &amp; equipment penalties divide outcomes</h3><p class="chart-sub">Key empirical benchmarks (%) on management productivity returns, digital-skills mastery, rural connectivity gaps, and developing-country equipment cost premiums.</p></div><div class="chart-mount" data-chart-id="msme_adoption_barriers_benchmarks"></div><div class="chart-legend" id="legend-msme_adoption_barriers_benchmarks"></div><p class="chart-source">Compiled from Bloom et al. (2013; 2018 India RCT: +17% Yr-1 TFP, +35.3% long-run imputed labor productivity) and ITC / Global SME Ministerial White Paper (June 5, 2025: ~50% expert digital users in strong-skill vs. 20% in weak-skill countries; +37% midpoint of 35%–39% SSA equipment cost premium vs. US; 81% urban vs. 50% rural online presence).</p></figure>
+<p>Why hadn&#x27;t profit-maximizing factory owners adopted practices worth $325,000 a year on their own? Bloom et al. uncovered two profound frictions that generalize across emerging economies. First, emerging industrial sectors exhibit a <strong>thick tail of poorly managed firms</strong>—with Indian manufacturing averaging a management score of <strong>2.69 out of 5 compared with 3.33 among US firms</strong>—sustained by weak product-market competition and family-only delegation constraints. Second, owners suffered from an <strong>informational and perception gap</strong>: before the intervention, many simply did not believe that systematic defect tracking or preventative maintenance would pay for itself, mistaking chaotic firefighting for normal textile operations. Until firms upgrade their operational operating system, bolting newer digital or mechanical hardware onto a poorly managed shop floor merely automates disorder.</p></section>
+<section class="report-section" id="s4"><div class="section-kicker">Section 04</div><h2>The $5.7 Trillion Credit Wall and the 35%–39% Developing-Country Equipment Penalty</h2><h3>The $5.7 Trillion Credit Wall and the Developing-World Equipment Penalty</h3>
+<p>Even when an emerging-market entrepreneur recognizes the value of upgrading both hardware and operations, two financial walls routinely block execution: <strong>severe credit rationing</strong> and <strong>inflated landed hardware costs</strong>.</p>
+<p>According to the <strong>International Finance Corporation (IFC) and World Bank</strong>, the formal <strong>MSME finance gap across developing economies stands at $5.7 trillion</strong>—and swells to <strong>$8 trillion when informal enterprises are included</strong>. Despite generating half of global GDP and seven out of ten jobs, small and medium firms face collateral requirements, short loan tenors, and prohibitive local-currency interest rates that make multi-year technology investments mathematically unviable. When a small manufacturer or agro-processor must borrow at 18%–28% nominal interest with 12-month repayment windows and 150% real-estate collateral, even a clean motor, cold-storage unit, or ERP rollout with a 35% internal rate of return is rationed out of the credit market.</p>
+<p>Compounding credit scarcity is a rarely discussed <strong>physical price penalty</strong> documented in the <strong>June 2025 International Trade Centre (ITC) / Global SME Ministerial White Paper on SME Digital Transformation</strong>. Far from enjoying lower capital costs, <strong>businesses in Sub-Saharan Africa pay 35% to 39% more in absolute terms than US firms for identical machinery and equipment—both analog and digital</strong>—due to tariffs, port and inland logistics bottlenecks, small order volumes, and fragmented distributor markups. Meanwhile, closing the underlying <strong>global digital infrastructure gap</strong> required to connect underserved firms demands <strong>$418 billion in investment</strong>, with <strong>73% needed in emerging economies and 24% in low-income countries</strong> (ITC, 2025).</p>
+<div class="data-table-wrap"><table class="data-table"><thead><tr><th>Binding Constraint</th><th>Verified Empirical Benchmark</th><th>Mechanism That Stalls Productivity</th><th>Policy / Market Lever</th></tr></thead><tbody><tr><td><strong>Intensive-Margin Capability Gap</strong></td><td>43.5%–47.3% cloud ownership vs. manual daily use; 3.9% advanced mfg (World Bank FAT)</td><td>Tools sit idle or underused outside narrow admin tasks</td><td>Function-specific technical assistance &amp; peer benchmarking</td></tr><tr><td><strong>Management Practice Deficit</strong></td><td>India avg 2.69 vs. US 3.33; +17% Yr-1 / +35.3% LR TFP lift (Bloom et al.)</td><td>Poor quality control &amp; downtime nullify hardware gains</td><td>Subsidized group consulting &amp; middle-manager training</td></tr><tr><td><strong>MSME Credit Rationing</strong></td><td>$5.7T formal gap; $8T w/ informal (IFC / World Bank)</td><td>Short tenors &amp; collateral walls block CapEx + working capital</td><td>Cash-flow/invoice lending, partial credit guarantees &amp; leasing</td></tr><tr><td><strong>Equipment Cost &amp; Infra Penalty</strong></td><td>+35%–39% SSA machinery cost vs. US; $418B digital infra gap (ITC, 2025)</td><td>Higher upfront CapEx slashes firm-level ROI</td><td>Zero-rating productive tech tariffs &amp; pooled SME procurement</td></tr><tr><td><strong>Workforce &amp; Digital Skills Gap</strong></td><td>~50% expert users (high-skill) vs. 20% (low-skill); 81% urban vs. 50% rural (ITC, 2025)</td><td>Staff cannot configure, troubleshoot, or monetize software</td><td>Employer-linked vocational upskilling &amp; rural connectivity</td></tr></tbody></table></div>
+<p><em>Table 1: The five interlocking bottlenecks separating headline technology diffusion from firm-level productivity growth. Synthesized from World Bank FAT Surveys, Bloom et al. (2013; 2018), IFC/World Bank MSME Finance Gap data, and ITC (June 2025).</em></p>
+<p>This combination—paying <strong>35%–39% more upfront</strong> for equipment while facing a <strong>$5.7 trillion formal credit shortfall</strong>—explains why emerging firms systematically under-invest in complementary working capital. A workshop that scrapes together cash to buy a single machine often has zero liquidity left to pay for operator training, software integration, spare-part inventory, or six months of transitional cash-flow smoothing. As a result, the machine operates at a fraction of rated capacity.</p></section>
+<section class="report-section" id="s5"><div class="section-kicker">Section 05</div><h2>Skills, Managerial Turnover, and Why Unbundled Technology Programs Decay</h2><h3>Skills, Managerial Turnover, and the Mechanics of Adoption Decay</h3>
+<p>A third reason technology diffusion fails to raise productivity is <strong>post-adoption decay</strong>: firms briefly improve output when a grant, donor pilot, or vendor onboarding ends, then slide back toward manual routines within 12 to 24 months.</p>
+<p>Empirical data from both the <strong>ITC (June 2025)</strong> and <strong>Bloom et al.&#x27;s nine-year Indian follow-up</strong> pinpoint the human-capital roots of this decay:</p>
+<ul>
+<li><strong>The National Skills Multiplier:</strong> Across economies surveyed in the June 2025 Global SME Ministerial White Paper, <strong>nearly half (~50%) of businesses in countries with strong digital skills operate as expert digital users</strong>, compared with <strong>just 20% in countries with weaker digital skills</strong>. Educational depth among leadership matters just as acutely: <strong>71% of managers with post-secondary education</strong> actively developed digital adoption inside their firms, while geographic disparities remain stark, with an <strong>81% urban versus 50% rural online business presence</strong>.</li>
+<li><strong>Managerial Turnover as the #1 Cause of Practice Abandonment:</strong> In Bloom et al.&#x27;s nine-year textile follow-up, researchers tracked exactly why certain plants dropped previously profitable management routines. Strikingly, <strong>the introduction of a new plant manager accounted for 9.9 percentage points out of 16.7 percentage points—well over half—of all dropped practices</strong>. When operational knowledge lives inside a single trained supervisor rather than institutionalized company systems, one resignation or promotion erases years of capability building.</li>
+</ul>
+<figure class="chart-card" id="chart-complementary_inputs_productivity_paths" data-chart-id="complementary_inputs_productivity_paths"><div class="chart-head"><h3 class="chart-title">Hardware alone yields flat productivity; bundling credit, skills, and management drives compounding gains</h3><p class="chart-sub">Illustrative Emerging-Firm Total Factor Productivity (TFP) Index (2025 = 100) across three technology-diffusion bundles over a 15-year horizon. Modeled H Heuristics scenario.</p></div><div class="chart-scenarios"><button type="button" class="scenario-btn active" data-scenario="all">All Scenarios</button><button type="button" class="scenario-btn" data-scenario="hardware_only">Hardware Only</button><button type="button" class="scenario-btn" data-scenario="full_stack">Full Complementarity Stack</button></div><div class="chart-mount" data-chart-id="complementary_inputs_productivity_paths"></div><div class="chart-legend" id="legend-complementary_inputs_productivity_paths"></div><p class="chart-source">Illustrative H Heuristics scenario model informed by World Bank FAT elasticity (0.74–0.77 GBF index to value added/worker), Bloom et al. (+17% Yr-1 / +35.3% long-run management lift), and ITC (2025) digital-skills multiplier. Not official forecasts.</p></figure>
+<p>This decay dynamic carries a sobering lesson for technology-diffusion programs: <strong>hardware-only drop-ins follow a flat or concave productivity curve</strong>. Without a layered complementarity stack—combining equipment financing with middle-management retention incentives, written standard operating procedures (SOPs), and ongoing technician upskilling—firms revert to low-productivity habits the moment the first key operator departs or the first major maintenance fault occurs.</p>
+<figure class="chart-card" id="chart-credit_and_management_roi_curve" data-chart-id="credit_and_management_roi_curve"><div class="chart-head"><h3 class="chart-title">Institutionalizing management and cross-training prevents post-adoption decay after turnover</h3><p class="chart-sub">Illustrative Intensive-Margin Technology Utilization Index (2025 = 100; higher = deeper daily operational use) under unbundled pilots vs. institutionalized capability programs. Modeled H Heuristics scenario.</p></div><div class="chart-scenarios"><button type="button" class="scenario-btn active" data-scenario="all">All Scenarios</button><button type="button" class="scenario-btn" data-scenario="decay">Unbundled Decay</button><button type="button" class="scenario-btn" data-scenario="institutionalized">Institutionalized Stack</button></div><div class="chart-mount" data-chart-id="credit_and_management_roi_curve"></div><div class="chart-legend" id="legend-credit_and_management_roi_curve"></div><p class="chart-source">Illustrative H Heuristics scenario model informed by Bloom et al. (2018: manager turnover drove 9.9 of 16.7 percentage points of dropped practices over 9 years) and World Bank FAT intensive-margin gap findings. Not official forecasts.</p></figure></section>
+<section class="report-section" id="s6"><div class="section-kicker">Section 06</div><h2>A Five-Point Complementarity Agenda for Turning Diffusion Into Durable Productivity</h2><h3>A Five-Point Complementarity Agenda for Turning Diffusion Into Productivity</h3>
+<p>Closing the gap between falling global technology prices and stagnant emerging-firm output requires abandoning hardware-only subsidies in favor of <strong>bundled capability-and-finance architecture</strong>. Development banks, finance ministries, and industrial agencies should execute five high-leverage reforms:</p>
+<ol>
+<li><strong>Bundle Equipment Finance With Mandatory Management &amp; Workflow Onboarding:</strong> Require development-bank credit lines, leasing facilities, and green-industrial loans for MSMEs to embed lightweight, structured management coaching (modeled on Bloom et al.&#x27;s 38-practice operational audits and peer-group consulting), targeting the 17%–35% productivity lift that hardware alone cannot unlock.</li>
+<li><strong>Replace Real-Estate Collateral With Cash-Flow, Invoice, and Equipment-Leasing Credit:</strong> Attack the $5.7 trillion formal ($8 trillion total) MSME finance gap by scaling digital-payment-backed working-capital credit, movable-collateral registries, and pay-as-you-use equipment leasing—ensuring small firms can finance both initial machinery and the complementary working capital, spare parts, and training required to run it at full utilization.</li>
+<li><strong>Eliminate the 35%–39% Developing-World Equipment Penalty:</strong> Zero-rate import duties and customs friction on productive machinery, industrial sensors, renewable power hardware, and business software, while supporting cooperative SME procurement pools and regional maintenance hubs that compress distributor markups.</li>
+<li><strong>Institutionalize Middle-Management &amp; Technical Skills to Stop Adoption Decay:</strong> Because managerial turnover explains more than half of all abandoned operational practices, pair initial training with standardized digital SOPs, multi-staff cross-training, and employer-co-designed vocational certificates that lift national expert-user density from the 20% low-skill floor toward the 50% benchmark.</li>
+<li><strong>Close the Urban-Rural Infrastructure &amp; Competition Divide:</strong> Prioritize targeted public-private investment toward the $418 billion digital infrastructure gap (especially rural commercial hubs stuck at 50% online presence vs. 81% urban) alongside pro-competitive market reforms that reward well-managed, technology-absorbing firms with faster market-share expansion.</li>
+</ol>
+<h3>From Hardware Ownership to Productive Convergence</h3>
+<p>Cheap technology creates the <em>opportunity</em> for rapid catch-up growth, not its guarantee. As the World Bank&#x27;s firm-level technology surveys, Bloom et al.&#x27;s nine-year factory experiments, and IFC&#x27;s MSME finance benchmarks demonstrate, diffusion fails to raise productivity whenever cheap machines are dropped into credit-starved, under-managed, and skill-constrained workshops. By treating <strong>management practices, working-capital credit, and applied digital skills</strong> as co-equal infrastructure alongside the hardware itself, emerging economies can close the intensive-margin adoption gap and convert global technological deflation into durable <strong>Clean Economic Convergence</strong> and <strong>Polycrisis Resilience</strong>.</p></section>
+
+
+    
+<section class="report-section" id="spillovers">
+  <div class="section-kicker">Analytical Appendix</div>
+  <h2>Multidimensional Spillover Matrix: 2nd-, 3rd-, and 4th-Order Effects</h2>
+  <p>Pairing affordable technology hardware with management routines, working-capital credit, and applied digital skills triggers reinforcing productivity and resilience spillovers across emerging-economy enterprise ecosystems.</p>
+  <div class="spillover-grid">
+    <div class="spill-card">
+      <div class="spill-order">2nd-Order · Value-Chain Upgrading</div>
+      <h4>Supplier Quality &amp; Export Readiness</h4>
+      <p>Lower defect rates and reliable delivery schedules—proven in Bloom et al.'s +17% to +35.3% management-led productivity gains—allow small firms to qualify as tier-1 suppliers to regional and global value chains.</p>
+    </div>
+    <div class="spill-card">
+      <div class="spill-order">3rd-Order · Credit-Market Deepening</div>
+      <h4>Formalization Through Digital Cash-Flow Trails</h4>
+      <p>Intensive daily use of digital bookkeeping and payment tools generates verifiable revenue histories, enabling lenders to replace real-estate collateral with cash-flow credit and shrink the $5.7T MSME finance gap.</p>
+    </div>
+    <div class="spill-card">
+      <div class="spill-order">4th-Order · Labor &amp; Fiscal Resilience</div>
+      <h4>Higher Wages &amp; Broader Domestic Tax Bases</h4>
+      <p>Closing the intensive-margin technology gap (0.74–0.77 value-added elasticity) raises formal wages across MSMEs employing 70% of the workforce, expanding domestic fiscal capacity to absorb climate and price shocks.</p>
+    </div>
+    <div class="spill-card">
+      <div class="spill-order">Risk Guardrail · Turnover &amp; Price Frictions</div>
+      <h4>Preventing Post-Pilot Reversion</h4>
+      <p>Without multi-staff cross-training to offset managerial turnover (9.9 of 16.7 pts of dropped practices) and tariff reform to cut the 35%–39% SSA equipment cost penalty, technology grants risk rapid utilization decay.</p>
+    </div>
+  </div>
+</section>
+
+
+    <div class="attribution-box"><div id="attribution"><strong>Attribution &amp; Taxonomic Note:</strong> Clean Economic Convergence (Clean Convergence) was originated by Hunter Hughes in H Heuristics Report No. 69 (November 26, 2026; DOI: 10.6084/m9.figshare.35136100). Polycrisis Resilience is a named compound concept originated by H Heuristics building on Edgar Morin&#x27;s polycrisis and C.S. Holling&#x27;s resilience. Technology Absorption Economics, Technology Diffusion Economics, Innovation Adoption Economics, Digital Development Economics, Knowledge Diffusion Economics, and Clean Development Finance are core analytical frameworks applied in this report.</div></div>
+
+    
+<details class="references" open>
+  <summary>Methodology &amp; Foundational Open-Access Sources</summary>
+  <div class="inner">
+    <p><strong>Modeling Note:</strong> Multi-year firm TFP trajectories and post-adoption utilization decay curves are <em>illustrative H Heuristics scenario models</em> informed by empirical benchmarks. Adoption shares, computer endowments, management RCT returns, MSME finance gaps, and equipment cost premiums reflect published World Bank, IFC, ITC, and Bloom et al. datasets directly.</p>
+    <ol>
+      <li>Cirera, X., Comin, D., &amp; Cruz, M. (2022). <em>Bridging the Technological Divide: Technology Adoption by Firms in Developing Countries</em>, World Bank Firm-Level Adoption of Technology (FAT) Survey Synthesis (1–5 sophistication index across &gt;300 technologies and ~50 functions; extensive vs. intensive margin gap; Kenya &amp; Ceará, Brazil country diagnostics: 47.3% Kenya / 43.5% Ceará cloud, 99% Ceará internet, 11.4% 3D printing &amp; 3.9% advanced mfg in Kenya; 40 vs. 7 vs. 2 computers by firm size; 0.77 extensive &amp; 0.74 intensive GBF elasticity to value added per worker).</li>
+      <li>Bloom, N., Eifert, B., Mahajan, A., McKenzie, D., &amp; Roberts, J. (2013). <em>Does Management Matter? Evidence from India</em>, <em>Quarterly Journal of Economics</em> (28 textile plants across 17 firms near Mumbai; 38 management practices; +17% Yr-1 TFP, ~$325,000/year profit per plant, 130% one-year ROI; India avg management score 2.69 vs. US 3.33).</li>
+      <li>Bloom, N., Mahajan, A., McKenzie, D., &amp; Roberts, J. (2018). <em>Do Management Interventions Last? Evidence from India</em> (9-year follow-up: +26.7% avg / +51.0% long-run looms per employee; +19.0% avg / +35.3% long-run imputed labor productivity; introduction of a new plant manager accounted for 9.9 of 16.7 percentage points of all dropped practices).</li>
+      <li>International Finance Corporation (IFC) &amp; World Bank (2024–2026). <em>MSME Finance Gap &amp; Enterprise Finance Data</em> (MSMEs &gt;90% of firms, 70% of employment, 50% of GDP globally; $5.7 trillion formal developing-country MSME finance gap, rising to $8 trillion including informal enterprises; 44.6M micro/SME loans via IFC financial clients in 2025).</li>
+      <li>International Trade Centre (ITC, June 5, 2025). <em>Global SME Ministerial White Paper on SME Digital Transformation</em> (Sub-Saharan African firms pay 35%–39% more in absolute terms for machinery &amp; equipment than US firms; ~50% expert digital users in strong-skill vs. 20% in weak-skill countries; 71% adoption among post-secondary-educated managers; 81% urban vs. 50% rural online gap; $418B global digital infrastructure financing gap, 73% emerging &amp; 24% low-income).</li>
+      <li>Hughes, H. (2026). <em>Clean Economic Convergence</em>. H Heuristics Report No. 69, November 26, 2026. Figshare DOI: 10.6084/m9.figshare.35136100.</li>
+    </ol>
+  </div>
+</details>
+
+
+    
+<section class="metadata-panel" id="metadata" aria-label="Document Metadata">
+  <div class="metadata-head">Document Metadata</div>
+  <div class="metadata-grid">
+    <div class="meta-item"><span class="meta-key">Published</span><span class="meta-val">December 20, 2026</span></div>
+    <div class="meta-item"><span class="meta-key">Author</span><span class="meta-val">Hunter Hughes, Founder, H Heuristics</span></div>
+    <div class="meta-item"><span class="meta-key">Organization</span><span class="meta-val">H Heuristics · United States</span></div>
+    <div class="meta-item"><span class="meta-key">Category</span><span class="meta-val">Technology Diffusion, Firm Productivity &amp; Development Finance</span></div>
+    <div class="meta-item"><span class="meta-key">Length / Reading Time</span><span class="meta-val">2,759 words · ~12 min read</span></div>
+    <div class="meta-item"><span class="meta-key">Canonical URL</span><span class="meta-val"><a href="https://digitalreports.hheuristics.com/reports/when-diffusion-fails-skills-credit-management-emerging-firms/" target="_blank" rel="noopener">https://digitalreports.hheuristics.com/reports/when-diffusion-fails-skills-credit-management-emerging-firms/</a></span></div>
+    <div class="meta-item"><span class="meta-key">Access / License</span><span class="meta-val">Open Access · CC BY 4.0</span></div>
+    <div class="meta-item"><span class="meta-key">Keywords</span><span class="meta-val">technology diffusion, firm productivity, intensive margin adoption, management practices, MSME finance gap, complementary skills, emerging firms, technology absorption economics, digital development economics, clean economic convergence</span></div>
+    <div class="meta-item"><span class="meta-key">Last Built</span><span class="meta-val">2026-12-21 01:02</span></div>
+  </div>
+</section>
+
+  </div>
+</div>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <div class="footer-brand">H Heuristics</div>
+      <ul class="footer-links">
+        <li><a href="https://hheuristics.com" target="_blank" rel="noopener">hheuristics.com</a></li>
+        <li><a href="https://globaloutlook.hheuristics.com" target="_blank" rel="noopener">globaloutlook.hheuristics.com</a></li>
+        <li><a href="https://digitalreports.hheuristics.com" target="_blank" rel="noopener">digitalreports.hheuristics.com</a></li>
+      </ul>
+    </div>
+    <div class="footer-note">
+      H Heuristics is an independent economics and strategy research practice based in the United States. Digital reports are published for institutional clients and professional readers. Nothing herein constitutes investment advice or an offer to buy or sell any security.
+    </div>
+  </div>
+</footer>
+
+<script id="charts-data" type="application/json">{"firm_size_digital_divide": {"type": "bar", "title": "Large emerging firms hold 20x more computers than small firms—and Industry 4.0 remains rare", "subtitle": "Empirical firm-level digital & hardware adoption benchmarks in Kenya (World Bank FAT Survey): social media & cloud adoption (%) vs. Industry 4.0 manufacturing (%), plus computer endowments.", "source": "Compiled from World Bank Firm-Level Adoption of Technology (FAT) Survey — Kenya (Cirera, Comin & Cruz): Social media presence 89% (large), 81% (medium), 63.4% (small); Cloud computing 47.3%; 3D printing 11.4%; Other advanced manufacturing 3.9%. Average computers: 40 (large), 7 (medium), 2 (small).", "yLabel": "Adoption share (%)", "yUnit": "%", "labels": ["Large Social Media", "Medium Social Media", "Small Social Media", "Cloud Computing (All)", "3D Printing (Mfg)", "Advanced Mfg (I4.0)"], "series": [{"name": "Kenya Firm Adoption Share (%)", "color": "#B45309", "values": [89.0, 81.0, 63.4, 47.3, 11.4, 3.9]}]}, "msme_adoption_barriers_benchmarks": {"type": "bar", "title": "Management upgrades lift productivity 17%–35%, while skills & equipment penalties divide outcomes", "subtitle": "Key empirical benchmarks (%) on management productivity returns, digital-skills mastery, rural connectivity gaps, and developing-country equipment cost premiums.", "source": "Compiled from Bloom et al. (2013; 2018 India RCT: +17% Yr-1 TFP, +35.3% long-run imputed labor productivity) and ITC / Global SME Ministerial White Paper (June 5, 2025: ~50% expert digital users in strong-skill vs. 20% in weak-skill countries; +37% midpoint of 35%–39% SSA equipment cost premium vs. US; 81% urban vs. 50% rural online presence).", "yLabel": "Share or Percentage Impact (%)", "yUnit": "%", "labels": ["Expert Users (High-Skill)", "Expert Users (Low-Skill)", "SSA Equip. Cost Penalty", "Long-Run Mgmt TFP Lift", "Year-1 Mgmt TFP Lift"], "series": [{"name": "Empirical Benchmark (%)", "color": "#0F4C5C", "values": [50.0, 20.0, 37.0, 35.3, 17.0]}]}, "complementary_inputs_productivity_paths": {"type": "line", "title": "Hardware alone yields flat productivity; bundling credit, skills, and management drives compounding gains", "subtitle": "Illustrative Emerging-Firm Total Factor Productivity (TFP) Index (2025 = 100) across three technology-diffusion bundles over a 15-year horizon. Modeled H Heuristics scenario.", "source": "Illustrative H Heuristics scenario model informed by World Bank FAT elasticity (0.74–0.77 GBF index to value added/worker), Bloom et al. (+17% Yr-1 / +35.3% long-run management lift), and ITC (2025) digital-skills multiplier. Not official forecasts.", "yLabel": "Firm TFP Index (2025 = 100)", "yUnit": "", "labels": ["2025", "2028", "2031", "2034", "2037", "2040"], "series": [{"name": "Hardware-Only Drop-In (No Credit or Coaching)", "color": "#8B1E2D", "values": [100, 104, 105, 105, 106, 106], "dashed": true}, {"name": "Hardware + Working-Capital Credit Only", "color": "#B45309", "values": [100, 109, 117, 124, 130, 135]}, {"name": "Full Complementarity Stack (Hardware + Credit + Mgmt + Skills)", "color": "#0F4C5C", "values": [100, 118, 136, 155, 174, 192]}], "scenarios": {"hardware_only": {"label": "Hardware Only", "series": [{"name": "Hardware-Only Drop-In (No Credit or Coaching)", "color": "#8B1E2D", "values": [100, 104, 105, 105, 106, 106], "dashed": true}]}, "full_stack": {"label": "Full Complementarity Stack", "series": [{"name": "Full Complementarity Stack (Hardware + Credit + Mgmt + Skills)", "color": "#0F4C5C", "values": [100, 118, 136, 155, 174, 192]}]}}}, "credit_and_management_roi_curve": {"type": "line", "title": "Institutionalizing management and cross-training prevents post-adoption decay after turnover", "subtitle": "Illustrative Intensive-Margin Technology Utilization Index (2025 = 100; higher = deeper daily operational use) under unbundled pilots vs. institutionalized capability programs. Modeled H Heuristics scenario.", "source": "Illustrative H Heuristics scenario model informed by Bloom et al. (2018: manager turnover drove 9.9 of 16.7 percentage points of dropped practices over 9 years) and World Bank FAT intensive-margin gap findings. Not official forecasts.", "yLabel": "Intensive-margin utilization index", "yUnit": "", "labels": ["Yr 0", "Yr 1", "Yr 2", "Yr 4", "Yr 6", "Yr 9"], "series": [{"name": "Unbundled Hardware Grant + Single-Manager Training (High Decay)", "color": "#8B1E2D", "values": [100, 128, 116, 107, 103, 101], "dashed": true}, {"name": "Bundled Credit + Peer Coaching Only", "color": "#B45309", "values": [100, 132, 136, 141, 145, 149]}, {"name": "Institutionalized SOPs + Multi-Staff Cross-Training + Credit", "color": "#0F4C5C", "values": [100, 138, 152, 168, 181, 194]}], "scenarios": {"decay": {"label": "Unbundled Decay", "series": [{"name": "Unbundled Hardware Grant + Single-Manager Training (High Decay)", "color": "#8B1E2D", "values": [100, 128, 116, 107, 103, 101], "dashed": true}]}, "institutionalized": {"label": "Institutionalized Stack", "series": [{"name": "Institutionalized SOPs + Multi-Staff Cross-Training + Credit", "color": "#0F4C5C", "values": [100, 138, 152, 168, 181, 194]}]}}}}</script>
+
+<script>
+(function(){
+  const root = document.documentElement;
+  const toggle = document.getElementById('modeToggle');
+  const saved = localStorage.getItem('hh:mode');
+  if (saved === 'dark') root.classList.add('dark-mode');
+
+  toggle.addEventListener('click', function(){
+    root.classList.toggle('dark-mode');
+    localStorage.setItem('hh:mode', root.classList.contains('dark-mode') ? 'dark' : 'paper');
+  });
+
+  // Progress bar
+  function updateProgress(){
+    const win = window;
+    const doc = document.documentElement;
+    const top = win.pageYOffset || doc.scrollTop;
+    const height = doc.scrollHeight - doc.clientHeight;
+    const pct = height ? Math.min(100, Math.max(0, (top / height) * 100)) : 0;
+    const bar = document.getElementById('progressBar');
+    const railFill = document.getElementById('railFill');
+    const railPct = document.getElementById('railProgress');
+    if (bar) bar.style.width = pct + '%';
+    if (railFill) railFill.style.width = pct + '%';
+    if (railPct) railPct.textContent = Math.round(pct) + '%';
+  }
+  window.addEventListener('scroll', updateProgress, {passive:true});
+  window.addEventListener('resize', updateProgress);
+  updateProgress();
+
+  // Scroll spy
+  const observer = new IntersectionObserver((entries)=>{
+    entries.forEach(entry=>{
+      if (entry.isIntersecting){
+        const id = entry.target.getAttribute('id');
+        if (!id) return;
+        document.querySelectorAll('.contents-nav a').forEach(a=>{
+          a.classList.toggle('active', a.getAttribute('href') === '#'+id);
+        });
+      }
+    });
+  }, {rootMargin: '-15% 0% -60% 0%', threshold: 0});
+
+  document.querySelectorAll('.report-section').forEach(sec=>{
+    if (sec.id) observer.observe(sec);
+  });
+
+  // Mobile contents toggle
+  const head = document.getElementById('contentsHead');
+  const nav = document.getElementById('contentsNav');
+  if (head && nav){
+    head.addEventListener('click', function(){
+      const open = nav.classList.toggle('open');
+      head.classList.toggle('open', open);
+      head.setAttribute('aria-expanded', open);
+    });
+  }
+
+  // Charts — Interactive publication-grade inline SVG renderer (zero external deps)
+  const dataEl = document.getElementById('charts-data');
+  let rawCharts = {};
+  try { rawCharts = dataEl ? JSON.parse(dataEl.textContent || '{}') : {}; } catch(e){ rawCharts = {}; }
+  const chartsList = Array.isArray(rawCharts)
+    ? rawCharts
+    : Object.entries(rawCharts).map(([id, cfg]) => Object.assign({id}, cfg));
+
+  function getPalette(){
+    const s = getComputedStyle(root);
+    return {
+      primary: s.getPropertyValue('--accent').trim() || '#8B1E2D',
+      secondary: s.getPropertyValue('--accent-2').trim() || '#0F4C5C',
+      tertiary: s.getPropertyValue('--accent-3').trim() || '#B57B2B',
+      muted: s.getPropertyValue('--ink-muted').trim() || '#6E7681',
+      ink: s.getPropertyValue('--ink').trim() || '#14181F',
+      surface: s.getPropertyValue('--bg-surface').trim() || '#FFFFFF',
+      grid: s.getPropertyValue('--rule').trim() || '#D8D3C8'
+    };
+  }
+
+  function fmtVal(n, unit){
+    const d = Number.isInteger(n) ? 0 : (Math.abs(n) < 10 ? 1 : 0);
+    const str = n.toLocaleString(undefined, {minimumFractionDigits: d, maximumFractionDigits: Math.max(d, 1)});
+    if (unit === '%') return str + '%';
+    if (unit === '$') return '$' + str;
+    return unit ? str + ' ' + unit : str;
+  }
+
+  function wrapLabel(text, maxChars){
+    const words = String(text).split(/\s+/);
+    const lines = [];
+    let cur = '';
+    words.forEach(w => {
+      if ((cur + ' ' + w).trim().length > maxChars && cur){
+        lines.push(cur);
+        cur = w;
+      } else {
+        cur = (cur + ' ' + w).trim();
+      }
+    });
+    if (cur) lines.push(cur);
+    return lines.slice(0, 4);
+  }
+
+  function renderChartCard(chart, activeScenario){
+    const mount = document.querySelector('.chart-mount[data-chart-id="'+chart.id+'"]');
+    if (!mount) return;
+    const palette = getPalette();
+    const svgNS = 'http://www.w3.org/2000/svg';
+    mount.innerHTML = '';
+
+    // Tooltip
+    const tooltip = document.createElement('div');
+    tooltip.className = 'tooltip';
+    mount.appendChild(tooltip);
+
+    const series = (activeScenario && chart.scenarios && chart.scenarios[activeScenario])
+      ? chart.scenarios[activeScenario].series
+      : (chart.series || []);
+    const labels = chart.labels || chart.categories || [];
+    const unit = chart.yUnit || '';
+
+    const containerW = Math.max(320, mount.getBoundingClientRect().width || 680);
+    const width = Math.min(760, Math.max(460, containerW));
+    const height = chart.type === 'line' ? 320 : 356;
+    const pad = {top: 22, right: chart.type === 'line' ? 36 : 24, bottom: chart.type === 'line' ? 48 : 74, left: 54};
+    const innerW = width - pad.left - pad.right;
+    const innerH = height - pad.top - pad.bottom;
+
+    const svg = document.createElementNS(svgNS, 'svg');
+    svg.setAttribute('viewBox', '0 0 '+width+' '+height);
+    svg.setAttribute('preserveAspectRatio', 'xMidYMid meet');
+    svg.className = 'chart-svg';
+    svg.style.width = '100%';
+    svg.style.height = 'auto';
+    svg.style.display = 'block';
+    mount.appendChild(svg);
+
+    const g = document.createElementNS(svgNS, 'g');
+    g.setAttribute('transform', 'translate('+pad.left+','+pad.top+')');
+    svg.appendChild(g);
+
+    const showTip = (e, html) => {
+      tooltip.textContent = html;
+      tooltip.classList.add('show');
+      const r = mount.getBoundingClientRect();
+      const tx = Math.min(r.width - 140, Math.max(60, e.clientX - r.left));
+      const ty = Math.max(24, e.clientY - r.top - 12);
+      tooltip.style.left = tx + 'px';
+      tooltip.style.top = ty + 'px';
+    };
+    const hideTip = () => tooltip.classList.remove('show');
+
+    // Compute Y range
+    let allVals = [];
+    if (chart.type === 'stacked_bar'){
+      const sums = labels.map((_, i) => series.reduce((acc, s) => acc + (Number(s.values[i]) || 0), 0));
+      allVals = [0, ...sums];
+    } else {
+      series.forEach(s => (s.values || []).forEach(v => allVals.push(Number(v) || 0)));
+    }
+    const rawMin = Math.min(...allVals);
+    const rawMax = Math.max(...allVals, 1);
+    const yMin = chart.type === 'line' && rawMin > 60 ? Math.floor(rawMin * 0.9 / 10) * 10 : Math.min(0, rawMin);
+    const yMax = Math.ceil((rawMax * 1.12) / (rawMax > 20 ? 5 : 1)) * (rawMax > 20 ? 5 : 1);
+    const yScale = y => innerH - ((y - yMin) / Math.max(1e-6, yMax - yMin)) * innerH;
+
+    // Horizontal gridlines & Y ticks
+    const tickCount = 5;
+    for (let i = 0; i <= tickCount; i++){
+      const t = yMin + (yMax - yMin) * (i / tickCount);
+      const y = yScale(t);
+      const line = document.createElementNS(svgNS, 'line');
+      line.setAttribute('x1', 0); line.setAttribute('x2', innerW);
+      line.setAttribute('y1', y); line.setAttribute('y2', y);
+      line.setAttribute('stroke', i === 0 ? palette.muted : palette.grid);
+      line.setAttribute('stroke-width', i === 0 ? '1.2' : '0.8');
+      line.setAttribute('stroke-dasharray', i === 0 ? '' : '2,3');
+      g.appendChild(line);
+
+      const txt = document.createElementNS(svgNS, 'text');
+      txt.setAttribute('x', -10); txt.setAttribute('y', y + 4);
+      txt.setAttribute('text-anchor', 'end');
+      txt.setAttribute('fill', palette.muted);
+      txt.setAttribute('font-family', 'IBM Plex Mono, monospace');
+      txt.setAttribute('font-size', '10.5');
+      txt.textContent = fmtVal(Math.round(t * 10) / 10, unit);
+      g.appendChild(txt);
+    }
+
+    const fallbackColors = [palette.secondary, palette.primary, palette.tertiary, palette.muted];
+
+    if (chart.type === 'line'){
+      const xStep = labels.length > 1 ? innerW / (labels.length - 1) : innerW;
+      const xScale = i => i * xStep;
+
+      labels.forEach((lab, i) => {
+        const tx = xScale(i);
+        const txt = document.createElementNS(svgNS, 'text');
+        txt.setAttribute('x', tx); txt.setAttribute('y', innerH + 22);
+        txt.setAttribute('text-anchor', 'middle');
+        txt.setAttribute('fill', palette.muted);
+        txt.setAttribute('font-family', 'IBM Plex Mono, monospace');
+        txt.setAttribute('font-size', '10.5');
+        txt.textContent = lab;
+        g.appendChild(txt);
+      });
+
+      series.forEach((s, si) => {
+        const color = s.color || fallbackColors[si % fallbackColors.length];
+        const vals = s.values || [];
+        let d = '';
+        vals.forEach((v, i) => {
+          d += (i === 0 ? 'M' : 'L') + xScale(i).toFixed(1) + ' ' + yScale(v).toFixed(1) + ' ';
+        });
+        const path = document.createElementNS(svgNS, 'path');
+        path.setAttribute('d', d);
+        path.setAttribute('fill', 'none');
+        path.setAttribute('stroke', color);
+        path.setAttribute('stroke-width', s.dashed ? '2' : '2.6');
+        if (s.dashed) path.setAttribute('stroke-dasharray', '6,4');
+        path.setAttribute('stroke-linecap', 'round');
+        path.setAttribute('stroke-linejoin', 'round');
+        g.appendChild(path);
+
+        vals.forEach((v, i) => {
+          const cx = xScale(i), cy = yScale(v);
+          const circle = document.createElementNS(svgNS, 'circle');
+          circle.setAttribute('cx', cx); circle.setAttribute('cy', cy);
+          circle.setAttribute('r', '4');
+          circle.setAttribute('fill', color);
+          circle.setAttribute('stroke', palette.surface);
+          circle.setAttribute('stroke-width', '1.6');
+          circle.style.cursor = 'pointer';
+          circle.addEventListener('mouseenter', e => {
+            circle.setAttribute('r', '6');
+            showTip(e, s.name + ' (' + labels[i] + '): ' + fmtVal(v, unit));
+          });
+          circle.addEventListener('mousemove', e => showTip(e, s.name + ' (' + labels[i] + '): ' + fmtVal(v, unit)));
+          circle.addEventListener('mouseleave', () => { circle.setAttribute('r', '4'); hideTip(); });
+          g.appendChild(circle);
+        });
+      });
+    } else if (chart.type === 'stacked_bar'){
+      const slotW = innerW / Math.max(1, labels.length);
+      const bw = Math.min(72, slotW * 0.56);
+      const bottoms = labels.map(() => 0);
+
+      series.forEach((s, si) => {
+        const color = s.color || fallbackColors[si % fallbackColors.length];
+        (s.values || []).forEach((v, i) => {
+          const val = Number(v) || 0;
+          if (val <= 0) return;
+          const x = i * slotW + (slotW - bw) / 2;
+          const yTop = yScale(bottoms[i] + val);
+          const yBot = yScale(bottoms[i]);
+          const h = Math.max(0, yBot - yTop);
+          const rect = document.createElementNS(svgNS, 'rect');
+          rect.setAttribute('x', x); rect.setAttribute('y', yTop);
+          rect.setAttribute('width', bw); rect.setAttribute('height', h);
+          rect.setAttribute('fill', color);
+          rect.setAttribute('rx', '1');
+          rect.style.cursor = 'pointer';
+          rect.addEventListener('mouseenter', e => {
+            rect.setAttribute('opacity', '0.85');
+            showTip(e, labels[i] + ' · ' + s.name + ': ' + fmtVal(val, unit));
+          });
+          rect.addEventListener('mousemove', e => showTip(e, labels[i] + ' · ' + s.name + ': ' + fmtVal(val, unit)));
+          rect.addEventListener('mouseleave', () => { rect.setAttribute('opacity', '1'); hideTip(); });
+          g.appendChild(rect);
+          bottoms[i] += val;
+        });
+      });
+
+      labels.forEach((lab, i) => {
+        const cx = i * slotW + slotW / 2;
+        const tot = document.createElementNS(svgNS, 'text');
+        tot.setAttribute('x', cx); tot.setAttribute('y', yScale(bottoms[i]) - 7);
+        tot.setAttribute('text-anchor', 'middle');
+        tot.setAttribute('fill', palette.ink);
+        tot.setAttribute('font-family', 'IBM Plex Mono, monospace');
+        tot.setAttribute('font-size', '11');
+        tot.setAttribute('font-weight', '600');
+        tot.textContent = fmtVal(Math.round(bottoms[i] * 10) / 10, unit);
+        g.appendChild(tot);
+
+        wrapLabel(lab, 16).forEach((ln, li) => {
+          const t = document.createElementNS(svgNS, 'text');
+          t.setAttribute('x', cx); t.setAttribute('y', innerH + 18 + li * 13);
+          t.setAttribute('text-anchor', 'middle');
+          t.setAttribute('fill', palette.muted);
+          t.setAttribute('font-family', 'Inter, sans-serif');
+          t.setAttribute('font-size', '10.5');
+          t.textContent = ln;
+          g.appendChild(t);
+        });
+      });
+    } else if (chart.type === 'bar'){
+      const slotW = innerW / Math.max(1, labels.length);
+      const groupW = Math.min(82, slotW * 0.68);
+      const bw = groupW / Math.max(1, series.length);
+
+      series.forEach((s, si) => {
+        const color = s.color || fallbackColors[si % fallbackColors.length];
+        (s.values || []).forEach((v, i) => {
+          const val = Number(v) || 0;
+          const x = i * slotW + (slotW - groupW) / 2 + si * bw + 1;
+          const yTop = yScale(val);
+          const h = Math.max(0, yScale(0) - yTop);
+          const rect = document.createElementNS(svgNS, 'rect');
+          rect.setAttribute('x', x); rect.setAttribute('y', yTop);
+          rect.setAttribute('width', Math.max(6, bw - 2)); rect.setAttribute('height', h);
+          rect.setAttribute('fill', color);
+          rect.setAttribute('rx', '1');
+          rect.style.cursor = 'pointer';
+          rect.addEventListener('mouseenter', e => {
+            rect.setAttribute('opacity', '0.85');
+            showTip(e, labels[i] + ' · ' + s.name + ': ' + fmtVal(val, unit));
+          });
+          rect.addEventListener('mousemove', e => showTip(e, labels[i] + ' · ' + s.name + ': ' + fmtVal(val, unit)));
+          rect.addEventListener('mouseleave', () => { rect.setAttribute('opacity', '1'); hideTip(); });
+          g.appendChild(rect);
+
+          const vl = document.createElementNS(svgNS, 'text');
+          vl.setAttribute('x', x + Math.max(6, bw - 2) / 2); vl.setAttribute('y', yTop - 5);
+          vl.setAttribute('text-anchor', 'middle');
+          vl.setAttribute('fill', palette.ink);
+          vl.setAttribute('font-family', 'IBM Plex Mono, monospace');
+          vl.setAttribute('font-size', '9.5');
+          vl.textContent = fmtVal(val, unit);
+          g.appendChild(vl);
+        });
+      });
+
+      labels.forEach((lab, i) => {
+        const cx = i * slotW + slotW / 2;
+        wrapLabel(lab, 17).forEach((ln, li) => {
+          const t = document.createElementNS(svgNS, 'text');
+          t.setAttribute('x', cx); t.setAttribute('y', innerH + 18 + li * 13);
+          t.setAttribute('text-anchor', 'middle');
+          t.setAttribute('fill', palette.muted);
+          t.setAttribute('font-family', 'Inter, sans-serif');
+          t.setAttribute('font-size', '10.2');
+          t.textContent = ln;
+          g.appendChild(t);
+        });
+      });
+    }
+
+    // Legend below SVG inside mount
+    const card = mount.closest('.chart-card');
+    const legendEl = card ? card.querySelector('.chart-legend') : null;
+    if (legendEl){
+      legendEl.innerHTML = series.map((s, si) => {
+        const c = s.color || fallbackColors[si % fallbackColors.length];
+        return '<span class="legend-item"><span class="legend-dot" style="background:' + c + '"></span>' + s.name + '</span>';
+      }).join('');
+    }
+  }
+
+  function renderAllCharts(){
+    chartsList.forEach(chart => {
+      const card = document.querySelector('.chart-card[data-chart-id="'+chart.id+'"]');
+      const activeBtn = card ? card.querySelector('.scenario-btn.active') : null;
+      const scenarioKey = activeBtn ? activeBtn.getAttribute('data-scenario') : '';
+      renderChartCard(chart, scenarioKey === 'all' ? '' : scenarioKey);
+    });
+  }
+
+  // Wire scenario buttons on cards
+  document.querySelectorAll('.chart-card .scenario-btn').forEach(btn => {
+    btn.addEventListener('click', function(){
+      const card = this.closest('.chart-card');
+      if (!card) return;
+      card.querySelectorAll('.scenario-btn').forEach(b => b.classList.remove('active'));
+      this.classList.add('active');
+      const id = card.getAttribute('data-chart-id');
+      const chart = chartsList.find(c => c.id === id);
+      const key = this.getAttribute('data-scenario');
+      if (chart) renderChartCard(chart, key === 'all' ? '' : key);
+    });
+  });
+
+  renderAllCharts();
+  let resizeTimer;
+  window.addEventListener('resize', () => {
+    clearTimeout(resizeTimer);
+    resizeTimer = setTimeout(renderAllCharts, 180);
+  });
+})();
+</script>
+</body>
+</html>
