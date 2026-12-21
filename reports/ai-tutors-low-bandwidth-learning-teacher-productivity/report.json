@@ -1,0 +1,87 @@
+{
+  "number": "2026-310",
+  "title": "AI Tutors, Low-Bandwidth Learning, and Teacher Productivity",
+  "subtitle": "How Educational Technology Protects Foundational Skills Through Disruption",
+  "dek": "Global education systems face a compounding structural deficit. Roughly 70% of 10-year-olds in low- and middle-income countries cannot read and understand a simple text\u2014up from 57% in 2019, and already 86% in Sub-Saharan Africa\u2014putting $21 trillion in present-value lifetime earnings (17% of global GDP) at risk (World Bank). At the same time, UNESCO projects a global shortfall of 44 million primary and secondary teachers by 2030, including 15 million in Sub-Saharan Africa, while primary teacher attrition nearly doubled from 4.62% in 2015 to 9.06% in 2022. Simply shipping laptops or tablets into classrooms has repeatedly yielded zero learning gains. Yet a new generation of randomized evaluations from J-PAL and the World Bank proves that educational technology produces large, cost-effective breakthroughs when it solves the core classroom bottleneck\u2014wide dispersion in student readiness\u2014and augments teachers rather than bypassing them. In India, Mindspark adaptive software delivered +0.37 standard deviations (SD) in math and +0.23 SD in Hindi in just 4.5 months; in Edo State, Nigeria, teacher-facilitated generative AI tutoring produced +0.31 SD overall gains (2025/2026); and across six developing countries, ConnectEd's low-bandwidth phone-and-SMS tutoring achieved +0.30 to +0.35 SD at just $12 per student (3.4 Learning-Adjusted Years of Schooling per $100). Protecting foundational skills through heatwaves, floods, and teacher shortages depends on matching pedagogy and bandwidth to local reality.",
+  "abstract": [
+    "Global education systems face a compounding structural deficit. Roughly 70% of 10-year-olds in low- and middle-income countries cannot read and understand a simple text\u2014up from 57% in 2019, and already 86% in Sub-Saharan Africa\u2014putting $21 trillion in present-value lifetime earnings (17% of global GDP) at risk (World Bank). At the same time, UNESCO projects a global shortfall of 44 million primary and secondary teachers by 2030, including 15 million in Sub-Saharan Africa, while primary teacher attrition nearly doubled from 4.62% in 2015 to 9.06% in 2022. Simply shipping laptops or tablets into classrooms has repeatedly yielded zero learning gains. Yet a new generation of randomized evaluations from J-PAL and the World Bank proves that educational technology produces large, cost-effective breakthroughs when it solves the core classroom bottleneck\u2014wide dispersion in student readiness\u2014and augments teachers rather than bypassing them. In India, Mindspark adaptive software delivered +0.37 standard deviations (SD) in math and +0.23 SD in Hindi in just 4.5 months; in Edo State, Nigeria, teacher-facilitated generative AI tutoring produced +0.31 SD overall gains (2025/2026); and across six developing countries, ConnectEd's low-bandwidth phone-and-SMS tutoring achieved +0.30 to +0.35 SD at just $12 per student (3.4 Learning-Adjusted Years of Schooling per $100). Protecting foundational skills through heatwaves, floods, and teacher shortages depends on matching pedagogy and bandwidth to local reality.",
+    "Synthesizing World Bank Learning Poverty diagnostics, UNESCO's Global Report on Teachers (44M teacher shortfall by 2030), the World Bank's 2025/2026 Edo State Nigeria generative AI tutor RCT (+0.31 SD), J-PAL's Mindspark India evaluation (+0.37 SD math), and ConnectEd's six-country $12 phone-tutoring trials (3.4 LAYS per $100), this report outlines a tiered bandwidth-and-pedagogy strategy to raise teacher productivity and protect foundational skills through disruption."
+  ],
+  "jel": [
+    "I21",
+    "I25",
+    "I28",
+    "O33",
+    "J24"
+  ],
+  "method": "Experimental Evidence Synthesis (RCTs), Cost-Effectiveness Analysis & Policy Design",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-21",
+  "updated": "2026-12-21",
+  "readingTime": 9,
+  "charts": false,
+  "themeColor": "#5B21B6",
+  "topics": [
+    "AI Tutors & EdTech",
+    "Teacher Productivity",
+    "Foundational Learning",
+    "Low-Bandwidth Education"
+  ],
+  "keywords": [
+    "AI tutors",
+    "low-bandwidth learning",
+    "teacher productivity",
+    "learning poverty",
+    "UNESCO teacher shortage",
+    "J-PAL edtech RCTs",
+    "Mindspark",
+    "ConnectEd phone tutoring",
+    "Nigeria AI tutor RCT",
+    "clean economic convergence"
+  ],
+  "sections": [
+    {
+      "id": "s1",
+      "label": "1. The Learning Poverty and Teacher-Shortage Squeeze"
+    },
+    {
+      "id": "s2",
+      "label": "2. Why Hardware Fails and Personalization Works: The Classroom Dispersion Problem"
+    },
+    {
+      "id": "s3",
+      "label": "3. Generative AI Tutors in Developing Classrooms: Lessons from Nigeria"
+    },
+    {
+      "id": "s4",
+      "label": "4. Low-Bandwidth Resilience: Phone, SMS, and Offline Continuity Through Disruption"
+    },
+    {
+      "id": "s5",
+      "label": "5. Augmenting Teacher Productivity Without Deepening Digital Divides"
+    },
+    {
+      "id": "s6",
+      "label": "6. A Five-Point Playbook for High-ROI EdTech in Constrained Systems"
+    }
+  ],
+  "highlights": [
+    {
+      "value": "70% cannot read by age 10",
+      "label": "LMIC Learning Poverty"
+    },
+    {
+      "value": "44M primary & secondary",
+      "label": "2030 Teacher Shortfall"
+    },
+    {
+      "value": "+0.31\u03c3 overall learning gain",
+      "label": "Nigeria AI Tutor RCT"
+    },
+    {
+      "value": "$12 per child (+0.30\u20130.35\u03c3)",
+      "label": "Phone Tutoring Cost"
+    }
+  ]
+}
