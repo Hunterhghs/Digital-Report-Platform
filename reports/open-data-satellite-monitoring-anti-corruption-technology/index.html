@@ -1,0 +1,1615 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Open Data, Satellite Monitoring, and Anti-Corruption Technology | H Heuristics Digital Reports</title>
+<meta name="description" content="Governments worldwide spend approximately $13 trillion annually through public procurement—the primary pipeline for roads, grids, clinics, and climate adaptation infrastructure (Open Contracting Partnership / ODI, 2024). Yet weak oversight drains a massive share of that capital before a single citizen benefits: field audits document 24% of rural road expenditures missing in Indonesia (Olken, 2007), nearly 20% of local capital budgets stranded in unfinished projects (Williams, 2017), and 26% of public spending misallocated through political distortions (Finan &amp; Mazzocco, 2016), while Transparency International&#x27;s 2024 Corruption Perceptions Index (published February 2025) shows a stagnant global average of 43/100 with over two-thirds of 180 countries scoring below 50. Rather than treating governance reform as an abstract moral campaign, a new generation of digital transparency tools acts as a direct fiscal multiplier. Open e-procurement systems like Ukraine&#x27;s Prozorro cut healthcare procurement costs by 15% on average—and 35% when three or more firms bid—while India and Indonesia&#x27;s e-procurement reforms improved physical road quality and cut late works completions by 16 percentage points by opening tenders to outside contractors (Lewis-Faupel et al., 2016). Simultaneously, near-real-time satellite monitoring such as Brazil&#x27;s DETER system slashed illegal Amazon deforestation by 59% without hurting agricultural output (Assunção et al., 2023)—proving that verifiable open data and remote sensing dramatically raise the return on every public dollar when paired with credible enforcement.">
+<meta name="author" content="Hunter Hughes, Founder, H Heuristics">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;700&family=Inter:wght@400;500;600;700;800&family=Source+Serif+4:ital,opsz,wght@0,18..72,400;0,18..72,500;0,18..72,600;0,18..72,700;1,18..72,400&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg-paper: #FAF8F4;
+  --bg-surface: #FFFFFF;
+  --bg-tint: #F2EFE9;
+  --ink: #14181F;
+  --ink-secondary: #4A5568;
+  --ink-muted: #6E7681;
+  --rule: #D8D3C8;
+  --accent: #8B1E2D;
+  --accent-2: #0F4C5C;
+  --accent-3: #B57B2B;
+  --accent-soft: #F6ECEE;
+  --radius: 4px;
+  --shadow: 0 1px 3px rgba(20,24,31,0.06), 0 1px 2px rgba(20,24,31,0.04);
+  --shadow-lg: 0 8px 24px rgba(20,24,31,0.08);
+  --max-width: 1200px;
+  --rail-width: 240px;
+  --reading-measure: 68ch;
+  --top-strip: 4px;
+}
+
+html { box-sizing: border-box; height: 100%; }
+*, *::before, *::after { box-sizing: inherit; }
+
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg-paper);
+  color: var(--ink);
+  font-family: "Source Serif 4", Georgia, "Times New Roman", Times, serif;
+  font-size: 17px;
+  line-height: 1.72;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body.dark-mode {
+  --bg-paper: #0B0C0F;
+  --bg-surface: #111318;
+  --bg-tint: #181A20;
+  --ink: #F2EFE9;
+  --ink-secondary: #B9BFC9;
+  --ink-muted: #8A909A;
+  --rule: #2A2D35;
+  --accent: #C46A7A;
+  --accent-2: #5FA8B8;
+  --accent-3: #D9A45E;
+  --accent-soft: #2A1A20;
+}
+
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+/* Top strip */
+.top-strip {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  height: var(--top-strip);
+  background: var(--accent);
+  z-index: 1000;
+}
+
+/* Header */
+.site-header {
+  position: sticky;
+  top: var(--top-strip);
+  z-index: 900;
+  background: var(--bg-surface);
+  border-bottom: 1px solid var(--rule);
+}
+
+.header-inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 10px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.brand {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ink);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.brand-mark {
+  width: 16px; height: 16px;
+  background: var(--accent);
+  border-radius: 2px;
+}
+
+.report-meta {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ink-secondary);
+  white-space: nowrap;
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.reading-pill {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-secondary);
+  padding: 4px 10px;
+  border: 1px solid var(--rule);
+  border-radius: 999px;
+  background: var(--bg-surface);
+}
+
+.btn-print {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-secondary);
+  padding: 4px 10px;
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  background: var(--bg-surface);
+  cursor: pointer;
+}
+.btn-print:hover { border-color: var(--ink); color: var(--ink); }
+
+.mode-toggle {
+  width: 32px; height: 32px;
+  border: 1px solid var(--rule);
+  border-radius: 50%;
+  background: var(--bg-surface);
+  cursor: pointer;
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0;
+}
+.mode-toggle svg { width: 14px; height: 14px; fill: var(--ink-secondary); }
+
+.progress-wrap {
+  position: relative;
+  height: 3px;
+  background: var(--rule);
+  width: 100%;
+}
+.progress-bar {
+  position: absolute;
+  top: 0; left: 0;
+  height: 100%;
+  background: var(--accent);
+  width: 0%;
+  transform-origin: left;
+}
+
+/* Hero */
+.hero {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 56px 20px 40px;
+}
+
+.eyebrow {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin: 0 0 6px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.report-id {
+  font-family: IBM Plex Mono, monospace;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--ink-secondary);
+  background: var(--bg-tint);
+  padding: 2px 8px;
+  border-radius: 3px;
+  border: 1px solid var(--rule);
+}
+
+h1 {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: clamp(30px, 5vw, 44px);
+  font-weight: 700;
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+  margin: 10px 0 14px;
+}
+
+.subtitle {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: clamp(18px, 2.5vw, 24px);
+  font-style: italic;
+  font-weight: 500;
+  line-height: 1.4;
+  color: var(--ink-secondary);
+  margin: 0 0 18px;
+}
+
+.dek {
+  font-size: 18px;
+  line-height: 1.55;
+  color: var(--ink-secondary);
+  margin: 0 0 22px;
+  max-width: var(--reading-measure);
+}
+
+.hero-meta {
+  display: flex;
+  align-items: baseline;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+
+.author-line {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ink);
+  letter-spacing: 0.02em;
+}
+
+.date-line, .doi-badge {
+  font-family: IBM Plex Mono, monospace;
+  font-size: 11px;
+  color: var(--ink-muted);
+}
+
+.doi-badge {
+  font-weight: 700;
+  color: var(--accent-2);
+  border: 1px solid var(--rule);
+  padding: 2px 8px;
+  border-radius: 3px;
+  background: var(--bg-surface);
+}
+
+.keywords {
+  margin-top: 16px;
+  padding-top: 16px;
+  border-top: 1px solid var(--rule);
+}
+
+.keywords-label {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  display: block;
+  margin-bottom: 6px;
+}
+
+.keyword-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  list-style: none;
+  margin: 0; padding: 0;
+}
+
+.keyword-list li {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-secondary);
+  border: 1px solid var(--rule);
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: var(--bg-surface);
+}
+
+.hero-rule {
+  border: none;
+  border-top: 1px solid var(--rule);
+  margin: 28px 0;
+}
+
+/* Intro Band (KPI Strip + Takeaways aligned with Hero & Shell) */
+.intro-band {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* KPI Strip */
+.kpi-strip {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin-bottom: 32px;
+}
+
+.kpi-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  padding: 18px 16px;
+}
+
+.kpi-label {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  display: block;
+  margin-bottom: 6px;
+}
+
+.kpi-value {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 1.1;
+  color: var(--ink);
+  letter-spacing: -0.02em;
+  display: block;
+}
+
+.kpi-unit {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--ink-secondary);
+  display: block;
+  margin-top: 2px;
+}
+
+.kpi-source {
+  font-family: IBM Plex Mono, monospace;
+  font-size: 9px;
+  color: var(--ink-muted);
+  margin-top: 8px;
+  line-height: 1.4;
+}
+
+/* Takeaways */
+.takeaways {
+  background: var(--bg-surface);
+  border: 1px solid var(--rule);
+  border-left: 4px solid var(--accent);
+  border-radius: 0 var(--radius) var(--radius) 0;
+  padding: 24px;
+  margin-bottom: 32px;
+}
+
+.takeaways-head {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin: 0 0 16px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.takeaways-list {
+  list-style: none;
+  margin: 0; padding: 0;
+  counter-reset: takeaway;
+}
+
+.takeaways-list li {
+  counter-increment: takeaway;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--rule);
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+}
+
+.takeaways-list li:last-child { border-bottom: none; }
+
+.takeaway-num {
+  font-family: IBM Plex Mono, monospace;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--ink-muted);
+  min-width: 20px;
+}
+
+.takeaway-text {
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--ink-secondary);
+}
+
+/* Layout */
+.shell {
+  max-width: 1360px;
+  margin: 0 auto;
+  padding: 0 24px 80px;
+  display: grid;
+  grid-template-columns: var(--rail-width) minmax(0, 760px) var(--rail-width);
+  justify-content: center;
+  gap: 36px;
+  align-items: start;
+}
+
+@media (max-width: 1180px) {
+  .shell {
+    max-width: var(--max-width);
+    grid-template-columns: var(--rail-width) minmax(0, 1fr);
+  }
+}
+
+.main {
+  min-width: 0;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.prose {
+  max-width: var(--reading-measure);
+}
+
+.full-bleed {
+  max-width: 100%;
+}
+
+/* Rail */
+.contents-rail {
+  position: sticky;
+  top: calc(var(--top-strip) + 90px);
+  height: fit-content;
+}
+
+.contents-head {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  margin: 0 0 14px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--rule);
+}
+
+.contents-nav {
+  list-style: none; margin: 0; padding: 0;
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.contents-nav li { margin-bottom: 8px; }
+.contents-nav a {
+  color: var(--ink-secondary);
+  text-decoration: none;
+  border-left: 2px solid transparent;
+  padding-left: 8px;
+  display: block;
+}
+.contents-nav a:hover { color: var(--ink); }
+.contents-nav a.active {
+  color: var(--accent);
+  border-left-color: var(--accent);
+  font-weight: 600;
+}
+
+.contents-foot {
+  margin-top: 24px;
+  padding-top: 16px;
+  border-top: 1px solid var(--rule);
+}
+
+.progress-pill {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent);
+  display: block;
+  margin-bottom: 6px;
+}
+
+.progress-meter {
+  height: 6px;
+  background: var(--rule);
+  border-radius: 3px;
+  overflow: hidden;
+}
+.progress-fill {
+  height: 100%;
+  background: var(--accent);
+  width: 0%;
+}
+
+/* Sections */
+.report-section {
+  margin-bottom: 56px;
+  scroll-margin-top: 110px;
+}
+
+.section-head {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.section-kicker {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+}
+
+h2 {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: clamp(24px, 3vw, 32px);
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+  margin: 0;
+}
+
+h3 {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 19px;
+  font-weight: 600;
+  line-height: 1.35;
+  color: var(--ink);
+  margin: 26px 0 10px;
+}
+
+p { margin: 0 0 18px; }
+p:last-child { margin-bottom: 0; }
+
+.drop-cap::first-letter {
+  float: left;
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 52px;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--accent);
+  padding: 4px 10px 2px 0;
+  margin-right: 8px;
+}
+
+/* Pull quote */
+.pull-quote {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 22px;
+  font-style: italic;
+  font-weight: 500;
+  line-height: 1.4;
+  color: var(--ink);
+  border-left: 3px solid var(--accent);
+  padding-left: 18px;
+  margin: 30px 0;
+  max-width: var(--reading-measure);
+}
+
+.pull-quote cite {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-style: normal;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  display: block;
+  margin-top: 8px;
+}
+
+/* Callout */
+.callout {
+  background: var(--bg-tint);
+  border: 1px solid var(--rule);
+  border-left: 4px solid var(--accent-2);
+  border-radius: var(--radius);
+  padding: 18px 22px;
+  margin: 28px 0;
+  font-size: 15px;
+  line-height: 1.55;
+  color: var(--ink-secondary);
+}
+
+/* Tables */
+.data-table-wrap {
+  overflow-x: auto;
+  margin: 24px 0;
+}
+
+.data-table {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 13px;
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.data-table th {
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  font-size: 10px;
+  color: var(--ink-muted);
+  padding: 10px 12px;
+  border-bottom: 2px solid var(--ink);
+  background: var(--bg-tint);
+}
+
+.data-table td {
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--rule);
+  color: var(--ink);
+}
+
+.data-table tr:nth-child(even) td { background: var(--bg-paper); }
+.data-table tr:hover td { background: var(--accent-soft); }
+
+.tnum { font-variant-numeric: tabular-nums; }
+
+/* Charts */
+.chart-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  padding: 22px;
+  margin: 30px 0;
+  page-break-inside: avoid;
+}
+
+.chart-head {
+  margin-bottom: 14px;
+}
+
+.chart-title {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--ink);
+  margin: 0 0 4px;
+}
+
+.chart-sub {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 12px;
+  color: var(--ink-secondary);
+  margin: 0;
+}
+
+.chart-scenarios {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 14px;
+  flex-wrap: wrap;
+}
+
+.scenario-btn {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-secondary);
+  background: var(--bg-surface);
+  border: 1px solid var(--rule);
+  border-radius: 999px;
+  padding: 4px 12px;
+  cursor: pointer;
+}
+.scenario-btn.active {
+  background: var(--accent);
+  color: #fff;
+  border-color: var(--accent);
+}
+.scenario-btn:hover:not(.active) { border-color: var(--ink); color: var(--ink); }
+
+.chart-mount {
+  position: relative;
+  width: 100%;
+  min-height: 320px;
+  margin-bottom: 10px;
+}
+
+.chart-svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+  font-family: IBM Plex Mono, monospace;
+}
+
+.chart-source {
+  font-family: IBM Plex Mono, monospace;
+  font-size: 10px;
+  color: var(--ink-muted);
+  line-height: 1.5;
+}
+
+.chart-legend {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 10px;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  color: var(--ink-secondary);
+}
+
+.legend-dot {
+  width: 8px; height: 8px;
+  border-radius: 50%;
+}
+
+.tooltip {
+  position: absolute;
+  pointer-events: none;
+  font-family: IBM Plex Mono, monospace;
+  font-size: 11px;
+  background: rgba(20,24,31,0.9);
+  color: #fff;
+  padding: 6px 10px;
+  border-radius: 4px;
+  border: 1px solid rgba(255,255,255,0.2);
+  white-space: nowrap;
+  opacity: 0;
+  transition: opacity 0.15s;
+  z-index: 50;
+  transform: translate(-50%, -100%);
+}
+.tooltip.show { opacity: 1; }
+
+/* Spillover */
+.spillover-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin: 28px 0;
+}
+@media (max-width: 720px) {
+  .spillover-grid { grid-template-columns: 1fr; }
+}
+
+.spill-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  padding: 18px;
+  page-break-inside: avoid;
+}
+
+.spill-order {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  display: block;
+  margin-bottom: 8px;
+}
+
+.spill-card h4 {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 16px;
+  font-weight: 600;
+  margin: 0 0 8px;
+  color: var(--ink);
+}
+
+.spill-card p {
+  font-size: 14px;
+  margin: 0;
+  color: var(--ink-secondary);
+}
+
+/* Attribution */
+.attribution-box {
+  background: var(--bg-tint);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  padding: 20px 24px;
+  margin: 36px 0;
+  font-family: IBM Plex Mono, monospace;
+  font-size: 11px;
+  line-height: 1.7;
+  color: var(--ink-muted);
+}
+
+/* Details */
+details.methodology, details.references {
+  background: var(--bg-surface);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  margin: 24px 0;
+  page-break-inside: avoid;
+}
+
+details summary {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 16px 20px;
+  cursor: pointer;
+  list-style: none;
+  color: var(--ink);
+  border-bottom: 1px solid var(--rule);
+  outline: none;
+}
+
+details[open] summary { border-bottom-color: transparent; border-radius: var(--radius) var(--radius) 0 0; }
+
+details summary::-webkit-details-marker { display: none; }
+
+details .inner {
+  padding: 18px 20px;
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--ink-secondary);
+}
+
+details .inner p { margin: 0 0 12px; }
+details .inner p:last-child { margin-bottom: 0; }
+
+/* Page Metadata Panel */
+.metadata-panel {
+  background: var(--bg-surface);
+  border: 1px solid var(--rule);
+  border-top: 3px solid var(--accent-2);
+  border-radius: var(--radius);
+  margin: 28px 0 8px;
+  padding: 20px 24px;
+  page-break-inside: avoid;
+}
+.metadata-head {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent-2);
+  margin-bottom: 14px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--rule);
+}
+.metadata-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 12px 20px;
+}
+.meta-item {
+  font-family: 'IBM Plex Mono', ui-monospace, monospace;
+  font-size: 11px;
+  line-height: 1.5;
+}
+.meta-key {
+  display: block;
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  margin-bottom: 2px;
+}
+.meta-val {
+  color: var(--ink);
+  word-break: break-word;
+}
+.meta-val a { color: var(--accent-2); text-decoration: none; border-bottom: 1px dotted var(--rule); }
+.meta-val a:hover { border-bottom-color: var(--accent-2); }
+
+/* Footer */
+.site-footer {
+  border-top: 1px solid var(--rule);
+  margin-top: 60px;
+  padding: 36px 20px;
+}
+
+.footer-inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 12px;
+  color: var(--ink-secondary);
+}
+
+.footer-brand {
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ink);
+  margin-bottom: 10px;
+  font-size: 13px;
+}
+
+.footer-links { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
+.footer-links a { color: var(--ink-secondary); }
+.footer-links a:hover { color: var(--accent); text-decoration: underline; }
+
+.footer-note {
+  grid-column: 1 / -1;
+  margin-top: 22px;
+  padding-top: 22px;
+  border-top: 1px solid var(--rule);
+  font-size: 10px;
+  color: var(--ink-muted);
+  line-height: 1.6;
+}
+
+/* Mobile */
+@media (max-width: 960px) {
+  .shell {
+    grid-template-columns: 1fr;
+  }
+  .contents-rail { position: static; top: auto; }
+  .contents-nav { display: none; border-top: 1px solid var(--rule); padding-top: 10px; margin-top: 14px; }
+  .contents-nav.open { display: block; }
+  .contents-head {
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .contents-head::after {
+    content: "▾";
+    font-size: 10px;
+    color: var(--ink-muted);
+  }
+  .contents-head.open::after { content: "▴"; }
+  .hero { padding-top: 40px; }
+  .kpi-strip { grid-template-columns: 1fr; }
+  .footer-inner { grid-template-columns: 1fr; }
+}
+
+/* Print */
+@media print {
+  body { background: #fff; color: #000; font-size: 11.5pt; line-height: 1.5; }
+  .top-strip, .site-header, .progress-wrap, .mode-toggle, .btn-print, .contents-rail, .site-footer, .scenario-btn, details summary::after { display: none !important; }
+  .site-header { position: static; border: none; }
+  .hero { padding: 20px 0; }
+  a { color: #000; text-decoration: none; }
+  .report-section { page-break-inside: avoid; margin-bottom: 30px; }
+  .chart-card, .callout, .takeaways, .data-table-wrap, .spill-card, details { page-break-inside: avoid; }
+  h1, h2, h3 { page-break-after: avoid; }
+  .shell { grid-template-columns: 1fr; padding: 0; }
+  .main { max-width: 100%; }
+  .progress-pill, .contents-foot { display: none; }
+}
+</style>
+  <link rel="canonical" href="https://digitalreports.hheuristics.com/reports/open-data-satellite-monitoring-anti-corruption-technology/">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "Open Data, Satellite Monitoring, and Anti-Corruption Technology", "alternativeHeadline": "How Transparency Tools Raise the Return on Public Investment", "description": "Governments worldwide spend approximately $13 trillion annually through public procurement—the primary pipeline for roads, grids, clinics, and climate adaptation infrastructure (Open Contracting Partnership / ODI, 2024). Yet weak oversight drains a massive share of that capital before a single citizen benefits: field audits document 24% of rural road expenditures missing in Indonesia (Olken, 2007), nearly 20% of local capital budgets stranded in unfinished projects (Williams, 2017), and 26% of public spending misallocated through political distortions (Finan & Mazzocco, 2016), while Transparency International's 2024 Corruption Perceptions Index (published February 2025) shows a stagnant global average of 43/100 with over two-thirds of 180 countries scoring below 50. Rather than treating governance reform as an abstract moral campaign, a new generation of digital transparency tools acts as a direct fiscal multiplier. Open e-procurement systems like Ukraine's Prozorro cut healthcare procurement costs by 15% on average—and 35% when three or more firms bid—while India and Indonesia's e-procurement reforms improved physical road quality and cut late works completions by 16 percentage points by opening tenders to outside contractors (Lewis-Faupel et al., 2016). Simultaneously, near-real-time satellite monitoring such as Brazil's DETER system slashed illegal Amazon deforestation by 59% without hurting agricultural output (Assunção et al., 2023)—proving that verifiable open data and remote sensing dramatically raise the return on every public dollar when paired with credible enforcement.", "author": {"@type": "Person", "name": "Hunter Hughes", "affiliation": {"@type": "Organization", "name": "H Heuristics"}}, "publisher": {"@type": "Organization", "name": "H Heuristics"}, "datePublished": "2026-12-21", "url": "https://digitalreports.hheuristics.com/reports/open-data-satellite-monitoring-anti-corruption-technology/", "keywords": ["open contracting", "e-procurement", "satellite monitoring", "anti-corruption technology", "public investment efficiency", "Prozorro Ukraine", "Brazil DETER", "Transparency International CPI", "World Bank procurement", "clean economic convergence"], "license": "https://creativecommons.org/licenses/by/4.0/"}</script>
+</head>
+<body>
+<div class="top-strip"></div>
+
+<header class="site-header">
+  <div class="header-inner">
+    <div class="brand">
+      <span class="brand-mark"></span>
+      H HEURISTICS | DIGITAL REPORTS
+    </div>
+    <div class="report-meta">
+      December 21, 2026
+    </div>
+    <div class="header-actions">
+      <span class="reading-pill">10 min read &nbsp;·&nbsp; 2,275 words</span>
+      <button class="mode-toggle" aria-label="Toggle reading mode" id="modeToggle" title="Toggle paper/dark mode">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c-4.97 0-9 4.03-9 9s4.03 9 9 9 9-4.03 9-9-4.03-9-9-9zm0 16c-3.87 0-7-3.13-7-7s3.13-7 7-7 7 3.13 7 7-3.13 7-7 7z"/></svg>
+      </button>
+    </div>
+  </div>
+  <div class="progress-wrap"><div class="progress-bar" id="progressBar"></div></div>
+</header>
+
+<main class="hero">
+  <p class="eyebrow">Technology Diffusion Economics, Public Finance &amp; Governance Technology</p>
+  <h1>Open Data, Satellite Monitoring, and Anti-Corruption Technology</h1>
+  <p class="subtitle">How Transparency Tools Raise the Return on Public Investment</p>
+  <p class="dek">Governments worldwide spend approximately $13 trillion annually through public procurement—the primary pipeline for roads, grids, clinics, and climate adaptation infrastructure (Open Contracting Partnership / ODI, 2024). Yet weak oversight drains a massive share of that capital before a single citizen benefits: field audits document 24% of rural road expenditures missing in Indonesia (Olken, 2007), nearly 20% of local capital budgets stranded in unfinished projects (Williams, 2017), and 26% of public spending misallocated through political distortions (Finan &amp; Mazzocco, 2016), while Transparency International&#x27;s 2024 Corruption Perceptions Index (published February 2025) shows a stagnant global average of 43/100 with over two-thirds of 180 countries scoring below 50. Rather than treating governance reform as an abstract moral campaign, a new generation of digital transparency tools acts as a direct fiscal multiplier. Open e-procurement systems like Ukraine&#x27;s Prozorro cut healthcare procurement costs by 15% on average—and 35% when three or more firms bid—while India and Indonesia&#x27;s e-procurement reforms improved physical road quality and cut late works completions by 16 percentage points by opening tenders to outside contractors (Lewis-Faupel et al., 2016). Simultaneously, near-real-time satellite monitoring such as Brazil&#x27;s DETER system slashed illegal Amazon deforestation by 59% without hurting agricultural output (Assunção et al., 2023)—proving that verifiable open data and remote sensing dramatically raise the return on every public dollar when paired with credible enforcement.</p>
+  <div class="hero-meta">
+    <span class="author-line">Hunter Hughes, Founder, H Heuristics</span>
+    <span class="date-line">December 21, 2026</span>
+    
+  </div>
+  <div class="keywords">
+    <span class="keywords-label">Keywords</span>
+    <ul class="keyword-list"><li>open contracting</li><li>e-procurement</li><li>satellite monitoring</li><li>anti-corruption technology</li><li>public investment efficiency</li><li>Prozorro Ukraine</li><li>Brazil DETER</li><li>Transparency International CPI</li><li>World Bank procurement</li><li>clean economic convergence</li></ul>
+  </div>
+  <hr class="hero-rule">
+</main>
+
+<div class="intro-band">
+<section class="kpi-strip" aria-label="At a Glance"><div class="kpi-card"><span class="kpi-label">Global Procurement</span><span class="kpi-value">$13T</span><span class="kpi-unit">annual public spend</span><div class="kpi-source">Over 2/3 of 180 countries score below 50 on CPI 2024 (global avg 43); 57% of firms cite tailored specs (OCP / TI).</div></div><div class="kpi-card"><span class="kpi-label">Infrastructure Leakage</span><span class="kpi-value">20–24%</span><span class="kpi-unit">missing / unfinished</span><div class="kpi-source">24% missing road spend in Indonesia (Olken, 2007); ~20% local capex lost to unfinished projects (Williams, 2017).</div></div><div class="kpi-card"><span class="kpi-label">Prozorro Savings</span><span class="kpi-value">15–35%</span><span class="kpi-unit">lower contract costs</span><div class="kpi-source">15% avg savings across 2,000+ Ukrainian health buyers; 35% when 3+ firms bid via open e-procurement (OCP).</div></div><div class="kpi-card"><span class="kpi-label">Satellite Deterrence</span><span class="kpi-value">-59%</span><span class="kpi-unit">illegal deforestation</span><div class="kpi-source">Brazil&#x27;s DETER daily satellite alerts cut Amazon clearing 59% with zero farm-output loss (Assunção et al., 2023).</div></div></section>
+
+<section class="takeaways" aria-label="Executive Takeaways"><div class="takeaways-head">Executive Takeaways</div><ol class="takeaways-list"><li><span class="takeaway-num">01</span><span class="takeaway-text">Corruption and weak procurement governance act as a 20–26% tax on public capital: governments spend ~$13 trillion/year on procurement (OCP/ODI, 2024), yet empirical audits document 24% missing road expenditures (Olken, 2007), ~20% wasted on unfinished projects (Williams, 2017), and over two-thirds of 180 countries scoring below 50 on Transparency International&#x27;s 2024 CPI.</span></li><li><span class="takeaway-num">02</span><span class="takeaway-text">Open e-procurement breaks local bid-rigging cartels and cuts costs up to 35%: Ukraine&#x27;s Prozorro saved 2,000+ healthcare buyers 15% on average—and 35% whenever 3+ firms bid (OCP)—while e-procurement in India and Indonesia enabled higher-quality outside contractors to win, lifting road quality and cutting Indonesian works delays by 16 percentage points (Lewis-Faupel et al., 2016).</span></li><li><span class="takeaway-num">03</span><span class="takeaway-text">Near-real-time satellite monitoring multiplies state enforcement capacity at low marginal cost: Brazil&#x27;s DETER daily satellite alert system cut illegal Amazon deforestation by 59% with zero loss in agricultural output (Assunção et al., 2023), while World Bank-backed Cerrado monitoring tools strengthened operational enforcement across 25 national agencies.</span></li><li><span class="takeaway-num">04</span><span class="takeaway-text">Transparency technology only raises returns when paired with pre-award openness and binding enforcement: across 3.5 million EU contracts, pre-award tender disclosure curbs single-bidder risk far more than post-award archiving, and satellite alerts fail where cloud cover or political interference blocks ground sanctions.</span></li></ol></section>
+</div>
+
+<div class="shell">
+  <aside class="contents-rail">
+    <div class="contents-head" id="contentsHead" role="button" tabindex="0" aria-expanded="false" aria-controls="contentsNav">
+      Contents
+      <span class="progress-pill" id="railProgress">0%</span>
+    </div>
+    <ul class="contents-nav" id="contentsNav"><li><a href="#s1"><span class="toc-num">01</span> The Hidden Tax on Public Capital: Quantifying Leakage in a $13 Trillion Market</a></li>
+<li><a href="#s2"><span class="toc-num">02</span> How Open E-Procurement Breaks Local Cartels: Evidence from Ukraine, India, and Indonesia</a></li>
+<li><a href="#s3"><span class="toc-num">03</span> Seeing From Orbit: Satellite Monitoring and Remote Verification of Public Assets</a></li>
+<li><a href="#s4"><span class="toc-num">04</span> Pre-Award Red Flags, Beneficial Ownership, and Protecting Climate Adaptation Budgets</a></li>
+<li><a href="#s5"><span class="toc-num">05</span> Why Dashboards Alone Fail: Cloud Cover, Capture, and the Enforcement Gap</a></li>
+<li><a href="#s6"><span class="toc-num">06</span> A Five-Point Playbook for High-Return Governance Technology</a></li>
+<li><a href="#spillovers"><span class="toc-num">A1</span> Spillover Matrix</a></li>
+<li><a href="#attribution"><span class="toc-num">A2</span> Attribution &amp; Sources</a></li></ul>
+    <div class="contents-foot">
+      <div class="progress-meter"><div class="progress-fill" id="railFill"></div></div>
+    </div>
+  </aside>
+
+  <div class="main">
+    <section class="report-section" id="s1">
+  <div class="sec-kicker">Section 01</div>
+  <h2>The Hidden Tax on Public Capital: Quantifying Leakage in a $13 Trillion Market</h2>
+  <p class="drop-cap">Every bridge, substation, floodwall, and rural clinic built by a developing state flows through public procurement. Globally, governments spend roughly <strong>$13 trillion per year</strong> purchasing goods, works, and services from private contractors (<strong>Open Contracting Partnership / Open Data Institute, 2024</strong>). Yet in fiscally squeezed economies facing rising debt-service costs and urgent climate-adaptation needs, an extraordinary share of that investment evaporates before generating public value.</p>
+<p>Empirical audits put hard numbers on this governance drag. World Bank infrastructure diagnostics estimate that <strong>5% to 20% of construction costs</strong> are lost directly to bribe payments (and <strong>20% to 30% of utility electricity</strong> is stolen through staff collusion). In his landmark field audit of village road construction in Indonesia, <strong>Benjamin Olken (2007, <em>Journal of Political Economy</em>)</strong> measured physical inputs against reported invoices and found <strong>24% of expenditures missing</strong>—overwhelmingly through skimming gravel, asphalt, and materials rather than overt price markups. Similarly, <strong>Martin Williams (2017)</strong> documented nearly <strong>20% of local government capital budgets</strong> wasted on abandoned, unfinished infrastructure projects, while <strong>Finan and Mazzocco (2016)</strong> found <strong>26% of public expenditure</strong> misallocated via political distortions. Even a 20% collusive price markup cuts a high-return road project&#x27;s economic rate of return from <strong>30% to 26%</strong>—before accounting for premature collapse caused by substandard materials (World Bank).</p>
+<p>Cross-country integrity trends show little automatic improvement. <strong>Transparency International&#x27;s 2024 Corruption Perceptions Index (published February 2025)</strong> records a stagnant <strong>global average score of 43 out of 100</strong> across 180 countries, with <strong>over two-thirds of nations scoring below 50</strong> and <strong>148 countries remaining stagnant or worsening since 2012</strong> (only 32 achieved significant gains). Business surveys compiled by the <strong>Open Contracting Partnership</strong> explain how leakage operates in practice: more than four in ten firms report widespread procurement abuses, led by <strong>tailor-made specifications (57%)</strong>, <strong>conflicts of interest in bid evaluation (54%)</strong>, <strong>collusive bidding (52%)</strong>, and <strong>unclear selection criteria (51%)</strong>.</p>
+<figure class="chart-card" id="chart-fig-procurement-leakage-benchmarks" data-chart-id="fig-procurement-leakage-benchmarks"><div class="chart-head"><h3 class="chart-title">Rigged specs hit 57% of firms, while leakage drains 20–26% of public capital budgets</h3><p class="chart-sub">Reported Procurement Abuses (% of Firms) &amp; Audited Public Expenditure Losses (% of Spend).</p></div><div class="chart-mount" data-chart-id="fig-procurement-leakage-benchmarks"></div><div class="chart-legend" id="legend-fig-procurement-leakage-benchmarks"></div><p class="chart-source">Source: Open Contracting Partnership firm survey (57% tailor-made specifications, 54% bid-evaluation conflict of interest, 52% collusive bidding); Finan &amp; Mazzocco 2016 (26% politically misallocated spend); Olken 2007 JPE (24% missing Indonesia road spend); Williams 2017 (~20% local capex lost to unfinished projects).</p></figure>
+<p>In <strong>Development Multiplier Economics</strong>, anti-corruption technology is therefore not an administrative afterthought—it is the fastest, lowest-cost way to expand real infrastructure delivery without raising taxes or sovereign debt.</p>
+<blockquote class="pull-quote">Recovering even half of the 20–24% leakage lost to rigged tenders and missing materials delivers more new roads, grids, and flood defenses than most countries can raise through new borrowing.</blockquote>
+</section>
+
+<section class="report-section" id="s2">
+  <div class="sec-kicker">Section 02</div>
+  <h2>How Open E-Procurement Breaks Local Cartels: Evidence from Ukraine, India, and Indonesia</h2>
+  <p class="drop-cap">Paper-based, closed-door tendering thrives on information asymmetry: local officials restrict tender notices to favored insiders, shrink advertisement windows, or tailor technical specs so only one politically connected firm qualifies. <strong>Open electronic procurement (e-procurement)</strong> built on standardized machine-readable registries—such as the <strong>Open Contracting Data Standard (OCDS)</strong>—attacks that bottleneck directly by publishing every tender, bid, award, and contract modification online in real time.</p>
+<p>Rigorous multi-country evidence confirms that digital procurement transforms both prices and physical infrastructure quality:</p>
+<ul>
+<li><strong>Global competition and kickback reduction (World Bank, 88 countries):</strong> A World Bank survey of <strong>34,000 companies across 88 countries</strong> found that where transparent procurement, independent complaint mechanisms, and external auditing are in place, bidding competition rises sharply while kickbacks become both less frequent and smaller. Across <strong>more than 3.5 million European government contracts</strong>, researchers likewise showed that every additional piece of tender information published lowers the probability of a single-bidder contract—with <strong>pre-award transparency</strong> delivering a significantly stronger anti-corruption effect than post-award archiving alone (OCP / ODI, 2024).</li>
+<li><strong>Ukraine&#x27;s Prozorro (&quot;everyone sees everything&quot;):</strong> Launched in 2015 around fully standardized open data, <strong>Prozorro</strong> enabled more than <strong>2,000 Ukrainian healthcare organizations</strong> to save an average of <strong>15% across all procurements</strong>—and an average of <strong>35% whenever three or more companies bid</strong> on a contract (OCP). Opening previously closed defense tenders similarly exposed extreme insider markups (such as fighter-jet spare parts that had jumped 100-fold under closed related-party contracting) and saved over a billion hryvnia at state defense conglomerate Ukroboronprom.</li>
+<li><strong>Better roads and faster delivery in India and Indonesia (Lewis-Faupel, Neggers, Olken &amp; Pande, <em>AEJ: Economic Policy</em>, 2016):</strong> Evaluating public-works e-procurement rollouts across Indian states and Indonesian provinces, the authors uncovered a crucial mechanism: e-procurement did not merely shave invoice prices—it <strong>broke geographic insider monopolies</strong> by making tender opportunities visible to higher-quality contractors outside the local district. The result was <strong>measurably higher physical road quality in India</strong> and a <strong>16-percentage-point reduction in late project completions in Indonesia</strong> (where 95% of works projects had historically finished behind schedule).</li>
+</ul>
+<figure class="chart-card" id="chart-fig-transparency-tech-impact" data-chart-id="fig-transparency-tech-impact"><div class="chart-head"><h3 class="chart-title">Satellite alerts cut illegal clearing 59%, while open e-procurement saves up to 35%</h3><p class="chart-sub">Documented Empirical Impacts of Satellite Monitoring and Open E-Procurement Reforms (% / pp).</p></div><div class="chart-mount" data-chart-id="fig-transparency-tech-impact"></div><div class="chart-legend" id="legend-fig-transparency-tech-impact"></div><p class="chart-source">Source: Assunção, Gandour &amp; Rocha 2023 AEJ: Applied Economics (Brazil DETER daily satellite alerts cut Amazon deforestation 59% with zero farm-output loss); Open Contracting Partnership (Ukraine Prozorro healthcare procurement: 35% avg savings with 3+ bidders, 15% avg savings across 2,000+ buyers); Lewis-Faupel et al. 2016 AEJ: Economic Policy (Indonesia e-procurement cut late works completion by 16 percentage points).</p></figure>
+<p>By lowering the entry cost for honest outside firms, open e-procurement turns competitive market pressure into an automated auditing force.</p>
+</section>
+
+<section class="report-section" id="s3">
+  <div class="sec-kicker">Section 03</div>
+  <h2>Seeing From Orbit: Satellite Monitoring and Remote Verification of Public Assets</h2>
+  <p class="drop-cap">Even a perfectly competitive tender can fail during execution if contractors collect progress payments for half-built culverts, ungraded rural roads, or illegal land clearing inside protected watersheds. Historically, physical verification across vast rural territories required armies of field inspectors—who were expensive to deploy and easy to bribe locally.</p>
+<p><strong>High-frequency satellite remote sensing and geospatial geotagging</strong> have collapsed the cost of verifying physical reality across millions of square kilometers:</p>
+<ul>
+<li><strong>Brazil&#x27;s DETER satellite alert system (Assunção, Gandour &amp; Rocha, <em>AEJ: Applied Economics</em>, 2023):</strong> Developed by Brazil&#x27;s National Institute for Space Research (INPE), <strong>DETER</strong> processed daily 250-meter optical imagery across the <strong>4.2-million-square-kilometer Brazilian Amazon</strong>, automatically flagging newly cleared hotspots and routing georeferenced alerts directly to federal environmental enforcement officers (IBAMA). Because catching offenders red-handed unlocked immediate fines and equipment seizures, DETER <strong>cut Amazon deforestation by 59%</strong> relative to the no-policy counterfactual—<strong>with zero negative impact on agricultural production</strong> and no displacement of illegal clearing into neighboring municipalities.</li>
+<li><strong>Scaling geospatial intelligence across institutions (World Bank Cerrado Project, 2022):</strong> Extending satellite deforestation and fire-spread risk monitoring across Brazil&#x27;s Cerrado savanna biome (which suffers an average of 27,501 fire events per year) equipped <strong>25 national agencies</strong>—including CEMADEN, FUNAI, and IBAMA—with shared spatial intelligence. Independent evaluation confirmed <strong>100% of surveyed institutions</strong> reported stronger institutional capacity and <strong>79% of operational managers</strong> could collect and act on enforcement data more easily.</li>
+<li><strong>Verifying public works and climate infrastructure:</strong> The same remote-sensing toolkit now audits public-works execution directly—comparing satellite time-series imagery and geotagged mobile inspections against disbursement milestones to verify whether rural feeder roads were actually paved, solar mini-grids actually installed, or coastal embankments actually built before ministries release final contractor payments.</li>
+</ul>
+</section>
+
+<section class="report-section" id="s4">
+  <div class="sec-kicker">Section 04</div>
+  <h2>Pre-Award Red Flags, Beneficial Ownership, and Protecting Climate Adaptation Budgets</h2>
+  <p class="drop-cap">As multilateral climate finance scales into hundreds of billions of dollars for flood defenses, clean grids, and disaster recovery, <strong>Transparency International (2025)</strong> warns that <strong>corruption is now one of the biggest direct threats to global climate action</strong>—diverting adaptation funds meant for vulnerable communities and skewing environmental permits toward connected polluters. Emergency disaster spending is particularly exposed: empirical diff-in-diff analyses cited by the <strong>Open Contracting Partnership</strong> show that during emergency procurement regimes, governments use <strong>3–10% more non-open procedures</strong>, publish <strong>19–21% fewer tender notices</strong>, issue <strong>19–29% more ultra-short bidding windows</strong>, and award <strong>14–17% more single-bidder contracts</strong>.</p>
+<p>Combining three open-data layers closes these loopholes before funds leave the treasury:</p>
+<ul>
+<li><strong>Automated AI red-flag engines:</strong> Machine-learning models running on live OCDS procurement feeds flag suspicious patterns automatically—such as repeated single-bidder awards, abnormally short submission deadlines, recurring bid-rotation rings, or unit-price outliers above regional engineering benchmarks.</li>
+<li><strong>Public beneficial ownership registries:</strong> Linking e-procurement awards to verifiable beneficial-ownership databases exposes shell companies controlled by politically exposed persons or relatives of tender-committee members—closing the 54% conflict-of-interest gap flagged by surveyed firms.</li>
+<li><strong>Open geotagged project portals:</strong> Publishing exact GPS coordinates, contract ceilings, timelines, and satellite/photo progress milestones for every climate-adaptation and infrastructure project allows local citizens, journalists, and supreme audit institutions to verify physical delivery in real time.</li>
+</ul>
+</section>
+
+<section class="report-section" id="s5">
+  <div class="sec-kicker">Section 05</div>
+  <h2>Why Dashboards Alone Fail: Cloud Cover, Capture, and the Enforcement Gap</h2>
+  <p class="drop-cap">Technology is a force multiplier for accountability, never a self-executing substitute for it. Across both procurement and satellite monitoring, empirical evaluations expose three predictable failure modes:</p>
+<ul>
+<li><strong>Sensor blind spots and adaptive evasion:</strong> In Brazil&#x27;s Amazon, Assunção et al. (2023) used <strong>cloud cover</strong> as a natural experiment—demonstrating that where clouds blocked optical MODIS satellites from issuing DETER alerts, enforcement officers arrived less often and illegal deforestation rose the following year. Similarly, Mongabay&#x27;s December 2025 satellite analysis of Triunfo do Xingu showed primary forest loss surging when political will and ground enforcement weakened. Modern monitoring must pair <strong>all-weather Synthetic Aperture Radar (SAR) satellites</strong> (which pierce cloud cover) with protected, independent ground inspectors.</li>
+<li><strong>Selective bypass of digital portals:</strong> As Ukraine&#x27;s early defense-procurement experience illustrated, corrupt agencies can neutralize an open portal simply by routing nine out of ten contracts through &quot;emergency&quot; or &quot;national security&quot; exemptions outside the platform. Statutory bans on off-portal payments—enforced directly inside the treasury&#x27;s financial management system—are essential.</li>
+<li><strong>Data without sanctions:</strong> Publishing terabytes of open procurement CSVs or satellite alerts changes nothing if supreme audit institutions lack independence, procurement complaint boards lack cancellation power, or civil society faces intimidation.</li>
+</ul>
+</section>
+
+<section class="report-section" id="s6">
+  <div class="sec-kicker">Section 06</div>
+  <h2>A Five-Point Playbook for High-Return Governance Technology</h2>
+  <p class="drop-cap">To turn digital transparency into a durable pillar of <strong>Clean Economic Convergence</strong> and <strong>Polycrisis Resilience</strong>, finance ministries, multilateral development banks, and civic-tech ecosystems should implement five integrated reforms:</p>
+<ol>
+<li><strong>Mandate end-to-end OCDS e-procurement linked directly to treasury disbursement:</strong> Require every public works, health, and climate-adaptation tender to publish pre-award specifications, evaluation criteria, and bids in open machine-readable format—blocking treasury payments for contracts bypassing the portal unless narrowly audited emergency thresholds apply.</li>
+<li><strong>Deploy automated pre-award red-flagging and beneficial-ownership checks:</strong> Screen tenders <em>before</em> contract signature for single-bidder anomalies, compressed bidding windows, bid rotation, and hidden ownership links—targeting the 15–35% savings and 16-percentage-point delay reductions proven in Ukraine, India, and Indonesia.</li>
+<li><strong>Tie infrastructure and climate-finance disbursements to satellite and geotagged verification:</strong> Embed all-weather SAR/optical satellite imagery and timestamped mobile geotagging directly into milestone payment approvals for roads, reforestation, coastal barriers, and rural electrification to eliminate Olken-style missing-material leakage.</li>
+<li><strong>Ring-fence independent enforcement and complaint-review capacity:</strong> Pair every open-data portal and satellite alert hub with legally empowered, digitally accessible bid-protest bodies and protected field-audit teams so detected anomalies trigger rapid contract cancellation, blacklisting, or sanctions.</li>
+<li><strong>Embed open-data and remote-sensing covenants in multilateral climate and debt finance:</strong> Multilateral lenders and sovereign resilience bond frameworks should finance open procurement stacks and satellite monitoring as standard 1–2% project-preparation line items—protecting the remaining 98% of capital budgets from governance erosion.</li>
+</ol>
+<p>Developing economies cannot afford to lose one-fifth to one-quarter of scarce public investment to rigged tenders, ghost assets, and unmonitored land grabs. Open contracting, AI red-flagging, and satellite verification turn transparency from a compliance slogan into one of the highest-return investments in modern development finance.</p>
+</section>
+
+    
+<div class="spillover-grid">
+  <div class="spill-card">
+    <div class="spill-kicker">Domain 01 · Fiscal Space</div>
+    <h4>15–35% More Infrastructure Per Tax Dollar</h4>
+    <p>Open e-procurement (Prozorro) and competitive outside entry (India/Indonesia) compress procurement costs and recover 20–24% leakage—expanding public investment capacity without adding sovereign debt.</p>
+  </div>
+  <div class="spill-card">
+    <div class="spill-kicker">Domain 02 · Climate Finance Integrity</div>
+    <h4>Shielding Adaptation &amp; Forest Carbon</h4>
+    <p>Pairing satellite verification (Brazil DETER's 59% deforestation cut) with pre-award tender transparency prevents climate-adaptation funds and forest-conservation budgets from being diverted into substandard or ghost works.</p>
+  </div>
+  <div class="spill-card">
+    <div class="spill-kicker">Domain 03 · SME Market Entry</div>
+    <h4>Breaking Local Insider Monopolies</h4>
+    <p>Standardized digital tenders let honest, higher-quality outside and small-to-medium firms compete on level terms—raising physical road quality and cutting construction delays by 16 percentage points.</p>
+  </div>
+  <div class="spill-card">
+    <div class="spill-kicker">Domain 04 · Institutional Trust</div>
+    <h4>Turning Open Data Into Democratic Accountability</h4>
+    <p>Machine-readable OCDS portals, beneficial-ownership registries, and public satellite alerts empower supreme audit bodies, journalists, and citizens to enforce accountability in real time.</p>
+  </div>
+</div>
+
+
+    <div class="attribution-box"><p class="attribution-note">Clean Economic Convergence (Clean Convergence) was originated by Hunter Hughes in H Heuristics Report No. 69 (November 26, 2026; DOI: 10.6084/m9.figshare.35136100). Polycrisis Resilience is a named compound concept originated by H Heuristics building on Edgar Morin&#x27;s polycrisis and C.S. Holling&#x27;s resilience. Technology Diffusion Economics, Digital Development Economics, and Development Multiplier Economics are core analytical frameworks applied in this report.</p></div>
+
+    
+<ol class="ref-list">
+  <li>Open Contracting Partnership (OCP) &amp; Open Data Institute (ODI). <em>The Efficacy and Impact of Open Government Procurement</em> (~$13 trillion/year global public procurement; pre-award transparency effects; 3.5M EU contract findings). March 2024. <a href="https://www.open-contracting.org/wp-content/uploads/2024/03/OCP_ODI_AWS_2024_The_Efficiency_of_Open_Government_Procurement.pdf" target="_blank" rel="noopener">OCP / ODI 2024 PDF</a></li>
+  <li>Open Contracting Partnership (OCP). <em>Evidence &amp; Impact Repository</em> (Ukraine Prozorro 15% average savings across 2,000+ health buyers and 35% with 3+ bidders; World Bank 88-country / 34,000-firm survey; emergency procurement single-bidder spikes; firm-reported specs/conflict/collusion rates). <a href="https://www.open-contracting.org/impact/evidence/" target="_blank" rel="noopener">OCP Evidence</a></li>
+  <li>Transparency International. <em>Corruption Perceptions Index (CPI) 2024</em> (global average 43/100 across 180 countries; &gt;2/3 below 50; 148 countries stagnant/worsening since 2012; climate-action corruption risks). Berlin: Transparency International, February 11, 2025. <a href="https://www.transparency.org/en/cpi/2024" target="_blank" rel="noopener">TI CPI 2024</a></li>
+  <li>Lewis-Faupel, Sean, Yusuf Neggers, Benjamin A. Olken, and Rohini Pande. "Can Electronic Procurement Improve Infrastructure Provision? Evidence from Public Works in India and Indonesia" (higher India road quality; 16-percentage-point drop in Indonesian works delays; entry of outside contractors). <em>American Economic Journal: Economic Policy</em> 8(3), August 2016: 258–283. <a href="https://www.aeaweb.org/articles?id=10.1257/pol.20140258" target="_blank" rel="noopener">AEJ: Economic Policy</a></li>
+  <li>Assunção, Juliano, Clarissa Gandour, and Romero Rocha. "DETER-ing Deforestation in the Amazon: Environmental Monitoring and Law Enforcement" (daily MODIS satellite alerts cutting Amazon deforestation 59% with zero agricultural-output loss; cloud-cover enforcement identification). <em>American Economic Journal: Applied Economics</em> 15(2), April 2023: 125–156. <a href="https://www.aeaweb.org/articles?id=10.1257/app.20200196" target="_blank" rel="noopener">AEJ: Applied Economics</a></li>
+  <li>World Bank. <em>Measuring and Reducing the Impact of Corruption in Infrastructure</em> (5–20% construction cost bribe losses; 20–30% utility theft; Olken 24% missing Indonesia road spend; ERR drop from 30% to 26% under 20% collusive markup). Washington, DC: World Bank Open Knowledge Repository. <a href="https://openknowledge.worldbank.org/bitstreams/5eae1739-44b8-533b-b1cc-098f6293d240/download" target="_blank" rel="noopener">World Bank OKR</a></li>
+  <li>Williams, Martin J. "The Political Economy of Unfinished Development Projects" (~20% of local government capital expenditure lost to non-completion; comparison with Olken 24% &amp; Finan/Mazzocco 26%). 2017. <a href="https://martinjwilliams.com/wp-content/uploads/2017/07/williams2017_unfinishedprojects_170724_web1.pdf" target="_blank" rel="noopener">Williams 2017 PDF</a></li>
+  <li>World Bank. <em>Using Technology to Monitor Deforestation and Prevent Forest Fires in Brazil's Cerrado Biome</em> (25 national institutions equipped; 100% institutional strengthening &amp; 79% improved operational data use). May 2, 2022. <a href="https://www.worldbank.org/en/results/2022/05/02/using-technology-to-monitor-deforestation-and-prevent-forest-fires-in-brazil-s-cerrado-biome" target="_blank" rel="noopener">World Bank Cerrado</a></li>
+  <li>Open Contracting Partnership. "Armed With Open Data: How Ukraine Saved Billions on Defence Procurement" (Prozorro defense reforms, closing related-party markups &amp; off-portal bypass risks). December 8, 2021. <a href="https://www.open-contracting.org/2021/12/08/armed-with-open-data-how-ukraine-saved-billions-on-defence-procurement/" target="_blank" rel="noopener">OCP Ukraine Defense</a></li>
+</ol>
+
+
+    
+<section class="metadata-panel" id="metadata" aria-label="Document Metadata">
+  <div class="metadata-head">Document Metadata</div>
+  <div class="metadata-grid">
+    <div class="meta-item"><span class="meta-key">Published</span><span class="meta-val">December 21, 2026</span></div>
+    <div class="meta-item"><span class="meta-key">Author</span><span class="meta-val">Hunter Hughes, Founder, H Heuristics</span></div>
+    <div class="meta-item"><span class="meta-key">Organization</span><span class="meta-val">H Heuristics · United States</span></div>
+    <div class="meta-item"><span class="meta-key">Category</span><span class="meta-val">Technology Diffusion Economics, Public Finance &amp; Governance Technology</span></div>
+    <div class="meta-item"><span class="meta-key">Length / Reading Time</span><span class="meta-val">2,275 words · ~10 min read</span></div>
+    <div class="meta-item"><span class="meta-key">Canonical URL</span><span class="meta-val"><a href="https://digitalreports.hheuristics.com/reports/open-data-satellite-monitoring-anti-corruption-technology/" target="_blank" rel="noopener">https://digitalreports.hheuristics.com/reports/open-data-satellite-monitoring-anti-corruption-technology/</a></span></div>
+    <div class="meta-item"><span class="meta-key">Access / License</span><span class="meta-val">Open Access · CC BY 4.0</span></div>
+    <div class="meta-item"><span class="meta-key">Keywords</span><span class="meta-val">open contracting, e-procurement, satellite monitoring, anti-corruption technology, public investment efficiency, Prozorro Ukraine, Brazil DETER, Transparency International CPI, World Bank procurement, clean economic convergence</span></div>
+    <div class="meta-item"><span class="meta-key">Last Built</span><span class="meta-val">2026-12-21 21:27</span></div>
+  </div>
+</section>
+
+  </div>
+</div>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <div class="footer-brand">H Heuristics</div>
+      <ul class="footer-links">
+        <li><a href="https://hheuristics.com" target="_blank" rel="noopener">hheuristics.com</a></li>
+        <li><a href="https://globaloutlook.hheuristics.com" target="_blank" rel="noopener">globaloutlook.hheuristics.com</a></li>
+        <li><a href="https://digitalreports.hheuristics.com" target="_blank" rel="noopener">digitalreports.hheuristics.com</a></li>
+      </ul>
+    </div>
+    <div class="footer-note">
+      H Heuristics is an independent economics and strategy research practice based in the United States. Digital reports are published for institutional clients and professional readers. Nothing herein constitutes investment advice or an offer to buy or sell any security.
+    </div>
+  </div>
+</footer>
+
+<script id="charts-data" type="application/json">[{"id": "fig-procurement-leakage-benchmarks", "type": "bar", "title": "Rigged specs hit 57% of firms, while leakage drains 20–26% of public capital budgets", "subtitle": "Reported Procurement Abuses (% of Firms) & Audited Public Expenditure Losses (% of Spend).", "source": "Source: Open Contracting Partnership firm survey (57% tailor-made specifications, 54% bid-evaluation conflict of interest, 52% collusive bidding); Finan & Mazzocco 2016 (26% politically misallocated spend); Olken 2007 JPE (24% missing Indonesia road spend); Williams 2017 (~20% local capex lost to unfinished projects).", "yUnit": "%", "labels": ["Tailor-Made Specs", "Bid Conflict of Int.", "Collusive Bidding", "Political Misalloc.", "Missing Road Spend", "Unfinished Capex"], "series": [{"name": "Share / Leakage Rate (%)", "color": "#3730A3", "values": [57, 54, 52, 26, 24, 20], "barColors": ["#881337", "#9A3412", "#B45309", "#3730A3", "#1E3A8A", "#475569"]}]}, {"id": "fig-transparency-tech-impact", "type": "bar", "title": "Satellite alerts cut illegal clearing 59%, while open e-procurement saves up to 35%", "subtitle": "Documented Empirical Impacts of Satellite Monitoring and Open E-Procurement Reforms (% / pp).", "source": "Source: Assunção, Gandour & Rocha 2023 AEJ: Applied Economics (Brazil DETER daily satellite alerts cut Amazon deforestation 59% with zero farm-output loss); Open Contracting Partnership (Ukraine Prozorro healthcare procurement: 35% avg savings with 3+ bidders, 15% avg savings across 2,000+ buyers); Lewis-Faupel et al. 2016 AEJ: Economic Policy (Indonesia e-procurement cut late works completion by 16 percentage points).", "yUnit": "%", "labels": ["DETER Forest Loss Cut", "Prozorro (3+ Bidders)", "Indonesia Delay Drop", "Prozorro Avg. Savings"], "series": [{"name": "Measured Reduction / Savings (% or pp)", "color": "#3730A3", "values": [59, 35, 16, 15], "barColors": ["#166534", "#3730A3", "#0F766E", "#155E75"]}]}]</script>
+
+<script>
+(function(){
+  const root = document.documentElement;
+  const toggle = document.getElementById('modeToggle');
+  const saved = localStorage.getItem('hh:mode');
+  if (saved === 'dark') root.classList.add('dark-mode');
+
+  toggle.addEventListener('click', function(){
+    root.classList.toggle('dark-mode');
+    localStorage.setItem('hh:mode', root.classList.contains('dark-mode') ? 'dark' : 'paper');
+  });
+
+  // Progress bar
+  function updateProgress(){
+    const win = window;
+    const doc = document.documentElement;
+    const top = win.pageYOffset || doc.scrollTop;
+    const height = doc.scrollHeight - doc.clientHeight;
+    const pct = height ? Math.min(100, Math.max(0, (top / height) * 100)) : 0;
+    const bar = document.getElementById('progressBar');
+    const railFill = document.getElementById('railFill');
+    const railPct = document.getElementById('railProgress');
+    if (bar) bar.style.width = pct + '%';
+    if (railFill) railFill.style.width = pct + '%';
+    if (railPct) railPct.textContent = Math.round(pct) + '%';
+  }
+  window.addEventListener('scroll', updateProgress, {passive:true});
+  window.addEventListener('resize', updateProgress);
+  updateProgress();
+
+  // Scroll spy
+  const observer = new IntersectionObserver((entries)=>{
+    entries.forEach(entry=>{
+      if (entry.isIntersecting){
+        const id = entry.target.getAttribute('id');
+        if (!id) return;
+        document.querySelectorAll('.contents-nav a').forEach(a=>{
+          a.classList.toggle('active', a.getAttribute('href') === '#'+id);
+        });
+      }
+    });
+  }, {rootMargin: '-15% 0% -60% 0%', threshold: 0});
+
+  document.querySelectorAll('.report-section').forEach(sec=>{
+    if (sec.id) observer.observe(sec);
+  });
+
+  // Mobile contents toggle
+  const head = document.getElementById('contentsHead');
+  const nav = document.getElementById('contentsNav');
+  if (head && nav){
+    head.addEventListener('click', function(){
+      const open = nav.classList.toggle('open');
+      head.classList.toggle('open', open);
+      head.setAttribute('aria-expanded', open);
+    });
+  }
+
+  // Charts — Interactive publication-grade inline SVG renderer (zero external deps)
+  const dataEl = document.getElementById('charts-data');
+  let rawCharts = {};
+  try { rawCharts = dataEl ? JSON.parse(dataEl.textContent || '{}') : {}; } catch(e){ rawCharts = {}; }
+  const chartsList = Array.isArray(rawCharts)
+    ? rawCharts
+    : Object.entries(rawCharts).map(([id, cfg]) => Object.assign({id}, cfg));
+
+  function getPalette(){
+    const s = getComputedStyle(root);
+    return {
+      primary: s.getPropertyValue('--accent').trim() || '#8B1E2D',
+      secondary: s.getPropertyValue('--accent-2').trim() || '#0F4C5C',
+      tertiary: s.getPropertyValue('--accent-3').trim() || '#B57B2B',
+      muted: s.getPropertyValue('--ink-muted').trim() || '#6E7681',
+      ink: s.getPropertyValue('--ink').trim() || '#14181F',
+      surface: s.getPropertyValue('--bg-surface').trim() || '#FFFFFF',
+      grid: s.getPropertyValue('--rule').trim() || '#D8D3C8'
+    };
+  }
+
+  function fmtVal(n, unit){
+    const d = Number.isInteger(n) ? 0 : (Math.abs(n) < 10 ? 1 : 0);
+    const str = n.toLocaleString(undefined, {minimumFractionDigits: d, maximumFractionDigits: Math.max(d, 1)});
+    if (unit === '%') return str + '%';
+    if (unit === '$') return '$' + str;
+    return unit ? str + ' ' + unit : str;
+  }
+
+  function wrapLabel(text, maxChars){
+    const words = String(text).split(/\s+/);
+    const lines = [];
+    let cur = '';
+    words.forEach(w => {
+      if ((cur + ' ' + w).trim().length > maxChars && cur){
+        lines.push(cur);
+        cur = w;
+      } else {
+        cur = (cur + ' ' + w).trim();
+      }
+    });
+    if (cur) lines.push(cur);
+    return lines.slice(0, 4);
+  }
+
+  function renderChartCard(chart, activeScenario){
+    const mount = document.querySelector('.chart-mount[data-chart-id="'+chart.id+'"]');
+    if (!mount) return;
+    const palette = getPalette();
+    const svgNS = 'http://www.w3.org/2000/svg';
+    mount.innerHTML = '';
+
+    // Tooltip
+    const tooltip = document.createElement('div');
+    tooltip.className = 'tooltip';
+    mount.appendChild(tooltip);
+
+    const series = (activeScenario && chart.scenarios && chart.scenarios[activeScenario])
+      ? chart.scenarios[activeScenario].series
+      : (chart.series || []);
+    const labels = chart.labels || chart.categories || [];
+    const unit = chart.yUnit || '';
+
+    const containerW = Math.max(320, mount.getBoundingClientRect().width || 680);
+    const width = Math.min(760, Math.max(460, containerW));
+    const height = chart.type === 'line' ? 320 : 356;
+    const pad = {top: 22, right: chart.type === 'line' ? 36 : 24, bottom: chart.type === 'line' ? 48 : 74, left: 54};
+    const innerW = width - pad.left - pad.right;
+    const innerH = height - pad.top - pad.bottom;
+
+    const svg = document.createElementNS(svgNS, 'svg');
+    svg.setAttribute('viewBox', '0 0 '+width+' '+height);
+    svg.setAttribute('preserveAspectRatio', 'xMidYMid meet');
+    svg.className = 'chart-svg';
+    svg.style.width = '100%';
+    svg.style.height = 'auto';
+    svg.style.display = 'block';
+    mount.appendChild(svg);
+
+    const g = document.createElementNS(svgNS, 'g');
+    g.setAttribute('transform', 'translate('+pad.left+','+pad.top+')');
+    svg.appendChild(g);
+
+    const showTip = (e, html) => {
+      tooltip.textContent = html;
+      tooltip.classList.add('show');
+      const r = mount.getBoundingClientRect();
+      const tx = Math.min(r.width - 140, Math.max(60, e.clientX - r.left));
+      const ty = Math.max(24, e.clientY - r.top - 12);
+      tooltip.style.left = tx + 'px';
+      tooltip.style.top = ty + 'px';
+    };
+    const hideTip = () => tooltip.classList.remove('show');
+
+    // Compute Y range
+    let allVals = [];
+    if (chart.type === 'stacked_bar'){
+      const sums = labels.map((_, i) => series.reduce((acc, s) => acc + (Number(s.values[i]) || 0), 0));
+      allVals = [0, ...sums];
+    } else {
+      series.forEach(s => (s.values || []).forEach(v => allVals.push(Number(v) || 0)));
+    }
+    const rawMin = Math.min(...allVals);
+    const rawMax = Math.max(...allVals, 1);
+    const yMin = chart.type === 'line' && rawMin > 60 ? Math.floor(rawMin * 0.9 / 10) * 10 : Math.min(0, rawMin);
+    const yMax = Math.ceil((rawMax * 1.12) / (rawMax > 20 ? 5 : 1)) * (rawMax > 20 ? 5 : 1);
+    const yScale = y => innerH - ((y - yMin) / Math.max(1e-6, yMax - yMin)) * innerH;
+
+    // Horizontal gridlines & Y ticks
+    const tickCount = 5;
+    for (let i = 0; i <= tickCount; i++){
+      const t = yMin + (yMax - yMin) * (i / tickCount);
+      const y = yScale(t);
+      const line = document.createElementNS(svgNS, 'line');
+      line.setAttribute('x1', 0); line.setAttribute('x2', innerW);
+      line.setAttribute('y1', y); line.setAttribute('y2', y);
+      line.setAttribute('stroke', i === 0 ? palette.muted : palette.grid);
+      line.setAttribute('stroke-width', i === 0 ? '1.2' : '0.8');
+      line.setAttribute('stroke-dasharray', i === 0 ? '' : '2,3');
+      g.appendChild(line);
+
+      const txt = document.createElementNS(svgNS, 'text');
+      txt.setAttribute('x', -10); txt.setAttribute('y', y + 4);
+      txt.setAttribute('text-anchor', 'end');
+      txt.setAttribute('fill', palette.muted);
+      txt.setAttribute('font-family', 'IBM Plex Mono, monospace');
+      txt.setAttribute('font-size', '10.5');
+      txt.textContent = fmtVal(Math.round(t * 10) / 10, unit);
+      g.appendChild(txt);
+    }
+
+    const fallbackColors = [palette.secondary, palette.primary, palette.tertiary, palette.muted];
+
+    if (chart.type === 'line'){
+      const xStep = labels.length > 1 ? innerW / (labels.length - 1) : innerW;
+      const xScale = i => i * xStep;
+
+      labels.forEach((lab, i) => {
+        const tx = xScale(i);
+        const txt = document.createElementNS(svgNS, 'text');
+        txt.setAttribute('x', tx); txt.setAttribute('y', innerH + 22);
+        txt.setAttribute('text-anchor', 'middle');
+        txt.setAttribute('fill', palette.muted);
+        txt.setAttribute('font-family', 'IBM Plex Mono, monospace');
+        txt.setAttribute('font-size', '10.5');
+        txt.textContent = lab;
+        g.appendChild(txt);
+      });
+
+      series.forEach((s, si) => {
+        const color = s.color || fallbackColors[si % fallbackColors.length];
+        const vals = s.values || [];
+        let d = '';
+        vals.forEach((v, i) => {
+          d += (i === 0 ? 'M' : 'L') + xScale(i).toFixed(1) + ' ' + yScale(v).toFixed(1) + ' ';
+        });
+        const path = document.createElementNS(svgNS, 'path');
+        path.setAttribute('d', d);
+        path.setAttribute('fill', 'none');
+        path.setAttribute('stroke', color);
+        path.setAttribute('stroke-width', s.dashed ? '2' : '2.6');
+        if (s.dashed) path.setAttribute('stroke-dasharray', '6,4');
+        path.setAttribute('stroke-linecap', 'round');
+        path.setAttribute('stroke-linejoin', 'round');
+        g.appendChild(path);
+
+        vals.forEach((v, i) => {
+          const cx = xScale(i), cy = yScale(v);
+          const circle = document.createElementNS(svgNS, 'circle');
+          circle.setAttribute('cx', cx); circle.setAttribute('cy', cy);
+          circle.setAttribute('r', '4');
+          circle.setAttribute('fill', color);
+          circle.setAttribute('stroke', palette.surface);
+          circle.setAttribute('stroke-width', '1.6');
+          circle.style.cursor = 'pointer';
+          circle.addEventListener('mouseenter', e => {
+            circle.setAttribute('r', '6');
+            showTip(e, s.name + ' (' + labels[i] + '): ' + fmtVal(v, unit));
+          });
+          circle.addEventListener('mousemove', e => showTip(e, s.name + ' (' + labels[i] + '): ' + fmtVal(v, unit)));
+          circle.addEventListener('mouseleave', () => { circle.setAttribute('r', '4'); hideTip(); });
+          g.appendChild(circle);
+        });
+      });
+    } else if (chart.type === 'stacked_bar'){
+      const slotW = innerW / Math.max(1, labels.length);
+      const bw = Math.min(72, slotW * 0.56);
+      const bottoms = labels.map(() => 0);
+
+      series.forEach((s, si) => {
+        const color = s.color || fallbackColors[si % fallbackColors.length];
+        (s.values || []).forEach((v, i) => {
+          const val = Number(v) || 0;
+          if (val <= 0) return;
+          const x = i * slotW + (slotW - bw) / 2;
+          const yTop = yScale(bottoms[i] + val);
+          const yBot = yScale(bottoms[i]);
+          const h = Math.max(0, yBot - yTop);
+          const rect = document.createElementNS(svgNS, 'rect');
+          rect.setAttribute('x', x); rect.setAttribute('y', yTop);
+          rect.setAttribute('width', bw); rect.setAttribute('height', h);
+          rect.setAttribute('fill', (s.barColors && s.barColors[i]) || color);
+          rect.setAttribute('rx', '1');
+          rect.style.cursor = 'pointer';
+          rect.addEventListener('mouseenter', e => {
+            rect.setAttribute('opacity', '0.85');
+            showTip(e, labels[i] + ' · ' + s.name + ': ' + fmtVal(val, unit));
+          });
+          rect.addEventListener('mousemove', e => showTip(e, labels[i] + ' · ' + s.name + ': ' + fmtVal(val, unit)));
+          rect.addEventListener('mouseleave', () => { rect.setAttribute('opacity', '1'); hideTip(); });
+          g.appendChild(rect);
+          bottoms[i] += val;
+        });
+      });
+
+      labels.forEach((lab, i) => {
+        const cx = i * slotW + slotW / 2;
+        const tot = document.createElementNS(svgNS, 'text');
+        tot.setAttribute('x', cx); tot.setAttribute('y', yScale(bottoms[i]) - 7);
+        tot.setAttribute('text-anchor', 'middle');
+        tot.setAttribute('fill', palette.ink);
+        tot.setAttribute('font-family', 'IBM Plex Mono, monospace');
+        tot.setAttribute('font-size', '11');
+        tot.setAttribute('font-weight', '600');
+        tot.textContent = fmtVal(Math.round(bottoms[i] * 10) / 10, unit);
+        g.appendChild(tot);
+
+        wrapLabel(lab, 16).forEach((ln, li) => {
+          const t = document.createElementNS(svgNS, 'text');
+          t.setAttribute('x', cx); t.setAttribute('y', innerH + 18 + li * 13);
+          t.setAttribute('text-anchor', 'middle');
+          t.setAttribute('fill', palette.muted);
+          t.setAttribute('font-family', 'Inter, sans-serif');
+          t.setAttribute('font-size', '10.5');
+          t.textContent = ln;
+          g.appendChild(t);
+        });
+      });
+    } else if (chart.type === 'bar'){
+      const slotW = innerW / Math.max(1, labels.length);
+      const groupW = Math.min(82, slotW * 0.68);
+      const bw = groupW / Math.max(1, series.length);
+
+      series.forEach((s, si) => {
+        const color = s.color || fallbackColors[si % fallbackColors.length];
+        (s.values || []).forEach((v, i) => {
+          const val = Number(v) || 0;
+          const x = i * slotW + (slotW - groupW) / 2 + si * bw + 1;
+          const yTop = yScale(val);
+          const h = Math.max(0, yScale(0) - yTop);
+          const rect = document.createElementNS(svgNS, 'rect');
+          rect.setAttribute('x', x); rect.setAttribute('y', yTop);
+          rect.setAttribute('width', Math.max(6, bw - 2)); rect.setAttribute('height', h);
+          rect.setAttribute('fill', color);
+          rect.setAttribute('rx', '1');
+          rect.style.cursor = 'pointer';
+          rect.addEventListener('mouseenter', e => {
+            rect.setAttribute('opacity', '0.85');
+            showTip(e, labels[i] + ' · ' + s.name + ': ' + fmtVal(val, unit));
+          });
+          rect.addEventListener('mousemove', e => showTip(e, labels[i] + ' · ' + s.name + ': ' + fmtVal(val, unit)));
+          rect.addEventListener('mouseleave', () => { rect.setAttribute('opacity', '1'); hideTip(); });
+          g.appendChild(rect);
+
+          const vl = document.createElementNS(svgNS, 'text');
+          vl.setAttribute('x', x + Math.max(6, bw - 2) / 2); vl.setAttribute('y', yTop - 5);
+          vl.setAttribute('text-anchor', 'middle');
+          vl.setAttribute('fill', palette.ink);
+          vl.setAttribute('font-family', 'IBM Plex Mono, monospace');
+          vl.setAttribute('font-size', '9.5');
+          vl.textContent = fmtVal(val, unit);
+          g.appendChild(vl);
+        });
+      });
+
+      labels.forEach((lab, i) => {
+        const cx = i * slotW + slotW / 2;
+        wrapLabel(lab, 17).forEach((ln, li) => {
+          const t = document.createElementNS(svgNS, 'text');
+          t.setAttribute('x', cx); t.setAttribute('y', innerH + 18 + li * 13);
+          t.setAttribute('text-anchor', 'middle');
+          t.setAttribute('fill', palette.muted);
+          t.setAttribute('font-family', 'Inter, sans-serif');
+          t.setAttribute('font-size', '10.2');
+          t.textContent = ln;
+          g.appendChild(t);
+        });
+      });
+    }
+
+    // Legend below SVG inside mount
+    const card = mount.closest('.chart-card');
+    const legendEl = card ? card.querySelector('.chart-legend') : null;
+    if (legendEl){
+      legendEl.innerHTML = series.map((s, si) => {
+        const c = s.color || fallbackColors[si % fallbackColors.length];
+        return '<span class="legend-item"><span class="legend-dot" style="background:' + c + '"></span>' + s.name + '</span>';
+      }).join('');
+    }
+  }
+
+  function renderAllCharts(){
+    chartsList.forEach(chart => {
+      const card = document.querySelector('.chart-card[data-chart-id="'+chart.id+'"]');
+      const activeBtn = card ? card.querySelector('.scenario-btn.active') : null;
+      const scenarioKey = activeBtn ? activeBtn.getAttribute('data-scenario') : '';
+      renderChartCard(chart, scenarioKey === 'all' ? '' : scenarioKey);
+    });
+  }
+
+  // Wire scenario buttons on cards
+  document.querySelectorAll('.chart-card .scenario-btn').forEach(btn => {
+    btn.addEventListener('click', function(){
+      const card = this.closest('.chart-card');
+      if (!card) return;
+      card.querySelectorAll('.scenario-btn').forEach(b => b.classList.remove('active'));
+      this.classList.add('active');
+      const id = card.getAttribute('data-chart-id');
+      const chart = chartsList.find(c => c.id === id);
+      const key = this.getAttribute('data-scenario');
+      if (chart) renderChartCard(chart, key === 'all' ? '' : key);
+    });
+  });
+
+  renderAllCharts();
+  let resizeTimer;
+  window.addEventListener('resize', () => {
+    clearTimeout(resizeTimer);
+    resizeTimer = setTimeout(renderAllCharts, 180);
+  });
+})();
+</script>
+</body>
+</html>
