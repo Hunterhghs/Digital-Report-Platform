@@ -1,0 +1,1597 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mini-Grids, Productive Use, and the Last Ten Percent of Electrification Across Sub-Saharan Africa and South Asia | H Heuristics Digital Reports</title>
+<meta name="description" content="Global electricity access has reached 92%, yet the remaining 655 million unconnected people—85% in Sub-Saharan Africa and 84% in rural areas—cannot be reached economically by conventional grid extension, while rural South Asia&#x27;s near-universal connections still suffer from weak productive utilization. Experimental evidence from Kenya proves that wiring households for light bulbs alone fails to recover even a quarter of connection costs. Turning the last ten percent of electrification into development requires third-generation solar mini-grids paired from day one with financed productive-use appliances.">
+<meta name="author" content="Hunter Hughes, Founder, H Heuristics">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;700&family=Inter:wght@400;500;600;700;800&family=Source+Serif+4:ital,opsz,wght@0,18..72,400;0,18..72,500;0,18..72,600;0,18..72,700;1,18..72,400&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg-paper: #FAF8F4;
+  --bg-surface: #FFFFFF;
+  --bg-tint: #F2EFE9;
+  --ink: #14181F;
+  --ink-secondary: #4A5568;
+  --ink-muted: #6E7681;
+  --rule: #D8D3C8;
+  --accent: #8B1E2D;
+  --accent-2: #0F4C5C;
+  --accent-3: #B57B2B;
+  --accent-soft: #F6ECEE;
+  --radius: 4px;
+  --shadow: 0 1px 3px rgba(20,24,31,0.06), 0 1px 2px rgba(20,24,31,0.04);
+  --shadow-lg: 0 8px 24px rgba(20,24,31,0.08);
+  --max-width: 1200px;
+  --rail-width: 240px;
+  --reading-measure: 68ch;
+  --top-strip: 4px;
+}
+
+html { box-sizing: border-box; height: 100%; }
+*, *::before, *::after { box-sizing: inherit; }
+
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg-paper);
+  color: var(--ink);
+  font-family: "Source Serif 4", Georgia, "Times New Roman", Times, serif;
+  font-size: 17px;
+  line-height: 1.72;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+:root.dark-mode, body.dark-mode {
+  --bg-paper: #0B0C0F;
+  --bg-surface: #111318;
+  --bg-tint: #181A20;
+  --ink: #F2EFE9;
+  --ink-secondary: #B9BFC9;
+  --ink-muted: #8A909A;
+  --rule: #2A2D35;
+  --accent: #C46A7A;
+  --accent-2: #5FA8B8;
+  --accent-3: #D9A45E;
+  --accent-soft: #2A1A20;
+}
+
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+/* Top strip */
+.top-strip {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  height: var(--top-strip);
+  background: var(--accent);
+  z-index: 1000;
+}
+
+/* Header */
+.site-header {
+  position: sticky;
+  top: var(--top-strip);
+  z-index: 900;
+  background: var(--bg-surface);
+  border-bottom: 1px solid var(--rule);
+}
+
+.header-inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 10px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.brand {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ink);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.brand-mark {
+  width: 16px; height: 16px;
+  background: var(--accent);
+  border-radius: 2px;
+}
+
+.report-meta {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ink-secondary);
+  white-space: nowrap;
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.reading-pill {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-secondary);
+  padding: 4px 10px;
+  border: 1px solid var(--rule);
+  border-radius: 999px;
+  background: var(--bg-surface);
+}
+
+.btn-print {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-secondary);
+  padding: 4px 10px;
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  background: var(--bg-surface);
+  cursor: pointer;
+}
+.btn-print:hover { border-color: var(--ink); color: var(--ink); }
+
+.mode-toggle {
+  width: 32px; height: 32px;
+  border: 1px solid var(--rule);
+  border-radius: 50%;
+  background: var(--bg-surface);
+  cursor: pointer;
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0;
+}
+.mode-toggle svg { width: 14px; height: 14px; fill: var(--ink-secondary); }
+
+.progress-wrap {
+  position: relative;
+  height: 3px;
+  background: var(--rule);
+  width: 100%;
+}
+.progress-bar {
+  position: absolute;
+  top: 0; left: 0;
+  height: 100%;
+  background: var(--accent);
+  width: 0%;
+  transform-origin: left;
+}
+
+/* Hero */
+.hero {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 56px 20px 40px;
+}
+
+.eyebrow {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin: 0 0 6px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.report-id {
+  font-family: IBM Plex Mono, monospace;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--ink-secondary);
+  background: var(--bg-tint);
+  padding: 2px 8px;
+  border-radius: 3px;
+  border: 1px solid var(--rule);
+}
+
+h1 {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: clamp(30px, 5vw, 44px);
+  font-weight: 700;
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+  margin: 10px 0 14px;
+}
+
+.subtitle {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: clamp(18px, 2.5vw, 24px);
+  font-style: italic;
+  font-weight: 500;
+  line-height: 1.4;
+  color: var(--ink-secondary);
+  margin: 0 0 18px;
+}
+
+.dek {
+  font-size: 18px;
+  line-height: 1.55;
+  color: var(--ink-secondary);
+  margin: 0 0 22px;
+  max-width: var(--reading-measure);
+}
+
+.hero-meta {
+  display: flex;
+  align-items: baseline;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+
+.author-line {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ink);
+  letter-spacing: 0.02em;
+}
+
+.date-line, .doi-badge {
+  font-family: IBM Plex Mono, monospace;
+  font-size: 11px;
+  color: var(--ink-muted);
+}
+
+.doi-badge {
+  font-weight: 700;
+  color: var(--accent-2);
+  border: 1px solid var(--rule);
+  padding: 2px 8px;
+  border-radius: 3px;
+  background: var(--bg-surface);
+}
+
+.keywords {
+  margin-top: 16px;
+  padding-top: 16px;
+  border-top: 1px solid var(--rule);
+}
+
+.keywords-label {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  display: block;
+  margin-bottom: 6px;
+}
+
+.keyword-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  list-style: none;
+  margin: 0; padding: 0;
+}
+
+.keyword-list li {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-secondary);
+  border: 1px solid var(--rule);
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: var(--bg-surface);
+}
+
+.hero-rule {
+  border: none;
+  border-top: 1px solid var(--rule);
+  margin: 28px 0;
+}
+
+/* Intro Band (KPI Strip + Takeaways aligned with Hero & Shell) */
+.intro-band {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* KPI Strip */
+.kpi-strip {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin-bottom: 32px;
+}
+
+.kpi-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  padding: 18px 16px;
+}
+
+.kpi-label {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  display: block;
+  margin-bottom: 6px;
+}
+
+.kpi-value {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 1.1;
+  color: var(--ink);
+  letter-spacing: -0.02em;
+  display: block;
+}
+
+.kpi-unit {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--ink-secondary);
+  display: block;
+  margin-top: 2px;
+}
+
+.kpi-source {
+  font-family: IBM Plex Mono, monospace;
+  font-size: 9px;
+  color: var(--ink-muted);
+  margin-top: 8px;
+  line-height: 1.4;
+}
+
+/* Takeaways */
+.takeaways {
+  background: var(--bg-surface);
+  border: 1px solid var(--rule);
+  border-left: 4px solid var(--accent);
+  border-radius: 0 var(--radius) var(--radius) 0;
+  padding: 24px;
+  margin-bottom: 32px;
+}
+
+.takeaways-head {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin: 0 0 16px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.takeaways-list {
+  list-style: none;
+  margin: 0; padding: 0;
+  counter-reset: takeaway;
+}
+
+.takeaways-list li {
+  counter-increment: takeaway;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--rule);
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+}
+
+.takeaways-list li:last-child { border-bottom: none; }
+
+.takeaway-num {
+  font-family: IBM Plex Mono, monospace;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--ink-muted);
+  min-width: 20px;
+}
+
+.takeaway-text {
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--ink-secondary);
+}
+
+/* Layout */
+.shell {
+  max-width: 1360px;
+  margin: 0 auto;
+  padding: 0 24px 80px;
+  display: grid;
+  grid-template-columns: var(--rail-width) minmax(0, 760px) var(--rail-width);
+  justify-content: center;
+  gap: 36px;
+  align-items: start;
+}
+
+@media (max-width: 1180px) {
+  .shell {
+    max-width: var(--max-width);
+    grid-template-columns: var(--rail-width) minmax(0, 1fr);
+  }
+}
+
+.main {
+  min-width: 0;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.prose {
+  max-width: var(--reading-measure);
+}
+
+.full-bleed {
+  max-width: 100%;
+}
+
+/* Rail */
+.contents-rail {
+  position: sticky;
+  top: calc(var(--top-strip) + 90px);
+  height: fit-content;
+}
+
+.contents-head {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  margin: 0 0 14px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--rule);
+}
+
+.contents-nav {
+  list-style: none; margin: 0; padding: 0;
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.contents-nav li { margin-bottom: 8px; }
+.contents-nav a {
+  color: var(--ink-secondary);
+  text-decoration: none;
+  border-left: 2px solid transparent;
+  padding-left: 8px;
+  display: block;
+}
+.contents-nav a:hover { color: var(--ink); }
+.contents-nav a.active {
+  color: var(--accent);
+  border-left-color: var(--accent);
+  font-weight: 600;
+}
+
+.contents-foot {
+  margin-top: 24px;
+  padding-top: 16px;
+  border-top: 1px solid var(--rule);
+}
+
+.progress-pill {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent);
+  display: block;
+  margin-bottom: 6px;
+}
+
+.progress-meter {
+  height: 6px;
+  background: var(--rule);
+  border-radius: 3px;
+  overflow: hidden;
+}
+.progress-fill {
+  height: 100%;
+  background: var(--accent);
+  width: 0%;
+}
+
+/* Sections */
+.report-section {
+  margin-bottom: 56px;
+  scroll-margin-top: 110px;
+}
+
+.section-head {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.section-kicker {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+}
+
+h2 {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: clamp(24px, 3vw, 32px);
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+  margin: 0;
+}
+
+h3 {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 19px;
+  font-weight: 600;
+  line-height: 1.35;
+  color: var(--ink);
+  margin: 26px 0 10px;
+}
+
+p { margin: 0 0 18px; }
+p:last-child { margin-bottom: 0; }
+
+.drop-cap::first-letter {
+  float: left;
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 52px;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--accent);
+  padding: 4px 10px 2px 0;
+  margin-right: 8px;
+}
+
+/* Pull quote */
+.pull-quote {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 22px;
+  font-style: italic;
+  font-weight: 500;
+  line-height: 1.4;
+  color: var(--ink);
+  border-left: 3px solid var(--accent);
+  padding-left: 18px;
+  margin: 30px 0;
+  max-width: var(--reading-measure);
+}
+
+.pull-quote cite {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-style: normal;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  display: block;
+  margin-top: 8px;
+}
+
+/* Callout */
+.callout {
+  background: var(--bg-tint);
+  border: 1px solid var(--rule);
+  border-left: 4px solid var(--accent-2);
+  border-radius: var(--radius);
+  padding: 18px 22px;
+  margin: 28px 0;
+  font-size: 15px;
+  line-height: 1.55;
+  color: var(--ink-secondary);
+}
+
+/* Tables */
+.data-table-wrap {
+  overflow-x: auto;
+  margin: 24px 0;
+}
+
+.data-table {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 13px;
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.data-table th {
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  font-size: 10px;
+  color: var(--ink-muted);
+  padding: 10px 12px;
+  border-bottom: 2px solid var(--ink);
+  background: var(--bg-tint);
+}
+
+.data-table td {
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--rule);
+  color: var(--ink);
+}
+
+.data-table tr:nth-child(even) td { background: var(--bg-paper); }
+.data-table tr:hover td { background: var(--accent-soft); }
+
+.tnum { font-variant-numeric: tabular-nums; }
+
+/* Charts */
+.chart-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  padding: 22px;
+  margin: 30px 0;
+  page-break-inside: avoid;
+}
+
+.chart-head {
+  margin-bottom: 14px;
+}
+
+.chart-title {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--ink);
+  margin: 0 0 4px;
+}
+
+.chart-sub {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 12px;
+  color: var(--ink-secondary);
+  margin: 0;
+}
+
+.chart-scenarios {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 14px;
+  flex-wrap: wrap;
+}
+
+.scenario-btn {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-secondary);
+  background: var(--bg-surface);
+  border: 1px solid var(--rule);
+  border-radius: 999px;
+  padding: 4px 12px;
+  cursor: pointer;
+}
+.scenario-btn.active {
+  background: var(--accent);
+  color: #fff;
+  border-color: var(--accent);
+}
+.scenario-btn:hover:not(.active) { border-color: var(--ink); color: var(--ink); }
+
+.chart-mount {
+  position: relative;
+  width: 100%;
+  min-height: 320px;
+  margin-bottom: 10px;
+}
+
+.chart-svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+  font-family: IBM Plex Mono, monospace;
+}
+
+.chart-source {
+  font-family: IBM Plex Mono, monospace;
+  font-size: 10px;
+  color: var(--ink-muted);
+  line-height: 1.5;
+}
+
+.chart-legend {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 10px;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  color: var(--ink-secondary);
+}
+
+.legend-dot {
+  width: 8px; height: 8px;
+  border-radius: 50%;
+}
+
+.tooltip {
+  position: absolute;
+  pointer-events: none;
+  font-family: IBM Plex Mono, monospace;
+  font-size: 11px;
+  background: rgba(20,24,31,0.9);
+  color: #fff;
+  padding: 6px 10px;
+  border-radius: 4px;
+  border: 1px solid rgba(255,255,255,0.2);
+  white-space: nowrap;
+  opacity: 0;
+  transition: opacity 0.15s;
+  z-index: 50;
+  transform: translate(-50%, -100%);
+}
+.tooltip.show { opacity: 1; }
+
+/* Spillover */
+.spillover-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin: 28px 0;
+}
+@media (max-width: 720px) {
+  .spillover-grid { grid-template-columns: 1fr; }
+}
+
+.spill-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  padding: 18px;
+  page-break-inside: avoid;
+}
+
+.spill-order {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  display: block;
+  margin-bottom: 8px;
+}
+
+.spill-card h4 {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 16px;
+  font-weight: 600;
+  margin: 0 0 8px;
+  color: var(--ink);
+}
+
+.spill-card p {
+  font-size: 14px;
+  margin: 0;
+  color: var(--ink-secondary);
+}
+
+/* Attribution */
+.attribution-box {
+  background: var(--bg-tint);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  padding: 20px 24px;
+  margin: 36px 0;
+  font-family: IBM Plex Mono, monospace;
+  font-size: 11px;
+  line-height: 1.7;
+  color: var(--ink-muted);
+}
+
+/* Details */
+details.methodology, details.references {
+  background: var(--bg-surface);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  margin: 24px 0;
+  page-break-inside: avoid;
+}
+
+details summary {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 16px 20px;
+  cursor: pointer;
+  list-style: none;
+  color: var(--ink);
+  border-bottom: 1px solid var(--rule);
+  outline: none;
+}
+
+details[open] summary { border-bottom-color: transparent; border-radius: var(--radius) var(--radius) 0 0; }
+
+details summary::-webkit-details-marker { display: none; }
+
+details .inner {
+  padding: 18px 20px;
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--ink-secondary);
+}
+
+details .inner p { margin: 0 0 12px; }
+details .inner p:last-child { margin-bottom: 0; }
+
+/* Page Metadata Panel */
+.metadata-panel {
+  background: var(--bg-surface);
+  border: 1px solid var(--rule);
+  border-top: 3px solid var(--accent-2);
+  border-radius: var(--radius);
+  margin: 28px 0 8px;
+  padding: 20px 24px;
+  page-break-inside: avoid;
+}
+.metadata-head {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent-2);
+  margin-bottom: 14px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--rule);
+}
+.metadata-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 12px 20px;
+}
+.meta-item {
+  font-family: 'IBM Plex Mono', ui-monospace, monospace;
+  font-size: 11px;
+  line-height: 1.5;
+}
+.meta-key {
+  display: block;
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  margin-bottom: 2px;
+}
+.meta-val {
+  color: var(--ink);
+  word-break: break-word;
+}
+.meta-val a { color: var(--accent-2); text-decoration: none; border-bottom: 1px dotted var(--rule); }
+.meta-val a:hover { border-bottom-color: var(--accent-2); }
+
+/* Footer */
+.site-footer {
+  border-top: 1px solid var(--rule);
+  margin-top: 60px;
+  padding: 36px 20px;
+}
+
+.footer-inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 12px;
+  color: var(--ink-secondary);
+}
+
+.footer-brand {
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ink);
+  margin-bottom: 10px;
+  font-size: 13px;
+}
+
+.footer-links { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
+.footer-links a { color: var(--ink-secondary); }
+.footer-links a:hover { color: var(--accent); text-decoration: underline; }
+
+.footer-note {
+  grid-column: 1 / -1;
+  margin-top: 22px;
+  padding-top: 22px;
+  border-top: 1px solid var(--rule);
+  font-size: 10px;
+  color: var(--ink-muted);
+  line-height: 1.6;
+}
+
+/* Mobile */
+@media (max-width: 960px) {
+  .shell {
+    grid-template-columns: 1fr;
+  }
+  .contents-rail { position: static; top: auto; }
+  .contents-nav { display: none; border-top: 1px solid var(--rule); padding-top: 10px; margin-top: 14px; }
+  .contents-nav.open { display: block; }
+  .contents-head {
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .contents-head::after {
+    content: "▾";
+    font-size: 10px;
+    color: var(--ink-muted);
+  }
+  .contents-head.open::after { content: "▴"; }
+  .hero { padding-top: 40px; }
+  .kpi-strip { grid-template-columns: 1fr; }
+  .footer-inner { grid-template-columns: 1fr; }
+}
+
+/* Print */
+@media print {
+  body { background: #fff; color: #000; font-size: 11.5pt; line-height: 1.5; }
+  .top-strip, .site-header, .progress-wrap, .mode-toggle, .btn-print, .contents-rail, .site-footer, .scenario-btn, details summary::after { display: none !important; }
+  .site-header { position: static; border: none; }
+  .hero { padding: 20px 0; }
+  a { color: #000; text-decoration: none; }
+  .report-section { page-break-inside: avoid; margin-bottom: 30px; }
+  .chart-card, .callout, .takeaways, .data-table-wrap, .spill-card, details { page-break-inside: avoid; }
+  h1, h2, h3 { page-break-after: avoid; }
+  .shell { grid-template-columns: 1fr; padding: 0; }
+  .main { max-width: 100%; }
+  .progress-pill, .contents-foot { display: none; }
+}
+</style>
+<link rel="canonical" href="https://digitalreports.hheuristics.com/reports/mini-grids-productive-use-last-ten-percent-electrification-africa-south-asia/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Mini-Grids, Productive Use, and the Last Ten Percent of Electrification Across Sub-Saharan Africa and South Asia | H Heuristics Digital Reports">
+<meta property="og:description" content="Global electricity access has reached 92%, yet the remaining 655 million unconnected people—85% in Sub-Saharan Africa and 84% in rural areas—cannot be reached economically by conventional grid extension, while rural South Asia&#x27;s near-universal connections still suffer from weak productive utilization. Experimental evidence from Kenya proves that wiring households for light bulbs alone fails to recover even a quarter of connection costs. Turning the last ten percent of electrification into development requires third-generation solar mini-grids paired from day one with financed productive-use appliances.">
+<meta property="og:url" content="https://digitalreports.hheuristics.com/reports/mini-grids-productive-use-last-ten-percent-electrification-africa-south-asia/">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Report", "headline": "Mini-Grids, Productive Use, and the Last Ten Percent of Electrification Across Sub-Saharan Africa and South Asia", "alternativeHeadline": "Why Connection Alone Does Not Deliver Development", "description": "Global electricity access has reached 92%, yet the remaining 655 million unconnected people—85% in Sub-Saharan Africa and 84% in rural areas—cannot be reached economically by conventional grid extension, while rural South Asia's near-universal connections still suffer from weak productive utilization. Experimental evidence from Kenya proves that wiring households for light bulbs alone fails to recover even a quarter of connection costs. Turning the last ten percent of electrification into development requires third-generation solar mini-grids paired from day one with financed productive-use appliances.", "datePublished": "2026-12-20", "dateModified": "2026-12-20", "author": {"@type": "Person", "name": "Hunter Hughes"}, "publisher": {"@type": "Organization", "name": "H Heuristics", "url": "https://hheuristics.com"}, "url": "https://digitalreports.hheuristics.com/reports/mini-grids-productive-use-last-ten-percent-electrification-africa-south-asia/", "keywords": "solar mini-grids, productive use of energy, rural electrification, Sub-Saharan Africa, South Asia, Tracking SDG 7, Mission 300, ESMAP, energy access economics, clean economic convergence", "license": "https://creativecommons.org/licenses/by/4.0/"}</script>
+</head>
+<body>
+<div class="top-strip"></div>
+
+<header class="site-header">
+  <div class="header-inner">
+    <div class="brand">
+      <span class="brand-mark"></span>
+      H HEURISTICS | DIGITAL REPORTS
+    </div>
+    <div class="report-meta">
+      December 20, 2026
+    </div>
+    <div class="header-actions">
+      <span class="reading-pill">9 min read &nbsp;·&nbsp; 2,158 words</span>
+      <button class="mode-toggle" aria-label="Toggle reading mode" id="modeToggle" title="Toggle paper/dark mode">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c-4.97 0-9 4.03-9 9s4.03 9 9 9 9-4.03 9-9-4.03-9-9-9zm0 16c-3.87 0-7-3.13-7-7s3.13-7 7-7 7 3.13 7 7-3.13 7-7 7z"/></svg>
+      </button>
+    </div>
+  </div>
+  <div class="progress-wrap"><div class="progress-bar" id="progressBar"></div></div>
+</header>
+
+<main class="hero">
+  <p class="eyebrow">Energy Access Economics, Rural Electrification &amp; Infrastructure</p>
+  <h1>Mini-Grids, Productive Use, and the Last Ten Percent of Electrification Across Sub-Saharan Africa and South Asia</h1>
+  <p class="subtitle">Why Connection Alone Does Not Deliver Development</p>
+  <p class="dek">Global electricity access has reached 92%, yet the remaining 655 million unconnected people—85% in Sub-Saharan Africa and 84% in rural areas—cannot be reached economically by conventional grid extension, while rural South Asia&#x27;s near-universal connections still suffer from weak productive utilization. Experimental evidence from Kenya proves that wiring households for light bulbs alone fails to recover even a quarter of connection costs. Turning the last ten percent of electrification into development requires third-generation solar mini-grids paired from day one with financed productive-use appliances.</p>
+  <div class="hero-meta">
+    <span class="author-line">Hunter Hughes, Founder, H Heuristics</span>
+    <span class="date-line">December 20, 2026</span>
+    
+  </div>
+  <div class="keywords">
+    <span class="keywords-label">Keywords</span>
+    <ul class="keyword-list"><li>solar mini-grids</li><li>productive use of energy</li><li>rural electrification</li><li>Sub-Saharan Africa</li><li>South Asia</li><li>Tracking SDG 7</li><li>Mission 300</li><li>ESMAP</li><li>energy access economics</li><li>clean economic convergence</li></ul>
+  </div>
+  <hr class="hero-rule">
+</main>
+
+<div class="intro-band">
+<section class="kpi-strip" aria-label="At a Glance"><div class="kpi-card"><span class="kpi-label">Unconnected Population</span><span class="kpi-value">655M</span><span class="kpi-unit">global (85% in SSA)</span><div class="kpi-source">Global access hit ~92% (2024), but 644M will still lack power in 2030 (~92% in Africa) without a step-change (Tracking SDG 7, 2026).</div></div><div class="kpi-card"><span class="kpi-label">Mini-Grid Market</span><span class="kpi-value">490M</span><span class="kpi-unit">people via 210K sites</span><div class="kpi-source">Least-cost path requires $220B investment, avoids 1.5Gt CO2, and enables &lt;12-month payback on 30+ PUE machines (World Bank ESMAP).</div></div><div class="kpi-card"><span class="kpi-label">Capacity Chasm</span><span class="kpi-value">43 W</span><span class="kpi-unit">SSA RE watts/capita</span><div class="kpi-source">Sub-Saharan Africa averages 43W of renewable capacity/person vs. 405W developing avg and 1,249W developed (SEforALL, 2026).</div></div><div class="kpi-card"><span class="kpi-label">Connection-Only Trap</span><span class="kpi-value">&lt;25%</span><span class="kpi-unit">cost covered by HH WTP</span><div class="kpi-source">Kenya RCT showed 57% fee cuts lifted take-up &lt;25 pts and household willingness to pay fell below 1/4 of grid costs (Lee et al., JPE).</div></div></section>
+
+<section class="takeaways" aria-label="Executive Takeaways"><div class="takeaways-head">Executive Takeaways</div><ol class="takeaways-list"><li><span class="takeaway-num">01</span><span class="takeaway-text">The last 8%–10% of global electrification has concentrated sharply in rural Africa: SEforALL and World Bank Tracking SDG 7 (2025–2026) show 655 million people still lacked electricity in 2024 (~92% global access), with Central and Southern Asia cutting their gap from 414M (2010) to 27M (2023) while Sub-Saharan Africa&#x27;s share surged from 50% to 85% (565M unconnected; 451M rural)—and 644M projected to remain unconnected in 2030 (~92% in Africa).</span></li><li><span class="takeaway-num">02</span><span class="takeaway-text">Connection without productive wattage fails financially and economically: Lee, Miguel, and Wolfram&#x27;s landmark Kenyan rural electrification RCT found that even a 57% subsidy on the $398 connection fee lifted take-up by under 25 percentage points and household willingness to pay covered less than one-quarter of total connection costs—while Sub-Saharan Africa averages just 43 Watts of renewable capacity per capita versus 1,249 Watts in developed nations.</span></li><li><span class="takeaway-num">03</span><span class="takeaway-text">Third-generation solar mini-grids unlock rural commerce when paired with PUE appliances: World Bank ESMAP (Mini Grids for Half a Billion People) estimates 210,000+ solar-hybrid mini-grids ($220B investment) can serve 490 million people at least cost while avoiding 1.5 billion tons of CO2—and enabling under-12-month payback periods on more than 30 income-generating machines (grain mills, cold rooms, water pumps, chillers).</span></li><li><span class="takeaway-num">04</span><span class="takeaway-text">Mission 300 and off-grid scale-up require tripling deployment speed and bundling appliance finance: Decentralized renewables supplied 55% of new Sub-Saharan African connections (2020–2022) and Mission 300 connected &gt;50M people since July 2023, yet reaching 300M by 2030 requires tripling connection velocity alongside results-based grants, anchor-load meshgrids, and end-user appliance credit.</span></li></ol></section>
+</div>
+
+<div class="shell">
+  <aside class="contents-rail">
+    <div class="contents-head" id="contentsHead" role="button" tabindex="0" aria-expanded="false" aria-controls="contentsNav">
+      Contents
+      <span class="progress-pill" id="railProgress">0%</span>
+    </div>
+    <ul class="contents-nav" id="contentsNav"><li><a href="#s1"><span class="toc-num">01</span> The Last Ten Percent Problem: Why Geography and Demand Defeat Conventional Grid Extension</a></li>
+<li><a href="#s2"><span class="toc-num">02</span> South Asia Versus Sub-Saharan Africa: Two Opposite Halves of the Electrification Puzzle</a></li>
+<li><a href="#s3"><span class="toc-num">03</span> The Connection-Only Trap: What Experimental Evidence Reveals About Light-Bulb Electrification</a></li>
+<li><a href="#s4"><span class="toc-num">04</span> Productive Use of Energy (PUE): Turning Solar Mini-Grids Into Cash-Flowing Rural Infrastructure</a></li>
+<li><a href="#s5"><span class="toc-num">05</span> Financing the $220 Billion Mini-Grid and Meshgrid Scale-Up Under Mission 300</a></li>
+<li><a href="#s6"><span class="toc-num">06</span> A Five-Point Productive-Electrification Playbook for Governments and Developers</a></li>
+<li><a href="#spillovers"><span class="toc-num">A1</span> Spillover Matrix</a></li>
+<li><a href="#attribution"><span class="toc-num">A2</span> Attribution &amp; Sources</a></li></ul>
+    <div class="contents-foot">
+      <div class="progress-meter"><div class="progress-fill" id="railFill"></div></div>
+    </div>
+  </aside>
+
+  <div class="main">
+    <section class="report-section" id="s1"><div class="section-kicker">Section 01</div><h2>The Last Ten Percent Problem: Why Geography and Demand Defeat Conventional Grid Extension</h2><h3>Reaching the Final 655 Million Requires a Different Economic Model</h3>
+<p class="drop-cap">For the past two decades, global electrification looked like a triumph of centralized transmission poles and wires. Global electricity access climbed steadily to <strong>nearly 92%</strong>, lifting hundreds of millions of households out of darkness. Yet as the world approaches the final 8% to 10% of the population, the conventional utility model has hit a hard economic wall.</p>
+<p>According to <strong>SEforALL, the World Bank, and IEA&#x27;s <em>Tracking SDG 7: The Energy Progress Report</em> (2025 and 2026 editions)</strong>, <strong>655 million people still lacked electricity in 2024</strong>—a net decline of just 11 million from <strong>666 million in 2023</strong>, marking one of the weakest years of electrification progress since 2010. Roughly <strong>84% of the unconnected live in remote rural communities</strong>, often in low-income or conflict-affected regions where extending high-voltage national lines costs $1,500 to $3,000+ per rural household while delivering thin, erratic demand. On current trends, at least <strong>644 million people will remain without electricity in 2030</strong>—<strong>roughly 92% of them in Africa</strong>.</p>
+<p>Closing this last-mile gap—and making electricity actually raise rural incomes rather than merely power two LED bulbs—requires abandoning the old metric of <em>&quot;connections installed&quot;</em> in favor of <strong>productive kilowatt-hours consumed</strong>. In both Sub-Saharan Africa (where physical access lags) and South Asia (where connections exist but rural commercial utilization remains underpowered), development happens only when <strong>third-generation solar mini-grids</strong> are engineered from day one around <strong>productive use of energy (PUE)</strong>.</p>
+<blockquote class="pull-quote">A wire into a hut that only powers two light bulbs is a stranded utility liability; a solar mini-grid powering a grain mill, a milk chiller, and an irrigation pump is a rural growth engine.</blockquote></section>
+<section class="report-section" id="s2"><div class="section-kicker">Section 02</div><h2>South Asia Versus Sub-Saharan Africa: Two Opposite Halves of the Electrification Puzzle</h2><h3>South Asia Versus Sub-Saharan Africa: Two Sides of the Last-Mile Divide</h3>
+<p>Comparing <strong>South Asia</strong> and <strong>Sub-Saharan Africa</strong> exposes why &quot;electrification&quot; means two very different—yet equally urgent—challenges across the Global South:</p>
+<ul>
+<li><strong>Central and Southern Asia (Near-Universal Connections, Unfinished Productive Quality):</strong> Between 2010 and 2023, Central and Southern Asia achieved one of the fastest infrastructure rollouts in history, slashing their electricity access deficit from <strong>414 million people in 2010 to just 27 million in 2023</strong> (<strong>World Bank <em>Tracking SDG 7</em>, June 2025</strong>). Yet across rural India, Bangladesh, Nepal, and Pakistan, last-mile grid feeders still suffer from voltage fluctuations, daytime outages, and heavy agricultural cross-subsidy losses—leaving small rural workshops, cold-storage operators, and agro-processors dependent on expensive diesel backup unless decentralized solar mini-grids or solar-powered feeders stabilize daytime productive loads.</li>
+<li><strong>Sub-Saharan Africa (85% of the Global Deficit and a 29x Capacity Chasm):</strong> Sub-Saharan Africa&#x27;s share of the global unconnected population jumped from <strong>50% in 2010 to 85% in 2023</strong> (<strong>565 million people</strong>, including <strong>451 million rural residents</strong>). Even when 35 million Africans gained access in 2023, rapid population growth reduced the net deficit by only 5 million. Deeper still is the <strong>capacity chasm</strong>: <strong>SEforALL (July 2026)</strong> documents that renewable generation capacity stands at <strong>1,249 Watts per capita in developed nations</strong> and <strong>405 Watts per capita across developing countries</strong>, but just <strong>43 Watts per capita in Sub-Saharan Africa</strong>—nearly <strong>30 times lower</strong> than advanced economies.</li>
+</ul>
+<figure class="chart-card" id="chart-global_electricity_access_shift" data-chart-id="global_electricity_access_shift"><div class="chart-head"><h3 class="chart-title">South Asia cut its electricity gap by 93%, leaving 85% of the global deficit in Sub-Saharan Africa</h3><p class="chart-sub">Empirical population without electricity access (millions) across global and regional benchmarks (World Bank / IEA / SEforALL Tracking SDG 7, 2025–2026).</p></div><div class="chart-mount" data-chart-id="global_electricity_access_shift"></div><div class="chart-legend" id="legend-global_electricity_access_shift"></div><p class="chart-source">Compiled from World Bank / SEforALL Tracking SDG 7 (June 2025 &amp; July 2026): Global unconnected 655M (2024; 666M in 2023); Sub-Saharan Africa 565M (85% of global) &amp; Rural SSA 451M (2023); Central &amp; Southern Asia fell from 414M (2010) to 27M (2023).</p></figure>
+<figure class="chart-card" id="chart-renewable_capacity_per_capita_gap" data-chart-id="renewable_capacity_per_capita_gap"><div class="chart-head"><h3 class="chart-title">Sub-Saharan Africa holds 43 Watts of renewable capacity per person—29x behind developed nations</h3><p class="chart-sub">Installed renewable electricity generation capacity per capita (Watts/person) across global income tiers (SEforALL Tracking SDG 7, July 2026).</p></div><div class="chart-mount" data-chart-id="renewable_capacity_per_capita_gap"></div><div class="chart-legend" id="legend-renewable_capacity_per_capita_gap"></div><p class="chart-source">Compiled from SEforALL Tracking SDG 7: The Energy Progress Report 2026 (July 2026): Developed countries 1,249 Watts/capita; Developing countries average 405 Watts/capita; Sub-Saharan Africa 43 Watts/capita.</p></figure></section>
+<section class="report-section" id="s3"><div class="section-kicker">Section 03</div><h2>The Connection-Only Trap: What Experimental Evidence Reveals About Light-Bulb Electrification</h2><h3>The Connection-Only Trap: Why Household Wiring Alone Fails to Lift Income</h3>
+<p>For decades, energy planners assumed a simple causal chain: string a wire to a village, subsidize the hookup, and rural incomes will automatically surge. Rigorous field evidence has dismantled that assumption.</p>
+<p>In their landmark randomized controlled trial of rural grid expansion in Kenya (<em>Journal of Political Economy</em>, 2020; NBER w22292), <strong>Kenneth Lee, Edward Miguel, and Catherine Wolfram</strong> randomized connection subsidies across 150 communities facing a standard <strong>$398 connection fee</strong> (testing 29%, 57%, and 100% subsidy arms). Their results delivered a wake-up call to the entire electrification sector:</p>
+<ul>
+<li><strong>Weak Take-Up Even Under Steep Subsidies:</strong> Slashing the connection price by <strong>57%</strong> (from $398 to $171) increased household connection take-up by <strong>less than 25 percentage points</strong>.</li>
+<li><strong>Willingness to Pay Below 25% of Cost:</strong> Across every coverage tier, rural households&#x27; willingness to pay for a grid connection amounted to <strong>less than one-quarter of the actual economic cost of connecting them</strong>—meaning standalone residential grid extension can reduce net social welfare when households lack the appliances, credit, and local markets needed to turn electricity into cash income.</li>
+</ul>
+<p>The exact same trap hits first-generation solar mini-grids. When a village mini-grid connects 200 low-income households that only run evening LED lights and phone chargers, <strong>average monthly revenue per user (ARPU)</strong> stays stuck at $2 to $4, daytime solar generation goes completely to waste (yielding 10%–15% load factors), unit tariffs must stay prohibitively high to cover fixed CapEx, and the developer cannot service commercial debt.</p></section>
+<section class="report-section" id="s4"><div class="section-kicker">Section 04</div><h2>Productive Use of Energy (PUE): Turning Solar Mini-Grids Into Cash-Flowing Rural Infrastructure</h2><h3>Productive Use of Energy (PUE): The Economics of Daytime Anchor Loads</h3>
+<p>The solution to both the Lee-Miguel-Wolfram trap and mini-grid bankability is <strong>Productive Use of Energy (PUE)</strong>—deliberately sizing, siting, and financing solar mini-grids around <strong>daytime commercial and agricultural machines</strong> that match peak midday solar irradiation.</p>
+<p>According to the <strong>World Bank ESMAP&#x27;s flagship <em>Mini Grids for Half a Billion People</strong></em> analysis, <strong>third-generation solar-hybrid mini-grids</strong> (equipped with smart prepaid meters, remote telemetry, and grid-interconnection readiness) represent the <strong>least-cost electrification pathway for 490 million people globally</strong>—requiring <strong>more than 210,000 mini-grids</strong> and <strong>$220 billion in investment</strong> while avoiding <strong>1.5 billion tons of CO2</strong>. Crucially, ESMAP&#x27;s engineering-economic modeling confirms that modern mini-grids enable <strong>payback periods of less than 12 months for more than 30 income-generating machines and appliances</strong>.</p>
+<div class="data-table-wrap"><table class="data-table"><thead><tr><th>Productive-Use Load Category</th><th>Daytime Solar Match</th><th>Typical Economic Mechanism</th><th>Impact on Mini-Grid Unit Economics</th></tr></thead><tbody><tr><td><strong>Agro-Processing (Grain Milling, Hulling, Oil Pressing)</strong></td><td>High (midday peak)</td><td>Replaces costly diesel mills; keeps value-added processing inside village</td><td>High kWh anchor load; cuts required battery storage</td></tr><tr><td><strong>Cold Storage &amp; Dairy / Fish Chilling</strong></td><td>Continuous (thermal battery)</td><td>Slashes 25%–40% post-harvest spoilage; doubles farmer price realization</td><td>Steady 24/7 baseload stabilizes developer ARPU</td></tr><tr><td><strong>Solar-Powered Irrigation &amp; Water Pumping</strong></td><td>High (daytime pumping)</td><td>Enables 2nd/3rd dry-season crop cycle; buffers rainfall shocks</td><td>High seasonal revenue; lowers village LCOE</td></tr><tr><td><strong>Light Rural Industry (Welding, Carpentry, Tailoring)</strong></td><td>High (working hours)</td><td>Raises output/worker 2x–4x; creates non-farm youth employment</td><td>Diversifies revenue beyond seasonal harvest cycles</td></tr><tr><td><strong>Telecom Towers &amp; Health Clinics (Anchor Clients)</strong></td><td>24/7 reliable baseload</td><td>Replaces diesel gensets at 30%–50% lower OpEx; powers vaccine fridges</td><td>Creditworthy institutional off-taker lowers WACC</td></tr></tbody></table></div>
+<p><em>Table 1: Productive-use and anchor-load categories that transform mini-grid utilization and rural household incomes. Synthesized from World Bank ESMAP (Mini Grids for Half a Billion People) and AMDA (Benchmarking Africa&#x27;s Minigrids, 2024).</em></p>
+<figure class="chart-card" id="chart-minigrid_viability_pue_curves" data-chart-id="minigrid_viability_pue_curves"><div class="chart-head"><h3 class="chart-title">Productive-use daytime loads compress mini-grid unit costs below diesel and household-only tariffs</h3><p class="chart-sub">Illustrative Mini-Grid Effective Cost of Service ($/kWh, Years 1–10) comparing Household Lighting-Only systems against PUE-Anchored Solar Mini-Grids. Modeled H Heuristics scenario.</p></div><div class="chart-scenarios"><button type="button" class="scenario-btn active" data-scenario="all">All Scenarios</button><button type="button" class="scenario-btn" data-scenario="lighting_only">Lighting-Only Trap</button><button type="button" class="scenario-btn" data-scenario="pue_anchored">PUE-Anchored Meshgrid</button></div><div class="chart-mount" data-chart-id="minigrid_viability_pue_curves"></div><div class="chart-legend" id="legend-minigrid_viability_pue_curves"></div><p class="chart-source">Illustrative H Heuristics scenario model informed by World Bank ESMAP (Mini Grids for Half a Billion People: &lt;12-month payback on 30+ PUE machines; solar-hybrid scale economies) and AMDA meshgrid utilization dynamics. Not official forecasts.</p></figure>
+<p>When productive daytime loads lift a mini-grid&#x27;s capacity utilization from 15% to 45%+, fixed capital costs spread across three times as many kilowatt-hours. Tariffs drop, local millers and farmers pay less than they previously spent on diesel, and household incomes rise enough to afford electric cooking, fans, and refrigeration—turning a virtuous circle into self-sustaining rural growth.</p>
+<figure class="chart-card" id="chart-rural_income_electrification_paths" data-chart-id="rural_income_electrification_paths"><div class="chart-head"><h3 class="chart-title">Wiring households alone leaves rural income flat; bundling PUE appliances drives compounding gains</h3><p class="chart-sub">Illustrative Rural Enterprise &amp; Household Income Index (Pre-Electrification = 100, Years 0–8) across three last-mile electrification models. Modeled H Heuristics scenario.</p></div><div class="chart-scenarios"><button type="button" class="scenario-btn active" data-scenario="all">All Scenarios</button><button type="button" class="scenario-btn" data-scenario="connection_only">Connection Only</button><button type="button" class="scenario-btn" data-scenario="pue_bundle">Mini-Grid + PUE Bundle</button></div><div class="chart-mount" data-chart-id="rural_income_electrification_paths"></div><div class="chart-legend" id="legend-rural_income_electrification_paths"></div><p class="chart-source">Illustrative H Heuristics scenario model informed by Lee, Miguel &amp; Wolfram (JPE 2020: low household WTP &amp; flat income from connection-only wiring) and World Bank ESMAP (&lt;12-month PUE appliance payback across 30+ income-generating machines). Not official forecasts.</p></figure></section>
+<section class="report-section" id="s5"><div class="section-kicker">Section 05</div><h2>Financing the $220 Billion Mini-Grid and Meshgrid Scale-Up Under Mission 300</h2><h3>Financing the Scale-Up: Mission 300, Meshgrids, and Appliance Credit</h3>
+<p>Scaling decentralized renewable energy (DRE) to close the last ten percent requires bridging an enormous financing gap. <strong>Decentralized renewables already supplied 55% of new electricity connections in Sub-Saharan Africa between 2020 and 2022</strong> and benefited <strong>over 561 million people globally</strong> (<strong>Tracking SDG 7, 2025</strong>). Off-grid solar is projected to be the least-cost solution for <strong>41% of the unconnected by 2030</strong>, requiring <strong>$95 billion in off-grid funding</strong> (compared with just <strong>$1.2 billion invested in 2022–2023</strong>) alongside the broader <strong>$220 billion mini-grid buildout</strong> identified by ESMAP and <strong>~$30 billion per year</strong> required for universal global access (<strong>SEforALL, 2026</strong>).</p>
+<p>The World Bank and African Development Bank&#x27;s <strong>Mission 300</strong> initiative—aiming to connect <strong>300 million Africans by 2030</strong>—has proven momentum is possible, connecting <strong>over 50 million people since July 2023</strong> at nearly double the prior historical pace (<strong>SEforALL, July 2026</strong>). Yet reaching 300 million in four years requires <strong>tripling connection velocity</strong>—and shifting from isolated pilot villages (10–50 mini-grids/year per country) to <strong>1,000+ sites per year</strong>. As the <strong>Africa Minigrid Developers Association (AMDA) <em>Benchmarking Africa&#x27;s Minigrids 2024</strong></em> report (published April 2025; documenting <strong>6,200+ direct jobs created</strong> by members in four years) highlights, leading developers are now moving beyond isolated micro-sites toward <strong>interconnected &quot;meshgrids&quot; and &quot;metrogrids&quot;</strong>—linking clusters of villages and commercial agro-hubs into megawatt-scale distribution networks that attract institutional infrastructure debt.</p></section>
+<section class="report-section" id="s6"><div class="section-kicker">Section 06</div><h2>A Five-Point Productive-Electrification Playbook for Governments and Developers</h2><h3>A Five-Point Productive-Electrification Playbook</h3>
+<p>To convert the last ten percent of electrification across Sub-Saharan Africa and South Asia into durable productivity and climate resilience, governments, utilities, and multilateral lenders should adopt five concrete reforms:</p>
+<ol>
+<li><strong>Tie Results-Based Grants (RBF) to Productive Kilowatt-Hours, Not Just Meter Count:</strong> Reform donor and national electrification subsidies so developers earn bonus tranches when villages reach verified daytime commercial load targets and PUE appliance adoption—eliminating the incentive to wire low-demand households and walk away.</li>
+<li><strong>Co-Finance Pay-As-You-Go Productive-Use Appliances Alongside Every Mini-Grid:</strong> Pair every mini-grid tender with dedicated end-user working-capital credit lines for grain mills, cold rooms, solar pumps, and electric cookers—directly unlocking ESMAP&#x27;s <strong>under-12-month appliance payback</strong> for credit-constrained rural entrepreneurs.</li>
+<li><strong>Guarantee Fair Main-Grid Arrival and Interconnection Rules:</strong> Eliminate investor fear of stranded assets by enacting clear, enforceable regulatory frameworks that allow third-generation mini-grids to interconnect as licensed small power distributors or receive fair asset buyouts when the national grid arrives.</li>
+<li><strong>Anchor Every Cluster With Creditworthy Commercial and Public Loads:</strong> Co-locate mini-grids and interconnected <strong>meshgrids</strong> around telecom towers, rural health clinics, water-pumping stations, and agricultural collection centers so predictable anchor revenues compress developer cost of capital (WACC).</li>
+<li><strong>Integrate E-Cooking Into High-Overlap Deficit Markets:</strong> In the 13 high-overlap countries facing simultaneous electricity and clean-cooking deficits (highlighted by SEforALL 2026, where Africa&#x27;s clean-cooking deficit reached ~997M), bundle efficient electric pressure cookers with mini-grid connections to lift evening load factors while slashing household smoke mortality.</li>
+</ol>
+<h3>Powering Convergence, Not Just Light Bulbs</h3>
+<p>The remaining 655 million people without electricity—and the hundreds of millions in rural South Asia stuck on fragile, low-utilization feeders—do not merely need wires overhead; they need reliable, affordable wattage tied directly to agricultural value chains and small-firm machinery. By pairing <strong>third-generation solar mini-grids and meshgrids</strong> with <strong>financed productive-use appliances</strong> under Mission 300, emerging economies can transform the hardest ten percent of electrification into a powerful engine of <strong>Clean Economic Convergence</strong> and <strong>Polycrisis Resilience</strong>.</p></section>
+
+
+    
+<section class="report-section" id="spillovers">
+  <div class="section-kicker">Analytical Appendix</div>
+  <h2>Multidimensional Spillover Matrix: 2nd-, 3rd-, and 4th-Order Effects</h2>
+  <p>Pairing solar mini-grids with financed productive-use appliances converts rural electrification from a subsidized welfare cost into a compounding rural value-chain engine.</p>
+  <div class="spillover-grid">
+    <div class="spill-card">
+      <div class="spill-order">2nd-Order · Agricultural Value Capture</div>
+      <h4>Milling &amp; Cold-Chain Income Multipliers</h4>
+      <p>Electric grain milling, irrigation pumping, and village cold storage cut post-harvest spoilage and diesel expenses, lifting rural farmer and micro-enterprise margins inside 12 months.</p>
+    </div>
+    <div class="spill-card">
+      <div class="spill-order">3rd-Order · Mini-Grid Bankability</div>
+      <h4>Higher Load Factors Compress Rural Tariffs</h4>
+      <p>Daytime PUE demand and 24/7 telecom/clinic anchor loads triple asset utilization, lowering per-kWh costs and unlocking commercial infrastructure debt for meshgrid scaling.</p>
+    </div>
+    <div class="spill-card">
+      <div class="spill-order">4th-Order · Clean Cooking &amp; Health Co-Benefits</div>
+      <h4>Closing the 997M African Clean-Cooking Gap</h4>
+      <p>Bundling electric pressure cookers on solar mini-grids across high-overlap deficit nations reduces indoor smoke mortality while raising evening utility revenue.</p>
+    </div>
+    <div class="spill-card">
+      <div class="spill-order">Risk Guardrail · Grid-Arrival Uncertainty</div>
+      <h4>Preventing Stranded-Asset Paralysis</h4>
+      <p>Without legally binding interconnection and buyout rules when main-grid lines arrive, private developers cannot secure long-tenor capital to reach the 210,000-site ESMAP target.</p>
+    </div>
+  </div>
+</section>
+
+
+    <div class="attribution-box"><div id="attribution"><strong>Attribution &amp; Taxonomic Note:</strong> Clean Economic Convergence (Clean Convergence) was originated by Hunter Hughes in H Heuristics Report No. 69 (November 26, 2026; DOI: 10.6084/m9.figshare.35136100). Polycrisis Resilience is a named compound concept originated by H Heuristics building on Edgar Morin&#x27;s polycrisis and C.S. Holling&#x27;s resilience. Energy Access Economics, Clean Transition Economics, Clean Development Finance, and Technology Diffusion Economics are core analytical frameworks applied in this report.</div></div>
+
+    
+<details class="references" open>
+  <summary>Methodology &amp; Foundational Open-Access Sources</summary>
+  <div class="inner">
+    <p><strong>Modeling Note:</strong> Ten-year mini-grid unit-cost compression curves and 8-year rural income trajectories are <em>illustrative H Heuristics scenario models</em> informed by empirical benchmarks. Unconnected populations, regional shares, renewable capacity per capita, ESMAP mini-grid market sizing, and Kenya RCT findings reflect published SEforALL, World Bank, ESMAP, AMDA, and Lee et al. datasets directly.</p>
+    <ol>
+      <li>SEforALL, World Bank &amp; IEA (June 2025 &amp; July 2026). <em>Tracking SDG 7: The Energy Progress Report 2025 &amp; 2026</em> (655M unconnected in 2024 vs. 666M in 2023; ~92% global access; 85% in Sub-Saharan Africa [565M total / 451M rural]; Central &amp; Southern Asia gap down from 414M in 2010 to 27M in 2023; 644M projected unconnected in 2030 [~92% in Africa]; renewable capacity/capita 1,249W developed vs. 405W developing vs. 43W SSA; Mission 300 &gt;50M connected since July 2023; DRE supplied 55% of new SSA connections 2020–2022).</li>
+      <li>World Bank ESMAP (2022–2025). <em>Mini Grids for Half a Billion People: Market Outlook and Handbook for Decision Makers</em> (490M people served at least cost by 210,000+ solar-hybrid mini-grids; $220B investment; 1.5B tons CO2 avoided; &lt;12-month payback for &gt;30 income-generating PUE machines).</li>
+      <li>Lee, K., Miguel, E., &amp; Wolfram, C. (2020; NBER w22292). <em>Experimental Evidence on the Economics of Rural Electrification</em>, <em>Journal of Political Economy</em> (rural Kenya RCT; $398 connection fee; 57% subsidy lifted take-up &lt;25 percentage points; household willingness to pay covered less than one-quarter of total connection costs).</li>
+      <li>Africa Minigrid Developers Association (AMDA, April 2025). <em>Benchmarking Africa's Minigrids (BAM) Report 2024</em> (&gt;6,200 jobs created by AMDA members in 4 years; transition from isolated sites to interconnected meshgrids and metrogrids).</li>
+      <li>Hughes, H. (2026). <em>Clean Economic Convergence</em>. H Heuristics Report No. 69, November 26, 2026. Figshare DOI: 10.6084/m9.figshare.35136100.</li>
+    </ol>
+  </div>
+</details>
+
+
+    
+<section class="metadata-panel" id="metadata" aria-label="Document Metadata">
+  <div class="metadata-head">Document Metadata</div>
+  <div class="metadata-grid">
+    <div class="meta-item"><span class="meta-key">Published</span><span class="meta-val">December 20, 2026</span></div>
+    <div class="meta-item"><span class="meta-key">Author</span><span class="meta-val">Hunter Hughes, Founder, H Heuristics</span></div>
+    <div class="meta-item"><span class="meta-key">Organization</span><span class="meta-val">H Heuristics · United States</span></div>
+    <div class="meta-item"><span class="meta-key">Category</span><span class="meta-val">Energy Access Economics, Rural Electrification &amp; Infrastructure</span></div>
+    <div class="meta-item"><span class="meta-key">Length / Reading Time</span><span class="meta-val">2,158 words · ~9 min read</span></div>
+    <div class="meta-item"><span class="meta-key">Canonical URL</span><span class="meta-val"><a href="https://digitalreports.hheuristics.com/reports/mini-grids-productive-use-last-ten-percent-electrification-africa-south-asia/" target="_blank" rel="noopener">https://digitalreports.hheuristics.com/reports/mini-grids-productive-use-last-ten-percent-electrification-africa-south-asia/</a></span></div>
+    <div class="meta-item"><span class="meta-key">Access / License</span><span class="meta-val">Open Access · CC BY 4.0</span></div>
+    <div class="meta-item"><span class="meta-key">Keywords</span><span class="meta-val">solar mini-grids, productive use of energy, rural electrification, Sub-Saharan Africa, South Asia, Tracking SDG 7, Mission 300, ESMAP, energy access economics, clean economic convergence</span></div>
+    <div class="meta-item"><span class="meta-key">Last Built</span><span class="meta-val">2026-12-21 01:22</span></div>
+  </div>
+</section>
+
+  </div>
+</div>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <div class="footer-brand">H Heuristics</div>
+      <ul class="footer-links">
+        <li><a href="https://hheuristics.com" target="_blank" rel="noopener">hheuristics.com</a></li>
+        <li><a href="https://globaloutlook.hheuristics.com" target="_blank" rel="noopener">globaloutlook.hheuristics.com</a></li>
+        <li><a href="https://digitalreports.hheuristics.com" target="_blank" rel="noopener">digitalreports.hheuristics.com</a></li>
+      </ul>
+    </div>
+    <div class="footer-note">
+      H Heuristics is an independent economics and strategy research practice based in the United States. Digital reports are published for institutional clients and professional readers. Nothing herein constitutes investment advice or an offer to buy or sell any security.
+    </div>
+  </div>
+</footer>
+
+<script id="charts-data" type="application/json">{"global_electricity_access_shift": {"type": "bar", "title": "South Asia cut its electricity gap by 93%, leaving 85% of the global deficit in Sub-Saharan Africa", "subtitle": "Empirical population without electricity access (millions) across global and regional benchmarks (World Bank / IEA / SEforALL Tracking SDG 7, 2025–2026).", "source": "Compiled from World Bank / SEforALL Tracking SDG 7 (June 2025 & July 2026): Global unconnected 655M (2024; 666M in 2023); Sub-Saharan Africa 565M (85% of global) & Rural SSA 451M (2023); Central & Southern Asia fell from 414M (2010) to 27M (2023).", "yLabel": "People Without Electricity (Millions)", "yUnit": "M", "labels": ["Global Total (2024)", "Sub-Saharan Africa (2023)", "Rural SSA (2023)", "C. & S. Asia (2010)", "C. & S. Asia (2023)"], "series": [{"name": "Unconnected Population (Millions)", "color": "#0F766E", "values": [655.0, 565.0, 451.0, 414.0, 27.0]}]}, "renewable_capacity_per_capita_gap": {"type": "bar", "title": "Sub-Saharan Africa holds 43 Watts of renewable capacity per person—29x behind developed nations", "subtitle": "Installed renewable electricity generation capacity per capita (Watts/person) across global income tiers (SEforALL Tracking SDG 7, July 2026).", "source": "Compiled from SEforALL Tracking SDG 7: The Energy Progress Report 2026 (July 2026): Developed countries 1,249 Watts/capita; Developing countries average 405 Watts/capita; Sub-Saharan Africa 43 Watts/capita.", "yLabel": "Renewable Capacity (Watts / Capita)", "yUnit": "W", "labels": ["Developed Countries", "Developing Countries Avg", "Sub-Saharan Africa"], "series": [{"name": "Renewable Capacity per Capita (Watts)", "color": "#1E3A8A", "values": [1249.0, 405.0, 43.0]}]}, "minigrid_viability_pue_curves": {"type": "line", "title": "Productive-use daytime loads compress mini-grid unit costs below diesel and household-only tariffs", "subtitle": "Illustrative Mini-Grid Effective Cost of Service ($/kWh, Years 1–10) comparing Household Lighting-Only systems against PUE-Anchored Solar Mini-Grids. Modeled H Heuristics scenario.", "source": "Illustrative H Heuristics scenario model informed by World Bank ESMAP (Mini Grids for Half a Billion People: <12-month payback on 30+ PUE machines; solar-hybrid scale economies) and AMDA meshgrid utilization dynamics. Not official forecasts.", "yLabel": "Effective Cost ($/kWh)", "yUnit": "$", "labels": ["Yr 1", "Yr 2", "Yr 4", "Yr 6", "Yr 8", "Yr 10"], "series": [{"name": "Household Lighting-Only Mini-Grid (12%–15% Load Factor)", "color": "#881337", "values": [0.68, 0.65, 0.62, 0.6, 0.59, 0.58], "dashed": true}, {"name": "Solar Mini-Grid + Partial Commercial Demand", "color": "#B45309", "values": [0.52, 0.45, 0.39, 0.35, 0.32, 0.3]}, {"name": "PUE-Anchored Meshgrid (Mills + Cold Storage + Telecom Anchor)", "color": "#0F766E", "values": [0.4, 0.32, 0.26, 0.22, 0.19, 0.17]}], "scenarios": {"lighting_only": {"label": "Lighting-Only Trap", "series": [{"name": "Household Lighting-Only Mini-Grid (12%–15% Load Factor)", "color": "#881337", "values": [0.68, 0.65, 0.62, 0.6, 0.59, 0.58], "dashed": true}]}, "pue_anchored": {"label": "PUE-Anchored Meshgrid", "series": [{"name": "PUE-Anchored Meshgrid (Mills + Cold Storage + Telecom Anchor)", "color": "#0F766E", "values": [0.4, 0.32, 0.26, 0.22, 0.19, 0.17]}]}}}, "rural_income_electrification_paths": {"type": "line", "title": "Wiring households alone leaves rural income flat; bundling PUE appliances drives compounding gains", "subtitle": "Illustrative Rural Enterprise & Household Income Index (Pre-Electrification = 100, Years 0–8) across three last-mile electrification models. Modeled H Heuristics scenario.", "source": "Illustrative H Heuristics scenario model informed by Lee, Miguel & Wolfram (JPE 2020: low household WTP & flat income from connection-only wiring) and World Bank ESMAP (<12-month PUE appliance payback across 30+ income-generating machines). Not official forecasts.", "yLabel": "Rural Income Index (Yr 0 = 100)", "yUnit": "", "labels": ["Yr 0", "Yr 1", "Yr 2", "Yr 4", "Yr 6", "Yr 8"], "series": [{"name": "Connection-Only Household Wiring (No Appliances or Credit)", "color": "#881337", "values": [100, 102, 103, 104, 105, 106], "dashed": true}, {"name": "Mini-Grid + Unfinanced Commercial Connections", "color": "#B45309", "values": [100, 106, 113, 122, 130, 137]}, {"name": "Mini-Grid + PAYG PUE Appliances + Cold-Chain Market Access", "color": "#0F766E", "values": [100, 115, 134, 162, 188, 214]}], "scenarios": {"connection_only": {"label": "Connection Only", "series": [{"name": "Connection-Only Household Wiring (No Appliances or Credit)", "color": "#881337", "values": [100, 102, 103, 104, 105, 106], "dashed": true}]}, "pue_bundle": {"label": "Mini-Grid + PUE Bundle", "series": [{"name": "Mini-Grid + PAYG PUE Appliances + Cold-Chain Market Access", "color": "#0F766E", "values": [100, 115, 134, 162, 188, 214]}]}}}}</script>
+
+<script>
+(function(){
+  const root = document.documentElement;
+  const toggle = document.getElementById('modeToggle');
+  const saved = localStorage.getItem('hh:mode');
+  if (saved === 'dark') root.classList.add('dark-mode');
+
+  toggle.addEventListener('click', function(){
+    root.classList.toggle('dark-mode');
+    localStorage.setItem('hh:mode', root.classList.contains('dark-mode') ? 'dark' : 'paper');
+  });
+
+  // Progress bar
+  function updateProgress(){
+    const win = window;
+    const doc = document.documentElement;
+    const top = win.pageYOffset || doc.scrollTop;
+    const height = doc.scrollHeight - doc.clientHeight;
+    const pct = height ? Math.min(100, Math.max(0, (top / height) * 100)) : 0;
+    const bar = document.getElementById('progressBar');
+    const railFill = document.getElementById('railFill');
+    const railPct = document.getElementById('railProgress');
+    if (bar) bar.style.width = pct + '%';
+    if (railFill) railFill.style.width = pct + '%';
+    if (railPct) railPct.textContent = Math.round(pct) + '%';
+  }
+  window.addEventListener('scroll', updateProgress, {passive:true});
+  window.addEventListener('resize', updateProgress);
+  updateProgress();
+
+  // Scroll spy
+  const observer = new IntersectionObserver((entries)=>{
+    entries.forEach(entry=>{
+      if (entry.isIntersecting){
+        const id = entry.target.getAttribute('id');
+        if (!id) return;
+        document.querySelectorAll('.contents-nav a').forEach(a=>{
+          a.classList.toggle('active', a.getAttribute('href') === '#'+id);
+        });
+      }
+    });
+  }, {rootMargin: '-15% 0% -60% 0%', threshold: 0});
+
+  document.querySelectorAll('.report-section').forEach(sec=>{
+    if (sec.id) observer.observe(sec);
+  });
+
+  // Mobile contents toggle
+  const head = document.getElementById('contentsHead');
+  const nav = document.getElementById('contentsNav');
+  if (head && nav){
+    head.addEventListener('click', function(){
+      const open = nav.classList.toggle('open');
+      head.classList.toggle('open', open);
+      head.setAttribute('aria-expanded', open);
+    });
+  }
+
+  // Charts — Interactive publication-grade inline SVG renderer (zero external deps)
+  const dataEl = document.getElementById('charts-data');
+  let rawCharts = {};
+  try { rawCharts = dataEl ? JSON.parse(dataEl.textContent || '{}') : {}; } catch(e){ rawCharts = {}; }
+  const chartsList = Array.isArray(rawCharts)
+    ? rawCharts
+    : Object.entries(rawCharts).map(([id, cfg]) => Object.assign({id}, cfg));
+
+  function getPalette(){
+    const s = getComputedStyle(root);
+    return {
+      primary: s.getPropertyValue('--accent').trim() || '#8B1E2D',
+      secondary: s.getPropertyValue('--accent-2').trim() || '#0F4C5C',
+      tertiary: s.getPropertyValue('--accent-3').trim() || '#B57B2B',
+      muted: s.getPropertyValue('--ink-muted').trim() || '#6E7681',
+      ink: s.getPropertyValue('--ink').trim() || '#14181F',
+      surface: s.getPropertyValue('--bg-surface').trim() || '#FFFFFF',
+      grid: s.getPropertyValue('--rule').trim() || '#D8D3C8'
+    };
+  }
+
+  function fmtVal(n, unit){
+    const d = Number.isInteger(n) ? 0 : (Math.abs(n) < 10 ? 1 : 0);
+    const str = n.toLocaleString(undefined, {minimumFractionDigits: d, maximumFractionDigits: Math.max(d, 1)});
+    if (unit === '%') return str + '%';
+    if (unit === '$') return '$' + str;
+    return unit ? str + ' ' + unit : str;
+  }
+
+  function wrapLabel(text, maxChars){
+    const words = String(text).split(/\s+/);
+    const lines = [];
+    let cur = '';
+    words.forEach(w => {
+      if ((cur + ' ' + w).trim().length > maxChars && cur){
+        lines.push(cur);
+        cur = w;
+      } else {
+        cur = (cur + ' ' + w).trim();
+      }
+    });
+    if (cur) lines.push(cur);
+    return lines.slice(0, 4);
+  }
+
+  function renderChartCard(chart, activeScenario){
+    const mount = document.querySelector('.chart-mount[data-chart-id="'+chart.id+'"]');
+    if (!mount) return;
+    const palette = getPalette();
+    const svgNS = 'http://www.w3.org/2000/svg';
+    mount.innerHTML = '';
+
+    // Tooltip
+    const tooltip = document.createElement('div');
+    tooltip.className = 'tooltip';
+    mount.appendChild(tooltip);
+
+    const series = (activeScenario && chart.scenarios && chart.scenarios[activeScenario])
+      ? chart.scenarios[activeScenario].series
+      : (chart.series || []);
+    const labels = chart.labels || chart.categories || [];
+    const unit = chart.yUnit || '';
+
+    const containerW = Math.max(320, mount.getBoundingClientRect().width || 680);
+    const width = Math.min(760, Math.max(460, containerW));
+    const height = chart.type === 'line' ? 320 : 356;
+    const pad = {top: 22, right: chart.type === 'line' ? 36 : 24, bottom: chart.type === 'line' ? 48 : 74, left: 54};
+    const innerW = width - pad.left - pad.right;
+    const innerH = height - pad.top - pad.bottom;
+
+    const svg = document.createElementNS(svgNS, 'svg');
+    svg.setAttribute('viewBox', '0 0 '+width+' '+height);
+    svg.setAttribute('preserveAspectRatio', 'xMidYMid meet');
+    svg.className = 'chart-svg';
+    svg.style.width = '100%';
+    svg.style.height = 'auto';
+    svg.style.display = 'block';
+    mount.appendChild(svg);
+
+    const g = document.createElementNS(svgNS, 'g');
+    g.setAttribute('transform', 'translate('+pad.left+','+pad.top+')');
+    svg.appendChild(g);
+
+    const showTip = (e, html) => {
+      tooltip.textContent = html;
+      tooltip.classList.add('show');
+      const r = mount.getBoundingClientRect();
+      const tx = Math.min(r.width - 140, Math.max(60, e.clientX - r.left));
+      const ty = Math.max(24, e.clientY - r.top - 12);
+      tooltip.style.left = tx + 'px';
+      tooltip.style.top = ty + 'px';
+    };
+    const hideTip = () => tooltip.classList.remove('show');
+
+    // Compute Y range
+    let allVals = [];
+    if (chart.type === 'stacked_bar'){
+      const sums = labels.map((_, i) => series.reduce((acc, s) => acc + (Number(s.values[i]) || 0), 0));
+      allVals = [0, ...sums];
+    } else {
+      series.forEach(s => (s.values || []).forEach(v => allVals.push(Number(v) || 0)));
+    }
+    const rawMin = Math.min(...allVals);
+    const rawMax = Math.max(...allVals, 1);
+    const yMin = chart.type === 'line' && rawMin > 60 ? Math.floor(rawMin * 0.9 / 10) * 10 : Math.min(0, rawMin);
+    const yMax = Math.ceil((rawMax * 1.12) / (rawMax > 20 ? 5 : 1)) * (rawMax > 20 ? 5 : 1);
+    const yScale = y => innerH - ((y - yMin) / Math.max(1e-6, yMax - yMin)) * innerH;
+
+    // Horizontal gridlines & Y ticks
+    const tickCount = 5;
+    for (let i = 0; i <= tickCount; i++){
+      const t = yMin + (yMax - yMin) * (i / tickCount);
+      const y = yScale(t);
+      const line = document.createElementNS(svgNS, 'line');
+      line.setAttribute('x1', 0); line.setAttribute('x2', innerW);
+      line.setAttribute('y1', y); line.setAttribute('y2', y);
+      line.setAttribute('stroke', i === 0 ? palette.muted : palette.grid);
+      line.setAttribute('stroke-width', i === 0 ? '1.2' : '0.8');
+      line.setAttribute('stroke-dasharray', i === 0 ? '' : '2,3');
+      g.appendChild(line);
+
+      const txt = document.createElementNS(svgNS, 'text');
+      txt.setAttribute('x', -10); txt.setAttribute('y', y + 4);
+      txt.setAttribute('text-anchor', 'end');
+      txt.setAttribute('fill', palette.muted);
+      txt.setAttribute('font-family', 'IBM Plex Mono, monospace');
+      txt.setAttribute('font-size', '10.5');
+      txt.textContent = fmtVal(Math.round(t * 10) / 10, unit);
+      g.appendChild(txt);
+    }
+
+    const fallbackColors = [palette.secondary, palette.primary, palette.tertiary, palette.muted];
+
+    if (chart.type === 'line'){
+      const xStep = labels.length > 1 ? innerW / (labels.length - 1) : innerW;
+      const xScale = i => i * xStep;
+
+      labels.forEach((lab, i) => {
+        const tx = xScale(i);
+        const txt = document.createElementNS(svgNS, 'text');
+        txt.setAttribute('x', tx); txt.setAttribute('y', innerH + 22);
+        txt.setAttribute('text-anchor', 'middle');
+        txt.setAttribute('fill', palette.muted);
+        txt.setAttribute('font-family', 'IBM Plex Mono, monospace');
+        txt.setAttribute('font-size', '10.5');
+        txt.textContent = lab;
+        g.appendChild(txt);
+      });
+
+      series.forEach((s, si) => {
+        const color = s.color || fallbackColors[si % fallbackColors.length];
+        const vals = s.values || [];
+        let d = '';
+        vals.forEach((v, i) => {
+          d += (i === 0 ? 'M' : 'L') + xScale(i).toFixed(1) + ' ' + yScale(v).toFixed(1) + ' ';
+        });
+        const path = document.createElementNS(svgNS, 'path');
+        path.setAttribute('d', d);
+        path.setAttribute('fill', 'none');
+        path.setAttribute('stroke', color);
+        path.setAttribute('stroke-width', s.dashed ? '2' : '2.6');
+        if (s.dashed) path.setAttribute('stroke-dasharray', '6,4');
+        path.setAttribute('stroke-linecap', 'round');
+        path.setAttribute('stroke-linejoin', 'round');
+        g.appendChild(path);
+
+        vals.forEach((v, i) => {
+          const cx = xScale(i), cy = yScale(v);
+          const circle = document.createElementNS(svgNS, 'circle');
+          circle.setAttribute('cx', cx); circle.setAttribute('cy', cy);
+          circle.setAttribute('r', '4');
+          circle.setAttribute('fill', color);
+          circle.setAttribute('stroke', palette.surface);
+          circle.setAttribute('stroke-width', '1.6');
+          circle.style.cursor = 'pointer';
+          circle.addEventListener('mouseenter', e => {
+            circle.setAttribute('r', '6');
+            showTip(e, s.name + ' (' + labels[i] + '): ' + fmtVal(v, unit));
+          });
+          circle.addEventListener('mousemove', e => showTip(e, s.name + ' (' + labels[i] + '): ' + fmtVal(v, unit)));
+          circle.addEventListener('mouseleave', () => { circle.setAttribute('r', '4'); hideTip(); });
+          g.appendChild(circle);
+        });
+      });
+    } else if (chart.type === 'stacked_bar'){
+      const slotW = innerW / Math.max(1, labels.length);
+      const bw = Math.min(72, slotW * 0.56);
+      const bottoms = labels.map(() => 0);
+
+      series.forEach((s, si) => {
+        const color = s.color || fallbackColors[si % fallbackColors.length];
+        (s.values || []).forEach((v, i) => {
+          const val = Number(v) || 0;
+          if (val <= 0) return;
+          const x = i * slotW + (slotW - bw) / 2;
+          const yTop = yScale(bottoms[i] + val);
+          const yBot = yScale(bottoms[i]);
+          const h = Math.max(0, yBot - yTop);
+          const rect = document.createElementNS(svgNS, 'rect');
+          rect.setAttribute('x', x); rect.setAttribute('y', yTop);
+          rect.setAttribute('width', bw); rect.setAttribute('height', h);
+          rect.setAttribute('fill', color);
+          rect.setAttribute('rx', '1');
+          rect.style.cursor = 'pointer';
+          rect.addEventListener('mouseenter', e => {
+            rect.setAttribute('opacity', '0.85');
+            showTip(e, labels[i] + ' · ' + s.name + ': ' + fmtVal(val, unit));
+          });
+          rect.addEventListener('mousemove', e => showTip(e, labels[i] + ' · ' + s.name + ': ' + fmtVal(val, unit)));
+          rect.addEventListener('mouseleave', () => { rect.setAttribute('opacity', '1'); hideTip(); });
+          g.appendChild(rect);
+          bottoms[i] += val;
+        });
+      });
+
+      labels.forEach((lab, i) => {
+        const cx = i * slotW + slotW / 2;
+        const tot = document.createElementNS(svgNS, 'text');
+        tot.setAttribute('x', cx); tot.setAttribute('y', yScale(bottoms[i]) - 7);
+        tot.setAttribute('text-anchor', 'middle');
+        tot.setAttribute('fill', palette.ink);
+        tot.setAttribute('font-family', 'IBM Plex Mono, monospace');
+        tot.setAttribute('font-size', '11');
+        tot.setAttribute('font-weight', '600');
+        tot.textContent = fmtVal(Math.round(bottoms[i] * 10) / 10, unit);
+        g.appendChild(tot);
+
+        wrapLabel(lab, 16).forEach((ln, li) => {
+          const t = document.createElementNS(svgNS, 'text');
+          t.setAttribute('x', cx); t.setAttribute('y', innerH + 18 + li * 13);
+          t.setAttribute('text-anchor', 'middle');
+          t.setAttribute('fill', palette.muted);
+          t.setAttribute('font-family', 'Inter, sans-serif');
+          t.setAttribute('font-size', '10.5');
+          t.textContent = ln;
+          g.appendChild(t);
+        });
+      });
+    } else if (chart.type === 'bar'){
+      const slotW = innerW / Math.max(1, labels.length);
+      const groupW = Math.min(82, slotW * 0.68);
+      const bw = groupW / Math.max(1, series.length);
+
+      series.forEach((s, si) => {
+        const color = s.color || fallbackColors[si % fallbackColors.length];
+        (s.values || []).forEach((v, i) => {
+          const val = Number(v) || 0;
+          const x = i * slotW + (slotW - groupW) / 2 + si * bw + 1;
+          const yTop = yScale(val);
+          const h = Math.max(0, yScale(0) - yTop);
+          const rect = document.createElementNS(svgNS, 'rect');
+          rect.setAttribute('x', x); rect.setAttribute('y', yTop);
+          rect.setAttribute('width', Math.max(6, bw - 2)); rect.setAttribute('height', h);
+          rect.setAttribute('fill', color);
+          rect.setAttribute('rx', '1');
+          rect.style.cursor = 'pointer';
+          rect.addEventListener('mouseenter', e => {
+            rect.setAttribute('opacity', '0.85');
+            showTip(e, labels[i] + ' · ' + s.name + ': ' + fmtVal(val, unit));
+          });
+          rect.addEventListener('mousemove', e => showTip(e, labels[i] + ' · ' + s.name + ': ' + fmtVal(val, unit)));
+          rect.addEventListener('mouseleave', () => { rect.setAttribute('opacity', '1'); hideTip(); });
+          g.appendChild(rect);
+
+          const vl = document.createElementNS(svgNS, 'text');
+          vl.setAttribute('x', x + Math.max(6, bw - 2) / 2); vl.setAttribute('y', yTop - 5);
+          vl.setAttribute('text-anchor', 'middle');
+          vl.setAttribute('fill', palette.ink);
+          vl.setAttribute('font-family', 'IBM Plex Mono, monospace');
+          vl.setAttribute('font-size', '9.5');
+          vl.textContent = fmtVal(val, unit);
+          g.appendChild(vl);
+        });
+      });
+
+      labels.forEach((lab, i) => {
+        const cx = i * slotW + slotW / 2;
+        wrapLabel(lab, 17).forEach((ln, li) => {
+          const t = document.createElementNS(svgNS, 'text');
+          t.setAttribute('x', cx); t.setAttribute('y', innerH + 18 + li * 13);
+          t.setAttribute('text-anchor', 'middle');
+          t.setAttribute('fill', palette.muted);
+          t.setAttribute('font-family', 'Inter, sans-serif');
+          t.setAttribute('font-size', '10.2');
+          t.textContent = ln;
+          g.appendChild(t);
+        });
+      });
+    }
+
+    // Legend below SVG inside mount
+    const card = mount.closest('.chart-card');
+    const legendEl = card ? card.querySelector('.chart-legend') : null;
+    if (legendEl){
+      legendEl.innerHTML = series.map((s, si) => {
+        const c = s.color || fallbackColors[si % fallbackColors.length];
+        return '<span class="legend-item"><span class="legend-dot" style="background:' + c + '"></span>' + s.name + '</span>';
+      }).join('');
+    }
+  }
+
+  function renderAllCharts(){
+    chartsList.forEach(chart => {
+      const card = document.querySelector('.chart-card[data-chart-id="'+chart.id+'"]');
+      const activeBtn = card ? card.querySelector('.scenario-btn.active') : null;
+      const scenarioKey = activeBtn ? activeBtn.getAttribute('data-scenario') : '';
+      renderChartCard(chart, scenarioKey === 'all' ? '' : scenarioKey);
+    });
+  }
+
+  // Wire scenario buttons on cards
+  document.querySelectorAll('.chart-card .scenario-btn').forEach(btn => {
+    btn.addEventListener('click', function(){
+      const card = this.closest('.chart-card');
+      if (!card) return;
+      card.querySelectorAll('.scenario-btn').forEach(b => b.classList.remove('active'));
+      this.classList.add('active');
+      const id = card.getAttribute('data-chart-id');
+      const chart = chartsList.find(c => c.id === id);
+      const key = this.getAttribute('data-scenario');
+      if (chart) renderChartCard(chart, key === 'all' ? '' : key);
+    });
+  });
+
+  renderAllCharts();
+  let resizeTimer;
+  window.addEventListener('resize', () => {
+    clearTimeout(resizeTimer);
+    resizeTimer = setTimeout(renderAllCharts, 180);
+  });
+})();
+</script>
+</body>
+</html>
