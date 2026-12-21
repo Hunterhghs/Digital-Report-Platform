@@ -1,0 +1,1609 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Water Stress as a Binding Constraint on Industrial Growth | H Heuristics Digital Reports</title>
+<meta name="description" content="For decades, emerging-economy industrial planners treated water as a cheap, elastic utility—subsidized below cost recovery and assumed away in site-selection models. That era is ending. According to the World Resources Institute&#x27;s Aqueduct 4.0 assessment, 25 countries housing a quarter of humanity already face extremely high water stress annually, and by 2050 roughly $70 trillion in economic output (31% of global GDP) will operate under high water stress—up from $15 trillion (24% of GDP) in 2010, with India, Mexico, Egypt, and Türkiye alone accounting for over half of exposed output. Meanwhile, the World Bank&#x27;s 2025 Continental Drying report estimates the world is losing 324 billion cubic meters of freshwater every year, while global AI, semiconductor, and data-center supply chains already consume ~560 billion liters annually and are projected by the IEA to reach 1,200 billion liters by 2030. In the Global South, water security is no longer an environmental side-constraint—it is a primary determinant of industrial siting, thermal-versus-renewable energy economics, and municipal competitiveness.">
+<meta name="author" content="Hunter Hughes, Founder, H Heuristics">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;700&family=Inter:wght@400;500;600;700;800&family=Source+Serif+4:ital,opsz,wght@0,18..72,400;0,18..72,500;0,18..72,600;0,18..72,700;1,18..72,400&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg-paper: #FAF8F4;
+  --bg-surface: #FFFFFF;
+  --bg-tint: #F2EFE9;
+  --ink: #14181F;
+  --ink-secondary: #4A5568;
+  --ink-muted: #6E7681;
+  --rule: #D8D3C8;
+  --accent: #8B1E2D;
+  --accent-2: #0F4C5C;
+  --accent-3: #B57B2B;
+  --accent-soft: #F6ECEE;
+  --radius: 4px;
+  --shadow: 0 1px 3px rgba(20,24,31,0.06), 0 1px 2px rgba(20,24,31,0.04);
+  --shadow-lg: 0 8px 24px rgba(20,24,31,0.08);
+  --max-width: 1200px;
+  --rail-width: 240px;
+  --reading-measure: 68ch;
+  --top-strip: 4px;
+}
+
+html { box-sizing: border-box; height: 100%; }
+*, *::before, *::after { box-sizing: inherit; }
+
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg-paper);
+  color: var(--ink);
+  font-family: "Source Serif 4", Georgia, "Times New Roman", Times, serif;
+  font-size: 17px;
+  line-height: 1.72;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+:root.dark-mode, body.dark-mode {
+  --bg-paper: #0B0C0F;
+  --bg-surface: #111318;
+  --bg-tint: #181A20;
+  --ink: #F2EFE9;
+  --ink-secondary: #B9BFC9;
+  --ink-muted: #8A909A;
+  --rule: #2A2D35;
+  --accent: #C46A7A;
+  --accent-2: #5FA8B8;
+  --accent-3: #D9A45E;
+  --accent-soft: #2A1A20;
+}
+
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+/* Top strip */
+.top-strip {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  height: var(--top-strip);
+  background: var(--accent);
+  z-index: 1000;
+}
+
+/* Header */
+.site-header {
+  position: sticky;
+  top: var(--top-strip);
+  z-index: 900;
+  background: var(--bg-surface);
+  border-bottom: 1px solid var(--rule);
+}
+
+.header-inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 10px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.brand {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ink);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.brand-mark {
+  width: 16px; height: 16px;
+  background: var(--accent);
+  border-radius: 2px;
+}
+
+.report-meta {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ink-secondary);
+  white-space: nowrap;
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.reading-pill {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-secondary);
+  padding: 4px 10px;
+  border: 1px solid var(--rule);
+  border-radius: 999px;
+  background: var(--bg-surface);
+}
+
+.btn-print {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-secondary);
+  padding: 4px 10px;
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  background: var(--bg-surface);
+  cursor: pointer;
+}
+.btn-print:hover { border-color: var(--ink); color: var(--ink); }
+
+.mode-toggle {
+  width: 32px; height: 32px;
+  border: 1px solid var(--rule);
+  border-radius: 50%;
+  background: var(--bg-surface);
+  cursor: pointer;
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0;
+}
+.mode-toggle svg { width: 14px; height: 14px; fill: var(--ink-secondary); }
+
+.progress-wrap {
+  position: relative;
+  height: 3px;
+  background: var(--rule);
+  width: 100%;
+}
+.progress-bar {
+  position: absolute;
+  top: 0; left: 0;
+  height: 100%;
+  background: var(--accent);
+  width: 0%;
+  transform-origin: left;
+}
+
+/* Hero */
+.hero {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 56px 20px 40px;
+}
+
+.eyebrow {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin: 0 0 6px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.report-id {
+  font-family: IBM Plex Mono, monospace;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--ink-secondary);
+  background: var(--bg-tint);
+  padding: 2px 8px;
+  border-radius: 3px;
+  border: 1px solid var(--rule);
+}
+
+h1 {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: clamp(30px, 5vw, 44px);
+  font-weight: 700;
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+  margin: 10px 0 14px;
+}
+
+.subtitle {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: clamp(18px, 2.5vw, 24px);
+  font-style: italic;
+  font-weight: 500;
+  line-height: 1.4;
+  color: var(--ink-secondary);
+  margin: 0 0 18px;
+}
+
+.dek {
+  font-size: 18px;
+  line-height: 1.55;
+  color: var(--ink-secondary);
+  margin: 0 0 22px;
+  max-width: var(--reading-measure);
+}
+
+.hero-meta {
+  display: flex;
+  align-items: baseline;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+
+.author-line {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ink);
+  letter-spacing: 0.02em;
+}
+
+.date-line, .doi-badge {
+  font-family: IBM Plex Mono, monospace;
+  font-size: 11px;
+  color: var(--ink-muted);
+}
+
+.doi-badge {
+  font-weight: 700;
+  color: var(--accent-2);
+  border: 1px solid var(--rule);
+  padding: 2px 8px;
+  border-radius: 3px;
+  background: var(--bg-surface);
+}
+
+.keywords {
+  margin-top: 16px;
+  padding-top: 16px;
+  border-top: 1px solid var(--rule);
+}
+
+.keywords-label {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  display: block;
+  margin-bottom: 6px;
+}
+
+.keyword-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  list-style: none;
+  margin: 0; padding: 0;
+}
+
+.keyword-list li {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-secondary);
+  border: 1px solid var(--rule);
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: var(--bg-surface);
+}
+
+.hero-rule {
+  border: none;
+  border-top: 1px solid var(--rule);
+  margin: 28px 0;
+}
+
+/* Intro Band (KPI Strip + Takeaways aligned with Hero & Shell) */
+.intro-band {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* KPI Strip */
+.kpi-strip {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin-bottom: 32px;
+}
+
+.kpi-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  padding: 18px 16px;
+}
+
+.kpi-label {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  display: block;
+  margin-bottom: 6px;
+}
+
+.kpi-value {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 1.1;
+  color: var(--ink);
+  letter-spacing: -0.02em;
+  display: block;
+}
+
+.kpi-unit {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--ink-secondary);
+  display: block;
+  margin-top: 2px;
+}
+
+.kpi-source {
+  font-family: IBM Plex Mono, monospace;
+  font-size: 9px;
+  color: var(--ink-muted);
+  margin-top: 8px;
+  line-height: 1.4;
+}
+
+/* Takeaways */
+.takeaways {
+  background: var(--bg-surface);
+  border: 1px solid var(--rule);
+  border-left: 4px solid var(--accent);
+  border-radius: 0 var(--radius) var(--radius) 0;
+  padding: 24px;
+  margin-bottom: 32px;
+}
+
+.takeaways-head {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin: 0 0 16px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.takeaways-list {
+  list-style: none;
+  margin: 0; padding: 0;
+  counter-reset: takeaway;
+}
+
+.takeaways-list li {
+  counter-increment: takeaway;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--rule);
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+}
+
+.takeaways-list li:last-child { border-bottom: none; }
+
+.takeaway-num {
+  font-family: IBM Plex Mono, monospace;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--ink-muted);
+  min-width: 20px;
+}
+
+.takeaway-text {
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--ink-secondary);
+}
+
+/* Layout */
+.shell {
+  max-width: 1360px;
+  margin: 0 auto;
+  padding: 0 24px 80px;
+  display: grid;
+  grid-template-columns: var(--rail-width) minmax(0, 760px) var(--rail-width);
+  justify-content: center;
+  gap: 36px;
+  align-items: start;
+}
+
+@media (max-width: 1180px) {
+  .shell {
+    max-width: var(--max-width);
+    grid-template-columns: var(--rail-width) minmax(0, 1fr);
+  }
+}
+
+.main {
+  min-width: 0;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.prose {
+  max-width: var(--reading-measure);
+}
+
+.full-bleed {
+  max-width: 100%;
+}
+
+/* Rail */
+.contents-rail {
+  position: sticky;
+  top: calc(var(--top-strip) + 90px);
+  height: fit-content;
+}
+
+.contents-head {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  margin: 0 0 14px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--rule);
+}
+
+.contents-nav {
+  list-style: none; margin: 0; padding: 0;
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.contents-nav li { margin-bottom: 8px; }
+.contents-nav a {
+  color: var(--ink-secondary);
+  text-decoration: none;
+  border-left: 2px solid transparent;
+  padding-left: 8px;
+  display: block;
+}
+.contents-nav a:hover { color: var(--ink); }
+.contents-nav a.active {
+  color: var(--accent);
+  border-left-color: var(--accent);
+  font-weight: 600;
+}
+
+.contents-foot {
+  margin-top: 24px;
+  padding-top: 16px;
+  border-top: 1px solid var(--rule);
+}
+
+.progress-pill {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent);
+  display: block;
+  margin-bottom: 6px;
+}
+
+.progress-meter {
+  height: 6px;
+  background: var(--rule);
+  border-radius: 3px;
+  overflow: hidden;
+}
+.progress-fill {
+  height: 100%;
+  background: var(--accent);
+  width: 0%;
+}
+
+/* Sections */
+.report-section {
+  margin-bottom: 56px;
+  scroll-margin-top: 110px;
+}
+
+.section-head {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.section-kicker {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+}
+
+h2 {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: clamp(24px, 3vw, 32px);
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+  margin: 0;
+}
+
+h3 {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 19px;
+  font-weight: 600;
+  line-height: 1.35;
+  color: var(--ink);
+  margin: 26px 0 10px;
+}
+
+p { margin: 0 0 18px; }
+p:last-child { margin-bottom: 0; }
+
+.drop-cap::first-letter {
+  float: left;
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 52px;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--accent);
+  padding: 4px 10px 2px 0;
+  margin-right: 8px;
+}
+
+/* Pull quote */
+.pull-quote {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 22px;
+  font-style: italic;
+  font-weight: 500;
+  line-height: 1.4;
+  color: var(--ink);
+  border-left: 3px solid var(--accent);
+  padding-left: 18px;
+  margin: 30px 0;
+  max-width: var(--reading-measure);
+}
+
+.pull-quote cite {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-style: normal;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  display: block;
+  margin-top: 8px;
+}
+
+/* Callout */
+.callout {
+  background: var(--bg-tint);
+  border: 1px solid var(--rule);
+  border-left: 4px solid var(--accent-2);
+  border-radius: var(--radius);
+  padding: 18px 22px;
+  margin: 28px 0;
+  font-size: 15px;
+  line-height: 1.55;
+  color: var(--ink-secondary);
+}
+
+/* Tables */
+.data-table-wrap {
+  overflow-x: auto;
+  margin: 24px 0;
+}
+
+.data-table {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 13px;
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.data-table th {
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  font-size: 10px;
+  color: var(--ink-muted);
+  padding: 10px 12px;
+  border-bottom: 2px solid var(--ink);
+  background: var(--bg-tint);
+}
+
+.data-table td {
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--rule);
+  color: var(--ink);
+}
+
+.data-table tr:nth-child(even) td { background: var(--bg-paper); }
+.data-table tr:hover td { background: var(--accent-soft); }
+
+.tnum { font-variant-numeric: tabular-nums; }
+
+/* Charts */
+.chart-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  padding: 22px;
+  margin: 30px 0;
+  page-break-inside: avoid;
+}
+
+.chart-head {
+  margin-bottom: 14px;
+}
+
+.chart-title {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--ink);
+  margin: 0 0 4px;
+}
+
+.chart-sub {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 12px;
+  color: var(--ink-secondary);
+  margin: 0;
+}
+
+.chart-scenarios {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 14px;
+  flex-wrap: wrap;
+}
+
+.scenario-btn {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-secondary);
+  background: var(--bg-surface);
+  border: 1px solid var(--rule);
+  border-radius: 999px;
+  padding: 4px 12px;
+  cursor: pointer;
+}
+.scenario-btn.active {
+  background: var(--accent);
+  color: #fff;
+  border-color: var(--accent);
+}
+.scenario-btn:hover:not(.active) { border-color: var(--ink); color: var(--ink); }
+
+.chart-mount {
+  position: relative;
+  width: 100%;
+  min-height: 320px;
+  margin-bottom: 10px;
+}
+
+.chart-svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+  font-family: IBM Plex Mono, monospace;
+}
+
+.chart-source {
+  font-family: IBM Plex Mono, monospace;
+  font-size: 10px;
+  color: var(--ink-muted);
+  line-height: 1.5;
+}
+
+.chart-legend {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 10px;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  color: var(--ink-secondary);
+}
+
+.legend-dot {
+  width: 8px; height: 8px;
+  border-radius: 50%;
+}
+
+.tooltip {
+  position: absolute;
+  pointer-events: none;
+  font-family: IBM Plex Mono, monospace;
+  font-size: 11px;
+  background: rgba(20,24,31,0.9);
+  color: #fff;
+  padding: 6px 10px;
+  border-radius: 4px;
+  border: 1px solid rgba(255,255,255,0.2);
+  white-space: nowrap;
+  opacity: 0;
+  transition: opacity 0.15s;
+  z-index: 50;
+  transform: translate(-50%, -100%);
+}
+.tooltip.show { opacity: 1; }
+
+/* Spillover */
+.spillover-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin: 28px 0;
+}
+@media (max-width: 720px) {
+  .spillover-grid { grid-template-columns: 1fr; }
+}
+
+.spill-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  padding: 18px;
+  page-break-inside: avoid;
+}
+
+.spill-order {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  display: block;
+  margin-bottom: 8px;
+}
+
+.spill-card h4 {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 16px;
+  font-weight: 600;
+  margin: 0 0 8px;
+  color: var(--ink);
+}
+
+.spill-card p {
+  font-size: 14px;
+  margin: 0;
+  color: var(--ink-secondary);
+}
+
+/* Attribution */
+.attribution-box {
+  background: var(--bg-tint);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  padding: 20px 24px;
+  margin: 36px 0;
+  font-family: IBM Plex Mono, monospace;
+  font-size: 11px;
+  line-height: 1.7;
+  color: var(--ink-muted);
+}
+
+/* Details */
+details.methodology, details.references {
+  background: var(--bg-surface);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  margin: 24px 0;
+  page-break-inside: avoid;
+}
+
+details summary {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 16px 20px;
+  cursor: pointer;
+  list-style: none;
+  color: var(--ink);
+  border-bottom: 1px solid var(--rule);
+  outline: none;
+}
+
+details[open] summary { border-bottom-color: transparent; border-radius: var(--radius) var(--radius) 0 0; }
+
+details summary::-webkit-details-marker { display: none; }
+
+details .inner {
+  padding: 18px 20px;
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--ink-secondary);
+}
+
+details .inner p { margin: 0 0 12px; }
+details .inner p:last-child { margin-bottom: 0; }
+
+/* Page Metadata Panel */
+.metadata-panel {
+  background: var(--bg-surface);
+  border: 1px solid var(--rule);
+  border-top: 3px solid var(--accent-2);
+  border-radius: var(--radius);
+  margin: 28px 0 8px;
+  padding: 20px 24px;
+  page-break-inside: avoid;
+}
+.metadata-head {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent-2);
+  margin-bottom: 14px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--rule);
+}
+.metadata-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 12px 20px;
+}
+.meta-item {
+  font-family: 'IBM Plex Mono', ui-monospace, monospace;
+  font-size: 11px;
+  line-height: 1.5;
+}
+.meta-key {
+  display: block;
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  margin-bottom: 2px;
+}
+.meta-val {
+  color: var(--ink);
+  word-break: break-word;
+}
+.meta-val a { color: var(--accent-2); text-decoration: none; border-bottom: 1px dotted var(--rule); }
+.meta-val a:hover { border-bottom-color: var(--accent-2); }
+
+/* Footer */
+.site-footer {
+  border-top: 1px solid var(--rule);
+  margin-top: 60px;
+  padding: 36px 20px;
+}
+
+.footer-inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 12px;
+  color: var(--ink-secondary);
+}
+
+.footer-brand {
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ink);
+  margin-bottom: 10px;
+  font-size: 13px;
+}
+
+.footer-links { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
+.footer-links a { color: var(--ink-secondary); }
+.footer-links a:hover { color: var(--accent); text-decoration: underline; }
+
+.footer-note {
+  grid-column: 1 / -1;
+  margin-top: 22px;
+  padding-top: 22px;
+  border-top: 1px solid var(--rule);
+  font-size: 10px;
+  color: var(--ink-muted);
+  line-height: 1.6;
+}
+
+/* Mobile */
+@media (max-width: 960px) {
+  .shell {
+    grid-template-columns: 1fr;
+  }
+  .contents-rail { position: static; top: auto; }
+  .contents-nav { display: none; border-top: 1px solid var(--rule); padding-top: 10px; margin-top: 14px; }
+  .contents-nav.open { display: block; }
+  .contents-head {
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .contents-head::after {
+    content: "▾";
+    font-size: 10px;
+    color: var(--ink-muted);
+  }
+  .contents-head.open::after { content: "▴"; }
+  .hero { padding-top: 40px; }
+  .kpi-strip { grid-template-columns: 1fr; }
+  .footer-inner { grid-template-columns: 1fr; }
+}
+
+/* Print */
+@media print {
+  body { background: #fff; color: #000; font-size: 11.5pt; line-height: 1.5; }
+  .top-strip, .site-header, .progress-wrap, .mode-toggle, .btn-print, .contents-rail, .site-footer, .scenario-btn, details summary::after { display: none !important; }
+  .site-header { position: static; border: none; }
+  .hero { padding: 20px 0; }
+  a { color: #000; text-decoration: none; }
+  .report-section { page-break-inside: avoid; margin-bottom: 30px; }
+  .chart-card, .callout, .takeaways, .data-table-wrap, .spill-card, details { page-break-inside: avoid; }
+  h1, h2, h3 { page-break-after: avoid; }
+  .shell { grid-template-columns: 1fr; padding: 0; }
+  .main { max-width: 100%; }
+  .progress-pill, .contents-foot { display: none; }
+}
+</style>
+<link rel="canonical" href="https://digitalreports.hheuristics.com/reports/water-stress-binding-constraint-industrial-growth-manufacturing-energy-global-south/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Water Stress as a Binding Constraint on Industrial Growth | H Heuristics Digital Reports">
+<meta property="og:description" content="For decades, emerging-economy industrial planners treated water as a cheap, elastic utility—subsidized below cost recovery and assumed away in site-selection models. That era is ending. According to the World Resources Institute&#x27;s Aqueduct 4.0 assessment, 25 countries housing a quarter of humanity already face extremely high water stress annually, and by 2050 roughly $70 trillion in economic output (31% of global GDP) will operate under high water stress—up from $15 trillion (24% of GDP) in 2010, with India, Mexico, Egypt, and Türkiye alone accounting for over half of exposed output. Meanwhile, the World Bank&#x27;s 2025 Continental Drying report estimates the world is losing 324 billion cubic meters of freshwater every year, while global AI, semiconductor, and data-center supply chains already consume ~560 billion liters annually and are projected by the IEA to reach 1,200 billion liters by 2030. In the Global South, water security is no longer an environmental side-constraint—it is a primary determinant of industrial siting, thermal-versus-renewable energy economics, and municipal competitiveness.">
+<meta property="og:url" content="https://digitalreports.hheuristics.com/reports/water-stress-binding-constraint-industrial-growth-manufacturing-energy-global-south/">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Report", "headline": "Water Stress as a Binding Constraint on Industrial Growth", "alternativeHeadline": "How Scarcity Reshapes Manufacturing Location, Energy Choices, and Urban Competitiveness in the Global South", "description": "For decades, emerging-economy industrial planners treated water as a cheap, elastic utility—subsidized below cost recovery and assumed away in site-selection models. That era is ending. According to the World Resources Institute's Aqueduct 4.0 assessment, 25 countries housing a quarter of humanity already face extremely high water stress annually, and by 2050 roughly $70 trillion in economic output (31% of global GDP) will operate under high water stress—up from $15 trillion (24% of GDP) in 2010, with India, Mexico, Egypt, and Türkiye alone accounting for over half of exposed output. Meanwhile, the World Bank's 2025 Continental Drying report estimates the world is losing 324 billion cubic meters of freshwater every year, while global AI, semiconductor, and data-center supply chains already consume ~560 billion liters annually and are projected by the IEA to reach 1,200 billion liters by 2030. In the Global South, water security is no longer an environmental side-constraint—it is a primary determinant of industrial siting, thermal-versus-renewable energy economics, and municipal competitiveness.", "datePublished": "2026-12-20", "dateModified": "2026-12-20", "author": {"@type": "Person", "name": "Hunter Hughes"}, "publisher": {"@type": "Organization", "name": "H Heuristics", "url": "https://hheuristics.com"}, "url": "https://digitalreports.hheuristics.com/reports/water-stress-binding-constraint-industrial-growth-manufacturing-energy-global-south/", "keywords": "water stress, industrial growth, WRI Aqueduct 4.0, continental drying, industrial water reuse, non-revenue water, desalination, AI data center water, water security economics, clean economic convergence", "license": "https://creativecommons.org/licenses/by/4.0/"}</script>
+</head>
+<body>
+<div class="top-strip"></div>
+
+<header class="site-header">
+  <div class="header-inner">
+    <div class="brand">
+      <span class="brand-mark"></span>
+      H HEURISTICS | DIGITAL REPORTS
+    </div>
+    <div class="report-meta">
+      December 21, 2026
+    </div>
+    <div class="header-actions">
+      <span class="reading-pill">11 min read &nbsp;·&nbsp; 2,481 words</span>
+      <button class="mode-toggle" aria-label="Toggle reading mode" id="modeToggle" title="Toggle paper/dark mode">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c-4.97 0-9 4.03-9 9s4.03 9 9 9 9-4.03 9-9-4.03-9-9-9zm0 16c-3.87 0-7-3.13-7-7s3.13-7 7-7 7 3.13 7 7-3.13 7-7 7z"/></svg>
+      </button>
+    </div>
+  </div>
+  <div class="progress-wrap"><div class="progress-bar" id="progressBar"></div></div>
+</header>
+
+<main class="hero">
+  <p class="eyebrow">Water Security Economics, Industrial Policy &amp; Clean Convergence</p>
+  <h1>Water Stress as a Binding Constraint on Industrial Growth</h1>
+  <p class="subtitle">How Scarcity Reshapes Manufacturing Location, Energy Choices, and Urban Competitiveness in the Global South</p>
+  <p class="dek">For decades, emerging-economy industrial planners treated water as a cheap, elastic utility—subsidized below cost recovery and assumed away in site-selection models. That era is ending. According to the World Resources Institute&#x27;s Aqueduct 4.0 assessment, 25 countries housing a quarter of humanity already face extremely high water stress annually, and by 2050 roughly $70 trillion in economic output (31% of global GDP) will operate under high water stress—up from $15 trillion (24% of GDP) in 2010, with India, Mexico, Egypt, and Türkiye alone accounting for over half of exposed output. Meanwhile, the World Bank&#x27;s 2025 Continental Drying report estimates the world is losing 324 billion cubic meters of freshwater every year, while global AI, semiconductor, and data-center supply chains already consume ~560 billion liters annually and are projected by the IEA to reach 1,200 billion liters by 2030. In the Global South, water security is no longer an environmental side-constraint—it is a primary determinant of industrial siting, thermal-versus-renewable energy economics, and municipal competitiveness.</p>
+  <div class="hero-meta">
+    <span class="author-line">Hunter Hughes, Founder, H Heuristics</span>
+    <span class="date-line">December 21, 2026</span>
+    
+  </div>
+  <div class="keywords">
+    <span class="keywords-label">Keywords</span>
+    <ul class="keyword-list"><li>water stress</li><li>industrial growth</li><li>WRI Aqueduct 4.0</li><li>continental drying</li><li>industrial water reuse</li><li>non-revenue water</li><li>desalination</li><li>AI data center water</li><li>water security economics</li><li>clean economic convergence</li></ul>
+  </div>
+  <hr class="hero-rule">
+</main>
+
+<div class="intro-band">
+<section class="kpi-strip" aria-label="At a Glance"><div class="kpi-card"><span class="kpi-label">GDP Exposed by 2050</span><span class="kpi-value">$70T</span><span class="kpi-unit">31% of global GDP</span><div class="kpi-source">Up from $15T (24% of GDP) in 2010; India, Mexico, Egypt &amp; Türkiye account for &gt;50% of exposed output (WRI Aqueduct 4.0).</div></div><div class="kpi-card"><span class="kpi-label">Annual Freshwater Loss</span><span class="kpi-value">324B m³</span><span class="kpi-unit">lost globally / year</span><div class="kpi-source">Enough for 280M people/yr; basin reserves falling 3%/yr globally and up to 10%/yr in dry regions (World Bank, 2025).</div></div><div class="kpi-card"><span class="kpi-label">Avg. Utility Water Loss</span><span class="kpi-value">36%</span><span class="kpi-unit">non-revenue water (NRW)</span><div class="kpi-source">Average share of produced water lost to leaks &amp; unbilled use, costing ~0.15% of GDP (IMF, Dec 2025).</div></div><div class="kpi-card"><span class="kpi-label">Reuse Investment Potential</span><span class="kpi-value">$340B</span><span class="kpi-unit">over 15 years</span><div class="kpi-source">Scaling potable &amp; industrial reuse from 3% (53M m³/day) to 25% (430M m³/day) by 2040 (World Bank / IFC / MIGA, 2025).</div></div></section>
+
+<section class="takeaways" aria-label="Executive Takeaways"><div class="takeaways-head">Executive Takeaways</div><ol class="takeaways-list"><li><span class="takeaway-num">01</span><span class="takeaway-text">Water scarcity is rapidly becoming a macroeconomic ceiling for emerging-market industrialization: WRI Aqueduct 4.0 projects $70 trillion in GDP (31% of global output) exposed to high water stress by 2050—up from $15 trillion (24%) in 2010—with just four industrializing economies (India, Mexico, Egypt, and Türkiye) representing over half of exposed GDP, and poor water management threatening 7%–12% GDP losses in India, China, and Central Asia.</span></li><li><span class="takeaway-num">02</span><span class="takeaway-text">Structural freshwater depletion is accelerating across key manufacturing basins: the World Bank&#x27;s 2025 Continental Drying report documents an annual loss of 324 billion cubic meters of freshwater (enough for 280 million people), with median basin reserves shrinking 3% annually globally and up to 10% in already-dry regions, while droughts render 600,000–900,000 people jobless each year in Sub-Saharan Africa.</span></li><li><span class="takeaway-num">03</span><span class="takeaway-text">Municipal leakage and weak urban piped networks raise the real cost of factory operations: IMF analysis (December 2025) finds that roughly 36% of produced water is lost as non-revenue water (costing an average 0.15% of GDP), global water investment lags at ~$165 billion/year (0.6% of GDP), and only 22% of Sub-Saharan Africa&#x27;s urban population had piped water access as of 2024.</span></li><li><span class="takeaway-num">04</span><span class="takeaway-text">Industrial water reuse and renewable-powered desalination are crossing an economic tipping point: current potable and industrial reuse stands at just 53 million m³/day (3% of municipal withdrawals), yet World Bank/IFC/MIGA (2025) estimate that scaling circular &#x27;new water&#x27; reuse at 14% annually toward 430 million m³/day (25% share by 2040) could unlock $340 billion in investment over 15 years, reinforced by desalination costs falling to $0.40–$0.60/m³.</span></li></ol></section>
+</div>
+
+<div class="shell">
+  <aside class="contents-rail">
+    <div class="contents-head" id="contentsHead" role="button" tabindex="0" aria-expanded="false" aria-controls="contentsNav">
+      Contents
+      <span class="progress-pill" id="railProgress">0%</span>
+    </div>
+    <ul class="contents-nav" id="contentsNav"><li><a href="#s1"><span class="toc-num">01</span> The End of Cheap Water: From Environmental Externality to Industrial Binding Constraint</a></li>
+<li><a href="#s2"><span class="toc-num">02</span> Basin Arithmetic: Continental Drying and the Geography of Exposed GDP</a></li>
+<li><a href="#s3"><span class="toc-num">03</span> Manufacturing Siting and the New Water-Intensive Value Chains</a></li>
+<li><a href="#s4"><span class="toc-num">04</span> The Energy-Water Nexus: Why Scarcity Tilts Power Grids Toward Solar and Wind</a></li>
+<li><a href="#s5"><span class="toc-num">05</span> Urban Competitiveness: Non-Revenue Water, Utility Insolvency, and Industrial Parks</a></li>
+<li><a href="#s6"><span class="toc-num">06</span> Circular &#x27;New Water&#x27; Economics: A Five-Point Industrial Playbook for the Global South</a></li>
+<li><a href="#spillovers"><span class="toc-num">A1</span> Spillover Matrix</a></li>
+<li><a href="#attribution"><span class="toc-num">A2</span> Attribution &amp; Sources</a></li></ul>
+    <div class="contents-foot">
+      <div class="progress-meter"><div class="progress-fill" id="railFill"></div></div>
+    </div>
+  </aside>
+
+  <div class="main">
+    <section class="report-section" id="s1"><div class="section-kicker">Section 01</div><h2>The End of Cheap Water: From Environmental Externality to Industrial Binding Constraint</h2><p class="drop-cap">Classic development economics treated physical water as an abundant background input—far less consequential to industrialization than electricity tariffs, port turnarounds, or labor-unit costs. Special economic zones (SEZs) across Asia, Latin America, and North Africa were sited near rail corridors, export terminals, or deep labor pools, often with flat-rate municipal water allocations priced well below long-run marginal cost.</p>
+<p>That assumption has broken down. Across the Global South, hydrological scarcity is colliding with rapid urbanization, nearshoring of water-intensive manufacturing, and climate-driven evapotranspiration. According to the <strong>World Resources Institute&#x27;s (WRI) <em>Aqueduct 4.0</em> assessment</strong>, <strong>25 countries</strong>—home to <strong>one-quarter of the global population</strong>—already experience <strong>extremely high water stress</strong> every year, withdrawing more than 80% of their renewable surface and groundwater supply. Roughly <strong>4 billion people</strong> (half the world) now face severe water stress for at least one month per year, a share projected to climb toward <strong>60% by 2050</strong> as global water demand expands <strong>20%–25%</strong>.</p>
+<p>In <strong>Water Security Economics</strong>, scarcity stops being a marginal cost item and becomes a <strong>binding constraint</strong> the moment water reliability governs factory uptime, permitting, insurance, and sovereign creditworthiness. When an industrial corridor faces seasonal curtailment, tanker-truck water premiums, or forced allocation battles with surrounding agriculture—which still accounts for roughly <strong>69% of global freshwater withdrawals</strong> versus <strong>19%–20% for industry</strong> and <strong>12% for municipal supply</strong>—firms do not merely pay a slightly higher utility bill. They cancel expansions, re-route supply chains, or endure chronic productivity drag.</p>
+<blockquote class="pull-quote">Cheap labor and modern ports no longer guarantee industrial competitiveness if the underlying river basin cannot keep cooling towers, fabs, and municipal pipes pressurized through a dry season.</blockquote></section>
+<section class="report-section" id="s2"><div class="section-kicker">Section 02</div><h2>Basin Arithmetic: Continental Drying and the Geography of Exposed GDP</h2><p>The macro-fiscal stakes are concentrated directly inside the Global South&#x27;s primary growth engines. WRI <em>Aqueduct 4.0</em> estimates that by <strong>2050</strong>, <strong>$70 trillion in economic output—31% of global GDP—will be exposed to high water stress</strong>, a massive jump from <strong>$15 trillion (24% of global GDP) in 2010</strong>. Strikingly, just <strong>four major emerging economies—India, Mexico, Egypt, and Türkiye—account for more than half of all globally exposed GDP</strong> by mid-century. Regional population exposure is equally stark: <strong>83% of the Middle East and North Africa (MENA)</strong> population and <strong>74% of South Asia&#x27;s</strong> population already live under extremely high water stress.</p>
+<p>The underlying hydrological balance sheet is deteriorating faster than legacy infrastructure plans assume. In its landmark 2025 report <strong><em>Continental Drying: A Threat to Our Common Future</strong></em>, the <strong>World Bank</strong> documents that terrestrial water storage is shrinking across vast continental interiors:</p>
+<ul>
+<li><strong>324 billion cubic meters of freshwater</strong> are lost globally each year—a volume equivalent to the annual consumption needs of <strong>280 million people</strong>.</li>
+<li><strong>Median basin-level freshwater reserves declined 3% annually</strong> across the globe and <strong>up to 10% per year in already-dry regions</strong>, turning temporary meteorological droughts into multi-year structural deficits.</li>
+<li><strong>Growth and employment losses are already macro-critical:</strong> the Global Commission on Adaptation projects that poor water management could shave <strong>7%–12% off 2050 GDP in India, China, and Central Asia</strong> and <strong>6% across much of Africa</strong>, while the World Bank finds that droughts alone render <strong>600,000–900,000 people jobless every year in Sub-Saharan Africa</strong>.</li>
+</ul>
+<figure class="chart-card" id="chart-global_water_stress_benchmarks" data-chart-id="global_water_stress_benchmarks"><div class="chart-head"><h3 class="chart-title">Water stress and utility leakage expose Global South industry while reuse sits at just 3%</h3><p class="chart-sub">Key Empirical Water-Risk, Access &amp; Infrastructure Benchmarks (% Share; WRI Aqueduct 4.0, IMF 2025, UN/World Bank 2024–2025).</p></div><div class="chart-mount" data-chart-id="global_water_stress_benchmarks"></div><div class="chart-legend" id="legend-global_water_stress_benchmarks"></div><p class="chart-source">Sources: WRI Aqueduct 4.0 (2023; MENA 83% &amp; South Asia 74% population under extremely high stress, 31% of global GDP exposed by 2050), IMF Macro-Criticality of Water Resources (Dec 2025; 36% avg. non-revenue water loss), UN/World Bank (2024; 22% SSA urban piped access), World Bank/IFC/MIGA Scaling Water Reuse (2025; 3% current potable/industrial reuse share).</p></figure>
+<p>These numbers reveal why water stress operates as a <strong>Polycrisis Resilience</strong> multiplier. When continental drying simultaneously depresses smallholder farm incomes, forces rural-to-urban migration into water-short secondary cities, and triggers hydropower curtailment, municipal utilities face surging demand precisely when reservoirs and aquifers are hitting historic lows.</p></section>
+<section class="report-section" id="s3"><div class="section-kicker">Section 03</div><h2>Manufacturing Siting and the New Water-Intensive Value Chains</h2><p>As multinational manufacturers diversify supply chains into Mexico, India, Morocco, Vietnam, and Egypt, <strong>basin-level water security has moved to the top of corporate site-selection scorecards</strong>. Traditional light-manufacturing pillars of developing-country exports—textiles dyeing and finishing, leather tanning, pulp and paper, food and beverage processing, and petrochemicals—are heavily water-dependent. In northern Mexico&#x27;s industrial belt (Monterrey, Saltillo, and Querétaro) and India&#x27;s manufacturing hubs (Chennai, Bengaluru, and Gujarat), municipal drought emergencies have already forced breweries, steel plants, and auto-parts suppliers to curtail output or invest millions in private reverse-osmosis and tanker logistics.</p>
+<p>Now a second, higher-value wave of water-intensive investment is compounding the pressure: <strong>semiconductor fabrication, battery-materials refining, green-hydrogen electrolysis, and hyperscale AI data centers</strong>. Ultrapure water is indispensable for wafer rinsing in chip fabs, while evaporative cooling towers in AI data centers draw millions of liters of potable-grade water on hot days—precisely when urban grids and municipal reservoirs are most strained.</p>
+<p>Recent industry and <strong>International Energy Agency (IEA)</strong> estimates underscore the speed of this demand curve:</p>
+<ul>
+<li><strong>560 billion liters in 2023:</strong> The global AI, semiconductor, and data-center value chain consumed an estimated <strong>560 billion liters of water</strong> in 2023—surpassing the entire global bottled-water industry (~430 billion liters).</li>
+<li><strong>1,200 billion liters by 2030:</strong> Under IEA projections, AI and data-center water demand is on track to more than double to <strong>1,200 billion liters annually by 2030</strong>.</li>
+<li><strong>Siting divergence:</strong> Emerging-market hubs competing for nearshored electronics assembly, lithium/nickel refining, and regional cloud clusters increasingly face a stark binary—either embed closed-loop zero-liquid-discharge (ZLD) industrial water systems into SEZ permitting from day one, or lose anchor investors to basins with verified hydrological headroom.</li>
+</ul>
+<p>For industrial policymakers, this creates a sharp competitiveness filter. A country that attempts to attract high-tech manufacturing with tax holidays while ignoring aquifer depletion risks stranding both private factory capital and public industrial-park infrastructure.</p></section>
+<section class="report-section" id="s4"><div class="section-kicker">Section 04</div><h2>The Energy-Water Nexus: Why Scarcity Tilts Power Grids Toward Solar and Wind</h2><p>Water scarcity does not merely constrain factories directly; it reshapes the <strong>energy choices</strong> that power them. Conventional thermal power generation—coal, natural gas combined-cycle, and nuclear stations—relies heavily on freshwater withdrawals for steam condensation and cooling. Hydropower, which still provides the backbone of baseload electricity across much of Sub-Saharan Africa and Latin America, is even more exposed to continental drying and multi-year reservoir drawdown.</p>
+<p>When river temperatures rise or reservoir levels fall during heatwaves, thermal plants must derate output to stay within discharge-temperature limits, and hydroelectric dams shed gigawatts of capacity—triggering rolling blackouts across industrial zones at the exact moment cooling demand peaks. In India, South Africa, and parts of Central Asia, thermal power plants sited in high-stress basins have repeatedly suffered forced outages due to cooling-water shortages.</p>
+<p>This hydrological vulnerability reinforces the central logic of <strong>Clean Economic Convergence</strong>: <strong>solar PV and wind power require virtually zero operational cooling water</strong> (aside from periodic panel washing, which increasingly uses robotic dry-cleaning). Replacing or avoiding water-intensive coal and gas capacity with utility-scale solar, wind, and lithium-iron-phosphate (LFP) battery storage delivers a <strong>double dividend</strong>:</p>
+<ul>
+<li><strong>Direct freshwater liberation:</strong> Every gigawatt of dry solar-plus-storage installed instead of once-through or wet-tower coal power frees billions of liters of basin freshwater annually for municipal drinking water and high-value industrial processing.</li>
+<li><strong>Powering &#x27;new water&#x27; supply:</strong> Cheap daytime solar electricity directly solves the historical energy bottleneck of <strong>desalination and advanced wastewater recycling</strong>. Because reverse-osmosis desalination is fundamentally an energy-to-water conversion process, falling solar costs and membrane efficiency have driven desalination unit costs down to <strong>$0.40–$0.60 per cubic meter</strong> in leading coastal plants—making solar-coupled desalination economically viable for high-value coastal industrial zones in MENA, Chile, India, and Southern Africa.</li>
+</ul>
+<p>Rather than competing for scarce water, clean power and modern water infrastructure form a mutually reinforcing <strong>Clean Transition Economics</strong> stack.</p></section>
+<section class="report-section" id="s5"><div class="section-kicker">Section 05</div><h2>Urban Competitiveness: Non-Revenue Water, Utility Insolvency, and Industrial Parks</h2><p>Even where physical water exists within a region, <strong>broken municipal utilities turn abundance into operational scarcity</strong>. According to the <strong>International Monetary Fund&#x27;s December 2025 working paper <em>Macro-Criticality of Water Resources</strong></em>, global water-service investment sits near <strong>$165 billion per year (roughly 0.6% of global GDP)</strong>—far below the capital required to maintain aging pipe networks and expand coverage for fast-growing cities.</p>
+<p>The single most glaring symptom of municipal underinvestment is <strong>non-revenue water (NRW)</strong>—treated water lost to leaking pipes, burst mains, illegal taps, and unbilled metering before it ever reaches a paying customer:</p>
+<ul>
+<li><strong>36% average loss rate:</strong> Across utilities tracked by the IMF, an average of <strong>36% of produced water is lost as non-revenue water</strong>, imposing a direct fiscal and economic drag equivalent to <strong>0.15% of a country&#x27;s GDP</strong>.</li>
+<li><strong>Tariff traps and piped-access deficits:</strong> Because municipal tariffs are frequently frozen below cost-recovery levels for political reasons, utilities lack the cash flow to repair leaks or extend mains into informal settlements and peri-urban industrial clusters. As a result, <strong>UN and World Bank data show that only 22% of Sub-Saharan Africa&#x27;s urban population had access to piped water as of 2024</strong>.</li>
+<li><strong>The hidden industrial tax:</strong> When city utilities cannot guarantee 24/7 pressurized supply, factories and commercial estates resort to unregulated private groundwater pumping (accelerating aquifer depletion and land subsidence) or expensive private water tankers—paying effective unit prices several times higher than a well-managed utility tariff.</li>
+</ul>
+<p>This creates a clear urban-competitiveness divide. Secondary cities and industrial parks that ring-fence utility revenues, deploy acoustic leak-detection sensors and district metered areas (DMAs), and pair progressive lifeline household tariffs with cost-reflective industrial rates unlock both reliable factory uptime and creditworthy municipal balance sheets.</p></section>
+<section class="report-section" id="s6"><div class="section-kicker">Section 06</div><h2>Circular &#x27;New Water&#x27; Economics: A Five-Point Industrial Playbook for the Global South</h2><p>The fastest, lowest-regret supply of industrial water in the Global South is not a new mega-dam or inter-basin transfer canal—it is <strong>circular industrial and municipal wastewater reuse</strong>. According to the <strong>World Bank, IFC, and MIGA&#x27;s 2025 flagship report <em>Scaling Water Reuse: A Tipping Point for Municipal and Industrial Use</strong></em>, current potable and industrial water reuse stands at just <strong>53 million cubic meters per day—only 3% of global municipal freshwater withdrawals</strong>.</p>
+<p>Yet the economic inflection point has arrived. Treating municipal effluent to industrial cooling, boiler-feed, or process-grade standards typically costs far less than hauling freshwater over long distances or shutting down a plant during drought. World Bank, IFC, and MIGA project that scaling circular &quot;new water&quot; capacity at <strong>14% annually</strong>—reaching <strong>430 million m³/day (25% of municipal withdrawals) by 2040</strong>—can mobilize up to <strong>$340 billion in private and blended investment over the next 15 years</strong>.</p>
+<figure class="chart-card" id="chart-industrial_water_security_trajectory" data-chart-id="industrial_water_security_trajectory"><div class="chart-head"><h3 class="chart-title">Closed-loop reuse and solar desalination insulate factories from escalating drought costs</h3><p class="chart-sub">Illustrative Effective Industrial Water Cost Index (2026 Baseline = 100) Across a Water-Stressed Emerging-Economy SEZ (2026–2036).</p></div><div class="chart-mount" data-chart-id="industrial_water_security_trajectory"></div><div class="chart-legend" id="legend-industrial_water_security_trajectory"></div><p class="chart-source">Illustrative H Heuristics industrial water-economics trajectory informed by World Bank Continental Drying (2025; 3%–10% annual basin reserve decline), IMF NRW losses (36%), World Bank/IFC/MIGA Scaling Water Reuse (2025; 14% annual reuse growth), and leading desalination unit costs ($0.40–$0.60/m³). Not official forecasts.</p></figure>
+<p>To convert water stress from a growth ceiling into a source of durable industrial competitiveness, emerging-economy ministries, city mayors, and SEZ authorities should execute five concrete reforms:</p>
+<ol>
+<li><strong>Mandate Closed-Loop Reuse and Purple-Pipe Grids in Every New Industrial Park:</strong> Require anchor tenants in water-intensive sectors (textiles, chemicals, fabs, data centers) to co-fund centralized effluent treatment and reuse plants (CETPs) with dual &quot;purple-pipe&quot; non-potable distribution networks, targeting 70%–85% internal water recycling.</li>
+<li><strong>Use Industrial Offtake Agreements to Bankroll Municipal Wastewater Treatment:</strong> Structure long-term public-private partnerships (PPPs)—modeled on Chennai&#x27;s tertiary-treatment-for-industry plants and MENA reuse concessions—where creditworthy industrial zones sign take-or-pay contracts for reclaimed municipal wastewater, freeing fresh river water for urban households.</li>
+<li><strong>Attack the 36% Non-Revenue Water Bleed Through Performance-Based Contracts:</strong> Before building new intake reservoirs, deploy performance-based NRW reduction contracts funded by development banks, tying contractor fees to verified reductions in physical leakage and metered billing collection.</li>
+<li><strong>Integrate Basin Hydrological Stress Into Power and SEZ Siting:</strong> Align energy and industrial master plans so that high-stress basins default to dry solar-plus-storage rather than wet-cooled thermal plants, while water-intensive export industries cluster near coastal solar-desalination corridors ($0.40–$0.60/m³) or verified reuse hubs.</li>
+<li><strong>Reform Agricultural-to-Industrial Allocation via Precision Irrigation and Water Accounting:</strong> Because agriculture absorbs ~69% of freshwater withdrawals, pairing drip/sensor irrigation subsidies and satellite water accounting with transparent basin-level caps allows regions to protect rural farm livelihoods while legally reallocating verified water savings to high-value urban manufacturing.</li>
+</ol>
+<p>Water scarcity will not halt industrialization in the Global South—but it will ruthlessly sort winners from losers. Economies that treat circular water reuse, leak-free municipal pipes, and dry clean power as core industrial infrastructure will capture the next decade of global manufacturing investment; those that keep treating freshwater as free will hit a hydrological wall.</p></section>
+
+
+    
+<section class="spillover-panel" id="spillovers" aria-label="Cross-Sector Water Security Spillovers">
+  <div class="spillover-head">
+    <h2>Cross-Sector Industrial Water Security Spillover Matrix</h2>
+    <p>How circular industrial reuse, non-revenue water reduction, and dry clean power multiply gains across manufacturing FDI, grid reliability, municipal finance, and rural food security.</p>
+  </div>
+  <div class="spillover-grid">
+    <div class="spill-card">
+      <h4>Manufacturing FDI &amp; Uptime</h4>
+      <p>Verified closed-loop water supply eliminates dry-season curtailment and tanker premiums, keeping SEZs competitive for nearshored electronics, textiles, and cloud investments.</p>
+    </div>
+    <div class="spill-card">
+      <h4>Grid Stability &amp; Clean Power</h4>
+      <p>Shifting from wet-cooled thermal plants to dry solar-plus-storage prevents drought-induced power derating while liberating billions of liters of basin freshwater.</p>
+    </div>
+    <div class="spill-card">
+      <h4>Municipal Utility Solvency</h4>
+      <p>Cutting 36% non-revenue water losses (0.15% of GDP) and locking in industrial reuse offtake agreements turn insolvent city water boards into bankable infrastructure borrowers.</p>
+    </div>
+    <div class="spill-card">
+      <h4>Urban Household Access</h4>
+      <p>Shifting factories onto reclaimed 'purple-pipe' wastewater frees potable freshwater supplies to expand piped urban networks—critical where SSA coverage sits at 22%.</p>
+    </div>
+    <div class="spill-card">
+      <h4>Aquifer &amp; Subsidence Defense</h4>
+      <p>Replacing unregulated factory borehole pumping with centralized reuse and solar desalination slows groundwater depletion and mitigates destructive urban land subsidence.</p>
+    </div>
+    <div class="spill-card">
+      <h4>Rural Livelihood Buffer</h4>
+      <p>Pairing basin water accounting with precision irrigation protects smallholder farm output and cushions Sub-Saharan Africa against 600,000–900,000 annual drought-driven job losses.</p>
+    </div>
+  </div>
+</section>
+
+
+    <div class="attribution-box"><p class="attribution-note">Clean Economic Convergence (Clean Convergence) was originated by Hunter Hughes in H Heuristics Report No. 69 (November 26, 2026; DOI: 10.6084/m9.figshare.35136100). Polycrisis Resilience is a named compound concept originated by H Heuristics building on Edgar Morin&#x27;s polycrisis and C.S. Holling&#x27;s resilience. Water Security Economics, Clean Transition Economics, and Preventive Development Economics are core analytical frameworks applied in this report.</p></div>
+
+    
+<details class="refs-panel" id="references" open>
+  <summary>References &amp; Empirical Sources</summary>
+  <div class="refs-body">
+    <ol>
+      <li><strong>World Resources Institute (WRI) (2023).</strong> <em>Aqueduct 4.0: Updated Decision-Relevant Global Water Risk Indicators</em> &amp; <em>25 Countries Face Extremely High Water Stress</em> (August 2023; 25 countries / 25% of global population in extreme stress, 83% MENA &amp; 74% South Asia exposure, $70T / 31% of global GDP exposed by 2050 vs. $15T / 24% in 2010, India/Mexico/Egypt/Türkiye &gt;50% of exposed GDP, 20%–25% demand rise by 2050). <a href="https://www.wri.org/research/aqueduct-40-updated-decision-relevant-global-water-risk-indicators" target="_blank" rel="noopener">WRI Aqueduct 4.0</a> | <a href="https://www.wri.org/insights/highest-water-stressed-countries" target="_blank" rel="noopener">WRI Insights</a></li>
+      <li><strong>World Bank (2025).</strong> <em>Continental Drying: A Threat to Our Common Future</em> (2025; 324B m³/year global freshwater loss serving 280M people, median basin reserve decline 3%/yr globally and up to 10%/yr in dry regions, 600,000–900,000 drought-driven job losses/year in Sub-Saharan Africa). Washington, DC: World Bank. <a href="https://documents1.worldbank.org/curated/en/099022426153569237/pdf/P180142-ceaf73d2-ffbd-4b5e-8ab1-7d36e46554f5.pdf" target="_blank" rel="noopener">World Bank Continental Drying (PDF)</a></li>
+      <li><strong>World Bank, IFC &amp; MIGA (2025).</strong> <em>Scaling Water Reuse: A Tipping Point for Municipal and Industrial Use</em> (2025; 53M m³/day current reuse = 3% of municipal withdrawals, $340B 15-year investment opportunity, 14%/yr capacity growth to 430M m³/day or 25% share by 2040). Washington, DC: World Bank Group. <a href="https://documents1.worldbank.org/curated/en/099052025124041274/pdf/P506854-7d49fde0-2526-4bcc-8a85-2a7d1d294ee4.pdf" target="_blank" rel="noopener">World Bank / IFC / MIGA (PDF)</a></li>
+      <li><strong>International Monetary Fund (IMF) (2025).</strong> <em>Macro-Criticality of Water Resources</em> (IMF Working Paper WP/2025/251, December 2025; ~$165B/yr global water investment = 0.6% of GDP, ~36% avg. non-revenue water loss = 0.15% of GDP). Washington, DC: IMF. <a href="https://www.elibrary.imf.org/view/journals/001/2025/251/article-A001-en.xml" target="_blank" rel="noopener">IMF eLibrary (2025)</a></li>
+      <li><strong>IEA, UN, DPAM, William Blair &amp; American Century (2024–2026).</strong> <em>Global Water Scarcity, Industrial Strategy &amp; AI/Data-Center Water Demand</em> (69% agriculture / 19%–20% industry / 12% municipal withdrawals; 22% SSA urban piped water access in 2024; 560B liters AI/data-center water use in 2023 rising to 1,200B liters by 2030 per IEA; desalination costs $0.40–$0.60/m³). <a href="https://www.dpaminvestments.com/professional-end-investor/fr/fr/angle/reinventing-corporate-strategy-in-the-age-of-water-stress" target="_blank" rel="noopener">DPAM (2026)</a> | <a href="https://www.williamblair.com/-/media/downloads/eqr/2025/williamblair_tapping-into-the-world-of-water.pdf" target="_blank" rel="noopener">William Blair (2025)</a> | <a href="https://res.americancentury.com/docs/global-water-scarcity.pdf" target="_blank" rel="noopener">American Century (2024)</a></li>
+      <li><strong>Hughes, H. (2026).</strong> <em>Clean Economic Convergence</em> (H Heuristics Report No. 69, November 26, 2026; DOI: <code>10.6084/m9.figshare.35136100</code>) and <em>Polycrisis Resilience</em> analytical framework. H Heuristics Research, United States.</li>
+    </ol>
+  </div>
+</details>
+
+
+    
+<section class="metadata-panel" id="metadata" aria-label="Document Metadata">
+  <div class="metadata-head">Document Metadata</div>
+  <div class="metadata-grid">
+    <div class="meta-item"><span class="meta-key">Published</span><span class="meta-val">December 21, 2026</span></div>
+    <div class="meta-item"><span class="meta-key">Author</span><span class="meta-val">Hunter Hughes, Founder, H Heuristics</span></div>
+    <div class="meta-item"><span class="meta-key">Organization</span><span class="meta-val">H Heuristics · United States</span></div>
+    <div class="meta-item"><span class="meta-key">Category</span><span class="meta-val">Water Security Economics, Industrial Policy &amp; Clean Convergence</span></div>
+    <div class="meta-item"><span class="meta-key">Length / Reading Time</span><span class="meta-val">2,481 words · ~11 min read</span></div>
+    <div class="meta-item"><span class="meta-key">Canonical URL</span><span class="meta-val"><a href="https://digitalreports.hheuristics.com/reports/water-stress-binding-constraint-industrial-growth-manufacturing-energy-global-south/" target="_blank" rel="noopener">https://digitalreports.hheuristics.com/reports/water-stress-binding-constraint-industrial-growth-manufacturing-energy-global-south/</a></span></div>
+    <div class="meta-item"><span class="meta-key">Access / License</span><span class="meta-val">Open Access · CC BY 4.0</span></div>
+    <div class="meta-item"><span class="meta-key">Keywords</span><span class="meta-val">water stress, industrial growth, WRI Aqueduct 4.0, continental drying, industrial water reuse, non-revenue water, desalination, AI data center water, water security economics, clean economic convergence</span></div>
+    <div class="meta-item"><span class="meta-key">Last Built</span><span class="meta-val">2026-12-21 14:35</span></div>
+  </div>
+</section>
+
+  </div>
+</div>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <div class="footer-brand">H Heuristics</div>
+      <ul class="footer-links">
+        <li><a href="https://hheuristics.com" target="_blank" rel="noopener">hheuristics.com</a></li>
+        <li><a href="https://globaloutlook.hheuristics.com" target="_blank" rel="noopener">globaloutlook.hheuristics.com</a></li>
+        <li><a href="https://digitalreports.hheuristics.com" target="_blank" rel="noopener">digitalreports.hheuristics.com</a></li>
+      </ul>
+    </div>
+    <div class="footer-note">
+      H Heuristics is an independent economics and strategy research practice based in the United States. Digital reports are published for institutional clients and professional readers. Nothing herein constitutes investment advice or an offer to buy or sell any security.
+    </div>
+  </div>
+</footer>
+
+<script id="charts-data" type="application/json">{"global_water_stress_benchmarks": {"type": "bar", "title": "Water stress and utility leakage expose Global South industry while reuse sits at just 3%", "subtitle": "Key Empirical Water-Risk, Access & Infrastructure Benchmarks (% Share; WRI Aqueduct 4.0, IMF 2025, UN/World Bank 2024–2025).", "source": "Sources: WRI Aqueduct 4.0 (2023; MENA 83% & South Asia 74% population under extremely high stress, 31% of global GDP exposed by 2050), IMF Macro-Criticality of Water Resources (Dec 2025; 36% avg. non-revenue water loss), UN/World Bank (2024; 22% SSA urban piped access), World Bank/IFC/MIGA Scaling Water Reuse (2025; 3% current potable/industrial reuse share).", "yLabel": "Percentage (%)", "yUnit": "%", "bars": [{"label": "MENA Pop. in Extreme Stress", "value": 83, "color": "#7C2D12", "note": "83% of MENA population exposed to extremely high water stress annually (WRI Aqueduct 4.0)."}, {"label": "South Asia Extreme Stress", "value": 74, "color": "#9A3412", "note": "74% of South Asia's population lives under extremely high water stress (WRI Aqueduct 4.0)."}, {"label": "Avg. Utility NRW Loss", "value": 36, "color": "#B45309", "note": "Average 36% of produced municipal water is lost as non-revenue water, costing ~0.15% of GDP (IMF, Dec 2025)."}, {"label": "Global GDP Exposed (2050)", "value": 31, "color": "#0F4C5C", "note": "$70T (31% of global GDP) exposed to high water stress by 2050, up from $15T (24%) in 2010 (WRI)."}, {"label": "SSA Urban Piped Access", "value": 22, "color": "#334155", "note": "Only 22% of Sub-Saharan Africa's urban population had piped water access as of 2024 (UN / World Bank)."}, {"label": "Current Reuse Share", "value": 3, "color": "#047857", "note": "53M m³/day potable & industrial reuse = just 3% of municipal withdrawals; target 25% by 2040 (World Bank/IFC/MIGA)."}]}, "industrial_water_security_trajectory": {"type": "line", "title": "Closed-loop reuse and solar desalination insulate factories from escalating drought costs", "subtitle": "Illustrative Effective Industrial Water Cost Index (2026 Baseline = 100) Across a Water-Stressed Emerging-Economy SEZ (2026–2036).", "source": "Illustrative H Heuristics industrial water-economics trajectory informed by World Bank Continental Drying (2025; 3%–10% annual basin reserve decline), IMF NRW losses (36%), World Bank/IFC/MIGA Scaling Water Reuse (2025; 14% annual reuse growth), and leading desalination unit costs ($0.40–$0.60/m³). Not official forecasts.", "yLabel": "Effective Water Cost Index (2026 = 100)", "yUnit": "", "labels": ["2026", "2028", "2030", "2032", "2034", "2036"], "series": [{"name": "Unmanaged Freshwater + Dry-Season Tanker & Curtailment Risk", "color": "#9F1239", "values": [100, 114, 132, 154, 178, 205], "dashed": true}, {"name": "Municipal Utility Upgrade + NRW Leak Reduction Only", "color": "#B45309", "values": [100, 105, 111, 118, 125, 132]}, {"name": "Closed-Loop Industrial Reuse (75%+) + Solar-Coupled Desalination", "color": "#047857", "values": [108, 102, 96, 91, 88, 85]}]}}</script>
+
+<script>
+(function(){
+  const root = document.documentElement;
+  const toggle = document.getElementById('modeToggle');
+  const saved = localStorage.getItem('hh:mode');
+  if (saved === 'dark') root.classList.add('dark-mode');
+
+  toggle.addEventListener('click', function(){
+    root.classList.toggle('dark-mode');
+    localStorage.setItem('hh:mode', root.classList.contains('dark-mode') ? 'dark' : 'paper');
+  });
+
+  // Progress bar
+  function updateProgress(){
+    const win = window;
+    const doc = document.documentElement;
+    const top = win.pageYOffset || doc.scrollTop;
+    const height = doc.scrollHeight - doc.clientHeight;
+    const pct = height ? Math.min(100, Math.max(0, (top / height) * 100)) : 0;
+    const bar = document.getElementById('progressBar');
+    const railFill = document.getElementById('railFill');
+    const railPct = document.getElementById('railProgress');
+    if (bar) bar.style.width = pct + '%';
+    if (railFill) railFill.style.width = pct + '%';
+    if (railPct) railPct.textContent = Math.round(pct) + '%';
+  }
+  window.addEventListener('scroll', updateProgress, {passive:true});
+  window.addEventListener('resize', updateProgress);
+  updateProgress();
+
+  // Scroll spy
+  const observer = new IntersectionObserver((entries)=>{
+    entries.forEach(entry=>{
+      if (entry.isIntersecting){
+        const id = entry.target.getAttribute('id');
+        if (!id) return;
+        document.querySelectorAll('.contents-nav a').forEach(a=>{
+          a.classList.toggle('active', a.getAttribute('href') === '#'+id);
+        });
+      }
+    });
+  }, {rootMargin: '-15% 0% -60% 0%', threshold: 0});
+
+  document.querySelectorAll('.report-section').forEach(sec=>{
+    if (sec.id) observer.observe(sec);
+  });
+
+  // Mobile contents toggle
+  const head = document.getElementById('contentsHead');
+  const nav = document.getElementById('contentsNav');
+  if (head && nav){
+    head.addEventListener('click', function(){
+      const open = nav.classList.toggle('open');
+      head.classList.toggle('open', open);
+      head.setAttribute('aria-expanded', open);
+    });
+  }
+
+  // Charts — Interactive publication-grade inline SVG renderer (zero external deps)
+  const dataEl = document.getElementById('charts-data');
+  let rawCharts = {};
+  try { rawCharts = dataEl ? JSON.parse(dataEl.textContent || '{}') : {}; } catch(e){ rawCharts = {}; }
+  const chartsList = Array.isArray(rawCharts)
+    ? rawCharts
+    : Object.entries(rawCharts).map(([id, cfg]) => Object.assign({id}, cfg));
+
+  function getPalette(){
+    const s = getComputedStyle(root);
+    return {
+      primary: s.getPropertyValue('--accent').trim() || '#8B1E2D',
+      secondary: s.getPropertyValue('--accent-2').trim() || '#0F4C5C',
+      tertiary: s.getPropertyValue('--accent-3').trim() || '#B57B2B',
+      muted: s.getPropertyValue('--ink-muted').trim() || '#6E7681',
+      ink: s.getPropertyValue('--ink').trim() || '#14181F',
+      surface: s.getPropertyValue('--bg-surface').trim() || '#FFFFFF',
+      grid: s.getPropertyValue('--rule').trim() || '#D8D3C8'
+    };
+  }
+
+  function fmtVal(n, unit){
+    const d = Number.isInteger(n) ? 0 : (Math.abs(n) < 10 ? 1 : 0);
+    const str = n.toLocaleString(undefined, {minimumFractionDigits: d, maximumFractionDigits: Math.max(d, 1)});
+    if (unit === '%') return str + '%';
+    if (unit === '$') return '$' + str;
+    return unit ? str + ' ' + unit : str;
+  }
+
+  function wrapLabel(text, maxChars){
+    const words = String(text).split(/\s+/);
+    const lines = [];
+    let cur = '';
+    words.forEach(w => {
+      if ((cur + ' ' + w).trim().length > maxChars && cur){
+        lines.push(cur);
+        cur = w;
+      } else {
+        cur = (cur + ' ' + w).trim();
+      }
+    });
+    if (cur) lines.push(cur);
+    return lines.slice(0, 4);
+  }
+
+  function renderChartCard(chart, activeScenario){
+    const mount = document.querySelector('.chart-mount[data-chart-id="'+chart.id+'"]');
+    if (!mount) return;
+    const palette = getPalette();
+    const svgNS = 'http://www.w3.org/2000/svg';
+    mount.innerHTML = '';
+
+    // Tooltip
+    const tooltip = document.createElement('div');
+    tooltip.className = 'tooltip';
+    mount.appendChild(tooltip);
+
+    const series = (activeScenario && chart.scenarios && chart.scenarios[activeScenario])
+      ? chart.scenarios[activeScenario].series
+      : (chart.series || []);
+    const labels = chart.labels || chart.categories || [];
+    const unit = chart.yUnit || '';
+
+    const containerW = Math.max(320, mount.getBoundingClientRect().width || 680);
+    const width = Math.min(760, Math.max(460, containerW));
+    const height = chart.type === 'line' ? 320 : 356;
+    const pad = {top: 22, right: chart.type === 'line' ? 36 : 24, bottom: chart.type === 'line' ? 48 : 74, left: 54};
+    const innerW = width - pad.left - pad.right;
+    const innerH = height - pad.top - pad.bottom;
+
+    const svg = document.createElementNS(svgNS, 'svg');
+    svg.setAttribute('viewBox', '0 0 '+width+' '+height);
+    svg.setAttribute('preserveAspectRatio', 'xMidYMid meet');
+    svg.className = 'chart-svg';
+    svg.style.width = '100%';
+    svg.style.height = 'auto';
+    svg.style.display = 'block';
+    mount.appendChild(svg);
+
+    const g = document.createElementNS(svgNS, 'g');
+    g.setAttribute('transform', 'translate('+pad.left+','+pad.top+')');
+    svg.appendChild(g);
+
+    const showTip = (e, html) => {
+      tooltip.textContent = html;
+      tooltip.classList.add('show');
+      const r = mount.getBoundingClientRect();
+      const tx = Math.min(r.width - 140, Math.max(60, e.clientX - r.left));
+      const ty = Math.max(24, e.clientY - r.top - 12);
+      tooltip.style.left = tx + 'px';
+      tooltip.style.top = ty + 'px';
+    };
+    const hideTip = () => tooltip.classList.remove('show');
+
+    // Compute Y range
+    let allVals = [];
+    if (chart.type === 'stacked_bar'){
+      const sums = labels.map((_, i) => series.reduce((acc, s) => acc + (Number(s.values[i]) || 0), 0));
+      allVals = [0, ...sums];
+    } else {
+      series.forEach(s => (s.values || []).forEach(v => allVals.push(Number(v) || 0)));
+    }
+    const rawMin = Math.min(...allVals);
+    const rawMax = Math.max(...allVals, 1);
+    const yMin = chart.type === 'line' && rawMin > 60 ? Math.floor(rawMin * 0.9 / 10) * 10 : Math.min(0, rawMin);
+    const yMax = Math.ceil((rawMax * 1.12) / (rawMax > 20 ? 5 : 1)) * (rawMax > 20 ? 5 : 1);
+    const yScale = y => innerH - ((y - yMin) / Math.max(1e-6, yMax - yMin)) * innerH;
+
+    // Horizontal gridlines & Y ticks
+    const tickCount = 5;
+    for (let i = 0; i <= tickCount; i++){
+      const t = yMin + (yMax - yMin) * (i / tickCount);
+      const y = yScale(t);
+      const line = document.createElementNS(svgNS, 'line');
+      line.setAttribute('x1', 0); line.setAttribute('x2', innerW);
+      line.setAttribute('y1', y); line.setAttribute('y2', y);
+      line.setAttribute('stroke', i === 0 ? palette.muted : palette.grid);
+      line.setAttribute('stroke-width', i === 0 ? '1.2' : '0.8');
+      line.setAttribute('stroke-dasharray', i === 0 ? '' : '2,3');
+      g.appendChild(line);
+
+      const txt = document.createElementNS(svgNS, 'text');
+      txt.setAttribute('x', -10); txt.setAttribute('y', y + 4);
+      txt.setAttribute('text-anchor', 'end');
+      txt.setAttribute('fill', palette.muted);
+      txt.setAttribute('font-family', 'IBM Plex Mono, monospace');
+      txt.setAttribute('font-size', '10.5');
+      txt.textContent = fmtVal(Math.round(t * 10) / 10, unit);
+      g.appendChild(txt);
+    }
+
+    const fallbackColors = [palette.secondary, palette.primary, palette.tertiary, palette.muted];
+
+    if (chart.type === 'line'){
+      const xStep = labels.length > 1 ? innerW / (labels.length - 1) : innerW;
+      const xScale = i => i * xStep;
+
+      labels.forEach((lab, i) => {
+        const tx = xScale(i);
+        const txt = document.createElementNS(svgNS, 'text');
+        txt.setAttribute('x', tx); txt.setAttribute('y', innerH + 22);
+        txt.setAttribute('text-anchor', 'middle');
+        txt.setAttribute('fill', palette.muted);
+        txt.setAttribute('font-family', 'IBM Plex Mono, monospace');
+        txt.setAttribute('font-size', '10.5');
+        txt.textContent = lab;
+        g.appendChild(txt);
+      });
+
+      series.forEach((s, si) => {
+        const color = s.color || fallbackColors[si % fallbackColors.length];
+        const vals = s.values || [];
+        let d = '';
+        vals.forEach((v, i) => {
+          d += (i === 0 ? 'M' : 'L') + xScale(i).toFixed(1) + ' ' + yScale(v).toFixed(1) + ' ';
+        });
+        const path = document.createElementNS(svgNS, 'path');
+        path.setAttribute('d', d);
+        path.setAttribute('fill', 'none');
+        path.setAttribute('stroke', color);
+        path.setAttribute('stroke-width', s.dashed ? '2' : '2.6');
+        if (s.dashed) path.setAttribute('stroke-dasharray', '6,4');
+        path.setAttribute('stroke-linecap', 'round');
+        path.setAttribute('stroke-linejoin', 'round');
+        g.appendChild(path);
+
+        vals.forEach((v, i) => {
+          const cx = xScale(i), cy = yScale(v);
+          const circle = document.createElementNS(svgNS, 'circle');
+          circle.setAttribute('cx', cx); circle.setAttribute('cy', cy);
+          circle.setAttribute('r', '4');
+          circle.setAttribute('fill', color);
+          circle.setAttribute('stroke', palette.surface);
+          circle.setAttribute('stroke-width', '1.6');
+          circle.style.cursor = 'pointer';
+          circle.addEventListener('mouseenter', e => {
+            circle.setAttribute('r', '6');
+            showTip(e, s.name + ' (' + labels[i] + '): ' + fmtVal(v, unit));
+          });
+          circle.addEventListener('mousemove', e => showTip(e, s.name + ' (' + labels[i] + '): ' + fmtVal(v, unit)));
+          circle.addEventListener('mouseleave', () => { circle.setAttribute('r', '4'); hideTip(); });
+          g.appendChild(circle);
+        });
+      });
+    } else if (chart.type === 'stacked_bar'){
+      const slotW = innerW / Math.max(1, labels.length);
+      const bw = Math.min(72, slotW * 0.56);
+      const bottoms = labels.map(() => 0);
+
+      series.forEach((s, si) => {
+        const color = s.color || fallbackColors[si % fallbackColors.length];
+        (s.values || []).forEach((v, i) => {
+          const val = Number(v) || 0;
+          if (val <= 0) return;
+          const x = i * slotW + (slotW - bw) / 2;
+          const yTop = yScale(bottoms[i] + val);
+          const yBot = yScale(bottoms[i]);
+          const h = Math.max(0, yBot - yTop);
+          const rect = document.createElementNS(svgNS, 'rect');
+          rect.setAttribute('x', x); rect.setAttribute('y', yTop);
+          rect.setAttribute('width', bw); rect.setAttribute('height', h);
+          rect.setAttribute('fill', color);
+          rect.setAttribute('rx', '1');
+          rect.style.cursor = 'pointer';
+          rect.addEventListener('mouseenter', e => {
+            rect.setAttribute('opacity', '0.85');
+            showTip(e, labels[i] + ' · ' + s.name + ': ' + fmtVal(val, unit));
+          });
+          rect.addEventListener('mousemove', e => showTip(e, labels[i] + ' · ' + s.name + ': ' + fmtVal(val, unit)));
+          rect.addEventListener('mouseleave', () => { rect.setAttribute('opacity', '1'); hideTip(); });
+          g.appendChild(rect);
+          bottoms[i] += val;
+        });
+      });
+
+      labels.forEach((lab, i) => {
+        const cx = i * slotW + slotW / 2;
+        const tot = document.createElementNS(svgNS, 'text');
+        tot.setAttribute('x', cx); tot.setAttribute('y', yScale(bottoms[i]) - 7);
+        tot.setAttribute('text-anchor', 'middle');
+        tot.setAttribute('fill', palette.ink);
+        tot.setAttribute('font-family', 'IBM Plex Mono, monospace');
+        tot.setAttribute('font-size', '11');
+        tot.setAttribute('font-weight', '600');
+        tot.textContent = fmtVal(Math.round(bottoms[i] * 10) / 10, unit);
+        g.appendChild(tot);
+
+        wrapLabel(lab, 16).forEach((ln, li) => {
+          const t = document.createElementNS(svgNS, 'text');
+          t.setAttribute('x', cx); t.setAttribute('y', innerH + 18 + li * 13);
+          t.setAttribute('text-anchor', 'middle');
+          t.setAttribute('fill', palette.muted);
+          t.setAttribute('font-family', 'Inter, sans-serif');
+          t.setAttribute('font-size', '10.5');
+          t.textContent = ln;
+          g.appendChild(t);
+        });
+      });
+    } else if (chart.type === 'bar'){
+      const slotW = innerW / Math.max(1, labels.length);
+      const groupW = Math.min(82, slotW * 0.68);
+      const bw = groupW / Math.max(1, series.length);
+
+      series.forEach((s, si) => {
+        const color = s.color || fallbackColors[si % fallbackColors.length];
+        (s.values || []).forEach((v, i) => {
+          const val = Number(v) || 0;
+          const x = i * slotW + (slotW - groupW) / 2 + si * bw + 1;
+          const yTop = yScale(val);
+          const h = Math.max(0, yScale(0) - yTop);
+          const rect = document.createElementNS(svgNS, 'rect');
+          rect.setAttribute('x', x); rect.setAttribute('y', yTop);
+          rect.setAttribute('width', Math.max(6, bw - 2)); rect.setAttribute('height', h);
+          rect.setAttribute('fill', color);
+          rect.setAttribute('rx', '1');
+          rect.style.cursor = 'pointer';
+          rect.addEventListener('mouseenter', e => {
+            rect.setAttribute('opacity', '0.85');
+            showTip(e, labels[i] + ' · ' + s.name + ': ' + fmtVal(val, unit));
+          });
+          rect.addEventListener('mousemove', e => showTip(e, labels[i] + ' · ' + s.name + ': ' + fmtVal(val, unit)));
+          rect.addEventListener('mouseleave', () => { rect.setAttribute('opacity', '1'); hideTip(); });
+          g.appendChild(rect);
+
+          const vl = document.createElementNS(svgNS, 'text');
+          vl.setAttribute('x', x + Math.max(6, bw - 2) / 2); vl.setAttribute('y', yTop - 5);
+          vl.setAttribute('text-anchor', 'middle');
+          vl.setAttribute('fill', palette.ink);
+          vl.setAttribute('font-family', 'IBM Plex Mono, monospace');
+          vl.setAttribute('font-size', '9.5');
+          vl.textContent = fmtVal(val, unit);
+          g.appendChild(vl);
+        });
+      });
+
+      labels.forEach((lab, i) => {
+        const cx = i * slotW + slotW / 2;
+        wrapLabel(lab, 17).forEach((ln, li) => {
+          const t = document.createElementNS(svgNS, 'text');
+          t.setAttribute('x', cx); t.setAttribute('y', innerH + 18 + li * 13);
+          t.setAttribute('text-anchor', 'middle');
+          t.setAttribute('fill', palette.muted);
+          t.setAttribute('font-family', 'Inter, sans-serif');
+          t.setAttribute('font-size', '10.2');
+          t.textContent = ln;
+          g.appendChild(t);
+        });
+      });
+    }
+
+    // Legend below SVG inside mount
+    const card = mount.closest('.chart-card');
+    const legendEl = card ? card.querySelector('.chart-legend') : null;
+    if (legendEl){
+      legendEl.innerHTML = series.map((s, si) => {
+        const c = s.color || fallbackColors[si % fallbackColors.length];
+        return '<span class="legend-item"><span class="legend-dot" style="background:' + c + '"></span>' + s.name + '</span>';
+      }).join('');
+    }
+  }
+
+  function renderAllCharts(){
+    chartsList.forEach(chart => {
+      const card = document.querySelector('.chart-card[data-chart-id="'+chart.id+'"]');
+      const activeBtn = card ? card.querySelector('.scenario-btn.active') : null;
+      const scenarioKey = activeBtn ? activeBtn.getAttribute('data-scenario') : '';
+      renderChartCard(chart, scenarioKey === 'all' ? '' : scenarioKey);
+    });
+  }
+
+  // Wire scenario buttons on cards
+  document.querySelectorAll('.chart-card .scenario-btn').forEach(btn => {
+    btn.addEventListener('click', function(){
+      const card = this.closest('.chart-card');
+      if (!card) return;
+      card.querySelectorAll('.scenario-btn').forEach(b => b.classList.remove('active'));
+      this.classList.add('active');
+      const id = card.getAttribute('data-chart-id');
+      const chart = chartsList.find(c => c.id === id);
+      const key = this.getAttribute('data-scenario');
+      if (chart) renderChartCard(chart, key === 'all' ? '' : key);
+    });
+  });
+
+  renderAllCharts();
+  let resizeTimer;
+  window.addEventListener('resize', () => {
+    clearTimeout(resizeTimer);
+    resizeTimer = setTimeout(renderAllCharts, 180);
+  });
+})();
+</script>
+</body>
+</html>
