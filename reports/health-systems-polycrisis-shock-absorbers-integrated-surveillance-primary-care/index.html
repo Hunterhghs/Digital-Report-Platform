@@ -1,0 +1,1596 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Health Systems as Polycrisis Shock Absorbers | H Heuristics Digital Reports</title>
+<meta name="description" content="Low-income primary care clinics were designed around siloed, donor-driven vertical programs—separate reporting lines for malaria, maternal health, immunization, and tuberculosis—leaving frontline nurses blind when heatwaves, wildfire or urban PM2.5 smog, vector-borne outbreaks, and forced displacement collide simultaneously. Between 2026 and 2050, climate-induced health cases in low- and middle-income countries are projected to reach up to 5.2 billion, carrying economic costs of up to $20.8 trillion (1.3% of GDP), with Sub-Saharan Africa bearing 71% of cases (SEforALL / OPM, 2025). Meanwhile, air pollution kills 7 million people annually (WHO), dengue transmission potential has surged 48.5% (Lancet Countdown 2025), and 117.8 million people remain forcibly displaced (UNHCR, 2026). Turning primary care into a true polycrisis shock absorber requires replacing vertical data silos with integrated multi-hazard surveillance, solar-powered clinic cooling, and continental early-warning architectures led by institutions like Africa CDC.">
+<meta name="author" content="Hunter Hughes, Founder, H Heuristics">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;700&family=Inter:wght@400;500;600;700;800&family=Source+Serif+4:ital,opsz,wght@0,18..72,400;0,18..72,500;0,18..72,600;0,18..72,700;1,18..72,400&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg-paper: #FAF8F4;
+  --bg-surface: #FFFFFF;
+  --bg-tint: #F2EFE9;
+  --ink: #14181F;
+  --ink-secondary: #4A5568;
+  --ink-muted: #6E7681;
+  --rule: #D8D3C8;
+  --accent: #8B1E2D;
+  --accent-2: #0F4C5C;
+  --accent-3: #B57B2B;
+  --accent-soft: #F6ECEE;
+  --radius: 4px;
+  --shadow: 0 1px 3px rgba(20,24,31,0.06), 0 1px 2px rgba(20,24,31,0.04);
+  --shadow-lg: 0 8px 24px rgba(20,24,31,0.08);
+  --max-width: 1200px;
+  --rail-width: 240px;
+  --reading-measure: 68ch;
+  --top-strip: 4px;
+}
+
+html { box-sizing: border-box; height: 100%; }
+*, *::before, *::after { box-sizing: inherit; }
+
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg-paper);
+  color: var(--ink);
+  font-family: "Source Serif 4", Georgia, "Times New Roman", Times, serif;
+  font-size: 17px;
+  line-height: 1.72;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+:root.dark-mode, body.dark-mode {
+  --bg-paper: #0B0C0F;
+  --bg-surface: #111318;
+  --bg-tint: #181A20;
+  --ink: #F2EFE9;
+  --ink-secondary: #B9BFC9;
+  --ink-muted: #8A909A;
+  --rule: #2A2D35;
+  --accent: #C46A7A;
+  --accent-2: #5FA8B8;
+  --accent-3: #D9A45E;
+  --accent-soft: #2A1A20;
+}
+
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+/* Top strip */
+.top-strip {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  height: var(--top-strip);
+  background: var(--accent);
+  z-index: 1000;
+}
+
+/* Header */
+.site-header {
+  position: sticky;
+  top: var(--top-strip);
+  z-index: 900;
+  background: var(--bg-surface);
+  border-bottom: 1px solid var(--rule);
+}
+
+.header-inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 10px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.brand {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ink);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.brand-mark {
+  width: 16px; height: 16px;
+  background: var(--accent);
+  border-radius: 2px;
+}
+
+.report-meta {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ink-secondary);
+  white-space: nowrap;
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.reading-pill {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-secondary);
+  padding: 4px 10px;
+  border: 1px solid var(--rule);
+  border-radius: 999px;
+  background: var(--bg-surface);
+}
+
+.btn-print {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-secondary);
+  padding: 4px 10px;
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  background: var(--bg-surface);
+  cursor: pointer;
+}
+.btn-print:hover { border-color: var(--ink); color: var(--ink); }
+
+.mode-toggle {
+  width: 32px; height: 32px;
+  border: 1px solid var(--rule);
+  border-radius: 50%;
+  background: var(--bg-surface);
+  cursor: pointer;
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0;
+}
+.mode-toggle svg { width: 14px; height: 14px; fill: var(--ink-secondary); }
+
+.progress-wrap {
+  position: relative;
+  height: 3px;
+  background: var(--rule);
+  width: 100%;
+}
+.progress-bar {
+  position: absolute;
+  top: 0; left: 0;
+  height: 100%;
+  background: var(--accent);
+  width: 0%;
+  transform-origin: left;
+}
+
+/* Hero */
+.hero {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 56px 20px 40px;
+}
+
+.eyebrow {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin: 0 0 6px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.report-id {
+  font-family: IBM Plex Mono, monospace;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--ink-secondary);
+  background: var(--bg-tint);
+  padding: 2px 8px;
+  border-radius: 3px;
+  border: 1px solid var(--rule);
+}
+
+h1 {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: clamp(30px, 5vw, 44px);
+  font-weight: 700;
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+  margin: 10px 0 14px;
+}
+
+.subtitle {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: clamp(18px, 2.5vw, 24px);
+  font-style: italic;
+  font-weight: 500;
+  line-height: 1.4;
+  color: var(--ink-secondary);
+  margin: 0 0 18px;
+}
+
+.dek {
+  font-size: 18px;
+  line-height: 1.55;
+  color: var(--ink-secondary);
+  margin: 0 0 22px;
+  max-width: var(--reading-measure);
+}
+
+.hero-meta {
+  display: flex;
+  align-items: baseline;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+
+.author-line {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ink);
+  letter-spacing: 0.02em;
+}
+
+.date-line, .doi-badge {
+  font-family: IBM Plex Mono, monospace;
+  font-size: 11px;
+  color: var(--ink-muted);
+}
+
+.doi-badge {
+  font-weight: 700;
+  color: var(--accent-2);
+  border: 1px solid var(--rule);
+  padding: 2px 8px;
+  border-radius: 3px;
+  background: var(--bg-surface);
+}
+
+.keywords {
+  margin-top: 16px;
+  padding-top: 16px;
+  border-top: 1px solid var(--rule);
+}
+
+.keywords-label {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  display: block;
+  margin-bottom: 6px;
+}
+
+.keyword-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  list-style: none;
+  margin: 0; padding: 0;
+}
+
+.keyword-list li {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-secondary);
+  border: 1px solid var(--rule);
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: var(--bg-surface);
+}
+
+.hero-rule {
+  border: none;
+  border-top: 1px solid var(--rule);
+  margin: 28px 0;
+}
+
+/* Intro Band (KPI Strip + Takeaways aligned with Hero & Shell) */
+.intro-band {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* KPI Strip */
+.kpi-strip {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin-bottom: 32px;
+}
+
+.kpi-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  padding: 18px 16px;
+}
+
+.kpi-label {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  display: block;
+  margin-bottom: 6px;
+}
+
+.kpi-value {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 1.1;
+  color: var(--ink);
+  letter-spacing: -0.02em;
+  display: block;
+}
+
+.kpi-unit {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--ink-secondary);
+  display: block;
+  margin-top: 2px;
+}
+
+.kpi-source {
+  font-family: IBM Plex Mono, monospace;
+  font-size: 9px;
+  color: var(--ink-muted);
+  margin-top: 8px;
+  line-height: 1.4;
+}
+
+/* Takeaways */
+.takeaways {
+  background: var(--bg-surface);
+  border: 1px solid var(--rule);
+  border-left: 4px solid var(--accent);
+  border-radius: 0 var(--radius) var(--radius) 0;
+  padding: 24px;
+  margin-bottom: 32px;
+}
+
+.takeaways-head {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin: 0 0 16px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.takeaways-list {
+  list-style: none;
+  margin: 0; padding: 0;
+  counter-reset: takeaway;
+}
+
+.takeaways-list li {
+  counter-increment: takeaway;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--rule);
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+}
+
+.takeaways-list li:last-child { border-bottom: none; }
+
+.takeaway-num {
+  font-family: IBM Plex Mono, monospace;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--ink-muted);
+  min-width: 20px;
+}
+
+.takeaway-text {
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--ink-secondary);
+}
+
+/* Layout */
+.shell {
+  max-width: 1360px;
+  margin: 0 auto;
+  padding: 0 24px 80px;
+  display: grid;
+  grid-template-columns: var(--rail-width) minmax(0, 760px) var(--rail-width);
+  justify-content: center;
+  gap: 36px;
+  align-items: start;
+}
+
+@media (max-width: 1180px) {
+  .shell {
+    max-width: var(--max-width);
+    grid-template-columns: var(--rail-width) minmax(0, 1fr);
+  }
+}
+
+.main {
+  min-width: 0;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.prose {
+  max-width: var(--reading-measure);
+}
+
+.full-bleed {
+  max-width: 100%;
+}
+
+/* Rail */
+.contents-rail {
+  position: sticky;
+  top: calc(var(--top-strip) + 90px);
+  height: fit-content;
+}
+
+.contents-head {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  margin: 0 0 14px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--rule);
+}
+
+.contents-nav {
+  list-style: none; margin: 0; padding: 0;
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.contents-nav li { margin-bottom: 8px; }
+.contents-nav a {
+  color: var(--ink-secondary);
+  text-decoration: none;
+  border-left: 2px solid transparent;
+  padding-left: 8px;
+  display: block;
+}
+.contents-nav a:hover { color: var(--ink); }
+.contents-nav a.active {
+  color: var(--accent);
+  border-left-color: var(--accent);
+  font-weight: 600;
+}
+
+.contents-foot {
+  margin-top: 24px;
+  padding-top: 16px;
+  border-top: 1px solid var(--rule);
+}
+
+.progress-pill {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent);
+  display: block;
+  margin-bottom: 6px;
+}
+
+.progress-meter {
+  height: 6px;
+  background: var(--rule);
+  border-radius: 3px;
+  overflow: hidden;
+}
+.progress-fill {
+  height: 100%;
+  background: var(--accent);
+  width: 0%;
+}
+
+/* Sections */
+.report-section {
+  margin-bottom: 56px;
+  scroll-margin-top: 110px;
+}
+
+.section-head {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.section-kicker {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+}
+
+h2 {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: clamp(24px, 3vw, 32px);
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+  margin: 0;
+}
+
+h3 {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 19px;
+  font-weight: 600;
+  line-height: 1.35;
+  color: var(--ink);
+  margin: 26px 0 10px;
+}
+
+p { margin: 0 0 18px; }
+p:last-child { margin-bottom: 0; }
+
+.drop-cap::first-letter {
+  float: left;
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 52px;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--accent);
+  padding: 4px 10px 2px 0;
+  margin-right: 8px;
+}
+
+/* Pull quote */
+.pull-quote {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 22px;
+  font-style: italic;
+  font-weight: 500;
+  line-height: 1.4;
+  color: var(--ink);
+  border-left: 3px solid var(--accent);
+  padding-left: 18px;
+  margin: 30px 0;
+  max-width: var(--reading-measure);
+}
+
+.pull-quote cite {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-style: normal;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  display: block;
+  margin-top: 8px;
+}
+
+/* Callout */
+.callout {
+  background: var(--bg-tint);
+  border: 1px solid var(--rule);
+  border-left: 4px solid var(--accent-2);
+  border-radius: var(--radius);
+  padding: 18px 22px;
+  margin: 28px 0;
+  font-size: 15px;
+  line-height: 1.55;
+  color: var(--ink-secondary);
+}
+
+/* Tables */
+.data-table-wrap {
+  overflow-x: auto;
+  margin: 24px 0;
+}
+
+.data-table {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 13px;
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.data-table th {
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  font-size: 10px;
+  color: var(--ink-muted);
+  padding: 10px 12px;
+  border-bottom: 2px solid var(--ink);
+  background: var(--bg-tint);
+}
+
+.data-table td {
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--rule);
+  color: var(--ink);
+}
+
+.data-table tr:nth-child(even) td { background: var(--bg-paper); }
+.data-table tr:hover td { background: var(--accent-soft); }
+
+.tnum { font-variant-numeric: tabular-nums; }
+
+/* Charts */
+.chart-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  padding: 22px;
+  margin: 30px 0;
+  page-break-inside: avoid;
+}
+
+.chart-head {
+  margin-bottom: 14px;
+}
+
+.chart-title {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--ink);
+  margin: 0 0 4px;
+}
+
+.chart-sub {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 12px;
+  color: var(--ink-secondary);
+  margin: 0;
+}
+
+.chart-scenarios {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 14px;
+  flex-wrap: wrap;
+}
+
+.scenario-btn {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-secondary);
+  background: var(--bg-surface);
+  border: 1px solid var(--rule);
+  border-radius: 999px;
+  padding: 4px 12px;
+  cursor: pointer;
+}
+.scenario-btn.active {
+  background: var(--accent);
+  color: #fff;
+  border-color: var(--accent);
+}
+.scenario-btn:hover:not(.active) { border-color: var(--ink); color: var(--ink); }
+
+.chart-mount {
+  position: relative;
+  width: 100%;
+  min-height: 320px;
+  margin-bottom: 10px;
+}
+
+.chart-svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+  font-family: IBM Plex Mono, monospace;
+}
+
+.chart-source {
+  font-family: IBM Plex Mono, monospace;
+  font-size: 10px;
+  color: var(--ink-muted);
+  line-height: 1.5;
+}
+
+.chart-legend {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 10px;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  color: var(--ink-secondary);
+}
+
+.legend-dot {
+  width: 8px; height: 8px;
+  border-radius: 50%;
+}
+
+.tooltip {
+  position: absolute;
+  pointer-events: none;
+  font-family: IBM Plex Mono, monospace;
+  font-size: 11px;
+  background: rgba(20,24,31,0.9);
+  color: #fff;
+  padding: 6px 10px;
+  border-radius: 4px;
+  border: 1px solid rgba(255,255,255,0.2);
+  white-space: nowrap;
+  opacity: 0;
+  transition: opacity 0.15s;
+  z-index: 50;
+  transform: translate(-50%, -100%);
+}
+.tooltip.show { opacity: 1; }
+
+/* Spillover */
+.spillover-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin: 28px 0;
+}
+@media (max-width: 720px) {
+  .spillover-grid { grid-template-columns: 1fr; }
+}
+
+.spill-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  padding: 18px;
+  page-break-inside: avoid;
+}
+
+.spill-order {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  display: block;
+  margin-bottom: 8px;
+}
+
+.spill-card h4 {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 16px;
+  font-weight: 600;
+  margin: 0 0 8px;
+  color: var(--ink);
+}
+
+.spill-card p {
+  font-size: 14px;
+  margin: 0;
+  color: var(--ink-secondary);
+}
+
+/* Attribution */
+.attribution-box {
+  background: var(--bg-tint);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  padding: 20px 24px;
+  margin: 36px 0;
+  font-family: IBM Plex Mono, monospace;
+  font-size: 11px;
+  line-height: 1.7;
+  color: var(--ink-muted);
+}
+
+/* Details */
+details.methodology, details.references {
+  background: var(--bg-surface);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  margin: 24px 0;
+  page-break-inside: avoid;
+}
+
+details summary {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 16px 20px;
+  cursor: pointer;
+  list-style: none;
+  color: var(--ink);
+  border-bottom: 1px solid var(--rule);
+  outline: none;
+}
+
+details[open] summary { border-bottom-color: transparent; border-radius: var(--radius) var(--radius) 0 0; }
+
+details summary::-webkit-details-marker { display: none; }
+
+details .inner {
+  padding: 18px 20px;
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--ink-secondary);
+}
+
+details .inner p { margin: 0 0 12px; }
+details .inner p:last-child { margin-bottom: 0; }
+
+/* Page Metadata Panel */
+.metadata-panel {
+  background: var(--bg-surface);
+  border: 1px solid var(--rule);
+  border-top: 3px solid var(--accent-2);
+  border-radius: var(--radius);
+  margin: 28px 0 8px;
+  padding: 20px 24px;
+  page-break-inside: avoid;
+}
+.metadata-head {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent-2);
+  margin-bottom: 14px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--rule);
+}
+.metadata-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 12px 20px;
+}
+.meta-item {
+  font-family: 'IBM Plex Mono', ui-monospace, monospace;
+  font-size: 11px;
+  line-height: 1.5;
+}
+.meta-key {
+  display: block;
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  margin-bottom: 2px;
+}
+.meta-val {
+  color: var(--ink);
+  word-break: break-word;
+}
+.meta-val a { color: var(--accent-2); text-decoration: none; border-bottom: 1px dotted var(--rule); }
+.meta-val a:hover { border-bottom-color: var(--accent-2); }
+
+/* Footer */
+.site-footer {
+  border-top: 1px solid var(--rule);
+  margin-top: 60px;
+  padding: 36px 20px;
+}
+
+.footer-inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 12px;
+  color: var(--ink-secondary);
+}
+
+.footer-brand {
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ink);
+  margin-bottom: 10px;
+  font-size: 13px;
+}
+
+.footer-links { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
+.footer-links a { color: var(--ink-secondary); }
+.footer-links a:hover { color: var(--accent); text-decoration: underline; }
+
+.footer-note {
+  grid-column: 1 / -1;
+  margin-top: 22px;
+  padding-top: 22px;
+  border-top: 1px solid var(--rule);
+  font-size: 10px;
+  color: var(--ink-muted);
+  line-height: 1.6;
+}
+
+/* Mobile */
+@media (max-width: 960px) {
+  .shell {
+    grid-template-columns: 1fr;
+  }
+  .contents-rail { position: static; top: auto; }
+  .contents-nav { display: none; border-top: 1px solid var(--rule); padding-top: 10px; margin-top: 14px; }
+  .contents-nav.open { display: block; }
+  .contents-head {
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .contents-head::after {
+    content: "▾";
+    font-size: 10px;
+    color: var(--ink-muted);
+  }
+  .contents-head.open::after { content: "▴"; }
+  .hero { padding-top: 40px; }
+  .kpi-strip { grid-template-columns: 1fr; }
+  .footer-inner { grid-template-columns: 1fr; }
+}
+
+/* Print */
+@media print {
+  body { background: #fff; color: #000; font-size: 11.5pt; line-height: 1.5; }
+  .top-strip, .site-header, .progress-wrap, .mode-toggle, .btn-print, .contents-rail, .site-footer, .scenario-btn, details summary::after { display: none !important; }
+  .site-header { position: static; border: none; }
+  .hero { padding: 20px 0; }
+  a { color: #000; text-decoration: none; }
+  .report-section { page-break-inside: avoid; margin-bottom: 30px; }
+  .chart-card, .callout, .takeaways, .data-table-wrap, .spill-card, details { page-break-inside: avoid; }
+  h1, h2, h3 { page-break-after: avoid; }
+  .shell { grid-template-columns: 1fr; padding: 0; }
+  .main { max-width: 100%; }
+  .progress-pill, .contents-foot { display: none; }
+}
+</style>
+<link rel="canonical" href="https://digitalreports.hheuristics.com/reports/health-systems-polycrisis-shock-absorbers-integrated-surveillance-primary-care/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Health Systems as Polycrisis Shock Absorbers | H Heuristics Digital Reports">
+<meta property="og:description" content="Low-income primary care clinics were designed around siloed, donor-driven vertical programs—separate reporting lines for malaria, maternal health, immunization, and tuberculosis—leaving frontline nurses blind when heatwaves, wildfire or urban PM2.5 smog, vector-borne outbreaks, and forced displacement collide simultaneously. Between 2026 and 2050, climate-induced health cases in low- and middle-income countries are projected to reach up to 5.2 billion, carrying economic costs of up to $20.8 trillion (1.3% of GDP), with Sub-Saharan Africa bearing 71% of cases (SEforALL / OPM, 2025). Meanwhile, air pollution kills 7 million people annually (WHO), dengue transmission potential has surged 48.5% (Lancet Countdown 2025), and 117.8 million people remain forcibly displaced (UNHCR, 2026). Turning primary care into a true polycrisis shock absorber requires replacing vertical data silos with integrated multi-hazard surveillance, solar-powered clinic cooling, and continental early-warning architectures led by institutions like Africa CDC.">
+<meta property="og:url" content="https://digitalreports.hheuristics.com/reports/health-systems-polycrisis-shock-absorbers-integrated-surveillance-primary-care/">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Report", "headline": "Health Systems as Polycrisis Shock Absorbers", "alternativeHeadline": "Integrating Heat, Disease, Pollution, and Displacement Surveillance in Low-Income Primary Care", "description": "Low-income primary care clinics were designed around siloed, donor-driven vertical programs—separate reporting lines for malaria, maternal health, immunization, and tuberculosis—leaving frontline nurses blind when heatwaves, wildfire or urban PM2.5 smog, vector-borne outbreaks, and forced displacement collide simultaneously. Between 2026 and 2050, climate-induced health cases in low- and middle-income countries are projected to reach up to 5.2 billion, carrying economic costs of up to $20.8 trillion (1.3% of GDP), with Sub-Saharan Africa bearing 71% of cases (SEforALL / OPM, 2025). Meanwhile, air pollution kills 7 million people annually (WHO), dengue transmission potential has surged 48.5% (Lancet Countdown 2025), and 117.8 million people remain forcibly displaced (UNHCR, 2026). Turning primary care into a true polycrisis shock absorber requires replacing vertical data silos with integrated multi-hazard surveillance, solar-powered clinic cooling, and continental early-warning architectures led by institutions like Africa CDC.", "datePublished": "2026-12-20", "dateModified": "2026-12-20", "author": {"@type": "Person", "name": "Hunter Hughes"}, "publisher": {"@type": "Organization", "name": "H Heuristics", "url": "https://hheuristics.com"}, "url": "https://digitalreports.hheuristics.com/reports/health-systems-polycrisis-shock-absorbers-integrated-surveillance-primary-care/", "keywords": "climate-resilient health systems, integrated disease surveillance, primary health care, Lancet Countdown 2025, Africa CDC, WHO climate health, heat and air pollution surveillance, displacement health, human exposure economics, polycrisis resilience", "license": "https://creativecommons.org/licenses/by/4.0/"}</script>
+</head>
+<body>
+<div class="top-strip"></div>
+
+<header class="site-header">
+  <div class="header-inner">
+    <div class="brand">
+      <span class="brand-mark"></span>
+      H HEURISTICS | DIGITAL REPORTS
+    </div>
+    <div class="report-meta">
+      December 21, 2026
+    </div>
+    <div class="header-actions">
+      <span class="reading-pill">8 min read &nbsp;·&nbsp; 1,908 words</span>
+      <button class="mode-toggle" aria-label="Toggle reading mode" id="modeToggle" title="Toggle paper/dark mode">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c-4.97 0-9 4.03-9 9s4.03 9 9 9 9-4.03 9-9-4.03-9-9-9zm0 16c-3.87 0-7-3.13-7-7s3.13-7 7-7 7 3.13 7 7-3.13 7-7 7z"/></svg>
+      </button>
+    </div>
+  </div>
+  <div class="progress-wrap"><div class="progress-bar" id="progressBar"></div></div>
+</header>
+
+<main class="hero">
+  <p class="eyebrow">Public Health, Surveillance &amp; Polycrisis Resilience</p>
+  <h1>Health Systems as Polycrisis Shock Absorbers</h1>
+  <p class="subtitle">Integrating Heat, Disease, Pollution, and Displacement Surveillance in Low-Income Primary Care</p>
+  <p class="dek">Low-income primary care clinics were designed around siloed, donor-driven vertical programs—separate reporting lines for malaria, maternal health, immunization, and tuberculosis—leaving frontline nurses blind when heatwaves, wildfire or urban PM2.5 smog, vector-borne outbreaks, and forced displacement collide simultaneously. Between 2026 and 2050, climate-induced health cases in low- and middle-income countries are projected to reach up to 5.2 billion, carrying economic costs of up to $20.8 trillion (1.3% of GDP), with Sub-Saharan Africa bearing 71% of cases (SEforALL / OPM, 2025). Meanwhile, air pollution kills 7 million people annually (WHO), dengue transmission potential has surged 48.5% (Lancet Countdown 2025), and 117.8 million people remain forcibly displaced (UNHCR, 2026). Turning primary care into a true polycrisis shock absorber requires replacing vertical data silos with integrated multi-hazard surveillance, solar-powered clinic cooling, and continental early-warning architectures led by institutions like Africa CDC.</p>
+  <div class="hero-meta">
+    <span class="author-line">Hunter Hughes, Founder, H Heuristics</span>
+    <span class="date-line">December 21, 2026</span>
+    
+  </div>
+  <div class="keywords">
+    <span class="keywords-label">Keywords</span>
+    <ul class="keyword-list"><li>climate-resilient health systems</li><li>integrated disease surveillance</li><li>primary health care</li><li>Lancet Countdown 2025</li><li>Africa CDC</li><li>WHO climate health</li><li>heat and air pollution surveillance</li><li>displacement health</li><li>human exposure economics</li><li>polycrisis resilience</li></ul>
+  </div>
+  <hr class="hero-rule">
+</main>
+
+<div class="intro-band">
+<section class="kpi-strip" aria-label="At a Glance"><div class="kpi-card"><span class="kpi-label">Projected LMIC Cases</span><span class="kpi-value">5.2B</span><span class="kpi-unit">climate cases (2026–50)</span><div class="kpi-source">Associated economic cost up to $20.8 trillion (1.3% of GDP), with Sub-Saharan Africa accounting for 71% of cases (SEforALL / OPM, 2025).</div></div><div class="kpi-card"><span class="kpi-label">Air Pollution Mortality</span><span class="kpi-value">7.0M</span><span class="kpi-unit">premature deaths / yr</span><div class="kpi-source">Combined household and ambient air pollution; integrated climate-health action could save 2 million lives annually (WHO, 2024–2026).</div></div><div class="kpi-card"><span class="kpi-label">Unpowered Health Care</span><span class="kpi-value">~1.0B</span><span class="kpi-unit">people served (LMIC)</span><div class="kpi-source">Served by primary facilities with unreliable or zero electricity—crippling vaccine cold chains, oxygen, and cooling during heatwaves (WHO).</div></div><div class="kpi-card"><span class="kpi-label">Forcibly Displaced</span><span class="kpi-value">117.8M</span><span class="kpi-unit">1 in 70 globally (end-2025)</span><div class="kpi-source">Includes 68.7M internally displaced people (58%) and 35.6M refugees facing acute waterborne and vector-borne risks (UNHCR, 2026).</div></div></section>
+
+<section class="takeaways" aria-label="Executive Takeaways"><div class="takeaways-head">Executive Takeaways</div><ol class="takeaways-list"><li><span class="takeaway-num">01</span><span class="takeaway-text">Compounding environmental and displacement shocks are overwhelming siloed clinics: between 2026 and 2050, LMICs face up to 5.2 billion climate-induced health cases costing up to $20.8 trillion (71% in Sub-Saharan Africa; SEforALL, 2025), layered atop 7 million annual air-pollution deaths (WHO) and 117.8 million forcibly displaced people—1 in 70 globally (UNHCR, 2026).</span></li><li><span class="takeaway-num">02</span><span class="takeaway-text">Vector-borne and thermal hazards are accelerating in tandem: the 2025 Lancet Countdown documents a 48.5% surge in dengue transmission potential, a 17.68% expansion in highland malaria suitability above 1,500 meters, 364 million additional people exposed to tick-borne disease zones, 9% higher global night-time sleep loss, and a 68% rise in heat-related deaths among vulnerable populations.</span></li><li><span class="takeaway-num">03</span><span class="takeaway-text">Frontline primary care cannot absorb surges without energy and cooling resilience: nearly 1 billion people in low- and lower-middle-income countries rely on healthcare facilities with unreliable or zero electricity (WHO)—leaving clinics dark during 16-hour heatwave blackouts precisely when heatstroke, asthma, and dehydration admissions spike.</span></li><li><span class="takeaway-num">04</span><span class="takeaway-text">Integrated multi-hazard surveillance turns clinics from passive wards into early-warning shock absorbers: Africa CDC&#x27;s 2025 expansion of functional Public Health Emergency Operations Centres (PHEOCs) to 32 countries—unifying digital disease surveillance, One Health, and cross-border alerts—provides a scalable blueprint for fusing heat, air-quality, outbreak, and displacement telemetry at the primary-care tier.</span></li></ol></section>
+</div>
+
+<div class="shell">
+  <aside class="contents-rail">
+    <div class="contents-head" id="contentsHead" role="button" tabindex="0" aria-expanded="false" aria-controls="contentsNav">
+      Contents
+      <span class="progress-pill" id="railProgress">0%</span>
+    </div>
+    <ul class="contents-nav" id="contentsNav"><li><a href="#s1"><span class="toc-num">01</span> The End of Single-Hazard Public Health: Why Vertical Silos Break Under Polycrisis</a></li>
+<li><a href="#s2"><span class="toc-num">02</span> Four Converging Stressors: Heat, Vector Expansion, Toxic Air, and Forced Displacement</a></li>
+<li><a href="#s3"><span class="toc-num">03</span> The Clinic Energy Blind Spot: Powering Frontline Facilities for Compound Surges</a></li>
+<li><a href="#s4"><span class="toc-num">04</span> Integrated Multi-Hazard Surveillance: Fusing Climate, Air, Disease, and Mobility Data</a></li>
+<li><a href="#s5"><span class="toc-num">05</span> Continental and Local Execution: Lessons From Africa CDC PHEOCs and District Primary Care</a></li>
+<li><a href="#s6"><span class="toc-num">06</span> A Five-Point Policy Playbook for Shock-Absorbing Primary Health Infrastructure</a></li>
+<li><a href="#spillovers"><span class="toc-num">A1</span> Spillover Matrix</a></li>
+<li><a href="#attribution"><span class="toc-num">A2</span> Attribution &amp; Sources</a></li></ul>
+    <div class="contents-foot">
+      <div class="progress-meter"><div class="progress-fill" id="railFill"></div></div>
+    </div>
+  </aside>
+
+  <div class="main">
+    <section class="report-section" id="s1"><div class="section-kicker">Section 01</div><h2>The End of Single-Hazard Public Health: Why Vertical Silos Break Under Polycrisis</h2><p class="drop-cap">For decades, global health financing in low-income countries followed a <strong>vertical disease-silo architecture</strong>. Dedicated donor funds built parallel supply chains, standalone reporting forms, and separate laboratory pipelines for malaria, HIV, tuberculosis, and routine childhood immunization. While vertical programs delivered historic mortality gains against individual pathogens, they left district primary care clinics structurally unprepared for <strong>compounding polycrisis shocks</strong>—where an extreme heatwave, severe urban or wildfire air pollution, a flood-triggered cholera or dengue surge, and an influx of displaced families arrive in the same week.</p>
+<p>The macroeconomic stakes are immense. According to <strong>SEforALL and Oxford Policy Management (February 2025)</strong>, between <strong>2026 and 2050</strong> the cumulative burden of climate-induced health cases in low- and middle-income countries is projected to reach up to <strong>5.2 billion cases</strong>, inflicting up to <strong>$20.8 trillion in economic losses (1.3% of GDP)</strong>—with <strong>Sub-Saharan Africa accounting for 71% of cases</strong>. When frontline clinics buckle under overlapping admissions, routine antenatal care, chronic hypertension treatment, and childhood vaccinations collapse alongside emergency triage, inflicting permanent losses on <strong>Biological &amp; Cognitive Capital</strong>.</p>
+<p>Protecting development trajectories requires reframing primary health care from a reactive treatment outpost into a <strong>multi-hazard shock absorber</strong>—anchored in unified surveillance that links meteorological, environmental, epidemiological, and population-mobility signals before hospital wards overflow.</p>
+<blockquote class="pull-quote">Pathogens, heatwaves, PM2.5 plumes, and displacement do not arrive in separate donor silos—and primary health systems that track them separately will always discover compound crises two weeks too late.</blockquote></section>
+<section class="report-section" id="s2"><div class="section-kicker">Section 02</div><h2>Four Converging Stressors: Heat, Vector Expansion, Toxic Air, and Forced Displacement</h2><p>Frontline clinics across the Global South are confronting four interacting exposure vectors that amplify one another physiologically and operationally:</p>
+<ol>
+<li><strong>Thermal Stress &amp; Heat Mortality:</strong> The <strong>10th Annual Lancet Countdown Report (2025)</strong> documents a <strong>68% surge in heat-related deaths</strong> among vulnerable populations alongside a <strong>9% global increase in night-time sleep loss</strong> driven by warmer nights—eroding cardiovascular recovery, maternal health, and outdoor labor productivity. Without aggressive mitigation and adaptation, global heat deaths are projected to rise <strong>370%</strong>.</li>
+<li><strong>Expanding Vector-Borne Frontiers:</strong> Shifting temperature and rainfall patterns have pushed <strong>dengue transmission potential up 48.5%</strong> globally, expanded <strong>highland malaria suitability above 1,500 meters by 17.68%</strong> (comparing 2016–25 against 1981–90), and added <strong>364 million people</strong> to areas climatically suitable for tick-borne disease (<strong>Lancet Countdown 2025</strong>).</li>
+<li><strong>Chronic &amp; Episodic Air Pollution:</strong> Combined household and ambient <strong>air pollution causes 7 million premature deaths every year</strong> (<strong>WHO, December 2026</strong>). Crucially, extreme heat and stagnant urban smog or wildfire smoke act synergistically—spiking acute asthma, COPD, and ischemic cardiac admissions simultaneously.</li>
+<li><strong>Protracted Forced Displacement:</strong> According to <strong>UNHCR&#x27;s Global Trends Report 2025 (June 2026)</strong>, <strong>117.8 million people</strong> were forcibly displaced worldwide at the end of 2025 (<strong>1 in 70 people globally</strong>), including <strong>68.7 million internally displaced people (58%)</strong> and <strong>35.6 million refugees</strong>, alongside <strong>14.7 million returns</strong> often to fragile, under-serviced districts. Overcrowded settlements and disrupted water sanitation turn localized displacement into rapid amplifiers of cholera, measles, and acute respiratory infections.</li>
+</ol>
+<figure class="chart-card" id="chart-polycrisis_health_pressures_2025" data-chart-id="polycrisis_health_pressures_2025"><div class="chart-head"><h3 class="chart-title">Heat mortality, dengue potential, and highland malaria suitability are surging simultaneously</h3><p class="chart-sub">Documented Climate-Driven Health Risk Increases Reported in the Lancet Countdown (% Change vs. Historical Baseline).</p></div><div class="chart-mount" data-chart-id="polycrisis_health_pressures_2025"></div><div class="chart-legend" id="legend-polycrisis_health_pressures_2025"></div><p class="chart-source">Lancet Countdown on Health and Climate Change (10th Annual Report, 2025 &amp; Data Explorer): heat-related deaths in vulnerable populations (+68%), dengue transmission potential (+48.5%), highland malaria suitability above 1,500m (+17.68%, 2016–25 vs. 1981–90), and global night-time sleep loss (+9%).</p></figure>
+<p>Together, these four stressors expose the core insight of <strong>Human Exposure Economics</strong>: health-system shocks are rarely single-pathogen anomalies—they are predictable collisions of environmental hazard, air quality, and human mobility.</p></section>
+<section class="report-section" id="s3"><div class="section-kicker">Section 03</div><h2>The Clinic Energy Blind Spot: Powering Frontline Facilities for Compound Surges</h2><p>Even the sharpest disease-surveillance dashboard fails if the primary care facility receiving the alert loses power and cooling the moment a shock arrives. Yet <strong>nearly 1 billion people in low- and lower-middle-income countries</strong> are served by healthcare facilities with <strong>unreliable electricity or no electricity access at all</strong> (<strong>WHO et al. / SEforALL, 2025</strong>).</p>
+<p>This energy deficit creates a lethal feedback loop during climate extremes. During <strong>Pakistan&#x27;s 2024 heatwave</strong>, power outages stretched up to <strong>16 hours per day</strong> precisely as heatstroke and dehydration patients flooded emergency clinics—shutting down fans, air conditioning, laboratory refrigeration, oxygen concentrators, and electronic health records at the exact hour of peak demand (SEforALL, February 2025). Storms and floods compound the vulnerability by severing centralized distribution feeders and diesel-generator fuel roads simultaneously.</p>
+<p>Building a shock-absorbing primary care tier therefore requires pairing surveillance upgrades with <strong>solar-plus-battery (BESS) clinic microgrids</strong>, passive thermal cooling, and solar direct-drive vaccine cold chains. Unlike diesel generators that stall during fuel-price spikes or road washouts, modular solar-BESS kits keep clinic lighting, maternity wards, lab diagnostics, and digital reporting terminals online continuously through multi-day grid blackouts.</p></section>
+<section class="report-section" id="s4"><div class="section-kicker">Section 04</div><h2>Integrated Multi-Hazard Surveillance: Fusing Climate, Air, Disease, and Mobility Data</h2><p>In a siloed system, a district health officer learns about a dengue or cholera surge only when paper tallies from rural health posts arrive weeks later—while meteorological heat warnings sit unread in the agriculture ministry and air-quality spikes go unmeasured entirely. <strong>Integrated Multi-Hazard Surveillance</strong> fuses four low-cost data streams into a single district-level operational picture:</p>
+<ul>
+<li><strong>Syndromic &amp; Event-Based Primary Care Reporting:</strong> Mobile-first digital forms (such as DHIS2 modules) allow community health workers and clinic nurses to log daily syndromic clusters—acute watery diarrhea, febrile illness, heat exhaustion, and acute respiratory distress—in real time rather than monthly paper summaries.</li>
+<li><strong>Hydrometeorological &amp; Heat-Index Feeds:</strong> Automated ingestion of 7-to-14-day heatwave, flood, and rainfall anomaly forecasts triggers pre-positioning of oral rehydration salts (ORS), intravenous fluids, rapid diagnostic tests (RDTs), and cooling-center staffing <em>before</em> admissions climb.</li>
+<li><strong>Low-Cost PM2.5 Air-Quality Sensors:</strong> Deploying affordable optical particulate monitors at district hospitals and urban clinics links ambient smoke or dust episodes directly to respiratory surge protocols and public SMS alerts for pregnant women, asthmatics, and elderly residents.</li>
+<li><strong>Displacement &amp; Catchment Mobility Registries:</strong> Coordinating with local municipalities and humanitarian agencies to track sudden population arrivals in peri-urban settlements ensures clinic medicine allocations, mobile vaccination teams, and water-chlorination supplies scale immediately with shifting headcounts.</li>
+</ul>
+<figure class="chart-card" id="chart-integrated_vs_siloed_surveillance_response" data-chart-id="integrated_vs_siloed_surveillance_response"><div class="chart-head"><h3 class="chart-title">Integrated multi-hazard surveillance and solar-powered clinics flatten peak compound-shock surges</h3><p class="chart-sub">Illustrative District Primary-Care Clinic Surge Load (Normal Weekly Capacity = 100) During a Compound Heatwave, PM2.5 Smog, and Vector/Waterborne Event.</p></div><div class="chart-mount" data-chart-id="integrated_vs_siloed_surveillance_response"></div><div class="chart-legend" id="legend-integrated_vs_siloed_surveillance_response"></div><p class="chart-source">Illustrative H Heuristics health-system shock model informed by WHO Operational Framework for Climate-Resilient Health Systems, Africa CDC 2025 PHEOC expansion (32 countries), SEforALL (2025) clinic energy-resilience findings, and Lancet Countdown 2025. Not official forecasts.</p></figure>
+<p>As the modeled clinic-load curve demonstrates, moving from siloed reactive triage to integrated multi-hazard surveillance—paired with solar-powered frontline readiness—flattens peak admission surges, prevents essential-service collapse, and accelerates return to normal primary-care operations.</p></section>
+<section class="report-section" id="s5"><div class="section-kicker">Section 05</div><h2>Continental and Local Execution: Lessons From Africa CDC PHEOCs and District Primary Care</h2><p>Integrated surveillance is no longer theoretical—it is scaling across low-income regions. In its <strong>2025 Annual Report (<em>From Mandate to Public Health Impact</em>, March 2026)</strong>, <strong>Africa CDC</strong> documented a decisive institutional maturation: supporting all <strong>55 African Union Member States</strong>, mobilizing over <strong>$151 million</strong> in direct resources at a record <strong>95% budget execution rate</strong>, and expanding functional <strong>Public Health Emergency Operations Centres (PHEOCs) to 32 countries</strong>.</p>
+<p>Crucially, Africa CDC&#x27;s Surveillance and Disease Intelligence architecture explicitly bridges traditional silos—unifying <strong>Digital Disease Surveillance</strong>, <strong>Cross-Border Surveillance</strong>, <strong>Mortality Surveillance</strong>, <strong>Antimicrobial Resistance Control</strong>, and a trans-disciplinary <strong>One Health Programme</strong> linking human, animal, and environmental risks. When national PHEOCs connect downward to district primary care clinics and community health workers—and outward to meteorological agencies—outbreak detection compresses from weeks to days.</p>
+<p>The health and fiscal payoff is substantial: <strong>WHO</strong> estimates that coordinated climate-health action and clean-air preparedness can <strong>save 2 million lives per year</strong> while slashing emergency hospitalization outlays. Embedding climate-resilient surveillance into routine primary care rather than standing up temporary emergency NGOs ensures every dollar invested strengthens everyday maternal, pediatric, and chronic care even in calm seasons.</p></section>
+<section class="report-section" id="s6"><div class="section-kicker">Section 06</div><h2>A Five-Point Policy Playbook for Shock-Absorbing Primary Health Infrastructure</h2><p>To convert primary health care across low- and middle-income countries into a durable frontline buffer for <strong>Polycrisis Resilience</strong> and <strong>Clean Economic Convergence</strong>, health ministries, finance authorities, and global health donors should execute five coordinated reforms:</p>
+<ol>
+<li><strong>Unify Vertical Disease Reporting Into One Mobile-First Multi-Hazard Platform:</strong> Consolidate malaria, cholera, dengue, respiratory, and heat-illness reporting onto interoperable national health information systems (e.g., DHIS2) integrated with national meteorological and air-quality feeds—ending fragmented donor-specific paper forms.</li>
+<li><strong>Electrify and Cool Frontline Primary Care Clinics With Solar-BESS Microgrids:</strong> Target the ~1 billion people served by energy-deficit facilities by bundling modular solar-plus-battery systems, passive thermal retrofits, and solar cold chains into standard primary-care capital budgets and multilateral climate-health grants.</li>
+<li><strong>Establish Pre-Positioned Surge Protocols Tied to Forecast Triggers:</strong> Pre-authorize district health directors to release buffer stocks of ORS, rapid tests, inhalers, and mobile outreach stipends automatically when 7-day heat, flood, PM2.5, or displacement thresholds trigger—mirroring anticipatory social protection.</li>
+<li><strong>Embed Displacement-Responsive Surge Financing Into National Health Budgets:</strong> Replace slow ad hoc humanitarian appeals with portable primary-care capitation grants that automatically follow displaced populations into host-community clinics and secondary cities, preventing overburdened local facilities from turning away vulnerable families.</li>
+<li><strong>Train and Protect Community Health Workers as Multi-Hazard Sentinels:</strong> Equip frontline nurses and community health workers with smartphone triage protocols for heatstroke, vector outbreaks, and smoke exposure, backed by heat-safe clinic scheduling and hazard-pay surge protections.</li>
+</ol>
+<p>When primary care clinics can see converging heat, pollution, disease, and displacement shocks coming—and keep their lights, cooling, and supply lines running through the peak—health systems stop being the first casualty of polycrisis and become the anchor that keeps communities and economies standing.</p></section>
+
+
+    
+<section class="spillover-panel" id="spillovers" aria-label="Cross-Sector Resilient Health System Spillovers">
+  <div class="spillover-head">
+    <h2>Cross-Sector Resilient Primary Care Spillover Matrix</h2>
+    <p>How integrated multi-hazard surveillance and solar-powered clinics protect workforce productivity, maternal-child development, fiscal space, and social stability.</p>
+  </div>
+  <div class="spillover-grid">
+    <div class="spill-card">
+      <h4>Labor Productivity &amp; Earnings</h4>
+      <p>Early heat-and-smog alerts paired with rapid primary-care triage curb lost workdays and protect outdoor agricultural, construction, and informal urban workers.</p>
+    </div>
+    <div class="spill-card">
+      <h4>Maternal &amp; Pediatric Continuity</h4>
+      <p>Solar-powered lighting, cold chains, and non-disrupted triage keep safe childbirth and childhood immunization running uninterrupted through storms and heatwaves.</p>
+    </div>
+    <div class="spill-card">
+      <h4>Containment of Cross-Border Outbreaks</h4>
+      <p>Africa CDC PHEOCs and mobile syndromic alerts detect cholera, dengue, and hemorrhagic fevers days earlier—preventing costly regional trade and travel shutdowns.</p>
+    </div>
+    <div class="spill-card">
+      <h4>Host-Community Social Cohesion</h4>
+      <p>Portable displacement-responsive clinic financing ensures host towns can absorb newly arrived families without crowding out local residents' access to care.</p>
+    </div>
+    <div class="spill-card">
+      <h4>Clean Energy &amp; Cooling Co-Benefits</h4>
+      <p>Solar-BESS clinic microgrids cut diesel generator pollution and fuel bills while anchoring community cooling centers during extreme urban heat events.</p>
+    </div>
+    <div class="spill-card">
+      <h4>Lower Emergency Hospital Costs</h4>
+      <p>Intercepting heatstroke, asthma, and dehydration at the primary-care tier avoids expensive ICU admissions and curbs the projected $20.8 trillion LMIC climate-health toll.</p>
+    </div>
+  </div>
+</section>
+
+
+    <div class="attribution-box"><p class="attribution-note">Clean Economic Convergence (Clean Convergence) was originated by Hunter Hughes in H Heuristics Report No. 69 (November 26, 2026; DOI: 10.6084/m9.figshare.35136100). Polycrisis Resilience is a named compound concept originated by H Heuristics building on Edgar Morin&#x27;s polycrisis and C.S. Holling&#x27;s resilience. Human Exposure Economics, Biological &amp; Cognitive Capital Economics, and Preventive Development Economics are core analytical frameworks applied in this report.</p></div>
+
+    
+<details class="refs-panel" id="references" open>
+  <summary>References &amp; Empirical Sources</summary>
+  <div class="refs-body">
+    <ol>
+      <li><strong>The Lancet Countdown (2025).</strong> <em>The 2025 Report of the Lancet Countdown on Health and Climate Change</em> (10th Annual Report &amp; Data Explorer: +48.5% dengue potential, +17.68% highland malaria suitability &gt;1,500m, +364M tick-borne exposure, +9% sleep loss, +68% vulnerable heat mortality). <a href="https://data.lancetcountdown.org/data-explorer/1.3.1-vector-borne-diseases" target="_blank" rel="noopener">data.lancetcountdown.org</a> | <a href="https://sustainablehealthcare.org.uk/the-lancet-countdown-2025-report-is-out-here-is-cshs-take-on-it/" target="_blank" rel="noopener">Lancet Countdown 2025 Summary</a></li>
+      <li><strong>Sustainable Energy for All (SEforALL) &amp; Oxford Policy Management (2025).</strong> <em>Climate Resilience and Powering Healthcare in the Global South</em> (February 2025; ~1B served by energy-deficit facilities; 5.2B LMIC climate health cases &amp; $20.8T economic cost 2026–2050; 71% in SSA; Pakistan 16-hr heatwave blackouts). <a href="https://www.seforall.org/system/files/2025-02/SEforALL-phc-climate-resilience-study.pdf" target="_blank" rel="noopener">SEforALL-phc-climate-resilience-study.pdf</a></li>
+      <li><strong>World Health Organization (2024–2026).</strong> <em>Climate Change and Health</em> (7 million annual premature deaths from air pollution; 2 million lives/year saved via climate-health action; Operational Framework for Building Climate-Resilient and Low-Carbon Health Systems). Geneva: WHO. <a href="https://www.who.int/health-topics/climate-change" target="_blank" rel="noopener">who.int/health-topics/climate-change</a></li>
+      <li><strong>Africa Centres for Disease Control and Prevention (Africa CDC) (2026).</strong> <em>Annual Report 2025: From Mandate to Public Health Impact</em> (March 2026; 55 AU Member States, &gt;$151M mobilized, 95% execution, 32 countries with functional PHEOCs; Digital Disease Surveillance &amp; One Health). Addis Ababa: Africa CDC. <a href="https://africacdc.org/wp-content/uploads/2026/03/Annual-report-2025-1.pdf" target="_blank" rel="noopener">Africa CDC Annual Report 2025</a></li>
+      <li><strong>UNHCR (2026).</strong> <em>Global Trends: Forced Displacement in 2025</em> (June 2026; 117.8 million forcibly displaced—1 in 70 globally; 68.7 million IDPs; 35.6 million refugees; 14.7 million returns). Geneva: UNHCR. <a href="https://www.unhcr.org/sites/default/files/2026-06/global-trends-report-2025.pdf" target="_blank" rel="noopener">global-trends-report-2025.pdf</a></li>
+      <li><strong>Hughes, H. (2026).</strong> <em>Clean Economic Convergence</em> (H Heuristics Report No. 69, November 26, 2026; DOI: <code>10.6084/m9.figshare.35136100</code>) and <em>Polycrisis Resilience</em> analytical framework. H Heuristics Research, United States.</li>
+    </ol>
+  </div>
+</details>
+
+
+    
+<section class="metadata-panel" id="metadata" aria-label="Document Metadata">
+  <div class="metadata-head">Document Metadata</div>
+  <div class="metadata-grid">
+    <div class="meta-item"><span class="meta-key">Published</span><span class="meta-val">December 21, 2026</span></div>
+    <div class="meta-item"><span class="meta-key">Author</span><span class="meta-val">Hunter Hughes, Founder, H Heuristics</span></div>
+    <div class="meta-item"><span class="meta-key">Organization</span><span class="meta-val">H Heuristics · United States</span></div>
+    <div class="meta-item"><span class="meta-key">Category</span><span class="meta-val">Public Health, Surveillance &amp; Polycrisis Resilience</span></div>
+    <div class="meta-item"><span class="meta-key">Length / Reading Time</span><span class="meta-val">1,908 words · ~8 min read</span></div>
+    <div class="meta-item"><span class="meta-key">Canonical URL</span><span class="meta-val"><a href="https://digitalreports.hheuristics.com/reports/health-systems-polycrisis-shock-absorbers-integrated-surveillance-primary-care/" target="_blank" rel="noopener">https://digitalreports.hheuristics.com/reports/health-systems-polycrisis-shock-absorbers-integrated-surveillance-primary-care/</a></span></div>
+    <div class="meta-item"><span class="meta-key">Access / License</span><span class="meta-val">Open Access · CC BY 4.0</span></div>
+    <div class="meta-item"><span class="meta-key">Keywords</span><span class="meta-val">climate-resilient health systems, integrated disease surveillance, primary health care, Lancet Countdown 2025, Africa CDC, WHO climate health, heat and air pollution surveillance, displacement health, human exposure economics, polycrisis resilience</span></div>
+    <div class="meta-item"><span class="meta-key">Last Built</span><span class="meta-val">2026-12-21 14:09</span></div>
+  </div>
+</section>
+
+  </div>
+</div>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <div class="footer-brand">H Heuristics</div>
+      <ul class="footer-links">
+        <li><a href="https://hheuristics.com" target="_blank" rel="noopener">hheuristics.com</a></li>
+        <li><a href="https://globaloutlook.hheuristics.com" target="_blank" rel="noopener">globaloutlook.hheuristics.com</a></li>
+        <li><a href="https://digitalreports.hheuristics.com" target="_blank" rel="noopener">digitalreports.hheuristics.com</a></li>
+      </ul>
+    </div>
+    <div class="footer-note">
+      H Heuristics is an independent economics and strategy research practice based in the United States. Digital reports are published for institutional clients and professional readers. Nothing herein constitutes investment advice or an offer to buy or sell any security.
+    </div>
+  </div>
+</footer>
+
+<script id="charts-data" type="application/json">{"polycrisis_health_pressures_2025": {"type": "bar", "title": "Heat mortality, dengue potential, and highland malaria suitability are surging simultaneously", "subtitle": "Documented Climate-Driven Health Risk Increases Reported in the Lancet Countdown (% Change vs. Historical Baseline).", "source": "Lancet Countdown on Health and Climate Change (10th Annual Report, 2025 & Data Explorer): heat-related deaths in vulnerable populations (+68%), dengue transmission potential (+48.5%), highland malaria suitability above 1,500m (+17.68%, 2016–25 vs. 1981–90), and global night-time sleep loss (+9%).", "yLabel": "Risk / Exposure Increase (%)", "yUnit": "%", "labels": ["Vulnerable Heat Mortality", "Dengue Transmission Potential", "Highland Malaria (>1,500m)", "Global Night-Time Sleep Loss"], "series": [{"name": "Documented Surge (% Increase)", "color": "#5B21B6", "values": [68.0, 48.5, 17.7, 9.0]}]}, "integrated_vs_siloed_surveillance_response": {"type": "line", "title": "Integrated multi-hazard surveillance and solar-powered clinics flatten peak compound-shock surges", "subtitle": "Illustrative District Primary-Care Clinic Surge Load (Normal Weekly Capacity = 100) During a Compound Heatwave, PM2.5 Smog, and Vector/Waterborne Event.", "source": "Illustrative H Heuristics health-system shock model informed by WHO Operational Framework for Climate-Resilient Health Systems, Africa CDC 2025 PHEOC expansion (32 countries), SEforALL (2025) clinic energy-resilience findings, and Lancet Countdown 2025. Not official forecasts.", "yLabel": "Clinic Surge Load Index (Cap = 100)", "yUnit": "", "labels": ["Wk 1 (Forecast)", "Wk 2 (Onset)", "Wk 3 (Peak)", "Wk 4 (Aftermath)", "Wk 6 (Recovery)", "Wk 8 (Normal)"], "series": [{"name": "Siloed Vertical Programs + Unpowered Clinics (Reactive Triage)", "color": "#9F1239", "values": [100, 138, 192, 168, 128, 110], "dashed": true}, {"name": "Integrated Multi-Hazard Surveillance + Solar-BESS Primary Care", "color": "#5B21B6", "values": [100, 114, 132, 118, 104, 100]}]}}</script>
+
+<script>
+(function(){
+  const root = document.documentElement;
+  const toggle = document.getElementById('modeToggle');
+  const saved = localStorage.getItem('hh:mode');
+  if (saved === 'dark') root.classList.add('dark-mode');
+
+  toggle.addEventListener('click', function(){
+    root.classList.toggle('dark-mode');
+    localStorage.setItem('hh:mode', root.classList.contains('dark-mode') ? 'dark' : 'paper');
+  });
+
+  // Progress bar
+  function updateProgress(){
+    const win = window;
+    const doc = document.documentElement;
+    const top = win.pageYOffset || doc.scrollTop;
+    const height = doc.scrollHeight - doc.clientHeight;
+    const pct = height ? Math.min(100, Math.max(0, (top / height) * 100)) : 0;
+    const bar = document.getElementById('progressBar');
+    const railFill = document.getElementById('railFill');
+    const railPct = document.getElementById('railProgress');
+    if (bar) bar.style.width = pct + '%';
+    if (railFill) railFill.style.width = pct + '%';
+    if (railPct) railPct.textContent = Math.round(pct) + '%';
+  }
+  window.addEventListener('scroll', updateProgress, {passive:true});
+  window.addEventListener('resize', updateProgress);
+  updateProgress();
+
+  // Scroll spy
+  const observer = new IntersectionObserver((entries)=>{
+    entries.forEach(entry=>{
+      if (entry.isIntersecting){
+        const id = entry.target.getAttribute('id');
+        if (!id) return;
+        document.querySelectorAll('.contents-nav a').forEach(a=>{
+          a.classList.toggle('active', a.getAttribute('href') === '#'+id);
+        });
+      }
+    });
+  }, {rootMargin: '-15% 0% -60% 0%', threshold: 0});
+
+  document.querySelectorAll('.report-section').forEach(sec=>{
+    if (sec.id) observer.observe(sec);
+  });
+
+  // Mobile contents toggle
+  const head = document.getElementById('contentsHead');
+  const nav = document.getElementById('contentsNav');
+  if (head && nav){
+    head.addEventListener('click', function(){
+      const open = nav.classList.toggle('open');
+      head.classList.toggle('open', open);
+      head.setAttribute('aria-expanded', open);
+    });
+  }
+
+  // Charts — Interactive publication-grade inline SVG renderer (zero external deps)
+  const dataEl = document.getElementById('charts-data');
+  let rawCharts = {};
+  try { rawCharts = dataEl ? JSON.parse(dataEl.textContent || '{}') : {}; } catch(e){ rawCharts = {}; }
+  const chartsList = Array.isArray(rawCharts)
+    ? rawCharts
+    : Object.entries(rawCharts).map(([id, cfg]) => Object.assign({id}, cfg));
+
+  function getPalette(){
+    const s = getComputedStyle(root);
+    return {
+      primary: s.getPropertyValue('--accent').trim() || '#8B1E2D',
+      secondary: s.getPropertyValue('--accent-2').trim() || '#0F4C5C',
+      tertiary: s.getPropertyValue('--accent-3').trim() || '#B57B2B',
+      muted: s.getPropertyValue('--ink-muted').trim() || '#6E7681',
+      ink: s.getPropertyValue('--ink').trim() || '#14181F',
+      surface: s.getPropertyValue('--bg-surface').trim() || '#FFFFFF',
+      grid: s.getPropertyValue('--rule').trim() || '#D8D3C8'
+    };
+  }
+
+  function fmtVal(n, unit){
+    const d = Number.isInteger(n) ? 0 : (Math.abs(n) < 10 ? 1 : 0);
+    const str = n.toLocaleString(undefined, {minimumFractionDigits: d, maximumFractionDigits: Math.max(d, 1)});
+    if (unit === '%') return str + '%';
+    if (unit === '$') return '$' + str;
+    return unit ? str + ' ' + unit : str;
+  }
+
+  function wrapLabel(text, maxChars){
+    const words = String(text).split(/\s+/);
+    const lines = [];
+    let cur = '';
+    words.forEach(w => {
+      if ((cur + ' ' + w).trim().length > maxChars && cur){
+        lines.push(cur);
+        cur = w;
+      } else {
+        cur = (cur + ' ' + w).trim();
+      }
+    });
+    if (cur) lines.push(cur);
+    return lines.slice(0, 4);
+  }
+
+  function renderChartCard(chart, activeScenario){
+    const mount = document.querySelector('.chart-mount[data-chart-id="'+chart.id+'"]');
+    if (!mount) return;
+    const palette = getPalette();
+    const svgNS = 'http://www.w3.org/2000/svg';
+    mount.innerHTML = '';
+
+    // Tooltip
+    const tooltip = document.createElement('div');
+    tooltip.className = 'tooltip';
+    mount.appendChild(tooltip);
+
+    const series = (activeScenario && chart.scenarios && chart.scenarios[activeScenario])
+      ? chart.scenarios[activeScenario].series
+      : (chart.series || []);
+    const labels = chart.labels || chart.categories || [];
+    const unit = chart.yUnit || '';
+
+    const containerW = Math.max(320, mount.getBoundingClientRect().width || 680);
+    const width = Math.min(760, Math.max(460, containerW));
+    const height = chart.type === 'line' ? 320 : 356;
+    const pad = {top: 22, right: chart.type === 'line' ? 36 : 24, bottom: chart.type === 'line' ? 48 : 74, left: 54};
+    const innerW = width - pad.left - pad.right;
+    const innerH = height - pad.top - pad.bottom;
+
+    const svg = document.createElementNS(svgNS, 'svg');
+    svg.setAttribute('viewBox', '0 0 '+width+' '+height);
+    svg.setAttribute('preserveAspectRatio', 'xMidYMid meet');
+    svg.className = 'chart-svg';
+    svg.style.width = '100%';
+    svg.style.height = 'auto';
+    svg.style.display = 'block';
+    mount.appendChild(svg);
+
+    const g = document.createElementNS(svgNS, 'g');
+    g.setAttribute('transform', 'translate('+pad.left+','+pad.top+')');
+    svg.appendChild(g);
+
+    const showTip = (e, html) => {
+      tooltip.textContent = html;
+      tooltip.classList.add('show');
+      const r = mount.getBoundingClientRect();
+      const tx = Math.min(r.width - 140, Math.max(60, e.clientX - r.left));
+      const ty = Math.max(24, e.clientY - r.top - 12);
+      tooltip.style.left = tx + 'px';
+      tooltip.style.top = ty + 'px';
+    };
+    const hideTip = () => tooltip.classList.remove('show');
+
+    // Compute Y range
+    let allVals = [];
+    if (chart.type === 'stacked_bar'){
+      const sums = labels.map((_, i) => series.reduce((acc, s) => acc + (Number(s.values[i]) || 0), 0));
+      allVals = [0, ...sums];
+    } else {
+      series.forEach(s => (s.values || []).forEach(v => allVals.push(Number(v) || 0)));
+    }
+    const rawMin = Math.min(...allVals);
+    const rawMax = Math.max(...allVals, 1);
+    const yMin = chart.type === 'line' && rawMin > 60 ? Math.floor(rawMin * 0.9 / 10) * 10 : Math.min(0, rawMin);
+    const yMax = Math.ceil((rawMax * 1.12) / (rawMax > 20 ? 5 : 1)) * (rawMax > 20 ? 5 : 1);
+    const yScale = y => innerH - ((y - yMin) / Math.max(1e-6, yMax - yMin)) * innerH;
+
+    // Horizontal gridlines & Y ticks
+    const tickCount = 5;
+    for (let i = 0; i <= tickCount; i++){
+      const t = yMin + (yMax - yMin) * (i / tickCount);
+      const y = yScale(t);
+      const line = document.createElementNS(svgNS, 'line');
+      line.setAttribute('x1', 0); line.setAttribute('x2', innerW);
+      line.setAttribute('y1', y); line.setAttribute('y2', y);
+      line.setAttribute('stroke', i === 0 ? palette.muted : palette.grid);
+      line.setAttribute('stroke-width', i === 0 ? '1.2' : '0.8');
+      line.setAttribute('stroke-dasharray', i === 0 ? '' : '2,3');
+      g.appendChild(line);
+
+      const txt = document.createElementNS(svgNS, 'text');
+      txt.setAttribute('x', -10); txt.setAttribute('y', y + 4);
+      txt.setAttribute('text-anchor', 'end');
+      txt.setAttribute('fill', palette.muted);
+      txt.setAttribute('font-family', 'IBM Plex Mono, monospace');
+      txt.setAttribute('font-size', '10.5');
+      txt.textContent = fmtVal(Math.round(t * 10) / 10, unit);
+      g.appendChild(txt);
+    }
+
+    const fallbackColors = [palette.secondary, palette.primary, palette.tertiary, palette.muted];
+
+    if (chart.type === 'line'){
+      const xStep = labels.length > 1 ? innerW / (labels.length - 1) : innerW;
+      const xScale = i => i * xStep;
+
+      labels.forEach((lab, i) => {
+        const tx = xScale(i);
+        const txt = document.createElementNS(svgNS, 'text');
+        txt.setAttribute('x', tx); txt.setAttribute('y', innerH + 22);
+        txt.setAttribute('text-anchor', 'middle');
+        txt.setAttribute('fill', palette.muted);
+        txt.setAttribute('font-family', 'IBM Plex Mono, monospace');
+        txt.setAttribute('font-size', '10.5');
+        txt.textContent = lab;
+        g.appendChild(txt);
+      });
+
+      series.forEach((s, si) => {
+        const color = s.color || fallbackColors[si % fallbackColors.length];
+        const vals = s.values || [];
+        let d = '';
+        vals.forEach((v, i) => {
+          d += (i === 0 ? 'M' : 'L') + xScale(i).toFixed(1) + ' ' + yScale(v).toFixed(1) + ' ';
+        });
+        const path = document.createElementNS(svgNS, 'path');
+        path.setAttribute('d', d);
+        path.setAttribute('fill', 'none');
+        path.setAttribute('stroke', color);
+        path.setAttribute('stroke-width', s.dashed ? '2' : '2.6');
+        if (s.dashed) path.setAttribute('stroke-dasharray', '6,4');
+        path.setAttribute('stroke-linecap', 'round');
+        path.setAttribute('stroke-linejoin', 'round');
+        g.appendChild(path);
+
+        vals.forEach((v, i) => {
+          const cx = xScale(i), cy = yScale(v);
+          const circle = document.createElementNS(svgNS, 'circle');
+          circle.setAttribute('cx', cx); circle.setAttribute('cy', cy);
+          circle.setAttribute('r', '4');
+          circle.setAttribute('fill', color);
+          circle.setAttribute('stroke', palette.surface);
+          circle.setAttribute('stroke-width', '1.6');
+          circle.style.cursor = 'pointer';
+          circle.addEventListener('mouseenter', e => {
+            circle.setAttribute('r', '6');
+            showTip(e, s.name + ' (' + labels[i] + '): ' + fmtVal(v, unit));
+          });
+          circle.addEventListener('mousemove', e => showTip(e, s.name + ' (' + labels[i] + '): ' + fmtVal(v, unit)));
+          circle.addEventListener('mouseleave', () => { circle.setAttribute('r', '4'); hideTip(); });
+          g.appendChild(circle);
+        });
+      });
+    } else if (chart.type === 'stacked_bar'){
+      const slotW = innerW / Math.max(1, labels.length);
+      const bw = Math.min(72, slotW * 0.56);
+      const bottoms = labels.map(() => 0);
+
+      series.forEach((s, si) => {
+        const color = s.color || fallbackColors[si % fallbackColors.length];
+        (s.values || []).forEach((v, i) => {
+          const val = Number(v) || 0;
+          if (val <= 0) return;
+          const x = i * slotW + (slotW - bw) / 2;
+          const yTop = yScale(bottoms[i] + val);
+          const yBot = yScale(bottoms[i]);
+          const h = Math.max(0, yBot - yTop);
+          const rect = document.createElementNS(svgNS, 'rect');
+          rect.setAttribute('x', x); rect.setAttribute('y', yTop);
+          rect.setAttribute('width', bw); rect.setAttribute('height', h);
+          rect.setAttribute('fill', color);
+          rect.setAttribute('rx', '1');
+          rect.style.cursor = 'pointer';
+          rect.addEventListener('mouseenter', e => {
+            rect.setAttribute('opacity', '0.85');
+            showTip(e, labels[i] + ' · ' + s.name + ': ' + fmtVal(val, unit));
+          });
+          rect.addEventListener('mousemove', e => showTip(e, labels[i] + ' · ' + s.name + ': ' + fmtVal(val, unit)));
+          rect.addEventListener('mouseleave', () => { rect.setAttribute('opacity', '1'); hideTip(); });
+          g.appendChild(rect);
+          bottoms[i] += val;
+        });
+      });
+
+      labels.forEach((lab, i) => {
+        const cx = i * slotW + slotW / 2;
+        const tot = document.createElementNS(svgNS, 'text');
+        tot.setAttribute('x', cx); tot.setAttribute('y', yScale(bottoms[i]) - 7);
+        tot.setAttribute('text-anchor', 'middle');
+        tot.setAttribute('fill', palette.ink);
+        tot.setAttribute('font-family', 'IBM Plex Mono, monospace');
+        tot.setAttribute('font-size', '11');
+        tot.setAttribute('font-weight', '600');
+        tot.textContent = fmtVal(Math.round(bottoms[i] * 10) / 10, unit);
+        g.appendChild(tot);
+
+        wrapLabel(lab, 16).forEach((ln, li) => {
+          const t = document.createElementNS(svgNS, 'text');
+          t.setAttribute('x', cx); t.setAttribute('y', innerH + 18 + li * 13);
+          t.setAttribute('text-anchor', 'middle');
+          t.setAttribute('fill', palette.muted);
+          t.setAttribute('font-family', 'Inter, sans-serif');
+          t.setAttribute('font-size', '10.5');
+          t.textContent = ln;
+          g.appendChild(t);
+        });
+      });
+    } else if (chart.type === 'bar'){
+      const slotW = innerW / Math.max(1, labels.length);
+      const groupW = Math.min(82, slotW * 0.68);
+      const bw = groupW / Math.max(1, series.length);
+
+      series.forEach((s, si) => {
+        const color = s.color || fallbackColors[si % fallbackColors.length];
+        (s.values || []).forEach((v, i) => {
+          const val = Number(v) || 0;
+          const x = i * slotW + (slotW - groupW) / 2 + si * bw + 1;
+          const yTop = yScale(val);
+          const h = Math.max(0, yScale(0) - yTop);
+          const rect = document.createElementNS(svgNS, 'rect');
+          rect.setAttribute('x', x); rect.setAttribute('y', yTop);
+          rect.setAttribute('width', Math.max(6, bw - 2)); rect.setAttribute('height', h);
+          rect.setAttribute('fill', color);
+          rect.setAttribute('rx', '1');
+          rect.style.cursor = 'pointer';
+          rect.addEventListener('mouseenter', e => {
+            rect.setAttribute('opacity', '0.85');
+            showTip(e, labels[i] + ' · ' + s.name + ': ' + fmtVal(val, unit));
+          });
+          rect.addEventListener('mousemove', e => showTip(e, labels[i] + ' · ' + s.name + ': ' + fmtVal(val, unit)));
+          rect.addEventListener('mouseleave', () => { rect.setAttribute('opacity', '1'); hideTip(); });
+          g.appendChild(rect);
+
+          const vl = document.createElementNS(svgNS, 'text');
+          vl.setAttribute('x', x + Math.max(6, bw - 2) / 2); vl.setAttribute('y', yTop - 5);
+          vl.setAttribute('text-anchor', 'middle');
+          vl.setAttribute('fill', palette.ink);
+          vl.setAttribute('font-family', 'IBM Plex Mono, monospace');
+          vl.setAttribute('font-size', '9.5');
+          vl.textContent = fmtVal(val, unit);
+          g.appendChild(vl);
+        });
+      });
+
+      labels.forEach((lab, i) => {
+        const cx = i * slotW + slotW / 2;
+        wrapLabel(lab, 17).forEach((ln, li) => {
+          const t = document.createElementNS(svgNS, 'text');
+          t.setAttribute('x', cx); t.setAttribute('y', innerH + 18 + li * 13);
+          t.setAttribute('text-anchor', 'middle');
+          t.setAttribute('fill', palette.muted);
+          t.setAttribute('font-family', 'Inter, sans-serif');
+          t.setAttribute('font-size', '10.2');
+          t.textContent = ln;
+          g.appendChild(t);
+        });
+      });
+    }
+
+    // Legend below SVG inside mount
+    const card = mount.closest('.chart-card');
+    const legendEl = card ? card.querySelector('.chart-legend') : null;
+    if (legendEl){
+      legendEl.innerHTML = series.map((s, si) => {
+        const c = s.color || fallbackColors[si % fallbackColors.length];
+        return '<span class="legend-item"><span class="legend-dot" style="background:' + c + '"></span>' + s.name + '</span>';
+      }).join('');
+    }
+  }
+
+  function renderAllCharts(){
+    chartsList.forEach(chart => {
+      const card = document.querySelector('.chart-card[data-chart-id="'+chart.id+'"]');
+      const activeBtn = card ? card.querySelector('.scenario-btn.active') : null;
+      const scenarioKey = activeBtn ? activeBtn.getAttribute('data-scenario') : '';
+      renderChartCard(chart, scenarioKey === 'all' ? '' : scenarioKey);
+    });
+  }
+
+  // Wire scenario buttons on cards
+  document.querySelectorAll('.chart-card .scenario-btn').forEach(btn => {
+    btn.addEventListener('click', function(){
+      const card = this.closest('.chart-card');
+      if (!card) return;
+      card.querySelectorAll('.scenario-btn').forEach(b => b.classList.remove('active'));
+      this.classList.add('active');
+      const id = card.getAttribute('data-chart-id');
+      const chart = chartsList.find(c => c.id === id);
+      const key = this.getAttribute('data-scenario');
+      if (chart) renderChartCard(chart, key === 'all' ? '' : key);
+    });
+  });
+
+  renderAllCharts();
+  let resizeTimer;
+  window.addEventListener('resize', () => {
+    clearTimeout(resizeTimer);
+    resizeTimer = setTimeout(renderAllCharts, 180);
+  });
+})();
+</script>
+</body>
+</html>
