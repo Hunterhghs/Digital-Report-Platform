@@ -1,0 +1,1630 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Precision Agriculture, Satellite Data, and Mobile Advisory Services | H Heuristics Digital Reports</title>
+<meta name="description" content="Between 1991 and 2023, disasters wiped out $3.26 trillion in global agricultural output—costing Africa 7.4% of its agricultural GDP and amplifying food-price inflation in countries where families spend half their budgets on groceries. Now, open-source AI monsoon models reaching 38 million Indian farmers, free Earth-observation satellites, and pennies-per-farmer mobile advisories are bringing precision agriculture to smallholders without million-dollar machinery—lifting yields while insulating national food systems from climate shocks.">
+<meta name="author" content="Hunter Hughes, Founder, H Heuristics">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;700&family=Inter:wght@400;500;600;700;800&family=Source+Serif+4:ital,opsz,wght@0,18..72,400;0,18..72,500;0,18..72,600;0,18..72,700;1,18..72,400&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg-paper: #FAF8F4;
+  --bg-surface: #FFFFFF;
+  --bg-tint: #F2EFE9;
+  --ink: #14181F;
+  --ink-secondary: #4A5568;
+  --ink-muted: #6E7681;
+  --rule: #D8D3C8;
+  --accent: #8B1E2D;
+  --accent-2: #0F4C5C;
+  --accent-3: #B57B2B;
+  --accent-soft: #F6ECEE;
+  --radius: 4px;
+  --shadow: 0 1px 3px rgba(20,24,31,0.06), 0 1px 2px rgba(20,24,31,0.04);
+  --shadow-lg: 0 8px 24px rgba(20,24,31,0.08);
+  --max-width: 1200px;
+  --rail-width: 240px;
+  --reading-measure: 68ch;
+  --top-strip: 4px;
+}
+
+html { box-sizing: border-box; height: 100%; }
+*, *::before, *::after { box-sizing: inherit; }
+
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg-paper);
+  color: var(--ink);
+  font-family: "Source Serif 4", Georgia, "Times New Roman", Times, serif;
+  font-size: 17px;
+  line-height: 1.72;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+:root.dark-mode, body.dark-mode {
+  --bg-paper: #0B0C0F;
+  --bg-surface: #111318;
+  --bg-tint: #181A20;
+  --ink: #F2EFE9;
+  --ink-secondary: #B9BFC9;
+  --ink-muted: #8A909A;
+  --rule: #2A2D35;
+  --accent: #C46A7A;
+  --accent-2: #5FA8B8;
+  --accent-3: #D9A45E;
+  --accent-soft: #2A1A20;
+}
+
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+/* Top strip */
+.top-strip {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  height: var(--top-strip);
+  background: var(--accent);
+  z-index: 1000;
+}
+
+/* Header */
+.site-header {
+  position: sticky;
+  top: var(--top-strip);
+  z-index: 900;
+  background: var(--bg-surface);
+  border-bottom: 1px solid var(--rule);
+}
+
+.header-inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 10px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.brand {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ink);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.brand-mark {
+  width: 16px; height: 16px;
+  background: var(--accent);
+  border-radius: 2px;
+}
+
+.report-meta {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ink-secondary);
+  white-space: nowrap;
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.reading-pill {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-secondary);
+  padding: 4px 10px;
+  border: 1px solid var(--rule);
+  border-radius: 999px;
+  background: var(--bg-surface);
+}
+
+.btn-print {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-secondary);
+  padding: 4px 10px;
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  background: var(--bg-surface);
+  cursor: pointer;
+}
+.btn-print:hover { border-color: var(--ink); color: var(--ink); }
+
+.mode-toggle {
+  width: 32px; height: 32px;
+  border: 1px solid var(--rule);
+  border-radius: 50%;
+  background: var(--bg-surface);
+  cursor: pointer;
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0;
+}
+.mode-toggle svg { width: 14px; height: 14px; fill: var(--ink-secondary); }
+
+.progress-wrap {
+  position: relative;
+  height: 3px;
+  background: var(--rule);
+  width: 100%;
+}
+.progress-bar {
+  position: absolute;
+  top: 0; left: 0;
+  height: 100%;
+  background: var(--accent);
+  width: 0%;
+  transform-origin: left;
+}
+
+/* Hero */
+.hero {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 56px 20px 40px;
+}
+
+.eyebrow {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin: 0 0 6px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.report-id {
+  font-family: IBM Plex Mono, monospace;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--ink-secondary);
+  background: var(--bg-tint);
+  padding: 2px 8px;
+  border-radius: 3px;
+  border: 1px solid var(--rule);
+}
+
+h1 {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: clamp(30px, 5vw, 44px);
+  font-weight: 700;
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+  margin: 10px 0 14px;
+}
+
+.subtitle {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: clamp(18px, 2.5vw, 24px);
+  font-style: italic;
+  font-weight: 500;
+  line-height: 1.4;
+  color: var(--ink-secondary);
+  margin: 0 0 18px;
+}
+
+.dek {
+  font-size: 18px;
+  line-height: 1.55;
+  color: var(--ink-secondary);
+  margin: 0 0 22px;
+  max-width: var(--reading-measure);
+}
+
+.hero-meta {
+  display: flex;
+  align-items: baseline;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+
+.author-line {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ink);
+  letter-spacing: 0.02em;
+}
+
+.date-line, .doi-badge {
+  font-family: IBM Plex Mono, monospace;
+  font-size: 11px;
+  color: var(--ink-muted);
+}
+
+.doi-badge {
+  font-weight: 700;
+  color: var(--accent-2);
+  border: 1px solid var(--rule);
+  padding: 2px 8px;
+  border-radius: 3px;
+  background: var(--bg-surface);
+}
+
+.keywords {
+  margin-top: 16px;
+  padding-top: 16px;
+  border-top: 1px solid var(--rule);
+}
+
+.keywords-label {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  display: block;
+  margin-bottom: 6px;
+}
+
+.keyword-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  list-style: none;
+  margin: 0; padding: 0;
+}
+
+.keyword-list li {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-secondary);
+  border: 1px solid var(--rule);
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: var(--bg-surface);
+}
+
+.hero-rule {
+  border: none;
+  border-top: 1px solid var(--rule);
+  margin: 28px 0;
+}
+
+/* Intro Band (KPI Strip + Takeaways aligned with Hero & Shell) */
+.intro-band {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* KPI Strip */
+.kpi-strip {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin-bottom: 32px;
+}
+
+.kpi-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  padding: 18px 16px;
+}
+
+.kpi-label {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  display: block;
+  margin-bottom: 6px;
+}
+
+.kpi-value {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 1.1;
+  color: var(--ink);
+  letter-spacing: -0.02em;
+  display: block;
+}
+
+.kpi-unit {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--ink-secondary);
+  display: block;
+  margin-top: 2px;
+}
+
+.kpi-source {
+  font-family: IBM Plex Mono, monospace;
+  font-size: 9px;
+  color: var(--ink-muted);
+  margin-top: 8px;
+  line-height: 1.4;
+}
+
+/* Takeaways */
+.takeaways {
+  background: var(--bg-surface);
+  border: 1px solid var(--rule);
+  border-left: 4px solid var(--accent);
+  border-radius: 0 var(--radius) var(--radius) 0;
+  padding: 24px;
+  margin-bottom: 32px;
+}
+
+.takeaways-head {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin: 0 0 16px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.takeaways-list {
+  list-style: none;
+  margin: 0; padding: 0;
+  counter-reset: takeaway;
+}
+
+.takeaways-list li {
+  counter-increment: takeaway;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--rule);
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+}
+
+.takeaways-list li:last-child { border-bottom: none; }
+
+.takeaway-num {
+  font-family: IBM Plex Mono, monospace;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--ink-muted);
+  min-width: 20px;
+}
+
+.takeaway-text {
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--ink-secondary);
+}
+
+/* Layout */
+.shell {
+  max-width: 1360px;
+  margin: 0 auto;
+  padding: 0 24px 80px;
+  display: grid;
+  grid-template-columns: var(--rail-width) minmax(0, 760px) var(--rail-width);
+  justify-content: center;
+  gap: 36px;
+  align-items: start;
+}
+
+@media (max-width: 1180px) {
+  .shell {
+    max-width: var(--max-width);
+    grid-template-columns: var(--rail-width) minmax(0, 1fr);
+  }
+}
+
+.main {
+  min-width: 0;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.prose {
+  max-width: var(--reading-measure);
+}
+
+.full-bleed {
+  max-width: 100%;
+}
+
+/* Rail */
+.contents-rail {
+  position: sticky;
+  top: calc(var(--top-strip) + 90px);
+  height: fit-content;
+}
+
+.contents-head {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  margin: 0 0 14px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--rule);
+}
+
+.contents-nav {
+  list-style: none; margin: 0; padding: 0;
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.contents-nav li { margin-bottom: 8px; }
+.contents-nav a {
+  color: var(--ink-secondary);
+  text-decoration: none;
+  border-left: 2px solid transparent;
+  padding-left: 8px;
+  display: block;
+}
+.contents-nav a:hover { color: var(--ink); }
+.contents-nav a.active {
+  color: var(--accent);
+  border-left-color: var(--accent);
+  font-weight: 600;
+}
+
+.contents-foot {
+  margin-top: 24px;
+  padding-top: 16px;
+  border-top: 1px solid var(--rule);
+}
+
+.progress-pill {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent);
+  display: block;
+  margin-bottom: 6px;
+}
+
+.progress-meter {
+  height: 6px;
+  background: var(--rule);
+  border-radius: 3px;
+  overflow: hidden;
+}
+.progress-fill {
+  height: 100%;
+  background: var(--accent);
+  width: 0%;
+}
+
+/* Sections */
+.report-section {
+  margin-bottom: 56px;
+  scroll-margin-top: 110px;
+}
+
+.section-head {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.section-kicker {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+}
+
+h2 {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: clamp(24px, 3vw, 32px);
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+  margin: 0;
+}
+
+h3 {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 19px;
+  font-weight: 600;
+  line-height: 1.35;
+  color: var(--ink);
+  margin: 26px 0 10px;
+}
+
+p { margin: 0 0 18px; }
+p:last-child { margin-bottom: 0; }
+
+.drop-cap::first-letter {
+  float: left;
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 52px;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--accent);
+  padding: 4px 10px 2px 0;
+  margin-right: 8px;
+}
+
+/* Pull quote */
+.pull-quote {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 22px;
+  font-style: italic;
+  font-weight: 500;
+  line-height: 1.4;
+  color: var(--ink);
+  border-left: 3px solid var(--accent);
+  padding-left: 18px;
+  margin: 30px 0;
+  max-width: var(--reading-measure);
+}
+
+.pull-quote cite {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-style: normal;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  display: block;
+  margin-top: 8px;
+}
+
+/* Callout */
+.callout {
+  background: var(--bg-tint);
+  border: 1px solid var(--rule);
+  border-left: 4px solid var(--accent-2);
+  border-radius: var(--radius);
+  padding: 18px 22px;
+  margin: 28px 0;
+  font-size: 15px;
+  line-height: 1.55;
+  color: var(--ink-secondary);
+}
+
+/* Tables */
+.data-table-wrap {
+  overflow-x: auto;
+  margin: 24px 0;
+}
+
+.data-table {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 13px;
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.data-table th {
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  font-size: 10px;
+  color: var(--ink-muted);
+  padding: 10px 12px;
+  border-bottom: 2px solid var(--ink);
+  background: var(--bg-tint);
+}
+
+.data-table td {
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--rule);
+  color: var(--ink);
+}
+
+.data-table tr:nth-child(even) td { background: var(--bg-paper); }
+.data-table tr:hover td { background: var(--accent-soft); }
+
+.tnum { font-variant-numeric: tabular-nums; }
+
+/* Charts */
+.chart-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  padding: 22px;
+  margin: 30px 0;
+  page-break-inside: avoid;
+}
+
+.chart-head {
+  margin-bottom: 14px;
+}
+
+.chart-title {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--ink);
+  margin: 0 0 4px;
+}
+
+.chart-sub {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 12px;
+  color: var(--ink-secondary);
+  margin: 0;
+}
+
+.chart-scenarios {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 14px;
+  flex-wrap: wrap;
+}
+
+.scenario-btn {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-secondary);
+  background: var(--bg-surface);
+  border: 1px solid var(--rule);
+  border-radius: 999px;
+  padding: 4px 12px;
+  cursor: pointer;
+}
+.scenario-btn.active {
+  background: var(--accent);
+  color: #fff;
+  border-color: var(--accent);
+}
+.scenario-btn:hover:not(.active) { border-color: var(--ink); color: var(--ink); }
+
+.chart-mount {
+  position: relative;
+  width: 100%;
+  min-height: 320px;
+  margin-bottom: 10px;
+}
+
+.chart-svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+  font-family: IBM Plex Mono, monospace;
+}
+
+.chart-source {
+  font-family: IBM Plex Mono, monospace;
+  font-size: 10px;
+  color: var(--ink-muted);
+  line-height: 1.5;
+}
+
+.chart-legend {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 10px;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  color: var(--ink-secondary);
+}
+
+.legend-dot {
+  width: 8px; height: 8px;
+  border-radius: 50%;
+}
+
+.tooltip {
+  position: absolute;
+  pointer-events: none;
+  font-family: IBM Plex Mono, monospace;
+  font-size: 11px;
+  background: rgba(20,24,31,0.9);
+  color: #fff;
+  padding: 6px 10px;
+  border-radius: 4px;
+  border: 1px solid rgba(255,255,255,0.2);
+  white-space: nowrap;
+  opacity: 0;
+  transition: opacity 0.15s;
+  z-index: 50;
+  transform: translate(-50%, -100%);
+}
+.tooltip.show { opacity: 1; }
+
+/* Spillover */
+.spillover-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin: 28px 0;
+}
+@media (max-width: 720px) {
+  .spillover-grid { grid-template-columns: 1fr; }
+}
+
+.spill-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  padding: 18px;
+  page-break-inside: avoid;
+}
+
+.spill-order {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  display: block;
+  margin-bottom: 8px;
+}
+
+.spill-card h4 {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 16px;
+  font-weight: 600;
+  margin: 0 0 8px;
+  color: var(--ink);
+}
+
+.spill-card p {
+  font-size: 14px;
+  margin: 0;
+  color: var(--ink-secondary);
+}
+
+/* Attribution */
+.attribution-box {
+  background: var(--bg-tint);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  padding: 20px 24px;
+  margin: 36px 0;
+  font-family: IBM Plex Mono, monospace;
+  font-size: 11px;
+  line-height: 1.7;
+  color: var(--ink-muted);
+}
+
+/* Details */
+details.methodology, details.references {
+  background: var(--bg-surface);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  margin: 24px 0;
+  page-break-inside: avoid;
+}
+
+details summary {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 16px 20px;
+  cursor: pointer;
+  list-style: none;
+  color: var(--ink);
+  border-bottom: 1px solid var(--rule);
+  outline: none;
+}
+
+details[open] summary { border-bottom-color: transparent; border-radius: var(--radius) var(--radius) 0 0; }
+
+details summary::-webkit-details-marker { display: none; }
+
+details .inner {
+  padding: 18px 20px;
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--ink-secondary);
+}
+
+details .inner p { margin: 0 0 12px; }
+details .inner p:last-child { margin-bottom: 0; }
+
+/* Page Metadata Panel */
+.metadata-panel {
+  background: var(--bg-surface);
+  border: 1px solid var(--rule);
+  border-top: 3px solid var(--accent-2);
+  border-radius: var(--radius);
+  margin: 28px 0 8px;
+  padding: 20px 24px;
+  page-break-inside: avoid;
+}
+.metadata-head {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent-2);
+  margin-bottom: 14px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--rule);
+}
+.metadata-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 12px 20px;
+}
+.meta-item {
+  font-family: 'IBM Plex Mono', ui-monospace, monospace;
+  font-size: 11px;
+  line-height: 1.5;
+}
+.meta-key {
+  display: block;
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  margin-bottom: 2px;
+}
+.meta-val {
+  color: var(--ink);
+  word-break: break-word;
+}
+.meta-val a { color: var(--accent-2); text-decoration: none; border-bottom: 1px dotted var(--rule); }
+.meta-val a:hover { border-bottom-color: var(--accent-2); }
+
+/* Footer */
+.site-footer {
+  border-top: 1px solid var(--rule);
+  margin-top: 60px;
+  padding: 36px 20px;
+}
+
+.footer-inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 12px;
+  color: var(--ink-secondary);
+}
+
+.footer-brand {
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ink);
+  margin-bottom: 10px;
+  font-size: 13px;
+}
+
+.footer-links { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
+.footer-links a { color: var(--ink-secondary); }
+.footer-links a:hover { color: var(--accent); text-decoration: underline; }
+
+.footer-note {
+  grid-column: 1 / -1;
+  margin-top: 22px;
+  padding-top: 22px;
+  border-top: 1px solid var(--rule);
+  font-size: 10px;
+  color: var(--ink-muted);
+  line-height: 1.6;
+}
+
+/* Mobile */
+@media (max-width: 960px) {
+  .shell {
+    grid-template-columns: 1fr;
+  }
+  .contents-rail { position: static; top: auto; }
+  .contents-nav { display: none; border-top: 1px solid var(--rule); padding-top: 10px; margin-top: 14px; }
+  .contents-nav.open { display: block; }
+  .contents-head {
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .contents-head::after {
+    content: "▾";
+    font-size: 10px;
+    color: var(--ink-muted);
+  }
+  .contents-head.open::after { content: "▴"; }
+  .hero { padding-top: 40px; }
+  .kpi-strip { grid-template-columns: 1fr; }
+  .footer-inner { grid-template-columns: 1fr; }
+}
+
+/* Print */
+@media print {
+  body { background: #fff; color: #000; font-size: 11.5pt; line-height: 1.5; }
+  .top-strip, .site-header, .progress-wrap, .mode-toggle, .btn-print, .contents-rail, .site-footer, .scenario-btn, details summary::after { display: none !important; }
+  .site-header { position: static; border: none; }
+  .hero { padding: 20px 0; }
+  a { color: #000; text-decoration: none; }
+  .report-section { page-break-inside: avoid; margin-bottom: 30px; }
+  .chart-card, .callout, .takeaways, .data-table-wrap, .spill-card, details { page-break-inside: avoid; }
+  h1, h2, h3 { page-break-after: avoid; }
+  .shell { grid-template-columns: 1fr; padding: 0; }
+  .main { max-width: 100%; }
+  .progress-pill, .contents-foot { display: none; }
+}
+</style>
+<link rel="canonical" href="https://digitalreports.hheuristics.com/reports/precision-agriculture-satellite-data-mobile-advisory-yields-food-resilience/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Precision Agriculture, Satellite Data, and Mobile Advisory Services | H Heuristics Digital Reports">
+<meta property="og:description" content="Between 1991 and 2023, disasters wiped out $3.26 trillion in global agricultural output—costing Africa 7.4% of its agricultural GDP and amplifying food-price inflation in countries where families spend half their budgets on groceries. Now, open-source AI monsoon models reaching 38 million Indian farmers, free Earth-observation satellites, and pennies-per-farmer mobile advisories are bringing precision agriculture to smallholders without million-dollar machinery—lifting yields while insulating national food systems from climate shocks.">
+<meta property="og:url" content="https://digitalreports.hheuristics.com/reports/precision-agriculture-satellite-data-mobile-advisory-yields-food-resilience/">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Report", "headline": "Precision Agriculture, Satellite Data, and Mobile Advisory Services", "alternativeHeadline": "How Diffusion of Farm Technology Raises Yields While Cutting Climate and Food-Price Exposure", "description": "Between 1991 and 2023, disasters wiped out $3.26 trillion in global agricultural output—costing Africa 7.4% of its agricultural GDP and amplifying food-price inflation in countries where families spend half their budgets on groceries. Now, open-source AI monsoon models reaching 38 million Indian farmers, free Earth-observation satellites, and pennies-per-farmer mobile advisories are bringing precision agriculture to smallholders without million-dollar machinery—lifting yields while insulating national food systems from climate shocks.", "datePublished": "2026-12-20", "dateModified": "2026-12-20", "author": {"@type": "Person", "name": "Hunter Hughes"}, "publisher": {"@type": "Organization", "name": "H Heuristics", "url": "https://hheuristics.com"}, "url": "https://digitalreports.hheuristics.com/reports/precision-agriculture-satellite-data-mobile-advisory-yields-food-resilience/", "keywords": "precision agriculture, satellite remote sensing, mobile agricultural advisory, AI weather forecasting, smallholder yields, food price volatility, climate-smart irrigation, digital extension, agricultural resilience, clean economic convergence", "license": "https://creativecommons.org/licenses/by/4.0/"}</script>
+</head>
+<body>
+<div class="top-strip"></div>
+
+<header class="site-header">
+  <div class="header-inner">
+    <div class="brand">
+      <span class="brand-mark"></span>
+      H HEURISTICS | DIGITAL REPORTS
+    </div>
+    <div class="report-meta">
+      December 20, 2026
+    </div>
+    <div class="header-actions">
+      <span class="reading-pill">14 min read &nbsp;·&nbsp; 3,162 words</span>
+      <button class="mode-toggle" aria-label="Toggle reading mode" id="modeToggle" title="Toggle paper/dark mode">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c-4.97 0-9 4.03-9 9s4.03 9 9 9 9-4.03 9-9-4.03-9-9-9zm0 16c-3.87 0-7-3.13-7-7s3.13-7 7-7 7 3.13 7 7-3.13 7-7 7z"/></svg>
+      </button>
+    </div>
+  </div>
+  <div class="progress-wrap"><div class="progress-bar" id="progressBar"></div></div>
+</header>
+
+<main class="hero">
+  <p class="eyebrow">Agricultural Economics, Climate Adaptation &amp; Food Security</p>
+  <h1>Precision Agriculture, Satellite Data, and Mobile Advisory Services</h1>
+  <p class="subtitle">How Diffusion of Farm Technology Raises Yields While Cutting Climate and Food-Price Exposure</p>
+  <p class="dek">Between 1991 and 2023, disasters wiped out $3.26 trillion in global agricultural output—costing Africa 7.4% of its agricultural GDP and amplifying food-price inflation in countries where families spend half their budgets on groceries. Now, open-source AI monsoon models reaching 38 million Indian farmers, free Earth-observation satellites, and pennies-per-farmer mobile advisories are bringing precision agriculture to smallholders without million-dollar machinery—lifting yields while insulating national food systems from climate shocks.</p>
+  <div class="hero-meta">
+    <span class="author-line">Hunter Hughes, Founder, H Heuristics</span>
+    <span class="date-line">December 20, 2026</span>
+    
+  </div>
+  <div class="keywords">
+    <span class="keywords-label">Keywords</span>
+    <ul class="keyword-list"><li>precision agriculture</li><li>satellite remote sensing</li><li>mobile agricultural advisory</li><li>AI weather forecasting</li><li>smallholder yields</li><li>food price volatility</li><li>climate-smart irrigation</li><li>digital extension</li><li>agricultural resilience</li><li>clean economic convergence</li></ul>
+  </div>
+  <hr class="hero-rule">
+</main>
+
+<div class="intro-band">
+<section class="kpi-strip" aria-label="At a Glance"><div class="kpi-card"><span class="kpi-label">30-Year Farm Disaster Loss</span><span class="kpi-value">$3.26T</span><span class="kpi-unit">1991–2023 (FAO 2025)</span><div class="kpi-source">Wiped out 4.6B tonnes of cereals (320 kcal/person/day); Africa lost 7.4% of agricultural GDP—highest regional share.</div></div><div class="kpi-card"><span class="kpi-label">AI Monsoon Forecast Reach</span><span class="kpi-value">38M</span><span class="kpi-unit">farmers in India (2025)</span><div class="kpi-source">Desktop-run open-source AI models delivered 30-day probabilistic monsoon alerts across 13 states, predicting a 20-day pause.</div></div><div class="kpi-card"><span class="kpi-label">Digital Advisory Yield Lift</span><span class="kpi-value">+4%–6%</span><span class="kpi-unit">yield &amp; income gain</span><div class="kpi-source">Meta-analyses document +23% fertilizer adoption, +4%–6% crop yields, and +6% farm income at pennies per farmer.</div></div><div class="kpi-card"><span class="kpi-label">Rural Connectivity Gap</span><span class="kpi-value">2.6B</span><span class="kpi-unit">people still offline</span><div class="kpi-source">Concentrated in climate-exposed rural regions, making voice/IVR, SMS, and radio rails essential (FAO, Nov 2025).</div></div></section>
+
+<section class="takeaways" aria-label="Executive Takeaways"><div class="takeaways-head">Executive Takeaways</div><ol class="takeaways-list"><li><span class="takeaway-num">01</span><span class="takeaway-text">Agricultural disaster losses are a macroeconomic shock engine: FAO (November 2025) documents $3.26 trillion in global disaster-driven farm losses between 1991 and 2023—destroying 4.6 billion tonnes of cereals (320 kcal/person/day) and stripping 7.4% of agricultural GDP in Africa, directly destabilizing food prices in economies where food absorbs 40%–56% of household budgets.</span></li><li><span class="takeaway-num">02</span><span class="takeaway-text">Digital agricultural extension delivers verified yield gains at pennies per farmer: peer-reviewed meta-analyses (Fabregas, Kremer &amp; Schilbach, Science; updated June 2025 meta-analysis) show mobile advisories raise fertilizer adoption by +23%, crop yields by +4% to +6%, and farmer incomes by +6%—matching costly in-person extension at a fraction of the fiscal cost.</span></li><li><span class="takeaway-num">03</span><span class="takeaway-text">Open-source AI weather forecasting has crossed into continental-scale public utility: in 2025, blended AI models running on standard desktop computers delivered locally tailored, probabilistic 30-day monsoon forecasts by SMS to 38 million farmers across 13 Indian states (plus nearly 1 million via voice in Odisha), accurately predicting an abnormal 20-day monsoon pause weeks in advance.</span></li><li><span class="takeaway-num">04</span><span class="takeaway-text">Pairing free satellite Earth observation (NDVI, soil moisture, evapotranspiration) with voice/SMS advisories, solar drip irrigation, and mobile-money input credit raises water-use efficiency (~35% savings in FAO benchmarks), cuts basis risk in index insurance, and bridges the 2.6-billion rural offline divide.</span></li></ol></section>
+</div>
+
+<div class="shell">
+  <aside class="contents-rail">
+    <div class="contents-head" id="contentsHead" role="button" tabindex="0" aria-expanded="false" aria-controls="contentsNav">
+      Contents
+      <span class="progress-pill" id="railProgress">0%</span>
+    </div>
+    <ul class="contents-nav" id="contentsNav"><li><a href="#s1"><span class="toc-num">01</span> The $3.26 Trillion Harvest Tax: Why Smallholder Agriculture Sits at the Epicenter of Climate and Price Risk</a></li>
+<li><a href="#s2"><span class="toc-num">02</span> Mobile Agricultural Advisory at Scale: From SMS Reminders to 38 Million AI Monsoon Forecasts</a></li>
+<li><a href="#s3"><span class="toc-num">03</span> Satellite Earth Observation and Soil Intelligence: Precision Farming Without Million-Dollar Machinery</a></li>
+<li><a href="#s4"><span class="toc-num">04</span> Cutting Climate and Food-Price Exposure: How Farm-Tech Diffusion Stabilizes National Food Systems</a></li>
+<li><a href="#s5"><span class="toc-num">05</span> The Last-Mile Bottlenecks: 2.6 Billion Offline Rural Citizens, Input Liquidity, and Trust</a></li>
+<li><a href="#s6"><span class="toc-num">06</span> A Five-Point Blueprint for Public-Good Digital Agriculture</a></li>
+<li><a href="#spillovers"><span class="toc-num">A1</span> Spillover Matrix</a></li>
+<li><a href="#attribution"><span class="toc-num">A2</span> Attribution &amp; Sources</a></li></ul>
+    <div class="contents-foot">
+      <div class="progress-meter"><div class="progress-fill" id="railFill"></div></div>
+    </div>
+  </aside>
+
+  <div class="main">
+    <section class="report-section" id="s1"><div class="section-kicker">Section 01</div><h2>The $3.26 Trillion Harvest Tax: Why Smallholder Agriculture Sits at the Epicenter of Climate and Price Risk</h2><h3>When Weather Uncertainty Becomes a Macroeconomic Food-Price Shock</h3>
+<p class="drop-cap">In rich economies, precision agriculture usually conjures images of $500,000 GPS-guided combine harvesters, autonomous tractors, and private agronomic drones scanning thousand-hectare fields. Across Sub-Saharan Africa, South Asia, and Latin America, farming looks nothing like that—yet the economic stakes of farm-level information are vastly higher. Smallholder farmers cultivate plots averaging one to two hectares under rain-fed conditions, often deciding when to plant, how much fertilizer to apply, and when to irrigate using nothing more than generational memory and sky-watching.</p>
+<p>As climate volatility intensifies, historical weather rules of thumb are breaking down—with staggering global consequences. According to the Food and Agriculture Organization&#x27;s flagship report <em>The Impact of Disasters on Agriculture and Food Security 2025</em> (November 2025), <strong>disasters cost global agriculture $3.26 trillion between 1991 and 2023</strong>, wiping out <strong>4.6 billion tonnes of cereals</strong>, <strong>2.8 billion tonnes of fruits and vegetables</strong>, and <strong>900 million tonnes of meat and dairy</strong>. Spread across the global population, those losses equate to <strong>320 kilocalories per person per day</strong>—roughly <strong>13% to 16% of average daily human energy needs</strong>. While Asia absorbed the largest absolute dollar toll ($1.53 trillion, or 47%) and the Americas suffered $713 billion (22%), <strong>Africa bore the heaviest proportional blow, losing 7.4% of its entire agricultural GDP ($611 billion)</strong> to floods, droughts, and storms.</p>
+<p>Those farm-gate losses transmit straight into urban inflation and sovereign balance sheets. Because households in low-productivity economies spend <strong>40% to 56% of total consumer budgets on food at home</strong> (USDA ERS 2025: Nigeria 56.2%, Myanmar 54.8%, Kenya 48.7%, Ethiopia 39.2% versus 6.4% in the United States), a localized harvest failure caused by a mis-timed monsoon onset or a mid-season dry spell rapidly escalates into national food-price inflation, emergency grain imports, and fiscal subsidy crises.</p>
+<h3>Democratizing Precision Agriculture Through Information Infrastructure</h3>
+<p>The breakthrough of the 2020s is that <strong>precision agriculture no longer requires expensive farm machinery</strong>. By fusing three rapidly cheapening digital public goods—<strong>free satellite Earth observation</strong>, <strong>open-source AI weather forecasting</strong>, and <strong>feature-phone/smartphone mobile advisory rails</strong>—developing countries can deliver hyperlocal planting dates, soil-specific nutrient dosing, pest alerts, and irrigation schedules directly to millions of smallholders at a marginal cost measured in pennies per farmer.</p>
+<blockquote class="pull-quote">Precision agriculture for the Global South is not about autonomous tractors—it is about putting satellite soil intelligence and 30-day AI weather probabilities into the hands of a two-hectare farmer before they sow their only bag of seed.</blockquote></section>
+<section class="report-section" id="s2"><div class="section-kicker">Section 02</div><h2>Mobile Agricultural Advisory at Scale: From SMS Reminders to 38 Million AI Monsoon Forecasts</h2><h3>The Empirical Record of Mobile Agricultural Extension</h3>
+<p>For decades, public agricultural extension in developing countries relied on underfunded ministries sending human extension agents on motorcycles to visit scattered villages—often at ratios worse than one agent per 2,000–5,000 farmers. Mobile connectivity transformed that delivery economics overnight.</p>
+<p>Rigorous randomized controlled trials (RCTs) across Sub-Saharan Africa and South Asia confirm that well-designed digital advisory services deliver consistent, highly cost-effective gains:</p>
+<ul>
+<li>In their landmark <em>Science</em> meta-analysis (<em>Realizing the Potential of Digital Development</em>, 2019), Raissa Fabregas, Michael Kremer, and Frank Schilbach found that mobile-phone agricultural advice <strong>increased crop yields by roughly 4%</strong> and raised the <strong>odds of adopting recommended soil inputs (such as agricultural lime) by 22%</strong>. Crucially, programs adding costly in-person visits did not outperform pure mobile delivery—implying extraordinarily high benefit-cost ratios.</li>
+<li>An updated <strong>June 2025 meta-analysis</strong> of digital information interventions across Sub-Saharan Africa, India, and Cambodia documented positive mean impacts across the full farm chain: <strong>+23% higher fertilizer adoption</strong> (95% CI: +6% to +40%), <strong>+6% higher crop yields</strong> (+2% to +9%), and <strong>+6% higher farmer income</strong> (+2% to +9%).</li>
+</ul>
+<figure class="chart-card" id="chart-digital_advisory_meta_impacts" data-chart-id="digital_advisory_meta_impacts"><div class="chart-head"><h3 class="chart-title">Peer-reviewed meta-analyses confirm consistent gains from mobile farm advice</h3><p class="chart-sub">Documented mean percentage increase (%) from digital agricultural information interventions in developing economies.</p></div><div class="chart-mount" data-chart-id="digital_advisory_meta_impacts"></div><div class="chart-legend" id="legend-digital_advisory_meta_impacts"></div><p class="chart-source">Compiled from Fabregas, Kremer &amp; Schilbach (Science, 2019: +22% lime adoption odds, +4% yields) and updated June 2025 meta-analysis (+23% fertilizer adoption, +6% yields, +6% farmer income).</p></figure>
+<h3>The 2025 Breakthrough: 38 Million Indian Farmers Receive AI Monsoon Forecasts</h3>
+<p>While first-generation SMS advisories focused on static agronomic reminders (such as fertilizer timing or seed spacing), the frontier in 2025–2026 has shifted to <strong>dynamic, AI-powered climate forecasting</strong>. Planting too early before a false start of the rains can wipe out an entire season&#x27;s seed and fertilizer outlay; planting too late forfeits peak soil moisture and shortens the growing cycle.</p>
+<p>In 2025, the Indian Ministry of Agriculture and Farmers&#x27; Welfare—working with University of Chicago, UC Berkeley, and Precision Development researchers—achieved a historic milestone in public-good AI diffusion:</p>
+<ul>
+<li><strong>Continental reach via existing channels:</strong> Locally tailored <strong>probabilistic monsoon-onset forecasts up to 30 days in advance</strong> were delivered via SMS to <strong>38 million farmers across 13 Indian states</strong>, alongside nearly <strong>1 million additional farmers in Odisha</strong> reached via voice messaging.</li>
+<li><strong>Passing a brutal real-world stress test:</strong> During the abnormal 2025 Kharif season, early southern rains tricked standard historical-average models into signaling a smooth onset, before the monsoon abruptly stalled northward for roughly <strong>20 days</strong> in late May. The blended AI forecast <strong>accurately predicted that 20-day dry-spell pause weeks in advance</strong>, warning farmers before irreversible sowing losses occurred.</li>
+<li><strong>Technological leapfrogging without supercomputers:</strong> Both open-source AI models used in the blended forecast can run on <strong>standard desktop computers</strong> and be tuned locally—meaning low-income meteorological agencies across Africa, South Asia, and Latin America can deploy 30-day localized probability forecasts without multi-million-dollar supercomputing centers.</li>
+</ul>
+<blockquote class="pull-quote">When a desktop-run open-source AI model warns 38 million farmers of a 20-day monsoon pause three weeks ahead, climate adaptation stops being an abstract conference pledge and becomes an immediate harvest-saving utility.</blockquote></section>
+<section class="report-section" id="s3"><div class="section-kicker">Section 03</div><h2>Satellite Earth Observation and Soil Intelligence: Precision Farming Without Million-Dollar Machinery</h2><h3>Free Orbital Sensors Meet Smallholder Plots</h3>
+<p>Alongside AI weather models, a quiet revolution in <strong>Earth Observation (EO)</strong>—led by free public satellite constellations (European Space Agency Copernicus Sentinel-1/2, NASA/USGS Landsat, and regional platforms like Digital Earth Africa)—now scans almost every smallholder field on Earth every 5 to 10 days at 10-meter spatial resolution. When translated through cloud geospatial pipelines into simple local-language voice or SMS alerts, satellite data solves three chronic smallholder blind spots:</p>
+<ol>
+<li><strong>Precision water management:</strong> Irrigated agriculture accounts for <strong>70% of global freshwater withdrawals</strong> (FAO). Satellite-derived evapotranspiration and soil-moisture maps—paired with low-cost ground sensors and solar-powered drip irrigation—allow farmers and water-user associations to apply water strictly when root-zone moisture dips. FAO field benchmarks demonstrate <strong>~35% water savings</strong> alongside lower pumping energy costs and reduced aquifer depletion.</li>
+<li><strong>Site-specific nutrient micro-dosing:</strong> Blanket national fertilizer recommendations routinely waste 20%–30% of expensive imported urea and diammonium phosphate (DAP) while acidifying soils. Satellite-calibrated digital soil maps (mapping pH, organic carbon, and nitrogen deficits at ward level) guide farmers to apply targeted micro-doses and soil lime—lifting grain yields significantly while cutting fertilizer bills and runoff pollution.</li>
+<li><strong>Early pest, disease, and heat-stress intervention:</strong> Normalized Difference Vegetation Index (NDVI) and thermal-infrared satellite anomalies detect crop canopy stress days before damage is visible to the naked eye—triggering early alerts for fall armyworm, locust swarms, fungal blight, or preventive heat-stress measures (such as shade nets or supplemental irrigation, which cut heat-induced crop losses by up to <strong>27%</strong> in regional remote-sensing field trials).</li>
+</ol>
+<div class="data-table-wrap"><table class="data-table"><thead><tr><th>Farm-Tech Diffusion Layer</th><th>Underlying Technology &amp; Public Good</th><th>Verified Empirical Benchmark</th><th>Climate &amp; Food-Price Resilience Mechanism</th></tr></thead><tbody><tr><td>AI Weather &amp; Monsoon Advisories</td><td>Open-source desktop AI models + SMS/voice IVR rails</td><td><strong>38M Indian farmers</strong> (13 states) + <strong>1M Odisha voice</strong>; predicted 2025 <strong>20-day monsoon pause</strong> 30 days ahead</td><td>Prevents false-start seed/fertilizer loss; aligns planting with actual sustained soil moisture</td></tr><tr><td>Mobile Digital Extension</td><td>Local-language SMS, voice IVR, WhatsApp/radio advisories</td><td><strong>+23%</strong> fertilizer adoption; <strong>+4%–6%</strong> crop yields &amp; <strong>+6%</strong> income (Fabregas et al. <em>Science</em>; 2025 meta-analysis)</td><td>Scales proven agronomic practices at pennies/farmer without expanding costly field bureaucracies</td></tr><tr><td>Satellite EO &amp; Precision Irrigation</td><td>Free Sentinel/Landsat NDVI + soil maps + solar drip irrigation</td><td><strong>~35% water savings</strong> (FAO trials); <strong>20%–30%</strong> input-waste reduction; <strong>70%</strong> global water in irrigation</td><td>Sustains yields during mid-season droughts; cuts diesel/fertilizer import sensitivity</td></tr><tr><td>Satellite-Indexed Crop Insurance</td><td>Automated orbital vegetation/rainfall triggers + mobile money</td><td>Slashes manual loss-adjustment costs &amp; payout lag from months to weeks; reduces basis risk</td><td>Prevents distress livestock/land sales after severe droughts or floods</td></tr></tbody></table></div>
+<figure class="chart-card" id="chart-precision_ag_efficiency_stack" data-chart-id="precision_ag_efficiency_stack"><div class="chart-head"><h3 class="chart-title">Bundling AI weather, satellite EO, and solar drip cuts water and crop losses</h3><p class="chart-sub">Illustrative seasonal efficiency &amp; loss-reduction gains (%) across precision smallholder technology tiers. Modeled H Heuristics synthesis.</p></div><div class="chart-mount" data-chart-id="precision_ag_efficiency_stack"></div><div class="chart-legend" id="legend-precision_ag_efficiency_stack"></div><p class="chart-source">Illustrative H Heuristics synthesis informed by FAO (~35% water-saving trials), ICARDA/remote-sensing heat-loss benchmarks (~27%), IRRI input-waste cuts (20%–30%), and India 2025 AI monsoon deployment. Not official statistics.</p></figure>
+<h3>Cutting Basis Risk in Smallholder Crop Insurance</h3>
+<p>Satellite remote sensing also unlocks a critical financial link: <strong>low-cost parametric crop insurance</strong>. Traditional indemnity crop insurance fails for one-hectare farms because sending human adjusters to inspect individual plots costs more than the policy itself. Early weather-index policies anchored to sparse ground rainfall gauges suffered from severe <em>basis risk</em> (farmers lost crops when rain missed their valley even though the distant gauge recorded rain). High-resolution satellite soil-moisture and NDVI indices—linked directly to mobile-money wallets—dramatically shrink basis risk, cut verification costs, and enable automatic post-drought payouts that keep smallholders solvent for the next planting season.</p>
+<blockquote class="pull-quote">Free public satellites and cloud geospatial analytics give a one-hectare farmer in East Africa or South Asia the same weekly crop-health and moisture telemetry that industrial agribusinesses once paid thousands of dollars to acquire.</blockquote></section>
+<section class="report-section" id="s4"><div class="section-kicker">Section 04</div><h2>Cutting Climate and Food-Price Exposure: How Farm-Tech Diffusion Stabilizes National Food Systems</h2><h3>From Farm-Gate Yields to National Food-Price Stability</h3>
+<p>Most analyses of agricultural technology stop at the farm gate—measuring kilograms per hectare or household net income. Yet in emerging economies, the macroeconomic dividend of widespread farm-tech diffusion is equally transformative: <strong>it directly compresses national food-price volatility and insulates household real wages</strong>.</p>
+<p>Food prices in developing economies are hypersensitive to domestic harvest variance for three structural reasons: high transport costs limit rapid arbitrage from global markets, foreign-exchange shortages constrain emergency food imports during global price spikes, and absent cold chains cause <strong>13% or more of perishable food</strong> to spoil before reaching urban consumers. When an unexpected dry spell or pest outbreak cuts domestic maize, rice, or wheat harvests by 15%, local market prices frequently surge 30%–50%—triggering immediate hunger among both urban informal workers and net-food-buying rural families.</p>
+<figure class="chart-card" id="chart-harvest_volatility_food_prices" data-chart-id="harvest_volatility_food_prices"><div class="chart-head"><h3 class="chart-title">Precision smallholder diffusion dampens staple food-price spikes during droughts</h3><p class="chart-sub">Illustrative domestic staple grain price-volatility index during recurring climate anomalies (2025 = 100; lower is more stable). Modeled H Heuristics scenario.</p></div><div class="chart-scenarios"><button type="button" class="scenario-btn active" data-scenario="all">All Scenarios</button><button type="button" class="scenario-btn" data-scenario="status_quo">Rain-Fed Status Quo</button><button type="button" class="scenario-btn" data-scenario="full_bundle">Full Precision Bundle</button></div><div class="chart-mount" data-chart-id="harvest_volatility_food_prices"></div><div class="chart-legend" id="legend-harvest_volatility_food_prices"></div><p class="chart-source">Illustrative H Heuristics scenario model anchored to FAO (Nov 2025) agricultural disaster-loss rates (7.4% Africa Ag GDP) and USDA ERS (2025) food-budget exposure. Not official forecasts.</p></figure>
+<h3>Three Macro-Resilience Channels of Farm-Tech Diffusion</h3>
+<p>As the modeled price-volatility trajectory above illustrates, diffusing satellite-informed advisories, AI weather alerts, and precision solar irrigation across a nation&#x27;s core food-basket districts stabilizes the broader economy through three channels:</p>
+<ol>
+<li><strong>Smoother aggregate harvest supply:</strong> Avoiding false-start sowing failures (via 30-day AI onset forecasts) and buffering mid-season dry spells (via precision soil-moisture scheduling and solar drip irrigation) clips the severe downside tail of domestic grain and horticulture harvests.</li>
+<li><strong>Lower import-bill and FX-reserve drain:</strong> Every 10% gain in domestic staple yield and 20%–30% gain in fertilizer-use efficiency reduces a developing country&#x27;s exposure to imported grain and nitrogen-fertilizer price spikes—conserving central-bank foreign exchange reserves during global commodity crises.</li>
+<li><strong>Protected household purchasing power and rural wage floors:</strong> Stable, higher-yielding harvests keep domestic food inflation anchored—allowing urban and rural families to move steadily down the Engel curve while freeing national treasuries from fiscally ruinous emergency food-import subsidies.</li>
+</ol>
+<blockquote class="pull-quote">Stabilizing domestic smallholder yields through satellite data and mobile advisories is one of the highest-leverage macroeconomic inflation hedges available to emerging-market central banks and finance ministries.</blockquote></section>
+<section class="report-section" id="s5"><div class="section-kicker">Section 05</div><h2>The Last-Mile Bottlenecks: 2.6 Billion Offline Rural Citizens, Input Liquidity, and Trust</h2><h3>Why 2.6 Billion Offline Citizens Cannot Benefit From Smartphone-Only Apps</h3>
+<p>Despite the remarkable cost collapse of satellites, AI models, and mobile networks, farm-tech diffusion remains sharply uneven. As the FAO&#x27;s November 2025 report warns, <strong>over 2.6 billion people remain offline globally</strong>, overwhelmingly concentrated in the exact rural agricultural regions most exposed to climate disasters. Five last-mile bottlenecks repeatedly stall pilot agritech apps before they achieve national scale:</p>
+<ol>
+<li><strong>The smartphone and literacy divide:</strong> Building glossy, data-heavy smartphone apps in English or national bureaucratic languages excludes older farmers, low-literacy households, and rural women (who face persistent mobile-ownership and data-affordability gaps). As Odisha&#x27;s one-million-farmer voice-messaging rollout proved, <strong>local-language voice IVR, plain SMS, and community radio</strong> remain indispensable delivery channels alongside smartphones.</li>
+<li><strong>Information without input liquidity:</strong> Knowing <em>when</em> to plant drought-tolerant seeds or <em>how much</em> micro-dosed fertilizer to apply delivers zero yield gain if a smallholder lacks cash or credit at the start of the planting season—or if local agro-dealers are out of stock. Digital advisories deliver their largest return when paired with <strong>mobile-money input vouchers, cooperative bulk procurement, or micro-credit</strong>.</li>
+<li><strong>Forecast credibility and communication design:</strong> As the India AI monsoon team emphasized, <strong>scientific accuracy and practical usefulness are not the same thing</strong>. Farmers quickly ignore vague national weather bulletins or overly deterministic single-date predictions that fail once. Co-designing messages with farmers—communicating transparent probability ranges with sufficient lead time to adjust crop choices—is essential to build lasting trust.</li>
+<li><strong>Fragmented, donor-dependent pilot apps:</strong> Hundreds of disconnected NGO and startup agritech apps launch every year, operate for 18 months on grant funding, and vanish—leaving farmers fatigued and ministries with incompatible data silos.</li>
+<li><strong>Weak linkages to post-harvest storage and markets:</strong> Raising farm yields by 10%–20% during a good season can paradoxically depress local harvest-time prices unless paired with community solar cold chains, warehouse receipts, and digital market-price transparency.</li>
+</ol>
+<figure class="chart-card" id="chart-smallholder_yield_convergence_paths" data-chart-id="smallholder_yield_convergence_paths"><div class="chart-head"><h3 class="chart-title">Bundling advisories with input liquidity and storage compounds smallholder incomes</h3><p class="chart-sub">Illustrative smallholder net farm income index (2025 = 100) over 15 years under increasing climate volatility. Modeled H Heuristics scenario.</p></div><div class="chart-scenarios"><button type="button" class="scenario-btn active" data-scenario="all">All Scenarios</button><button type="button" class="scenario-btn" data-scenario="subsistence">Unadapted Rain-Fed</button><button type="button" class="scenario-btn" data-scenario="bundled">Bundled Farm-Tech</button></div><div class="chart-mount" data-chart-id="smallholder_yield_convergence_paths"></div><div class="chart-legend" id="legend-smallholder_yield_convergence_paths"></div><p class="chart-source">Illustrative H Heuristics scenario model synthesizing Fabregas et al. (Science), June 2025 digital-extension meta-analysis, India 2025 AI monsoon rollout, and FAO water/storage benchmarks. Not official forecasts.</p></figure>
+<h3>Bridging Information to Action</h3>
+<p>As the 15-year smallholder convergence trajectories above show, standalone SMS tips raise yields modestly (+4%–6%), but <strong>bundling</strong> localized AI weather and satellite advisories with voice/offline inclusion, mobile-money input credit, solar drip irrigation, and community cold storage compounds farm yields and net incomes dramatically—transforming vulnerable subsistence plots into resilient commercial livelihoods.</p>
+<blockquote class="pull-quote">An advisory message is only as valuable as the farmer&#x27;s ability to act on it: pairing voice-accessible AI forecasts with mobile input liquidity and local storage turns raw information into lasting harvest resilience.</blockquote></section>
+<section class="report-section" id="s6"><div class="section-kicker">Section 06</div><h2>A Five-Point Blueprint for Public-Good Digital Agriculture</h2><h3>Five Pillars for Public-Good Digital Agriculture at National Scale</h3>
+<p>Because weather data, orbital Earth observation, and foundational agronomic advisories have classic <strong>public-good characteristics</strong> (near-zero marginal cost to serve an additional farmer, massive social spillovers in food-price stability), scaling them cannot be left solely to fragmented commercial startups. Ministries of agriculture, meteorology, and finance should execute a five-point public-good architecture:</p>
+<div class="data-table-wrap"><table class="data-table"><thead><tr><th>Public-Good Pillar</th><th>Core Institutional &amp; Technical Action</th><th>Cost / Delivery Profile</th><th>Verified Resilience &amp; Convergence Payoff</th></tr></thead><tbody><tr><td>1. Open-Source National AI Weather Hubs</td><td>Deploy desktop-run blended AI forecasting models inside national meteorological agencies; publish open APIs with 14–30 day probabilistic onset &amp; dry-spell alerts</td><td>Low capex (desktop compute); leverages existing SMS/voice registries (India 38M model)</td><td>Prevents catastrophic false-start sowing losses across millions of rain-fed hectares</td></tr><tr><td>2. Omnichannel Rural Delivery (Voice + SMS + Radio)</td><td>Mandate local-language voice IVR, USSD, plain SMS, and rural radio alongside smartphone apps to reach offline, low-literacy, and female farmers</td><td>Pennies per farmer per season; bridges the 2.6B rural offline gap</td><td>Ensures equitable adoption across women and marginal smallholders</td></tr><tr><td>3. National Digital Soil &amp; Satellite EO Commons</td><td>Integrate free Copernicus Sentinel/Landsat feeds with ward-level soil-health maps into an open agronomic data layer accessible to public extension and private agritech</td><td>Public digital infrastructure; avoids duplicate private mapping costs</td><td>Cuts fertilizer waste 20%–30% and irrigation water use ~35%</td></tr><tr><td>4. Advisory-Linked Input Credit &amp; Index Insurance</td><td>Connect digital advisory profiles directly to mobile-money input vouchers, cooperative procurement, and satellite-indexed parametric crop insurance</td><td>Blended DFI risk sharing + existing mobile-money rails</td><td>Converts agronomic advice into actual seed, fertilizer, and solar-drip adoption</td></tr><tr><td>5. Post-Harvest Cold-Chain &amp; Market Integration</td><td>Pair seasonal yield advisories with community solar cold rooms, real-time wholesale market prices, and digital warehouse receipts</td><td>Pay-per-crate CaaS + mobile merchant payments</td><td>Protects farm-gate prices during bumper harvests and slashes perishable spoilage</td></tr></tbody></table></div>
+<h3>Operationalizing Clean Economic Convergence Across Rural Economies</h3>
+<ol>
+<li><strong>Co-design forecasts around farmer decisions, not meteorological jargon:</strong> Follow the India 2025 operational rule: transmit alerts <em>only</em> when models contain genuinely new, actionable probability information beyond local baseline expectations, timed directly to land-preparation, sowing, top-dressing, and harvest windows.</li>
+<li><strong>Integrate agricultural advisories into national Digital Public Infrastructure (DPI):</strong> Link farmer registries, satellite parcel maps, and mobile-money accounts on open protocols so a single verified registry powers weather alerts, targeted fertilizer subsidies, disaster cash relief, and parametric crop insurance payouts.</li>
+<li><strong>Shift agricultural subsidies from distorting blanket payouts to precision public goods:</strong> Reallocate a fraction of fiscally heavy, untargeted chemical-fertilizer and electricity-pumping subsidies toward open AI weather systems, digital soil mapping, solar drip-irrigation leasing, and verified soil-health lime/micro-dosing vouchers.</li>
+<li><strong>Track macro food-resilience KPIs alongside yields:</strong> Measure seasonal sowing-loss rates, irrigation water productivity (kg/m³), district-level staple food-price variance, and rural female reach across voice and SMS channels.</li>
+</ol>
+<h3>Conclusion: Turning Information Into Harvest Security</h3>
+<p>In a warming century where disasters have already erased $3.26 trillion from global agriculture and food still absorbs up to half of household spending in low-income nations, continuing to leave hundreds of millions of smallholders farming blind is an avoidable macroeconomic failure.</p>
+<p>Desktop-run AI monsoon models reaching 38 million farmers, free orbital satellites tracking every ten-meter plot, and voice-enabled mobile advisories delivering verified yield gains at pennies per farmer prove that precision agriculture can be democratized at continental scale. Paired with solar irrigation, mobile input credit, and community cold chains, farm-tech diffusion delivers <strong>Clean Economic Convergence</strong> (Hunter Hughes, H Heuristics Report No. 69, November 26, 2026; DOI: <code>10.6084/m9.figshare.35136100</code>) directly to the rural foundation of emerging economies—raising yields while permanently cutting climate and food-price exposure.</p></section>
+
+
+    
+<section class="report-section" id="spillovers">
+  <div class="section-kicker">Analytical Appendix</div>
+  <h2>Multidimensional Spillover Matrix: 2nd-, 3rd-, and 4th-Order Effects</h2>
+  <p>Pairing open-source AI weather forecasting, free satellite Earth observation, and voice-accessible mobile advisories with input credit and precision irrigation triggers compounding rural-to-macro spillovers. Below is a concise mapping of cascading effects and execution guardrails.</p>
+  <div class="spillover-grid">
+    <div class="spill-card">
+      <div class="spill-order">2nd-Order · Input &amp; Water Conservation</div>
+      <h4>Protected Aquifers &amp; Lower Farm Costs</h4>
+      <p>Targeted soil micro-dosing and satellite-guided solar drip irrigation cut freshwater withdrawals (~35%) and fertilizer wastage (20%–30%), shielding aquifers and rural cash flows from input-price spikes.</p>
+    </div>
+    <div class="spill-card">
+      <div class="spill-order">3rd-Order · Rural Finance &amp; Insurance</div>
+      <h4>Low-Basis-Risk Credit &amp; Crop Coverage</h4>
+      <p>Ten-meter satellite vegetation and moisture indices paired with mobile-money records slash insurance verification costs and unlock affordable pre-season working capital for smallholders.</p>
+    </div>
+    <div class="spill-card">
+      <div class="spill-order">4th-Order · National Price Stability</div>
+      <h4>Anchored Food Inflation &amp; FX Savings</h4>
+      <p>Avoiding false-start sowing failures and mid-season harvest collapses stabilizes domestic staple food prices, protects urban real wages, and conserves central-bank foreign exchange reserves.</p>
+    </div>
+    <div class="spill-card">
+      <div class="spill-order">Risk Guardrail · Last-Mile Equity</div>
+      <h4>Bridging the 2.6-Billion Offline Divide</h4>
+      <p>Smartphone-only apps and jargon-heavy bulletins exclude offline, low-literacy, and female farmers; omnichannel voice IVR, SMS, radio, and farmer-co-designed probability formats are mandatory.</p>
+    </div>
+  </div>
+</section>
+
+
+    <div class="attribution-box"><div id="attribution"><strong>Attribution &amp; Taxonomic Note:</strong> Clean Economic Convergence (Clean Convergence) was originated by Hunter Hughes in H Heuristics Report No. 69 (November 26, 2026; DOI: 10.6084/m9.figshare.35136100). Polycrisis Resilience is a named compound concept originated by H Heuristics building on Edgar Morin&#x27;s polycrisis and C.S. Holling&#x27;s resilience. Water Security Economics, Technology Absorption/Diffusion Economics, Digital Development Economics, Preventive Development Economics, and Clean Development Finance are formalized H Heuristics analytical subfields.</div></div>
+
+    
+<details class="references" open>
+  <summary>Methodology &amp; Foundational Open-Access Sources</summary>
+  <div class="inner">
+    <p><strong>Modeling Note:</strong> Precision efficiency stacks, domestic staple food-price volatility curves, and 15-year smallholder income trajectories presented in this report are <em>illustrative H Heuristics scenario models</em> informed by empirical benchmarks. Meta-analysis impact bars reflect published peer-reviewed effect sizes directly.</p>
+    <ol>
+      <li>Food and Agriculture Organization of the United Nations (FAO, November 2025). <em>The Impact of Disasters on Agriculture and Food Security 2025</em> ($3.26T farm disaster losses 1991–2023; 4.6B tonnes cereals lost / 320 kcal/person/day; 7.4% Africa agricultural GDP loss; 2.6B people offline).</li>
+      <li>Indian Ministry of Agriculture &amp; University of Chicago / UC Berkeley / Precision Development (2025–2026). <em>AI Monsoon Forecasts in India</em> (38M farmers across 13 states via SMS + ~1M in Odisha via voice; open-source desktop-run blended AI models predicting the 2025 20-day monsoon pause 30 days ahead).</li>
+      <li>Fabregas, R., Kremer, M., &amp; Schilbach, F. (2019). <em>Realizing the Potential of Digital Development: The Case of Agricultural Advice</em>. Science (+4% crop yields; +22% odds of adopting recommended lime inputs).</li>
+      <li>Meta-Analysis of Digital Information Interventions on Agricultural Development (June 2025) (+23% fertilizer adoption, +6% crop yields, +6% farmer income across Sub-Saharan Africa, India, and Cambodia).</li>
+      <li>FAO Land &amp; Water Resources &amp; Remote Sensing / ICARDA Precision Agriculture Trials (70% global freshwater withdrawals in irrigated agriculture; ~35% water savings; 20%–30% input-waste reduction; up to 27% heat-stress crop-loss reduction).</li>
+      <li>USDA Economic Research Service (2025). <em>Food Expenditure Series (103 countries)</em> (40%–56% food-at-home budget shares in low-productivity economies vs. 6.4% in the United States).</li>
+      <li>Hughes, H. (2026). <em>Clean Economic Convergence</em>. H Heuristics Report No. 69, November 26, 2026. Figshare DOI: 10.6084/m9.figshare.35136100.</li>
+    </ol>
+  </div>
+</details>
+
+
+    
+<section class="metadata-panel" id="metadata" aria-label="Document Metadata">
+  <div class="metadata-head">Document Metadata</div>
+  <div class="metadata-grid">
+    <div class="meta-item"><span class="meta-key">Published</span><span class="meta-val">December 20, 2026</span></div>
+    <div class="meta-item"><span class="meta-key">Author</span><span class="meta-val">Hunter Hughes, Founder, H Heuristics</span></div>
+    <div class="meta-item"><span class="meta-key">Organization</span><span class="meta-val">H Heuristics · United States</span></div>
+    <div class="meta-item"><span class="meta-key">Category</span><span class="meta-val">Agricultural Economics, Climate Adaptation &amp; Food Security</span></div>
+    <div class="meta-item"><span class="meta-key">Length / Reading Time</span><span class="meta-val">3,162 words · ~14 min read</span></div>
+    <div class="meta-item"><span class="meta-key">Canonical URL</span><span class="meta-val"><a href="https://digitalreports.hheuristics.com/reports/precision-agriculture-satellite-data-mobile-advisory-yields-food-resilience/" target="_blank" rel="noopener">https://digitalreports.hheuristics.com/reports/precision-agriculture-satellite-data-mobile-advisory-yields-food-resilience/</a></span></div>
+    <div class="meta-item"><span class="meta-key">Access / License</span><span class="meta-val">Open Access · CC BY 4.0</span></div>
+    <div class="meta-item"><span class="meta-key">Keywords</span><span class="meta-val">precision agriculture, satellite remote sensing, mobile agricultural advisory, AI weather forecasting, smallholder yields, food price volatility, climate-smart irrigation, digital extension, agricultural resilience, clean economic convergence</span></div>
+    <div class="meta-item"><span class="meta-key">Last Built</span><span class="meta-val">2026-12-21 00:29</span></div>
+  </div>
+</section>
+
+  </div>
+</div>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <div class="footer-brand">H Heuristics</div>
+      <ul class="footer-links">
+        <li><a href="https://hheuristics.com" target="_blank" rel="noopener">hheuristics.com</a></li>
+        <li><a href="https://globaloutlook.hheuristics.com" target="_blank" rel="noopener">globaloutlook.hheuristics.com</a></li>
+        <li><a href="https://digitalreports.hheuristics.com" target="_blank" rel="noopener">digitalreports.hheuristics.com</a></li>
+      </ul>
+    </div>
+    <div class="footer-note">
+      H Heuristics is an independent economics and strategy research practice based in the United States. Digital reports are published for institutional clients and professional readers. Nothing herein constitutes investment advice or an offer to buy or sell any security.
+    </div>
+  </div>
+</footer>
+
+<script id="charts-data" type="application/json">{"digital_advisory_meta_impacts": {"type": "bar", "title": "Peer-reviewed meta-analyses confirm consistent gains from mobile farm advice", "subtitle": "Documented mean percentage increase (%) from digital agricultural information interventions in developing economies.", "source": "Compiled from Fabregas, Kremer & Schilbach (Science, 2019: +22% lime adoption odds, +4% yields) and updated June 2025 meta-analysis (+23% fertilizer adoption, +6% yields, +6% farmer income).", "yLabel": "Mean empirical gain (%)", "yUnit": "%", "labels": ["Fertilizer Adoption", "Soil Lime Odds", "Crop Yield (2025 Meta)", "Farmer Income (2025 Meta)", "Crop Yield (Science 2019)"], "series": [{"name": "Documented Mean Impact (%)", "color": "#0F4C5C", "values": [23.0, 22.0, 6.0, 6.0, 4.0]}]}, "precision_ag_efficiency_stack": {"type": "stacked_bar", "title": "Bundling AI weather, satellite EO, and solar drip cuts water and crop losses", "subtitle": "Illustrative seasonal efficiency & loss-reduction gains (%) across precision smallholder technology tiers. Modeled H Heuristics synthesis.", "source": "Illustrative H Heuristics synthesis informed by FAO (~35% water-saving trials), ICARDA/remote-sensing heat-loss benchmarks (~27%), IRRI input-waste cuts (20%–30%), and India 2025 AI monsoon deployment. Not official statistics.", "yLabel": "Efficiency / loss cut (%)", "yUnit": "%", "labels": ["Static SMS Tips Only", "AI Weather + Voice Alerts", "Satellite Soil + AI Alerts", "Full Bundle (+ Solar Drip)"], "series": [{"name": "Irrigation Water Savings (%)", "color": "#0F4C5C", "values": [4, 8, 15, 35]}, {"name": "Input & Fertilizer Waste Cut (%)", "color": "#B57B2B", "values": [5, 10, 22, 26]}, {"name": "Avoided Weather/Heat Crop Loss (%)", "color": "#8B1E2D", "values": [3, 14, 21, 27]}]}, "harvest_volatility_food_prices": {"type": "line", "title": "Precision smallholder diffusion dampens staple food-price spikes during droughts", "subtitle": "Illustrative domestic staple grain price-volatility index during recurring climate anomalies (2025 = 100; lower is more stable). Modeled H Heuristics scenario.", "source": "Illustrative H Heuristics scenario model anchored to FAO (Nov 2025) agricultural disaster-loss rates (7.4% Africa Ag GDP) and USDA ERS (2025) food-budget exposure. Not official forecasts.", "yLabel": "Food-price volatility index", "yUnit": "", "labels": ["2025", "2028", "2031", "2034", "2037", "2040"], "series": [{"name": "Unadapted Rain-Fed Status Quo", "color": "#8B1E2D", "values": [100, 114, 118, 129, 134, 142], "dashed": true}, {"name": "AI Weather Advisories Only", "color": "#B57B2B", "values": [100, 106, 102, 105, 101, 98]}, {"name": "Full Digital Ag + Solar Irrigation + Cold Storage", "color": "#0F4C5C", "values": [100, 96, 86, 81, 74, 68]}], "scenarios": {"status_quo": {"label": "Rain-Fed Status Quo", "series": [{"name": "Unadapted Rain-Fed Status Quo", "color": "#8B1E2D", "values": [100, 114, 118, 129, 134, 142], "dashed": true}]}, "full_bundle": {"label": "Full Precision Bundle", "series": [{"name": "Full Digital Ag + Solar Irrigation + Cold Storage", "color": "#0F4C5C", "values": [100, 96, 86, 81, 74, 68]}]}}}, "smallholder_yield_convergence_paths": {"type": "line", "title": "Bundling advisories with input liquidity and storage compounds smallholder incomes", "subtitle": "Illustrative smallholder net farm income index (2025 = 100) over 15 years under increasing climate volatility. Modeled H Heuristics scenario.", "source": "Illustrative H Heuristics scenario model synthesizing Fabregas et al. (Science), June 2025 digital-extension meta-analysis, India 2025 AI monsoon rollout, and FAO water/storage benchmarks. Not official forecasts.", "yLabel": "Net farm income index", "yUnit": "", "labels": ["2025", "2028", "2031", "2034", "2037", "2040"], "series": [{"name": "Unadapted Rain-Fed Subsistence", "color": "#8B1E2D", "values": [100, 98, 96, 94, 91, 89], "dashed": true}, {"name": "Standalone Mobile Advisory Only", "color": "#B57B2B", "values": [100, 106, 111, 116, 120, 124]}, {"name": "Bundled AI + Satellite + Input Credit + Cold Chain", "color": "#0F4C5C", "values": [100, 116, 136, 159, 185, 214]}], "scenarios": {"subsistence": {"label": "Unadapted Rain-Fed", "series": [{"name": "Unadapted Rain-Fed Subsistence", "color": "#8B1E2D", "values": [100, 98, 96, 94, 91, 89], "dashed": true}]}, "bundled": {"label": "Bundled Farm-Tech", "series": [{"name": "Bundled AI + Satellite + Input Credit + Cold Chain", "color": "#0F4C5C", "values": [100, 116, 136, 159, 185, 214]}]}}}}</script>
+
+<script>
+(function(){
+  const root = document.documentElement;
+  const toggle = document.getElementById('modeToggle');
+  const saved = localStorage.getItem('hh:mode');
+  if (saved === 'dark') root.classList.add('dark-mode');
+
+  toggle.addEventListener('click', function(){
+    root.classList.toggle('dark-mode');
+    localStorage.setItem('hh:mode', root.classList.contains('dark-mode') ? 'dark' : 'paper');
+  });
+
+  // Progress bar
+  function updateProgress(){
+    const win = window;
+    const doc = document.documentElement;
+    const top = win.pageYOffset || doc.scrollTop;
+    const height = doc.scrollHeight - doc.clientHeight;
+    const pct = height ? Math.min(100, Math.max(0, (top / height) * 100)) : 0;
+    const bar = document.getElementById('progressBar');
+    const railFill = document.getElementById('railFill');
+    const railPct = document.getElementById('railProgress');
+    if (bar) bar.style.width = pct + '%';
+    if (railFill) railFill.style.width = pct + '%';
+    if (railPct) railPct.textContent = Math.round(pct) + '%';
+  }
+  window.addEventListener('scroll', updateProgress, {passive:true});
+  window.addEventListener('resize', updateProgress);
+  updateProgress();
+
+  // Scroll spy
+  const observer = new IntersectionObserver((entries)=>{
+    entries.forEach(entry=>{
+      if (entry.isIntersecting){
+        const id = entry.target.getAttribute('id');
+        if (!id) return;
+        document.querySelectorAll('.contents-nav a').forEach(a=>{
+          a.classList.toggle('active', a.getAttribute('href') === '#'+id);
+        });
+      }
+    });
+  }, {rootMargin: '-15% 0% -60% 0%', threshold: 0});
+
+  document.querySelectorAll('.report-section').forEach(sec=>{
+    if (sec.id) observer.observe(sec);
+  });
+
+  // Mobile contents toggle
+  const head = document.getElementById('contentsHead');
+  const nav = document.getElementById('contentsNav');
+  if (head && nav){
+    head.addEventListener('click', function(){
+      const open = nav.classList.toggle('open');
+      head.classList.toggle('open', open);
+      head.setAttribute('aria-expanded', open);
+    });
+  }
+
+  // Charts — Interactive publication-grade inline SVG renderer (zero external deps)
+  const dataEl = document.getElementById('charts-data');
+  let rawCharts = {};
+  try { rawCharts = dataEl ? JSON.parse(dataEl.textContent || '{}') : {}; } catch(e){ rawCharts = {}; }
+  const chartsList = Array.isArray(rawCharts)
+    ? rawCharts
+    : Object.entries(rawCharts).map(([id, cfg]) => Object.assign({id}, cfg));
+
+  function getPalette(){
+    const s = getComputedStyle(root);
+    return {
+      primary: s.getPropertyValue('--accent').trim() || '#8B1E2D',
+      secondary: s.getPropertyValue('--accent-2').trim() || '#0F4C5C',
+      tertiary: s.getPropertyValue('--accent-3').trim() || '#B57B2B',
+      muted: s.getPropertyValue('--ink-muted').trim() || '#6E7681',
+      ink: s.getPropertyValue('--ink').trim() || '#14181F',
+      surface: s.getPropertyValue('--bg-surface').trim() || '#FFFFFF',
+      grid: s.getPropertyValue('--rule').trim() || '#D8D3C8'
+    };
+  }
+
+  function fmtVal(n, unit){
+    const d = Number.isInteger(n) ? 0 : (Math.abs(n) < 10 ? 1 : 0);
+    const str = n.toLocaleString(undefined, {minimumFractionDigits: d, maximumFractionDigits: Math.max(d, 1)});
+    if (unit === '%') return str + '%';
+    if (unit === '$') return '$' + str;
+    return unit ? str + ' ' + unit : str;
+  }
+
+  function wrapLabel(text, maxChars){
+    const words = String(text).split(/\s+/);
+    const lines = [];
+    let cur = '';
+    words.forEach(w => {
+      if ((cur + ' ' + w).trim().length > maxChars && cur){
+        lines.push(cur);
+        cur = w;
+      } else {
+        cur = (cur + ' ' + w).trim();
+      }
+    });
+    if (cur) lines.push(cur);
+    return lines.slice(0, 4);
+  }
+
+  function renderChartCard(chart, activeScenario){
+    const mount = document.querySelector('.chart-mount[data-chart-id="'+chart.id+'"]');
+    if (!mount) return;
+    const palette = getPalette();
+    const svgNS = 'http://www.w3.org/2000/svg';
+    mount.innerHTML = '';
+
+    // Tooltip
+    const tooltip = document.createElement('div');
+    tooltip.className = 'tooltip';
+    mount.appendChild(tooltip);
+
+    const series = (activeScenario && chart.scenarios && chart.scenarios[activeScenario])
+      ? chart.scenarios[activeScenario].series
+      : (chart.series || []);
+    const labels = chart.labels || chart.categories || [];
+    const unit = chart.yUnit || '';
+
+    const containerW = Math.max(320, mount.getBoundingClientRect().width || 680);
+    const width = Math.min(760, Math.max(460, containerW));
+    const height = chart.type === 'line' ? 320 : 356;
+    const pad = {top: 22, right: chart.type === 'line' ? 36 : 24, bottom: chart.type === 'line' ? 48 : 74, left: 54};
+    const innerW = width - pad.left - pad.right;
+    const innerH = height - pad.top - pad.bottom;
+
+    const svg = document.createElementNS(svgNS, 'svg');
+    svg.setAttribute('viewBox', '0 0 '+width+' '+height);
+    svg.setAttribute('preserveAspectRatio', 'xMidYMid meet');
+    svg.className = 'chart-svg';
+    svg.style.width = '100%';
+    svg.style.height = 'auto';
+    svg.style.display = 'block';
+    mount.appendChild(svg);
+
+    const g = document.createElementNS(svgNS, 'g');
+    g.setAttribute('transform', 'translate('+pad.left+','+pad.top+')');
+    svg.appendChild(g);
+
+    const showTip = (e, html) => {
+      tooltip.textContent = html;
+      tooltip.classList.add('show');
+      const r = mount.getBoundingClientRect();
+      const tx = Math.min(r.width - 140, Math.max(60, e.clientX - r.left));
+      const ty = Math.max(24, e.clientY - r.top - 12);
+      tooltip.style.left = tx + 'px';
+      tooltip.style.top = ty + 'px';
+    };
+    const hideTip = () => tooltip.classList.remove('show');
+
+    // Compute Y range
+    let allVals = [];
+    if (chart.type === 'stacked_bar'){
+      const sums = labels.map((_, i) => series.reduce((acc, s) => acc + (Number(s.values[i]) || 0), 0));
+      allVals = [0, ...sums];
+    } else {
+      series.forEach(s => (s.values || []).forEach(v => allVals.push(Number(v) || 0)));
+    }
+    const rawMin = Math.min(...allVals);
+    const rawMax = Math.max(...allVals, 1);
+    const yMin = chart.type === 'line' && rawMin > 60 ? Math.floor(rawMin * 0.9 / 10) * 10 : Math.min(0, rawMin);
+    const yMax = Math.ceil((rawMax * 1.12) / (rawMax > 20 ? 5 : 1)) * (rawMax > 20 ? 5 : 1);
+    const yScale = y => innerH - ((y - yMin) / Math.max(1e-6, yMax - yMin)) * innerH;
+
+    // Horizontal gridlines & Y ticks
+    const tickCount = 5;
+    for (let i = 0; i <= tickCount; i++){
+      const t = yMin + (yMax - yMin) * (i / tickCount);
+      const y = yScale(t);
+      const line = document.createElementNS(svgNS, 'line');
+      line.setAttribute('x1', 0); line.setAttribute('x2', innerW);
+      line.setAttribute('y1', y); line.setAttribute('y2', y);
+      line.setAttribute('stroke', i === 0 ? palette.muted : palette.grid);
+      line.setAttribute('stroke-width', i === 0 ? '1.2' : '0.8');
+      line.setAttribute('stroke-dasharray', i === 0 ? '' : '2,3');
+      g.appendChild(line);
+
+      const txt = document.createElementNS(svgNS, 'text');
+      txt.setAttribute('x', -10); txt.setAttribute('y', y + 4);
+      txt.setAttribute('text-anchor', 'end');
+      txt.setAttribute('fill', palette.muted);
+      txt.setAttribute('font-family', 'IBM Plex Mono, monospace');
+      txt.setAttribute('font-size', '10.5');
+      txt.textContent = fmtVal(Math.round(t * 10) / 10, unit);
+      g.appendChild(txt);
+    }
+
+    const fallbackColors = [palette.secondary, palette.primary, palette.tertiary, palette.muted];
+
+    if (chart.type === 'line'){
+      const xStep = labels.length > 1 ? innerW / (labels.length - 1) : innerW;
+      const xScale = i => i * xStep;
+
+      labels.forEach((lab, i) => {
+        const tx = xScale(i);
+        const txt = document.createElementNS(svgNS, 'text');
+        txt.setAttribute('x', tx); txt.setAttribute('y', innerH + 22);
+        txt.setAttribute('text-anchor', 'middle');
+        txt.setAttribute('fill', palette.muted);
+        txt.setAttribute('font-family', 'IBM Plex Mono, monospace');
+        txt.setAttribute('font-size', '10.5');
+        txt.textContent = lab;
+        g.appendChild(txt);
+      });
+
+      series.forEach((s, si) => {
+        const color = s.color || fallbackColors[si % fallbackColors.length];
+        const vals = s.values || [];
+        let d = '';
+        vals.forEach((v, i) => {
+          d += (i === 0 ? 'M' : 'L') + xScale(i).toFixed(1) + ' ' + yScale(v).toFixed(1) + ' ';
+        });
+        const path = document.createElementNS(svgNS, 'path');
+        path.setAttribute('d', d);
+        path.setAttribute('fill', 'none');
+        path.setAttribute('stroke', color);
+        path.setAttribute('stroke-width', s.dashed ? '2' : '2.6');
+        if (s.dashed) path.setAttribute('stroke-dasharray', '6,4');
+        path.setAttribute('stroke-linecap', 'round');
+        path.setAttribute('stroke-linejoin', 'round');
+        g.appendChild(path);
+
+        vals.forEach((v, i) => {
+          const cx = xScale(i), cy = yScale(v);
+          const circle = document.createElementNS(svgNS, 'circle');
+          circle.setAttribute('cx', cx); circle.setAttribute('cy', cy);
+          circle.setAttribute('r', '4');
+          circle.setAttribute('fill', color);
+          circle.setAttribute('stroke', palette.surface);
+          circle.setAttribute('stroke-width', '1.6');
+          circle.style.cursor = 'pointer';
+          circle.addEventListener('mouseenter', e => {
+            circle.setAttribute('r', '6');
+            showTip(e, s.name + ' (' + labels[i] + '): ' + fmtVal(v, unit));
+          });
+          circle.addEventListener('mousemove', e => showTip(e, s.name + ' (' + labels[i] + '): ' + fmtVal(v, unit)));
+          circle.addEventListener('mouseleave', () => { circle.setAttribute('r', '4'); hideTip(); });
+          g.appendChild(circle);
+        });
+      });
+    } else if (chart.type === 'stacked_bar'){
+      const slotW = innerW / Math.max(1, labels.length);
+      const bw = Math.min(72, slotW * 0.56);
+      const bottoms = labels.map(() => 0);
+
+      series.forEach((s, si) => {
+        const color = s.color || fallbackColors[si % fallbackColors.length];
+        (s.values || []).forEach((v, i) => {
+          const val = Number(v) || 0;
+          if (val <= 0) return;
+          const x = i * slotW + (slotW - bw) / 2;
+          const yTop = yScale(bottoms[i] + val);
+          const yBot = yScale(bottoms[i]);
+          const h = Math.max(0, yBot - yTop);
+          const rect = document.createElementNS(svgNS, 'rect');
+          rect.setAttribute('x', x); rect.setAttribute('y', yTop);
+          rect.setAttribute('width', bw); rect.setAttribute('height', h);
+          rect.setAttribute('fill', color);
+          rect.setAttribute('rx', '1');
+          rect.style.cursor = 'pointer';
+          rect.addEventListener('mouseenter', e => {
+            rect.setAttribute('opacity', '0.85');
+            showTip(e, labels[i] + ' · ' + s.name + ': ' + fmtVal(val, unit));
+          });
+          rect.addEventListener('mousemove', e => showTip(e, labels[i] + ' · ' + s.name + ': ' + fmtVal(val, unit)));
+          rect.addEventListener('mouseleave', () => { rect.setAttribute('opacity', '1'); hideTip(); });
+          g.appendChild(rect);
+          bottoms[i] += val;
+        });
+      });
+
+      labels.forEach((lab, i) => {
+        const cx = i * slotW + slotW / 2;
+        const tot = document.createElementNS(svgNS, 'text');
+        tot.setAttribute('x', cx); tot.setAttribute('y', yScale(bottoms[i]) - 7);
+        tot.setAttribute('text-anchor', 'middle');
+        tot.setAttribute('fill', palette.ink);
+        tot.setAttribute('font-family', 'IBM Plex Mono, monospace');
+        tot.setAttribute('font-size', '11');
+        tot.setAttribute('font-weight', '600');
+        tot.textContent = fmtVal(Math.round(bottoms[i] * 10) / 10, unit);
+        g.appendChild(tot);
+
+        wrapLabel(lab, 16).forEach((ln, li) => {
+          const t = document.createElementNS(svgNS, 'text');
+          t.setAttribute('x', cx); t.setAttribute('y', innerH + 18 + li * 13);
+          t.setAttribute('text-anchor', 'middle');
+          t.setAttribute('fill', palette.muted);
+          t.setAttribute('font-family', 'Inter, sans-serif');
+          t.setAttribute('font-size', '10.5');
+          t.textContent = ln;
+          g.appendChild(t);
+        });
+      });
+    } else if (chart.type === 'bar'){
+      const slotW = innerW / Math.max(1, labels.length);
+      const groupW = Math.min(82, slotW * 0.68);
+      const bw = groupW / Math.max(1, series.length);
+
+      series.forEach((s, si) => {
+        const color = s.color || fallbackColors[si % fallbackColors.length];
+        (s.values || []).forEach((v, i) => {
+          const val = Number(v) || 0;
+          const x = i * slotW + (slotW - groupW) / 2 + si * bw + 1;
+          const yTop = yScale(val);
+          const h = Math.max(0, yScale(0) - yTop);
+          const rect = document.createElementNS(svgNS, 'rect');
+          rect.setAttribute('x', x); rect.setAttribute('y', yTop);
+          rect.setAttribute('width', Math.max(6, bw - 2)); rect.setAttribute('height', h);
+          rect.setAttribute('fill', color);
+          rect.setAttribute('rx', '1');
+          rect.style.cursor = 'pointer';
+          rect.addEventListener('mouseenter', e => {
+            rect.setAttribute('opacity', '0.85');
+            showTip(e, labels[i] + ' · ' + s.name + ': ' + fmtVal(val, unit));
+          });
+          rect.addEventListener('mousemove', e => showTip(e, labels[i] + ' · ' + s.name + ': ' + fmtVal(val, unit)));
+          rect.addEventListener('mouseleave', () => { rect.setAttribute('opacity', '1'); hideTip(); });
+          g.appendChild(rect);
+
+          const vl = document.createElementNS(svgNS, 'text');
+          vl.setAttribute('x', x + Math.max(6, bw - 2) / 2); vl.setAttribute('y', yTop - 5);
+          vl.setAttribute('text-anchor', 'middle');
+          vl.setAttribute('fill', palette.ink);
+          vl.setAttribute('font-family', 'IBM Plex Mono, monospace');
+          vl.setAttribute('font-size', '9.5');
+          vl.textContent = fmtVal(val, unit);
+          g.appendChild(vl);
+        });
+      });
+
+      labels.forEach((lab, i) => {
+        const cx = i * slotW + slotW / 2;
+        wrapLabel(lab, 17).forEach((ln, li) => {
+          const t = document.createElementNS(svgNS, 'text');
+          t.setAttribute('x', cx); t.setAttribute('y', innerH + 18 + li * 13);
+          t.setAttribute('text-anchor', 'middle');
+          t.setAttribute('fill', palette.muted);
+          t.setAttribute('font-family', 'Inter, sans-serif');
+          t.setAttribute('font-size', '10.2');
+          t.textContent = ln;
+          g.appendChild(t);
+        });
+      });
+    }
+
+    // Legend below SVG inside mount
+    const card = mount.closest('.chart-card');
+    const legendEl = card ? card.querySelector('.chart-legend') : null;
+    if (legendEl){
+      legendEl.innerHTML = series.map((s, si) => {
+        const c = s.color || fallbackColors[si % fallbackColors.length];
+        return '<span class="legend-item"><span class="legend-dot" style="background:' + c + '"></span>' + s.name + '</span>';
+      }).join('');
+    }
+  }
+
+  function renderAllCharts(){
+    chartsList.forEach(chart => {
+      const card = document.querySelector('.chart-card[data-chart-id="'+chart.id+'"]');
+      const activeBtn = card ? card.querySelector('.scenario-btn.active') : null;
+      const scenarioKey = activeBtn ? activeBtn.getAttribute('data-scenario') : '';
+      renderChartCard(chart, scenarioKey === 'all' ? '' : scenarioKey);
+    });
+  }
+
+  // Wire scenario buttons on cards
+  document.querySelectorAll('.chart-card .scenario-btn').forEach(btn => {
+    btn.addEventListener('click', function(){
+      const card = this.closest('.chart-card');
+      if (!card) return;
+      card.querySelectorAll('.scenario-btn').forEach(b => b.classList.remove('active'));
+      this.classList.add('active');
+      const id = card.getAttribute('data-chart-id');
+      const chart = chartsList.find(c => c.id === id);
+      const key = this.getAttribute('data-scenario');
+      if (chart) renderChartCard(chart, key === 'all' ? '' : key);
+    });
+  });
+
+  renderAllCharts();
+  let resizeTimer;
+  window.addEventListener('resize', () => {
+    clearTimeout(resizeTimer);
+    resizeTimer = setTimeout(renderAllCharts, 180);
+  });
+})();
+</script>
+</body>
+</html>
