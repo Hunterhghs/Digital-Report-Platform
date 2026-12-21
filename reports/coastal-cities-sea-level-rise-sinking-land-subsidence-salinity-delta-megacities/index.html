@@ -1,0 +1,1600 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Coastal Cities, Sea Level Rise, and Sinking Land | H Heuristics Digital Reports</title>
+<meta name="description" content="Global climate discussions often frame coastal risk around a slow-moving ocean curve: global mean sea level is currently rising at roughly 4.1 millimeters per year (IPCC AR6). Yet for hundreds of millions of residents living in Asia&#x27;s and Africa&#x27;s alluvial river deltas, the ocean is only half the equation—and often the slower half. New satellite-geodesy research from the Technical University of Munich (August 2026) confirms that land subsidence already more than doubles effective sea-level rise along densely populated coasts, pushing population-weighted relative rise to 7–10 mm/year across Indonesia, Bangladesh, Thailand, China, Egypt, and Nigeria, while localized urban hotspots sink up to 42 mm/year in Jakarta and up to 100 mm/year in soft-soil deltas documented by Deltares. Compounding this downward squeeze is silent saltwater intrusion—already degrading 42% of the Mekong Delta (1.7 million hectares), 70% of agricultural land in southern Bangladesh&#x27;s Khulna and Barisal divisions, and aquifers 100 kilometers inland in the Indus Delta. Protecting delta megacities requires halting groundwater-driven subsidence first, before higher seawalls simply enclose sinking bowls.">
+<meta name="author" content="Hunter Hughes, Founder, H Heuristics">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;700&family=Inter:wght@400;500;600;700;800&family=Source+Serif+4:ital,opsz,wght@0,18..72,400;0,18..72,500;0,18..72,600;0,18..72,700;1,18..72,400&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg-paper: #FAF8F4;
+  --bg-surface: #FFFFFF;
+  --bg-tint: #F2EFE9;
+  --ink: #14181F;
+  --ink-secondary: #4A5568;
+  --ink-muted: #6E7681;
+  --rule: #D8D3C8;
+  --accent: #8B1E2D;
+  --accent-2: #0F4C5C;
+  --accent-3: #B57B2B;
+  --accent-soft: #F6ECEE;
+  --radius: 4px;
+  --shadow: 0 1px 3px rgba(20,24,31,0.06), 0 1px 2px rgba(20,24,31,0.04);
+  --shadow-lg: 0 8px 24px rgba(20,24,31,0.08);
+  --max-width: 1200px;
+  --rail-width: 240px;
+  --reading-measure: 68ch;
+  --top-strip: 4px;
+}
+
+html { box-sizing: border-box; height: 100%; }
+*, *::before, *::after { box-sizing: inherit; }
+
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg-paper);
+  color: var(--ink);
+  font-family: "Source Serif 4", Georgia, "Times New Roman", Times, serif;
+  font-size: 17px;
+  line-height: 1.72;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+:root.dark-mode, body.dark-mode {
+  --bg-paper: #0B0C0F;
+  --bg-surface: #111318;
+  --bg-tint: #181A20;
+  --ink: #F2EFE9;
+  --ink-secondary: #B9BFC9;
+  --ink-muted: #8A909A;
+  --rule: #2A2D35;
+  --accent: #C46A7A;
+  --accent-2: #5FA8B8;
+  --accent-3: #D9A45E;
+  --accent-soft: #2A1A20;
+}
+
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+/* Top strip */
+.top-strip {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  height: var(--top-strip);
+  background: var(--accent);
+  z-index: 1000;
+}
+
+/* Header */
+.site-header {
+  position: sticky;
+  top: var(--top-strip);
+  z-index: 900;
+  background: var(--bg-surface);
+  border-bottom: 1px solid var(--rule);
+}
+
+.header-inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 10px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.brand {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ink);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.brand-mark {
+  width: 16px; height: 16px;
+  background: var(--accent);
+  border-radius: 2px;
+}
+
+.report-meta {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ink-secondary);
+  white-space: nowrap;
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.reading-pill {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-secondary);
+  padding: 4px 10px;
+  border: 1px solid var(--rule);
+  border-radius: 999px;
+  background: var(--bg-surface);
+}
+
+.btn-print {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-secondary);
+  padding: 4px 10px;
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  background: var(--bg-surface);
+  cursor: pointer;
+}
+.btn-print:hover { border-color: var(--ink); color: var(--ink); }
+
+.mode-toggle {
+  width: 32px; height: 32px;
+  border: 1px solid var(--rule);
+  border-radius: 50%;
+  background: var(--bg-surface);
+  cursor: pointer;
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0;
+}
+.mode-toggle svg { width: 14px; height: 14px; fill: var(--ink-secondary); }
+
+.progress-wrap {
+  position: relative;
+  height: 3px;
+  background: var(--rule);
+  width: 100%;
+}
+.progress-bar {
+  position: absolute;
+  top: 0; left: 0;
+  height: 100%;
+  background: var(--accent);
+  width: 0%;
+  transform-origin: left;
+}
+
+/* Hero */
+.hero {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 56px 20px 40px;
+}
+
+.eyebrow {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin: 0 0 6px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.report-id {
+  font-family: IBM Plex Mono, monospace;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--ink-secondary);
+  background: var(--bg-tint);
+  padding: 2px 8px;
+  border-radius: 3px;
+  border: 1px solid var(--rule);
+}
+
+h1 {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: clamp(30px, 5vw, 44px);
+  font-weight: 700;
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+  margin: 10px 0 14px;
+}
+
+.subtitle {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: clamp(18px, 2.5vw, 24px);
+  font-style: italic;
+  font-weight: 500;
+  line-height: 1.4;
+  color: var(--ink-secondary);
+  margin: 0 0 18px;
+}
+
+.dek {
+  font-size: 18px;
+  line-height: 1.55;
+  color: var(--ink-secondary);
+  margin: 0 0 22px;
+  max-width: var(--reading-measure);
+}
+
+.hero-meta {
+  display: flex;
+  align-items: baseline;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+
+.author-line {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ink);
+  letter-spacing: 0.02em;
+}
+
+.date-line, .doi-badge {
+  font-family: IBM Plex Mono, monospace;
+  font-size: 11px;
+  color: var(--ink-muted);
+}
+
+.doi-badge {
+  font-weight: 700;
+  color: var(--accent-2);
+  border: 1px solid var(--rule);
+  padding: 2px 8px;
+  border-radius: 3px;
+  background: var(--bg-surface);
+}
+
+.keywords {
+  margin-top: 16px;
+  padding-top: 16px;
+  border-top: 1px solid var(--rule);
+}
+
+.keywords-label {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  display: block;
+  margin-bottom: 6px;
+}
+
+.keyword-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  list-style: none;
+  margin: 0; padding: 0;
+}
+
+.keyword-list li {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-secondary);
+  border: 1px solid var(--rule);
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: var(--bg-surface);
+}
+
+.hero-rule {
+  border: none;
+  border-top: 1px solid var(--rule);
+  margin: 28px 0;
+}
+
+/* Intro Band (KPI Strip + Takeaways aligned with Hero & Shell) */
+.intro-band {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* KPI Strip */
+.kpi-strip {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin-bottom: 32px;
+}
+
+.kpi-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  padding: 18px 16px;
+}
+
+.kpi-label {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  display: block;
+  margin-bottom: 6px;
+}
+
+.kpi-value {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 1.1;
+  color: var(--ink);
+  letter-spacing: -0.02em;
+  display: block;
+}
+
+.kpi-unit {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--ink-secondary);
+  display: block;
+  margin-top: 2px;
+}
+
+.kpi-source {
+  font-family: IBM Plex Mono, monospace;
+  font-size: 9px;
+  color: var(--ink-muted);
+  margin-top: 8px;
+  line-height: 1.4;
+}
+
+/* Takeaways */
+.takeaways {
+  background: var(--bg-surface);
+  border: 1px solid var(--rule);
+  border-left: 4px solid var(--accent);
+  border-radius: 0 var(--radius) var(--radius) 0;
+  padding: 24px;
+  margin-bottom: 32px;
+}
+
+.takeaways-head {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin: 0 0 16px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.takeaways-list {
+  list-style: none;
+  margin: 0; padding: 0;
+  counter-reset: takeaway;
+}
+
+.takeaways-list li {
+  counter-increment: takeaway;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--rule);
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+}
+
+.takeaways-list li:last-child { border-bottom: none; }
+
+.takeaway-num {
+  font-family: IBM Plex Mono, monospace;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--ink-muted);
+  min-width: 20px;
+}
+
+.takeaway-text {
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--ink-secondary);
+}
+
+/* Layout */
+.shell {
+  max-width: 1360px;
+  margin: 0 auto;
+  padding: 0 24px 80px;
+  display: grid;
+  grid-template-columns: var(--rail-width) minmax(0, 760px) var(--rail-width);
+  justify-content: center;
+  gap: 36px;
+  align-items: start;
+}
+
+@media (max-width: 1180px) {
+  .shell {
+    max-width: var(--max-width);
+    grid-template-columns: var(--rail-width) minmax(0, 1fr);
+  }
+}
+
+.main {
+  min-width: 0;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.prose {
+  max-width: var(--reading-measure);
+}
+
+.full-bleed {
+  max-width: 100%;
+}
+
+/* Rail */
+.contents-rail {
+  position: sticky;
+  top: calc(var(--top-strip) + 90px);
+  height: fit-content;
+}
+
+.contents-head {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  margin: 0 0 14px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--rule);
+}
+
+.contents-nav {
+  list-style: none; margin: 0; padding: 0;
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.contents-nav li { margin-bottom: 8px; }
+.contents-nav a {
+  color: var(--ink-secondary);
+  text-decoration: none;
+  border-left: 2px solid transparent;
+  padding-left: 8px;
+  display: block;
+}
+.contents-nav a:hover { color: var(--ink); }
+.contents-nav a.active {
+  color: var(--accent);
+  border-left-color: var(--accent);
+  font-weight: 600;
+}
+
+.contents-foot {
+  margin-top: 24px;
+  padding-top: 16px;
+  border-top: 1px solid var(--rule);
+}
+
+.progress-pill {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent);
+  display: block;
+  margin-bottom: 6px;
+}
+
+.progress-meter {
+  height: 6px;
+  background: var(--rule);
+  border-radius: 3px;
+  overflow: hidden;
+}
+.progress-fill {
+  height: 100%;
+  background: var(--accent);
+  width: 0%;
+}
+
+/* Sections */
+.report-section {
+  margin-bottom: 56px;
+  scroll-margin-top: 110px;
+}
+
+.section-head {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.section-kicker {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+}
+
+h2 {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: clamp(24px, 3vw, 32px);
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+  margin: 0;
+}
+
+h3 {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 19px;
+  font-weight: 600;
+  line-height: 1.35;
+  color: var(--ink);
+  margin: 26px 0 10px;
+}
+
+p { margin: 0 0 18px; }
+p:last-child { margin-bottom: 0; }
+
+.drop-cap::first-letter {
+  float: left;
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 52px;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--accent);
+  padding: 4px 10px 2px 0;
+  margin-right: 8px;
+}
+
+/* Pull quote */
+.pull-quote {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 22px;
+  font-style: italic;
+  font-weight: 500;
+  line-height: 1.4;
+  color: var(--ink);
+  border-left: 3px solid var(--accent);
+  padding-left: 18px;
+  margin: 30px 0;
+  max-width: var(--reading-measure);
+}
+
+.pull-quote cite {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-style: normal;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  display: block;
+  margin-top: 8px;
+}
+
+/* Callout */
+.callout {
+  background: var(--bg-tint);
+  border: 1px solid var(--rule);
+  border-left: 4px solid var(--accent-2);
+  border-radius: var(--radius);
+  padding: 18px 22px;
+  margin: 28px 0;
+  font-size: 15px;
+  line-height: 1.55;
+  color: var(--ink-secondary);
+}
+
+/* Tables */
+.data-table-wrap {
+  overflow-x: auto;
+  margin: 24px 0;
+}
+
+.data-table {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 13px;
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.data-table th {
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  font-size: 10px;
+  color: var(--ink-muted);
+  padding: 10px 12px;
+  border-bottom: 2px solid var(--ink);
+  background: var(--bg-tint);
+}
+
+.data-table td {
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--rule);
+  color: var(--ink);
+}
+
+.data-table tr:nth-child(even) td { background: var(--bg-paper); }
+.data-table tr:hover td { background: var(--accent-soft); }
+
+.tnum { font-variant-numeric: tabular-nums; }
+
+/* Charts */
+.chart-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  padding: 22px;
+  margin: 30px 0;
+  page-break-inside: avoid;
+}
+
+.chart-head {
+  margin-bottom: 14px;
+}
+
+.chart-title {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--ink);
+  margin: 0 0 4px;
+}
+
+.chart-sub {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 12px;
+  color: var(--ink-secondary);
+  margin: 0;
+}
+
+.chart-scenarios {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 14px;
+  flex-wrap: wrap;
+}
+
+.scenario-btn {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-secondary);
+  background: var(--bg-surface);
+  border: 1px solid var(--rule);
+  border-radius: 999px;
+  padding: 4px 12px;
+  cursor: pointer;
+}
+.scenario-btn.active {
+  background: var(--accent);
+  color: #fff;
+  border-color: var(--accent);
+}
+.scenario-btn:hover:not(.active) { border-color: var(--ink); color: var(--ink); }
+
+.chart-mount {
+  position: relative;
+  width: 100%;
+  min-height: 320px;
+  margin-bottom: 10px;
+}
+
+.chart-svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+  font-family: IBM Plex Mono, monospace;
+}
+
+.chart-source {
+  font-family: IBM Plex Mono, monospace;
+  font-size: 10px;
+  color: var(--ink-muted);
+  line-height: 1.5;
+}
+
+.chart-legend {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 10px;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  color: var(--ink-secondary);
+}
+
+.legend-dot {
+  width: 8px; height: 8px;
+  border-radius: 50%;
+}
+
+.tooltip {
+  position: absolute;
+  pointer-events: none;
+  font-family: IBM Plex Mono, monospace;
+  font-size: 11px;
+  background: rgba(20,24,31,0.9);
+  color: #fff;
+  padding: 6px 10px;
+  border-radius: 4px;
+  border: 1px solid rgba(255,255,255,0.2);
+  white-space: nowrap;
+  opacity: 0;
+  transition: opacity 0.15s;
+  z-index: 50;
+  transform: translate(-50%, -100%);
+}
+.tooltip.show { opacity: 1; }
+
+/* Spillover */
+.spillover-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin: 28px 0;
+}
+@media (max-width: 720px) {
+  .spillover-grid { grid-template-columns: 1fr; }
+}
+
+.spill-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  padding: 18px;
+  page-break-inside: avoid;
+}
+
+.spill-order {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  display: block;
+  margin-bottom: 8px;
+}
+
+.spill-card h4 {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 16px;
+  font-weight: 600;
+  margin: 0 0 8px;
+  color: var(--ink);
+}
+
+.spill-card p {
+  font-size: 14px;
+  margin: 0;
+  color: var(--ink-secondary);
+}
+
+/* Attribution */
+.attribution-box {
+  background: var(--bg-tint);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  padding: 20px 24px;
+  margin: 36px 0;
+  font-family: IBM Plex Mono, monospace;
+  font-size: 11px;
+  line-height: 1.7;
+  color: var(--ink-muted);
+}
+
+/* Details */
+details.methodology, details.references {
+  background: var(--bg-surface);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  margin: 24px 0;
+  page-break-inside: avoid;
+}
+
+details summary {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 16px 20px;
+  cursor: pointer;
+  list-style: none;
+  color: var(--ink);
+  border-bottom: 1px solid var(--rule);
+  outline: none;
+}
+
+details[open] summary { border-bottom-color: transparent; border-radius: var(--radius) var(--radius) 0 0; }
+
+details summary::-webkit-details-marker { display: none; }
+
+details .inner {
+  padding: 18px 20px;
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--ink-secondary);
+}
+
+details .inner p { margin: 0 0 12px; }
+details .inner p:last-child { margin-bottom: 0; }
+
+/* Page Metadata Panel */
+.metadata-panel {
+  background: var(--bg-surface);
+  border: 1px solid var(--rule);
+  border-top: 3px solid var(--accent-2);
+  border-radius: var(--radius);
+  margin: 28px 0 8px;
+  padding: 20px 24px;
+  page-break-inside: avoid;
+}
+.metadata-head {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent-2);
+  margin-bottom: 14px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--rule);
+}
+.metadata-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 12px 20px;
+}
+.meta-item {
+  font-family: 'IBM Plex Mono', ui-monospace, monospace;
+  font-size: 11px;
+  line-height: 1.5;
+}
+.meta-key {
+  display: block;
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  margin-bottom: 2px;
+}
+.meta-val {
+  color: var(--ink);
+  word-break: break-word;
+}
+.meta-val a { color: var(--accent-2); text-decoration: none; border-bottom: 1px dotted var(--rule); }
+.meta-val a:hover { border-bottom-color: var(--accent-2); }
+
+/* Footer */
+.site-footer {
+  border-top: 1px solid var(--rule);
+  margin-top: 60px;
+  padding: 36px 20px;
+}
+
+.footer-inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 12px;
+  color: var(--ink-secondary);
+}
+
+.footer-brand {
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ink);
+  margin-bottom: 10px;
+  font-size: 13px;
+}
+
+.footer-links { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
+.footer-links a { color: var(--ink-secondary); }
+.footer-links a:hover { color: var(--accent); text-decoration: underline; }
+
+.footer-note {
+  grid-column: 1 / -1;
+  margin-top: 22px;
+  padding-top: 22px;
+  border-top: 1px solid var(--rule);
+  font-size: 10px;
+  color: var(--ink-muted);
+  line-height: 1.6;
+}
+
+/* Mobile */
+@media (max-width: 960px) {
+  .shell {
+    grid-template-columns: 1fr;
+  }
+  .contents-rail { position: static; top: auto; }
+  .contents-nav { display: none; border-top: 1px solid var(--rule); padding-top: 10px; margin-top: 14px; }
+  .contents-nav.open { display: block; }
+  .contents-head {
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .contents-head::after {
+    content: "▾";
+    font-size: 10px;
+    color: var(--ink-muted);
+  }
+  .contents-head.open::after { content: "▴"; }
+  .hero { padding-top: 40px; }
+  .kpi-strip { grid-template-columns: 1fr; }
+  .footer-inner { grid-template-columns: 1fr; }
+}
+
+/* Print */
+@media print {
+  body { background: #fff; color: #000; font-size: 11.5pt; line-height: 1.5; }
+  .top-strip, .site-header, .progress-wrap, .mode-toggle, .btn-print, .contents-rail, .site-footer, .scenario-btn, details summary::after { display: none !important; }
+  .site-header { position: static; border: none; }
+  .hero { padding: 20px 0; }
+  a { color: #000; text-decoration: none; }
+  .report-section { page-break-inside: avoid; margin-bottom: 30px; }
+  .chart-card, .callout, .takeaways, .data-table-wrap, .spill-card, details { page-break-inside: avoid; }
+  h1, h2, h3 { page-break-after: avoid; }
+  .shell { grid-template-columns: 1fr; padding: 0; }
+  .main { max-width: 100%; }
+  .progress-pill, .contents-foot { display: none; }
+}
+</style>
+<link rel="canonical" href="https://digitalreports.hheuristics.com/reports/coastal-cities-sea-level-rise-sinking-land-subsidence-salinity-delta-megacities/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Coastal Cities, Sea Level Rise, and Sinking Land | H Heuristics Digital Reports">
+<meta property="og:description" content="Global climate discussions often frame coastal risk around a slow-moving ocean curve: global mean sea level is currently rising at roughly 4.1 millimeters per year (IPCC AR6). Yet for hundreds of millions of residents living in Asia&#x27;s and Africa&#x27;s alluvial river deltas, the ocean is only half the equation—and often the slower half. New satellite-geodesy research from the Technical University of Munich (August 2026) confirms that land subsidence already more than doubles effective sea-level rise along densely populated coasts, pushing population-weighted relative rise to 7–10 mm/year across Indonesia, Bangladesh, Thailand, China, Egypt, and Nigeria, while localized urban hotspots sink up to 42 mm/year in Jakarta and up to 100 mm/year in soft-soil deltas documented by Deltares. Compounding this downward squeeze is silent saltwater intrusion—already degrading 42% of the Mekong Delta (1.7 million hectares), 70% of agricultural land in southern Bangladesh&#x27;s Khulna and Barisal divisions, and aquifers 100 kilometers inland in the Indus Delta. Protecting delta megacities requires halting groundwater-driven subsidence first, before higher seawalls simply enclose sinking bowls.">
+<meta property="og:url" content="https://digitalreports.hheuristics.com/reports/coastal-cities-sea-level-rise-sinking-land-subsidence-salinity-delta-megacities/">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Report", "headline": "Coastal Cities, Sea Level Rise, and Sinking Land", "alternativeHeadline": "How Subsidence and Salinity Compound Flood Risk for Delta Megacities", "description": "Global climate discussions often frame coastal risk around a slow-moving ocean curve: global mean sea level is currently rising at roughly 4.1 millimeters per year (IPCC AR6). Yet for hundreds of millions of residents living in Asia's and Africa's alluvial river deltas, the ocean is only half the equation—and often the slower half. New satellite-geodesy research from the Technical University of Munich (August 2026) confirms that land subsidence already more than doubles effective sea-level rise along densely populated coasts, pushing population-weighted relative rise to 7–10 mm/year across Indonesia, Bangladesh, Thailand, China, Egypt, and Nigeria, while localized urban hotspots sink up to 42 mm/year in Jakarta and up to 100 mm/year in soft-soil deltas documented by Deltares. Compounding this downward squeeze is silent saltwater intrusion—already degrading 42% of the Mekong Delta (1.7 million hectares), 70% of agricultural land in southern Bangladesh's Khulna and Barisal divisions, and aquifers 100 kilometers inland in the Indus Delta. Protecting delta megacities requires halting groundwater-driven subsidence first, before higher seawalls simply enclose sinking bowls.", "datePublished": "2026-12-20", "dateModified": "2026-12-20", "author": {"@type": "Person", "name": "Hunter Hughes"}, "publisher": {"@type": "Organization", "name": "H Heuristics", "url": "https://hheuristics.com"}, "url": "https://digitalreports.hheuristics.com/reports/coastal-cities-sea-level-rise-sinking-land-subsidence-salinity-delta-megacities/", "keywords": "coastal cities, land subsidence, sea level rise, IPCC AR6, Deltares, salinity intrusion, delta megacities, groundwater extraction, flood protection, polycrisis resilience", "license": "https://creativecommons.org/licenses/by/4.0/"}</script>
+</head>
+<body>
+<div class="top-strip"></div>
+
+<header class="site-header">
+  <div class="header-inner">
+    <div class="brand">
+      <span class="brand-mark"></span>
+      H HEURISTICS | DIGITAL REPORTS
+    </div>
+    <div class="report-meta">
+      December 21, 2026
+    </div>
+    <div class="header-actions">
+      <span class="reading-pill">10 min read &nbsp;·&nbsp; 2,320 words</span>
+      <button class="mode-toggle" aria-label="Toggle reading mode" id="modeToggle" title="Toggle paper/dark mode">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c-4.97 0-9 4.03-9 9s4.03 9 9 9 9-4.03 9-9-4.03-9-9-9zm0 16c-3.87 0-7-3.13-7-7s3.13-7 7-7 7 3.13 7 7-3.13 7-7 7z"/></svg>
+      </button>
+    </div>
+  </div>
+  <div class="progress-wrap"><div class="progress-bar" id="progressBar"></div></div>
+</header>
+
+<main class="hero">
+  <p class="eyebrow">Coastal Resilience, Urban Infrastructure &amp; Polycrisis Adaptation</p>
+  <h1>Coastal Cities, Sea Level Rise, and Sinking Land</h1>
+  <p class="subtitle">How Subsidence and Salinity Compound Flood Risk for Delta Megacities</p>
+  <p class="dek">Global climate discussions often frame coastal risk around a slow-moving ocean curve: global mean sea level is currently rising at roughly 4.1 millimeters per year (IPCC AR6). Yet for hundreds of millions of residents living in Asia&#x27;s and Africa&#x27;s alluvial river deltas, the ocean is only half the equation—and often the slower half. New satellite-geodesy research from the Technical University of Munich (August 2026) confirms that land subsidence already more than doubles effective sea-level rise along densely populated coasts, pushing population-weighted relative rise to 7–10 mm/year across Indonesia, Bangladesh, Thailand, China, Egypt, and Nigeria, while localized urban hotspots sink up to 42 mm/year in Jakarta and up to 100 mm/year in soft-soil deltas documented by Deltares. Compounding this downward squeeze is silent saltwater intrusion—already degrading 42% of the Mekong Delta (1.7 million hectares), 70% of agricultural land in southern Bangladesh&#x27;s Khulna and Barisal divisions, and aquifers 100 kilometers inland in the Indus Delta. Protecting delta megacities requires halting groundwater-driven subsidence first, before higher seawalls simply enclose sinking bowls.</p>
+  <div class="hero-meta">
+    <span class="author-line">Hunter Hughes, Founder, H Heuristics</span>
+    <span class="date-line">December 21, 2026</span>
+    
+  </div>
+  <div class="keywords">
+    <span class="keywords-label">Keywords</span>
+    <ul class="keyword-list"><li>coastal cities</li><li>land subsidence</li><li>sea level rise</li><li>IPCC AR6</li><li>Deltares</li><li>salinity intrusion</li><li>delta megacities</li><li>groundwater extraction</li><li>flood protection</li><li>polycrisis resilience</li></ul>
+  </div>
+  <hr class="hero-rule">
+</main>
+
+<div class="intro-band">
+<section class="kpi-strip" aria-label="At a Glance"><div class="kpi-card"><span class="kpi-label">Peak Delta Subsidence</span><span class="kpi-value">42–100</span><span class="kpi-unit">mm/yr (vs. 4.1 mm SLR)</span><div class="kpi-source">Jakarta hotspots sink up to 42 mm/yr (TUM, 2026); soft-soil delta extremes reach 10 cm/yr (Deltares)—10x–24x ocean rise.</div></div><div class="kpi-card"><span class="kpi-label">Committed 2050 Ocean Rise</span><span class="kpi-value">0.18–0.23m</span><span class="kpi-unit">IPCC AR6 (all SSPs)</span><div class="kpi-source">Diverges to 0.38–0.77 m by 2100 (up to 1.60 m low-confidence); 1-in-100-yr floods become annual at &gt;50% of gauges.</div></div><div class="kpi-card"><span class="kpi-label">Mekong Salinity Footprint</span><span class="kpi-value">42%</span><span class="kpi-unit">1.7M ha affected</span><div class="kpi-source">Modest SLR drives $100M–$177M/yr in Mekong rice losses (MDPI, 2025); 70% of Khulna/Barisal soils salinized.</div></div><div class="kpi-card"><span class="kpi-label">Pop.-Weighted Delta Rise</span><span class="kpi-value">7–10</span><span class="kpi-unit">mm/yr across 6 nations</span><div class="kpi-source">Average relative SLR in Thailand, Bangladesh, Nigeria, Egypt, China &amp; Indonesia—&gt;2x absolute ocean rise (TUM, 2026).</div></div></section>
+
+<section class="takeaways" aria-label="Executive Takeaways"><div class="takeaways-head">Executive Takeaways</div><ol class="takeaways-list"><li><span class="takeaway-num">01</span><span class="takeaway-text">Land subsidence is the fastest-moving driver of coastal flood risk today: while global mean sea level rises at ~4.1 mm/year (more than double the 1.4 mm/yr early-20th-century rate), TUM satellite research (August 2026) shows subsidence more than doubles relative rise along densely populated coasts—averaging 7–10 mm/yr in Indonesia, Bangladesh, Thailand, China, Egypt, and Nigeria, with Jakarta districts sinking up to 42 mm/yr and soft-soil delta hotspots reaching 100 mm/yr (Deltares).</span></li><li><span class="takeaway-num">02</span><span class="takeaway-text">Near-term ocean rise is already locked in and multiplies extreme flood frequency nonlinearly: IPCC AR6 projects 0.18–0.23 m of global mean sea-level rise by 2050 across all emissions scenarios (diverging to 0.38–0.77 m by 2100, or up to 1.60 m under ice-sheet instability), causing once-a-century extreme coastal floods to occur at least annually at more than half of tide-gauge locations by 2100.</span></li><li><span class="takeaway-num">03</span><span class="takeaway-text">Salinity intrusion is quietly undermining delta food bowls and urban drinking water long before permanent inundation: saltwater already affects ~1.7 million hectares (42%) of Vietnam&#x27;s Mekong Delta (threatening $100M–$177M/yr in rice losses under modest SLR), 70% of 2.35 million hectares in southern Bangladesh&#x27;s Khulna and Barisal divisions, and groundwater up to 100 km inland in Pakistan&#x27;s Indus Delta.</span></li><li><span class="takeaway-num">04</span><span class="takeaway-text">Unlike global sea-level rise, urban subsidence is locally solvable within a decade: the Harris-Galveston Subsidence District (founded 1975) proved that strict groundwater pumping regulation paired with surface-water substitution arrests sinking land—allowing delta megacities to pair pumping caps with hybrid mangrove-dike defenses, pumped drainage, and raised critical infrastructure.</span></li></ol></section>
+</div>
+
+<div class="shell">
+  <aside class="contents-rail">
+    <div class="contents-head" id="contentsHead" role="button" tabindex="0" aria-expanded="false" aria-controls="contentsNav">
+      Contents
+      <span class="progress-pill" id="railProgress">0%</span>
+    </div>
+    <ul class="contents-nav" id="contentsNav"><li><a href="#s1"><span class="toc-num">01</span> The Two-Sided Squeeze: Why Sinking Land Outpaces Rising Oceans</a></li>
+<li><a href="#s2"><span class="toc-num">02</span> The IPCC AR6 Curve: Committed 2050 Rise and the Freeboard Cliff</a></li>
+<li><a href="#s3"><span class="toc-num">03</span> Anatomy of Urban Subsidence: Groundwater Pumping, Peat Oxidation, and Building Load</a></li>
+<li><a href="#s4"><span class="toc-num">04</span> The Silent Salt Front: How Salinity Intrusion Erodes Delta Food and Water Systems</a></li>
+<li><a href="#s5"><span class="toc-num">05</span> Why Higher Dikes Alone Fail: The Economics of Sinking Polders and Stranded Assets</a></li>
+<li><a href="#s6"><span class="toc-num">06</span> A Five-Point Coastal Resilience Architecture for Delta Megacities</a></li>
+<li><a href="#spillovers"><span class="toc-num">A1</span> Spillover Matrix</a></li>
+<li><a href="#attribution"><span class="toc-num">A2</span> Attribution &amp; Sources</a></li></ul>
+    <div class="contents-foot">
+      <div class="progress-meter"><div class="progress-fill" id="railFill"></div></div>
+    </div>
+  </aside>
+
+  <div class="main">
+    <section class="report-section" id="s1"><div class="section-kicker">Section 01</div><h2>The Two-Sided Squeeze: Why Sinking Land Outpaces Rising Oceans</h2><p class="drop-cap">River deltas are the economic lungs of the Global South. From Dhaka, Ho Chi Minh City, and Bangkok to Jakarta, Manila, Alexandria, and Lagos, alluvial coastal plains host the ports, export-processing zones, dense housing corridors, and irrigated rice bowls that anchor national GDP. Yet these cities sit on geologically young, compressible clay and peat sediments less than ten meters above mean sea level—making them uniquely exposed to a two-sided vertical squeeze.</p>
+<p>Public climate debate focuses overwhelmingly on the rising ocean. According to the <strong>Intergovernmental Panel on Climate Change (IPCC) Sixth Assessment Report (AR6)</strong>, global mean sea level rise has more than doubled from <strong>1.4 millimeters per year</strong> in the early twentieth century to approximately <strong>4.1 millimeters per year</strong> today, driven by ocean thermal expansion and accelerating Greenland and Antarctic ice-sheet loss.</p>
+<p>For delta megacities, however, <strong>what matters for every seawall, storm drain, and factory floor is relative sea-level rise—the sum of ocean rise plus vertical land motion</strong>. An <strong>August 2026 study from the Technical University of Munich (TUM)</strong> using satellite geodesy confirms that <strong>land subsidence already more than doubles effective sea-level rise along densely populated coastlines</strong>. Across <strong>Thailand, Bangladesh, Nigeria, Egypt, China, and Indonesia</strong>, population-weighted relative sea-level rise averages <strong>7 to 10 millimeters per year</strong>. Inside specific urban districts, the divergence is orders of magnitude steeper: parts of <strong>Jakarta are sinking by up to 42 millimeters per year</strong>, while <strong>Deltares</strong> documents soft-soil delta zones falling by <strong>up to 10 centimeters (100 millimeters) per year</strong>—more than twenty times the global pace of ocean warming.</p>
+<blockquote class="pull-quote">Many coastal master plans still model 2100 ocean curves while ignoring the ground falling ten times faster beneath their own municipal foundations.</blockquote></section>
+<section class="report-section" id="s2"><div class="section-kicker">Section 02</div><h2>The IPCC AR6 Curve: Committed 2050 Rise and the Freeboard Cliff</h2><p>Even if subsidence were halted tomorrow, the ocean baseline is locked on an upward trajectory with sharp nonlinear flood consequences. Under <strong>IPCC AR6 Working Group I (Table 9.9)</strong>, global mean sea-level projections (relative to the 1995–2014 baseline) exhibit two distinct regimes:</p>
+<ul>
+<li><strong>Near-term commitment through 2050:</strong> All emissions pathways cluster within a tight 5-centimeter band—<strong>0.18 meters</strong> under net-zero (SSP1-1.9, likely range 0.15–0.23 m), <strong>0.20 meters</strong> under intermediate emissions (SSP2-4.5), and <strong>0.23 meters</strong> under fossil-intensive growth (SSP5-8.5, likely range 0.20–0.29 m). Because deep oceans and ice sheets respond slowly to emissions cuts, this mid-century rise is already baked into municipal planning horizons and 25-year infrastructure loan tenors.</li>
+<li><strong>Post-2050 divergence and tail risk:</strong> By <strong>2100</strong>, median rise spreads from <strong>0.38 meters</strong> (SSP1-1.9) and <strong>0.56 meters</strong> (SSP2-4.5) to <strong>0.77 meters</strong> (SSP5-8.5, likely range 0.63–1.01 m), with global rates tripling to <strong>12.6 mm/year</strong> under high emissions—and reaching <strong>1.60 meters</strong> under low-confidence marine ice-sheet instability pathways.</li>
+</ul>
+<figure class="chart-card" id="chart-coastal_subsidence_vs_slr" data-chart-id="coastal_subsidence_vs_slr"><div class="chart-head"><h3 class="chart-title">Urban land subsidence in delta hotspots outpaces ocean sea-level rise by 2x to 24x</h3><p class="chart-sub">Annual Vertical Rate of Ocean Rise vs. Coastal Land Subsidence (Millimeters per Year; IPCC AR6, TUM 2026, Deltares).</p></div><div class="chart-mount" data-chart-id="coastal_subsidence_vs_slr"></div><div class="chart-legend" id="legend-coastal_subsidence_vs_slr"></div><p class="chart-source">Sources: IPCC AR6 WG1 (early-20th-century SLR 1.4 mm/yr, current global mean ~4.1 mm/yr, SSP5-8.5 2100 rate 12.6 mm/yr), Technical University of Munich / ScienceDaily (Aug 2026; 7–10 mm/yr pop.-weighted avg. in Thailand, Bangladesh, Nigeria, Egypt, China &amp; Indonesia [midpoint 8.5], Jakarta hotspots up to 42 mm/yr), and Deltares (soft-soil coastal delta extremes up to 100 mm/yr [10 cm/yr]).</p></figure>
+<p>The economic danger lies not in the average tide, but in <strong>freeboard erosion</strong>—the shrinking vertical margin between land elevation and storm-surge peaks. Because every centimeter of relative rise lifts the launching pad for cyclones and king tides, <strong>IPCC AR6 projects that extreme sea-level events that occurred once a century in the recent past will occur at least once every year at more than half of all tide-gauge locations by 2100</strong>. As <strong>IPCC AR6 Working Group II (<em>Cities and Settlements by the Sea</em>)</strong> highlights, chronic tidal flooding escalates nonlinearly—jumping from <strong>2–3 weeks per year</strong> at 30 cm of relative rise to <strong>2 months per year</strong> at 50 cm and <strong>6 months per year</strong> beyond that threshold—driving projected unmitigated end-century damages into the tens to hundreds of billions of dollars annually across exposed Asian and African port hubs.</p></section>
+<section class="report-section" id="s3"><div class="section-kicker">Section 03</div><h2>Anatomy of Urban Subsidence: Groundwater Pumping, Peat Oxidation, and Building Load</h2><p>Unlike global greenhouse gas emissions, which no single mayor can unilaterally reverse, <strong>coastal land subsidence is overwhelmingly driven by local resource and land-use choices</strong>. Research by <strong>Deltares</strong>, <strong>NASA</strong>, and <strong>TUM</strong> identifies four interlocking physical mechanisms beneath sinking delta megacities:</p>
+<ul>
+<li><strong>Unregulated groundwater extraction:</strong> In rapidly growing cities where municipal piped-water utilities fail to reach factories, high-rise estates, and informal settlements, commercial and residential users drill thousands of deep boreholes. As pore water pressure drops inside alluvial clay aquifers, clay layers compact irreversibly—causing the land surface above to drop like a deflating cushion.</li>
+<li><strong>Peatland drainage and oxidation:</strong> When peri-urban expansion drains coastal peat swamps for housing, roads, or agriculture, exposed organic peat oxidizes into carbon dioxide and physically shrinks—locking in multi-meter elevation loss over decades while simultaneously emitting greenhouse gases.</li>
+<li><strong>Urban building load and infrastructure weight:</strong> Concentrated concrete skylines, highway embankments, and port terminals add millions of tons of static load onto soft Holocene sediments, accelerating consolidation.</li>
+<li><strong>Upstream sediment starvation:</strong> Hydropower dams and river sand mining upstream trap the silt that historically replenished delta elevation during monsoon floods, severing the natural geological mechanism that once offset coastal compaction.</li>
+</ul>
+<p>Because these four pressures reinforce one another inside fast-growing metropolitan corridors, subsidence acts as a classic <strong>Polycrisis Resilience</strong> amplifier: municipal water-utility failure triggers private borehole pumping, which sinks the city, which breaks buried water mains and storm drains, which worsens both water scarcity and flood severity in a self-reinforcing spiral.</p></section>
+<section class="report-section" id="s4"><div class="section-kicker">Section 04</div><h2>The Silent Salt Front: How Salinity Intrusion Erodes Delta Food and Water Systems</h2><p>Long before a coastal neighborhood is permanently underwater, <strong>salinity intrusion</strong> quietly undermines the agricultural hinterlands and municipal water intakes that keep delta megacities fed and hydrated. As relative sea levels rise and dry-season river discharge falls—compounded by excessive groundwater pumping that pulls seawater landward into coastal aquifers—the freshwater-saltwater interface migrates tens of kilometers upstream.</p>
+<p>Empirical data across Asia&#x27;s three great alluvial deltas illustrates the scale of this creeping economic shock:</p>
+<ul>
+<li><strong>Mekong Delta (Vietnam):</strong> Home to roughly 15 million people and one of the world&#x27;s most critical rice-exporting basins, the Mekong Delta already experiences salinity intrusion across approximately <strong>1.7 million hectares (42% of the delta area)</strong>. A <strong>2025 hydrodynamic-economic modeling study (<em>Water</em> / MDPI)</strong> estimates that baseline high-impact salinity zones of <strong>186,000–201,000 hectares</strong> expand to <strong>204,000–219,000 hectares</strong> under 53 cm of sea-level rise, imposing <strong>$100 million to $177 million in annual rice-production losses</strong> even under modest sea-level rise—and requiring widespread alternate wetting and drying plus ~300,000 hectares of land fallowing to hold back the salt front under 53 cm rise.</li>
+<li><strong>Ganges-Brahmaputra Delta (Bangladesh and India):</strong> Roughly <strong>70% of 2.35 million hectares</strong> across southern Bangladesh&#x27;s Khulna and Barisal divisions are already affected by varying degrees of soil salinity, curbing dry-season <em>boro</em> rice and <em>rabi</em> harvests while driving drinking-water salinity linked to maternal hypertension and rural-to-urban distress migration into Dhaka.</li>
+<li><strong>Indus River Delta (Pakistan):</strong> Reduced upstream river flows combined with Arabian Sea encroachment have pushed saltwater intrusion <strong>up to 100 kilometers inland</strong>, degrading approximately <strong>1.4 million hectares</strong> and rendering coastal aquifers unsuitable for both irrigation and municipal drinking supply.</li>
+</ul>
+<p>For urban competitiveness, salinity is also a direct infrastructure tax: brackish intake water corrodes industrial boilers, municipal pipes, and bridge rebar, while forcing city utilities to relocate freshwater intakes further upstream or invest in energy-intensive brackish desalination.</p></section>
+<section class="report-section" id="s5"><div class="section-kicker">Section 05</div><h2>Why Higher Dikes Alone Fail: The Economics of Sinking Polders and Stranded Assets</h2><p>When floods strike a sinking coastal city, the instinctive political response is concrete: raise the seawall, heighten the river levee, and install larger diesel flood pumps. As <strong>Deltares</strong> warns, however, <strong>building dikes after floods without stopping subsidence is an economically losing race</strong>.</p>
+<p>When a city enclosed by seawalls sinks by 2 to 4 centimeters per year, it progressively transforms into a below-sea-level bowl (polder). Gravity drainage stops working during high tides and monsoon downpours, forcing the city to pump every liter of stormwater mechanically uphill over its own levees—turning any storm-driven power outage into a catastrophic interior flood. Simultaneously, higher dikes built on soft clay soils settle under their own weight, requiring recurring multi-billion-dollar heightening cycles while creating a false sense of security (the &quot;levee effect&quot;) that attracts even denser real estate into the deepest flood bowl.</p>
+<figure class="chart-card" id="chart-delta_relative_slr_trajectories" data-chart-id="delta_relative_slr_trajectories"><div class="chart-head"><h3 class="chart-title">Halting groundwater-driven subsidence cuts 50-year relative sea-level rise by over two-thirds</h3><p class="chart-sub">Illustrative Cumulative Relative Sea-Level Rise (cm Above 2026 Baseline) in a Soft-Soil Delta Megacity (2026–2076).</p></div><div class="chart-mount" data-chart-id="delta_relative_slr_trajectories"></div><div class="chart-legend" id="legend-delta_relative_slr_trajectories"></div><p class="chart-source">Illustrative H Heuristics delta elevation model informed by IPCC AR6 SSP2-4.5 ocean rise (~0.20 m by 2050, ~0.56 m by 2100), TUM (Aug 2026) urban subsidence benchmarks (7–42 mm/yr), Deltares soft-soil dynamics, and Harris-Galveston Subsidence District (1975) pumping-cap stabilization outcomes. Not official forecasts.</p></figure>
+<p>In <strong>Climate Adaptation Economics</strong> and <strong>Preventive Development Economics</strong>, the fiscal contrast is stark. Under an unmanaged subsidence-plus-SLR trajectory, a delta megacity can experience <strong>1.5 to 2.5 meters of cumulative relative sea-level rise within fifty years</strong>—compressing centuries of ocean change into a single mortgage or port-concession lifecycle, stranding coastal industrial parks, and driving insurance withdrawal. By contrast, arresting groundwater-driven subsidence cuts the rate of relative rise by more than half within a decade, preserving decades of useful life for existing ports, drainage canals, and coastal defenses.</p></section>
+<section class="report-section" id="s6"><div class="section-kicker">Section 06</div><h2>A Five-Point Coastal Resilience Architecture for Delta Megacities</h2><p>The decisive advantage of treating subsidence alongside sea-level rise is agency. While a delta city cannot control global emissions alone, <strong>municipal and national authorities can stop land subsidence within ten to fifteen years</strong>. History offers a proven blueprint: after Houston and Galveston sank up to three meters from industrial and municipal groundwater pumping, Texas established the <strong>Harris-Galveston Subsidence District in 1975</strong>, combining strict regulatory pumping caps with piped surface-water substitution and conservation—successfully halting subsidence across the metropolitan core.</p>
+<p>To protect growth, real estate, and livelihoods across the Global South&#x27;s delta megacities, urban planners, water ministries, and development banks should execute five coordinated priorities:</p>
+<ol>
+<li><strong>Enforce Mandatory Groundwater Pumping Caps Paired With Surface-Water and Reuse Substitution:</strong> Ban or steeply tariff industrial and commercial borehole extraction in high-subsidence zones, while simultaneously funding pressurized municipal piped supply, circular industrial wastewater reuse, and coastal solar desalination so factories and estates have a reliable legal alternative.</li>
+<li><strong>Deploy Continuous Satellite InSAR and Piezometer Monitoring Into Urban Zoning:</strong> Integrate free-and-open Copernicus Sentinel-1 / NASA-ISRO (NISAR) radar interferometry with subsurface groundwater gauges into municipal land-use registries, tying building permits, flood-insurance pricing, and piled-embankment standards directly to measured district-level sink rates.</li>
+<li><strong>Shift From Concrete-Only Seawalls to Hybrid &#x27;Living Coastlines&#x27; and Sponge-City Retention:</strong> Restore coastal mangrove belts and tidal wetlands ahead of engineered levees to attenuate storm-surge wave energy, while pairing retention parks, permeable pavements, and solar-backed pumping stations inside urban basins to handle extreme monsoon cloudbursts.</li>
+<li><strong>Build Salinity-Resilient Water Intakes and Managed Aquifer Recharge (MAR):</strong> Protect dry-season urban drinking water and delta agriculture by pairing upstream ecological-flow agreements and inflatable salinity barriers with managed aquifer recharge during monsoon surplus months and salt-tolerant crop transitions in outer coastal polders.</li>
+<li><strong>Structure Risk-Layered Adaptation Finance and Strategic Retreat Corridors:</strong> Blend multilateral resilience loans, blue/resilience municipal bonds, and land-value capture around elevated transit corridors to finance priority protection for ports and urban cores—while transparently designating low-lying, unprotectable outer peat and tidal fringes for managed retreat, wetland restoration, and aquaculture rather than new permanent housing.</li>
+</ol>
+<p>Delta megacities do not have to choose between abandoning their economic engines and drowning behind ever-taller walls. By stopping the ground from sinking first, defending freshwater lenses against salt, and pairing hybrid coastal defenses with clean, reliable water and power infrastructure, the Global South&#x27;s coastal hubs can buy the decades needed to adapt on their own economic terms.</p></section>
+
+
+    
+<section class="spillover-panel" id="spillovers" aria-label="Cross-Sector Coastal Resilience Spillovers">
+  <div class="spillover-head">
+    <h2>Cross-Sector Delta Megacity Resilience Spillover Matrix</h2>
+    <p>How arresting land subsidence, curbing salinity intrusion, and deploying hybrid coastal defenses multiply gains across trade ports, real estate finance, food security, and public health.</p>
+  </div>
+  <div class="spillover-grid">
+    <div class="spill-card">
+      <h4>Port &amp; Supply-Chain Continuity</h4>
+      <p>Stabilizing coastal elevation preserves container-terminal freeboard, dry-dock clearances, and rail-to-port corridors against compounding storm-surge shutdowns.</p>
+    </div>
+    <div class="spill-card">
+      <h4>Municipal Credit &amp; Insurance</h4>
+      <p>Verified InSAR subsidence stabilization lowers catastrophe-risk premiums, prevents property-insurance withdrawal, and keeps municipal infrastructure bonds investable.</p>
+    </div>
+    <div class="spill-card">
+      <h4>Delta Rice &amp; Food Security</h4>
+      <p>Salinity barriers, alternate wetting and drying, and managed aquifer recharge safeguard millions of hectares in the Mekong, Ganges, and Indus food bowls.</p>
+    </div>
+    <div class="spill-card">
+      <h4>Clean Urban Water &amp; Health</h4>
+      <p>Replacing coastal boreholes with piped surface and reused water prevents brackish drinking-water contamination linked to hypertension and waterborne disease.</p>
+    </div>
+    <div class="spill-card">
+      <h4>Mangrove &amp; Fisheries Co-Benefits</h4>
+      <p>Restoring coastal mangrove buffers attenuates cyclone wave energy while reviving artisanal fisheries, crab aquaculture, and blue-carbon sequestration.</p>
+    </div>
+    <div class="spill-card">
+      <h4>Reduced Distress Migration</h4>
+      <p>Protecting rural delta livelihoods and outer-polder housing from chronic tidal flooding and soil salinization slows unplanned displacement into overcrowded urban cores.</p>
+    </div>
+  </div>
+</section>
+
+
+    <div class="attribution-box"><p class="attribution-note">Clean Economic Convergence (Clean Convergence) was originated by Hunter Hughes in H Heuristics Report No. 69 (November 26, 2026; DOI: 10.6084/m9.figshare.35136100). Polycrisis Resilience is a named compound concept originated by H Heuristics building on Edgar Morin&#x27;s polycrisis and C.S. Holling&#x27;s resilience. Climate Adaptation Economics, Water Security Economics, and Preventive Development Economics are core analytical frameworks applied in this report.</p></div>
+
+    
+<details class="refs-panel" id="references" open>
+  <summary>References &amp; Empirical Sources</summary>
+  <div class="refs-body">
+    <ol>
+      <li><strong>Technical University of Munich (TUM) / Oelsmann, J. et al. (2026).</strong> <em>Subsidence More Than Doubles Sea-Level Rise Today Along Densely Populated Coasts</em> (August 2, 2026 via ScienceDaily; ~3.15 mm/yr climate SLR vs. 7–10 mm/yr pop.-weighted relative rise in Thailand, Bangladesh, Nigeria, Egypt, China &amp; Indonesia; Jakarta hotspots up to 42 mm/yr; Harris-Galveston Subsidence District 1975 precedent). <a href="https://www.sciencedaily.com/releases/2026/08/260801042824.htm" target="_blank" rel="noopener">ScienceDaily / TUM (2026)</a></li>
+      <li><strong>Deltares (2024–2026).</strong> <em>Land Subsidence in Deltas and Coastal Areas</em> (3–10 mm/yr ocean rise vs. up to 10 cm/yr [100 mm/yr] soft-soil clay/peat subsidence in Jakarta, Ho Chi Minh City, Bangkok &amp; peer deltas; limits of post-flood dike building). Delft: Deltares. <a href="https://www.deltares.nl/en/expertise/areas-of-expertise/land-subsidence" target="_blank" rel="noopener">Deltares Land Subsidence</a></li>
+      <li><strong>IPCC (2021–2023) &amp; Continuuiti / Mitiga Solutions Syntheses (2026).</strong> <em>Sixth Assessment Report (AR6) WG1 Table 9.9 &amp; WG2 Cross-Chapter Paper 2: Cities and Settlements by the Sea</em> (1.4 mm/yr early-20th-C. to ~4.1 mm/yr current SLR; 0.18–0.23 m by 2050; 0.38–0.77 m by 2100, up to 1.60 m low-confidence; 12.6 mm/yr SSP5-8.5 rate; 1-in-100-yr extreme floods becoming annual at &gt;50% of tide gauges). <a href="https://www.ipcc.ch/report/ar6/wg2/downloads/report/IPCC_AR6_WGII_CCP2_SM.pdf" target="_blank" rel="noopener">IPCC AR6 WG2 CCP2 (PDF)</a> | <a href="https://continuuiti.com/blog/sea-level-rise-projections/" target="_blank" rel="noopener">IPCC AR6 Summary (2026)</a> | <a href="https://www.mitigasolutions.com/blog/blog-sea-level-rise-projections" target="_blank" rel="noopener">Mitiga AR6 Analysis (2026)</a></li>
+      <li><strong>NASA Earth Science (2016–2026).</strong> <em>Big Coastal Cities Sink Faster Than Seas Rise</em> (satellite elevation and vulnerability of coastal cities below 10 m elevation). <a href="https://science.nasa.gov/earth/climate-change/big-coastal-cities-sink-faster-than-seas-rise/" target="_blank" rel="noopener">NASA Science</a></li>
+      <li><strong>MDPI Water (2025) &amp; Emerald Publishing.</strong> <em>Sea-Level Rise and Saltwater Intrusion: Economic Estimates of Impacts of Nature-Based Mitigation Policies Under Uncertainty</em> (April 2025; Mekong baseline 186k–201k ha expanding to 204k–219k ha under 53 cm SLR, $100.03M–$176.67M/yr losses) &amp; <em>Salinity Scenario in Mekong, Ganges, and Indus River Deltas</em> (1.7M ha / 42% Mekong; 70% of 2.35M ha Khulna/Barisal; 100 km inland / 1.4M ha Indus). <a href="https://www.mdpi.com/2073-4441/17/9/1355" target="_blank" rel="noopener">MDPI Water (2025)</a> | <a href="https://www.emerald.com/books/edited-volume/17738/chapter/96906957/Salinity-Scenario-in-Mekong-Ganges-and-Indus-River" target="_blank" rel="noopener">Emerald Delta Salinity</a></li>
+      <li><strong>Hughes, H. (2026).</strong> <em>Clean Economic Convergence</em> (H Heuristics Report No. 69, November 26, 2026; DOI: <code>10.6084/m9.figshare.35136100</code>) and <em>Polycrisis Resilience</em> analytical framework. H Heuristics Research, United States.</li>
+    </ol>
+  </div>
+</details>
+
+
+    
+<section class="metadata-panel" id="metadata" aria-label="Document Metadata">
+  <div class="metadata-head">Document Metadata</div>
+  <div class="metadata-grid">
+    <div class="meta-item"><span class="meta-key">Published</span><span class="meta-val">December 21, 2026</span></div>
+    <div class="meta-item"><span class="meta-key">Author</span><span class="meta-val">Hunter Hughes, Founder, H Heuristics</span></div>
+    <div class="meta-item"><span class="meta-key">Organization</span><span class="meta-val">H Heuristics · United States</span></div>
+    <div class="meta-item"><span class="meta-key">Category</span><span class="meta-val">Coastal Resilience, Urban Infrastructure &amp; Polycrisis Adaptation</span></div>
+    <div class="meta-item"><span class="meta-key">Length / Reading Time</span><span class="meta-val">2,320 words · ~10 min read</span></div>
+    <div class="meta-item"><span class="meta-key">Canonical URL</span><span class="meta-val"><a href="https://digitalreports.hheuristics.com/reports/coastal-cities-sea-level-rise-sinking-land-subsidence-salinity-delta-megacities/" target="_blank" rel="noopener">https://digitalreports.hheuristics.com/reports/coastal-cities-sea-level-rise-sinking-land-subsidence-salinity-delta-megacities/</a></span></div>
+    <div class="meta-item"><span class="meta-key">Access / License</span><span class="meta-val">Open Access · CC BY 4.0</span></div>
+    <div class="meta-item"><span class="meta-key">Keywords</span><span class="meta-val">coastal cities, land subsidence, sea level rise, IPCC AR6, Deltares, salinity intrusion, delta megacities, groundwater extraction, flood protection, polycrisis resilience</span></div>
+    <div class="meta-item"><span class="meta-key">Last Built</span><span class="meta-val">2026-12-21 14:44</span></div>
+  </div>
+</section>
+
+  </div>
+</div>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <div class="footer-brand">H Heuristics</div>
+      <ul class="footer-links">
+        <li><a href="https://hheuristics.com" target="_blank" rel="noopener">hheuristics.com</a></li>
+        <li><a href="https://globaloutlook.hheuristics.com" target="_blank" rel="noopener">globaloutlook.hheuristics.com</a></li>
+        <li><a href="https://digitalreports.hheuristics.com" target="_blank" rel="noopener">digitalreports.hheuristics.com</a></li>
+      </ul>
+    </div>
+    <div class="footer-note">
+      H Heuristics is an independent economics and strategy research practice based in the United States. Digital reports are published for institutional clients and professional readers. Nothing herein constitutes investment advice or an offer to buy or sell any security.
+    </div>
+  </div>
+</footer>
+
+<script id="charts-data" type="application/json">{"coastal_subsidence_vs_slr": {"type": "bar", "title": "Urban land subsidence in delta hotspots outpaces ocean sea-level rise by 2x to 24x", "subtitle": "Annual Vertical Rate of Ocean Rise vs. Coastal Land Subsidence (Millimeters per Year; IPCC AR6, TUM 2026, Deltares).", "source": "Sources: IPCC AR6 WG1 (early-20th-century SLR 1.4 mm/yr, current global mean ~4.1 mm/yr, SSP5-8.5 2100 rate 12.6 mm/yr), Technical University of Munich / ScienceDaily (Aug 2026; 7–10 mm/yr pop.-weighted avg. in Thailand, Bangladesh, Nigeria, Egypt, China & Indonesia [midpoint 8.5], Jakarta hotspots up to 42 mm/yr), and Deltares (soft-soil coastal delta extremes up to 100 mm/yr [10 cm/yr]).", "yLabel": "Vertical Rate (mm / year)", "yUnit": " mm/yr", "bars": [{"label": "Early 20th-C. SLR", "value": 1.4, "color": "#64748B", "note": "Historical early-20th-century global mean sea-level rise rate: ~1.4 mm/yr (IPCC AR6)."}, {"label": "Current Global SLR", "value": 4.1, "color": "#0F4C5C", "note": "Current global mean sea-level rise rate: ~4.1 mm/yr, more than doubled since early 20th century (IPCC AR6)."}, {"label": "6-Nation Delta Avg.", "value": 8.5, "color": "#155E75", "note": "7–10 mm/yr pop.-weighted relative SLR across Thailand, Bangladesh, Nigeria, Egypt, China & Indonesia (TUM, 2026)."}, {"label": "SSP5-8.5 Ocean (2100)", "value": 12.6, "color": "#B45309", "note": "Projected global mean sea-level rise rate by 2100 under high-emissions SSP5-8.5: 12.6 mm/yr (IPCC AR6)."}, {"label": "Jakarta Hotspots", "value": 42.0, "color": "#9A3412", "note": "Fastest-sinking districts in Jakarta subside by up to 42 mm/yr (TUM satellite geodesy, Aug 2026)."}, {"label": "Peak Delta Extremes", "value": 100.0, "color": "#9F1239", "note": "Soft clay/peat delta hotspots sink up to 10 cm/yr (100 mm/yr)—far exceeding ocean rise (Deltares)."}]}, "delta_relative_slr_trajectories": {"type": "line", "title": "Halting groundwater-driven subsidence cuts 50-year relative sea-level rise by over two-thirds", "subtitle": "Illustrative Cumulative Relative Sea-Level Rise (cm Above 2026 Baseline) in a Soft-Soil Delta Megacity (2026–2076).", "source": "Illustrative H Heuristics delta elevation model informed by IPCC AR6 SSP2-4.5 ocean rise (~0.20 m by 2050, ~0.56 m by 2100), TUM (Aug 2026) urban subsidence benchmarks (7–42 mm/yr), Deltares soft-soil dynamics, and Harris-Galveston Subsidence District (1975) pumping-cap stabilization outcomes. Not official forecasts.", "yLabel": "Cumulative Relative Rise (cm)", "yUnit": " cm", "labels": ["2026", "2036", "2046", "2056", "2066", "2076"], "series": [{"name": "Unregulated Pumping (30 mm/yr Subsidence) + Climate SLR", "color": "#9F1239", "values": [0, 35, 71, 108, 147, 188], "dashed": true}, {"name": "Delayed Controls (Subsidence Halved After 2040) + Climate SLR", "color": "#B45309", "values": [0, 35, 62, 84, 107, 132]}, {"name": "Early Pumping Cap + Surface/Reuse Water Switch + Climate SLR", "color": "#047857", "values": [0, 18, 28, 37, 47, 58]}]}}</script>
+
+<script>
+(function(){
+  const root = document.documentElement;
+  const toggle = document.getElementById('modeToggle');
+  const saved = localStorage.getItem('hh:mode');
+  if (saved === 'dark') root.classList.add('dark-mode');
+
+  toggle.addEventListener('click', function(){
+    root.classList.toggle('dark-mode');
+    localStorage.setItem('hh:mode', root.classList.contains('dark-mode') ? 'dark' : 'paper');
+  });
+
+  // Progress bar
+  function updateProgress(){
+    const win = window;
+    const doc = document.documentElement;
+    const top = win.pageYOffset || doc.scrollTop;
+    const height = doc.scrollHeight - doc.clientHeight;
+    const pct = height ? Math.min(100, Math.max(0, (top / height) * 100)) : 0;
+    const bar = document.getElementById('progressBar');
+    const railFill = document.getElementById('railFill');
+    const railPct = document.getElementById('railProgress');
+    if (bar) bar.style.width = pct + '%';
+    if (railFill) railFill.style.width = pct + '%';
+    if (railPct) railPct.textContent = Math.round(pct) + '%';
+  }
+  window.addEventListener('scroll', updateProgress, {passive:true});
+  window.addEventListener('resize', updateProgress);
+  updateProgress();
+
+  // Scroll spy
+  const observer = new IntersectionObserver((entries)=>{
+    entries.forEach(entry=>{
+      if (entry.isIntersecting){
+        const id = entry.target.getAttribute('id');
+        if (!id) return;
+        document.querySelectorAll('.contents-nav a').forEach(a=>{
+          a.classList.toggle('active', a.getAttribute('href') === '#'+id);
+        });
+      }
+    });
+  }, {rootMargin: '-15% 0% -60% 0%', threshold: 0});
+
+  document.querySelectorAll('.report-section').forEach(sec=>{
+    if (sec.id) observer.observe(sec);
+  });
+
+  // Mobile contents toggle
+  const head = document.getElementById('contentsHead');
+  const nav = document.getElementById('contentsNav');
+  if (head && nav){
+    head.addEventListener('click', function(){
+      const open = nav.classList.toggle('open');
+      head.classList.toggle('open', open);
+      head.setAttribute('aria-expanded', open);
+    });
+  }
+
+  // Charts — Interactive publication-grade inline SVG renderer (zero external deps)
+  const dataEl = document.getElementById('charts-data');
+  let rawCharts = {};
+  try { rawCharts = dataEl ? JSON.parse(dataEl.textContent || '{}') : {}; } catch(e){ rawCharts = {}; }
+  const chartsList = Array.isArray(rawCharts)
+    ? rawCharts
+    : Object.entries(rawCharts).map(([id, cfg]) => Object.assign({id}, cfg));
+
+  function getPalette(){
+    const s = getComputedStyle(root);
+    return {
+      primary: s.getPropertyValue('--accent').trim() || '#8B1E2D',
+      secondary: s.getPropertyValue('--accent-2').trim() || '#0F4C5C',
+      tertiary: s.getPropertyValue('--accent-3').trim() || '#B57B2B',
+      muted: s.getPropertyValue('--ink-muted').trim() || '#6E7681',
+      ink: s.getPropertyValue('--ink').trim() || '#14181F',
+      surface: s.getPropertyValue('--bg-surface').trim() || '#FFFFFF',
+      grid: s.getPropertyValue('--rule').trim() || '#D8D3C8'
+    };
+  }
+
+  function fmtVal(n, unit){
+    const d = Number.isInteger(n) ? 0 : (Math.abs(n) < 10 ? 1 : 0);
+    const str = n.toLocaleString(undefined, {minimumFractionDigits: d, maximumFractionDigits: Math.max(d, 1)});
+    if (unit === '%') return str + '%';
+    if (unit === '$') return '$' + str;
+    return unit ? str + ' ' + unit : str;
+  }
+
+  function wrapLabel(text, maxChars){
+    const words = String(text).split(/\s+/);
+    const lines = [];
+    let cur = '';
+    words.forEach(w => {
+      if ((cur + ' ' + w).trim().length > maxChars && cur){
+        lines.push(cur);
+        cur = w;
+      } else {
+        cur = (cur + ' ' + w).trim();
+      }
+    });
+    if (cur) lines.push(cur);
+    return lines.slice(0, 4);
+  }
+
+  function renderChartCard(chart, activeScenario){
+    const mount = document.querySelector('.chart-mount[data-chart-id="'+chart.id+'"]');
+    if (!mount) return;
+    const palette = getPalette();
+    const svgNS = 'http://www.w3.org/2000/svg';
+    mount.innerHTML = '';
+
+    // Tooltip
+    const tooltip = document.createElement('div');
+    tooltip.className = 'tooltip';
+    mount.appendChild(tooltip);
+
+    const series = (activeScenario && chart.scenarios && chart.scenarios[activeScenario])
+      ? chart.scenarios[activeScenario].series
+      : (chart.series || []);
+    const labels = chart.labels || chart.categories || [];
+    const unit = chart.yUnit || '';
+
+    const containerW = Math.max(320, mount.getBoundingClientRect().width || 680);
+    const width = Math.min(760, Math.max(460, containerW));
+    const height = chart.type === 'line' ? 320 : 356;
+    const pad = {top: 22, right: chart.type === 'line' ? 36 : 24, bottom: chart.type === 'line' ? 48 : 74, left: 54};
+    const innerW = width - pad.left - pad.right;
+    const innerH = height - pad.top - pad.bottom;
+
+    const svg = document.createElementNS(svgNS, 'svg');
+    svg.setAttribute('viewBox', '0 0 '+width+' '+height);
+    svg.setAttribute('preserveAspectRatio', 'xMidYMid meet');
+    svg.className = 'chart-svg';
+    svg.style.width = '100%';
+    svg.style.height = 'auto';
+    svg.style.display = 'block';
+    mount.appendChild(svg);
+
+    const g = document.createElementNS(svgNS, 'g');
+    g.setAttribute('transform', 'translate('+pad.left+','+pad.top+')');
+    svg.appendChild(g);
+
+    const showTip = (e, html) => {
+      tooltip.textContent = html;
+      tooltip.classList.add('show');
+      const r = mount.getBoundingClientRect();
+      const tx = Math.min(r.width - 140, Math.max(60, e.clientX - r.left));
+      const ty = Math.max(24, e.clientY - r.top - 12);
+      tooltip.style.left = tx + 'px';
+      tooltip.style.top = ty + 'px';
+    };
+    const hideTip = () => tooltip.classList.remove('show');
+
+    // Compute Y range
+    let allVals = [];
+    if (chart.type === 'stacked_bar'){
+      const sums = labels.map((_, i) => series.reduce((acc, s) => acc + (Number(s.values[i]) || 0), 0));
+      allVals = [0, ...sums];
+    } else {
+      series.forEach(s => (s.values || []).forEach(v => allVals.push(Number(v) || 0)));
+    }
+    const rawMin = Math.min(...allVals);
+    const rawMax = Math.max(...allVals, 1);
+    const yMin = chart.type === 'line' && rawMin > 60 ? Math.floor(rawMin * 0.9 / 10) * 10 : Math.min(0, rawMin);
+    const yMax = Math.ceil((rawMax * 1.12) / (rawMax > 20 ? 5 : 1)) * (rawMax > 20 ? 5 : 1);
+    const yScale = y => innerH - ((y - yMin) / Math.max(1e-6, yMax - yMin)) * innerH;
+
+    // Horizontal gridlines & Y ticks
+    const tickCount = 5;
+    for (let i = 0; i <= tickCount; i++){
+      const t = yMin + (yMax - yMin) * (i / tickCount);
+      const y = yScale(t);
+      const line = document.createElementNS(svgNS, 'line');
+      line.setAttribute('x1', 0); line.setAttribute('x2', innerW);
+      line.setAttribute('y1', y); line.setAttribute('y2', y);
+      line.setAttribute('stroke', i === 0 ? palette.muted : palette.grid);
+      line.setAttribute('stroke-width', i === 0 ? '1.2' : '0.8');
+      line.setAttribute('stroke-dasharray', i === 0 ? '' : '2,3');
+      g.appendChild(line);
+
+      const txt = document.createElementNS(svgNS, 'text');
+      txt.setAttribute('x', -10); txt.setAttribute('y', y + 4);
+      txt.setAttribute('text-anchor', 'end');
+      txt.setAttribute('fill', palette.muted);
+      txt.setAttribute('font-family', 'IBM Plex Mono, monospace');
+      txt.setAttribute('font-size', '10.5');
+      txt.textContent = fmtVal(Math.round(t * 10) / 10, unit);
+      g.appendChild(txt);
+    }
+
+    const fallbackColors = [palette.secondary, palette.primary, palette.tertiary, palette.muted];
+
+    if (chart.type === 'line'){
+      const xStep = labels.length > 1 ? innerW / (labels.length - 1) : innerW;
+      const xScale = i => i * xStep;
+
+      labels.forEach((lab, i) => {
+        const tx = xScale(i);
+        const txt = document.createElementNS(svgNS, 'text');
+        txt.setAttribute('x', tx); txt.setAttribute('y', innerH + 22);
+        txt.setAttribute('text-anchor', 'middle');
+        txt.setAttribute('fill', palette.muted);
+        txt.setAttribute('font-family', 'IBM Plex Mono, monospace');
+        txt.setAttribute('font-size', '10.5');
+        txt.textContent = lab;
+        g.appendChild(txt);
+      });
+
+      series.forEach((s, si) => {
+        const color = s.color || fallbackColors[si % fallbackColors.length];
+        const vals = s.values || [];
+        let d = '';
+        vals.forEach((v, i) => {
+          d += (i === 0 ? 'M' : 'L') + xScale(i).toFixed(1) + ' ' + yScale(v).toFixed(1) + ' ';
+        });
+        const path = document.createElementNS(svgNS, 'path');
+        path.setAttribute('d', d);
+        path.setAttribute('fill', 'none');
+        path.setAttribute('stroke', color);
+        path.setAttribute('stroke-width', s.dashed ? '2' : '2.6');
+        if (s.dashed) path.setAttribute('stroke-dasharray', '6,4');
+        path.setAttribute('stroke-linecap', 'round');
+        path.setAttribute('stroke-linejoin', 'round');
+        g.appendChild(path);
+
+        vals.forEach((v, i) => {
+          const cx = xScale(i), cy = yScale(v);
+          const circle = document.createElementNS(svgNS, 'circle');
+          circle.setAttribute('cx', cx); circle.setAttribute('cy', cy);
+          circle.setAttribute('r', '4');
+          circle.setAttribute('fill', color);
+          circle.setAttribute('stroke', palette.surface);
+          circle.setAttribute('stroke-width', '1.6');
+          circle.style.cursor = 'pointer';
+          circle.addEventListener('mouseenter', e => {
+            circle.setAttribute('r', '6');
+            showTip(e, s.name + ' (' + labels[i] + '): ' + fmtVal(v, unit));
+          });
+          circle.addEventListener('mousemove', e => showTip(e, s.name + ' (' + labels[i] + '): ' + fmtVal(v, unit)));
+          circle.addEventListener('mouseleave', () => { circle.setAttribute('r', '4'); hideTip(); });
+          g.appendChild(circle);
+        });
+      });
+    } else if (chart.type === 'stacked_bar'){
+      const slotW = innerW / Math.max(1, labels.length);
+      const bw = Math.min(72, slotW * 0.56);
+      const bottoms = labels.map(() => 0);
+
+      series.forEach((s, si) => {
+        const color = s.color || fallbackColors[si % fallbackColors.length];
+        (s.values || []).forEach((v, i) => {
+          const val = Number(v) || 0;
+          if (val <= 0) return;
+          const x = i * slotW + (slotW - bw) / 2;
+          const yTop = yScale(bottoms[i] + val);
+          const yBot = yScale(bottoms[i]);
+          const h = Math.max(0, yBot - yTop);
+          const rect = document.createElementNS(svgNS, 'rect');
+          rect.setAttribute('x', x); rect.setAttribute('y', yTop);
+          rect.setAttribute('width', bw); rect.setAttribute('height', h);
+          rect.setAttribute('fill', color);
+          rect.setAttribute('rx', '1');
+          rect.style.cursor = 'pointer';
+          rect.addEventListener('mouseenter', e => {
+            rect.setAttribute('opacity', '0.85');
+            showTip(e, labels[i] + ' · ' + s.name + ': ' + fmtVal(val, unit));
+          });
+          rect.addEventListener('mousemove', e => showTip(e, labels[i] + ' · ' + s.name + ': ' + fmtVal(val, unit)));
+          rect.addEventListener('mouseleave', () => { rect.setAttribute('opacity', '1'); hideTip(); });
+          g.appendChild(rect);
+          bottoms[i] += val;
+        });
+      });
+
+      labels.forEach((lab, i) => {
+        const cx = i * slotW + slotW / 2;
+        const tot = document.createElementNS(svgNS, 'text');
+        tot.setAttribute('x', cx); tot.setAttribute('y', yScale(bottoms[i]) - 7);
+        tot.setAttribute('text-anchor', 'middle');
+        tot.setAttribute('fill', palette.ink);
+        tot.setAttribute('font-family', 'IBM Plex Mono, monospace');
+        tot.setAttribute('font-size', '11');
+        tot.setAttribute('font-weight', '600');
+        tot.textContent = fmtVal(Math.round(bottoms[i] * 10) / 10, unit);
+        g.appendChild(tot);
+
+        wrapLabel(lab, 16).forEach((ln, li) => {
+          const t = document.createElementNS(svgNS, 'text');
+          t.setAttribute('x', cx); t.setAttribute('y', innerH + 18 + li * 13);
+          t.setAttribute('text-anchor', 'middle');
+          t.setAttribute('fill', palette.muted);
+          t.setAttribute('font-family', 'Inter, sans-serif');
+          t.setAttribute('font-size', '10.5');
+          t.textContent = ln;
+          g.appendChild(t);
+        });
+      });
+    } else if (chart.type === 'bar'){
+      const slotW = innerW / Math.max(1, labels.length);
+      const groupW = Math.min(82, slotW * 0.68);
+      const bw = groupW / Math.max(1, series.length);
+
+      series.forEach((s, si) => {
+        const color = s.color || fallbackColors[si % fallbackColors.length];
+        (s.values || []).forEach((v, i) => {
+          const val = Number(v) || 0;
+          const x = i * slotW + (slotW - groupW) / 2 + si * bw + 1;
+          const yTop = yScale(val);
+          const h = Math.max(0, yScale(0) - yTop);
+          const rect = document.createElementNS(svgNS, 'rect');
+          rect.setAttribute('x', x); rect.setAttribute('y', yTop);
+          rect.setAttribute('width', Math.max(6, bw - 2)); rect.setAttribute('height', h);
+          rect.setAttribute('fill', color);
+          rect.setAttribute('rx', '1');
+          rect.style.cursor = 'pointer';
+          rect.addEventListener('mouseenter', e => {
+            rect.setAttribute('opacity', '0.85');
+            showTip(e, labels[i] + ' · ' + s.name + ': ' + fmtVal(val, unit));
+          });
+          rect.addEventListener('mousemove', e => showTip(e, labels[i] + ' · ' + s.name + ': ' + fmtVal(val, unit)));
+          rect.addEventListener('mouseleave', () => { rect.setAttribute('opacity', '1'); hideTip(); });
+          g.appendChild(rect);
+
+          const vl = document.createElementNS(svgNS, 'text');
+          vl.setAttribute('x', x + Math.max(6, bw - 2) / 2); vl.setAttribute('y', yTop - 5);
+          vl.setAttribute('text-anchor', 'middle');
+          vl.setAttribute('fill', palette.ink);
+          vl.setAttribute('font-family', 'IBM Plex Mono, monospace');
+          vl.setAttribute('font-size', '9.5');
+          vl.textContent = fmtVal(val, unit);
+          g.appendChild(vl);
+        });
+      });
+
+      labels.forEach((lab, i) => {
+        const cx = i * slotW + slotW / 2;
+        wrapLabel(lab, 17).forEach((ln, li) => {
+          const t = document.createElementNS(svgNS, 'text');
+          t.setAttribute('x', cx); t.setAttribute('y', innerH + 18 + li * 13);
+          t.setAttribute('text-anchor', 'middle');
+          t.setAttribute('fill', palette.muted);
+          t.setAttribute('font-family', 'Inter, sans-serif');
+          t.setAttribute('font-size', '10.2');
+          t.textContent = ln;
+          g.appendChild(t);
+        });
+      });
+    }
+
+    // Legend below SVG inside mount
+    const card = mount.closest('.chart-card');
+    const legendEl = card ? card.querySelector('.chart-legend') : null;
+    if (legendEl){
+      legendEl.innerHTML = series.map((s, si) => {
+        const c = s.color || fallbackColors[si % fallbackColors.length];
+        return '<span class="legend-item"><span class="legend-dot" style="background:' + c + '"></span>' + s.name + '</span>';
+      }).join('');
+    }
+  }
+
+  function renderAllCharts(){
+    chartsList.forEach(chart => {
+      const card = document.querySelector('.chart-card[data-chart-id="'+chart.id+'"]');
+      const activeBtn = card ? card.querySelector('.scenario-btn.active') : null;
+      const scenarioKey = activeBtn ? activeBtn.getAttribute('data-scenario') : '';
+      renderChartCard(chart, scenarioKey === 'all' ? '' : scenarioKey);
+    });
+  }
+
+  // Wire scenario buttons on cards
+  document.querySelectorAll('.chart-card .scenario-btn').forEach(btn => {
+    btn.addEventListener('click', function(){
+      const card = this.closest('.chart-card');
+      if (!card) return;
+      card.querySelectorAll('.scenario-btn').forEach(b => b.classList.remove('active'));
+      this.classList.add('active');
+      const id = card.getAttribute('data-chart-id');
+      const chart = chartsList.find(c => c.id === id);
+      const key = this.getAttribute('data-scenario');
+      if (chart) renderChartCard(chart, key === 'all' ? '' : key);
+    });
+  });
+
+  renderAllCharts();
+  let resizeTimer;
+  window.addEventListener('resize', () => {
+    clearTimeout(resizeTimer);
+    resizeTimer = setTimeout(renderAllCharts, 180);
+  });
+})();
+</script>
+</body>
+</html>
