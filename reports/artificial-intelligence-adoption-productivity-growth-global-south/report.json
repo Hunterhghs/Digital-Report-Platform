@@ -1,0 +1,99 @@
+{
+  "title": "Artificial Intelligence Adoption and Productivity Growth Across the Global South",
+  "subtitle": "Frugal open-weight models, specialist augmentation, and AI-driven productivity convergence",
+  "dek": "AI adoption in the Global South can narrow productivity gaps by expanding scarce specialist capacity in health, education, agriculture, SME services, and public administration. Drawing on the IMF AI Preparedness Index, World Bank and ILO labor analysis, and controlled field trials, this report shows how frugal, multilingual, offline-capable AI co-pilots act as skill-leveling forces while lowering inference costs by more than 90 percent.",
+  "abstract": [
+    "Low-income economies score roughly 0.32 on the IMF AI Preparedness Index versus 0.68 for advanced economies, reflecting deep gaps in digital infrastructure, human capital, and innovation capacity.",
+    "Open-weight distilled models have reduced frontier-grade inference costs by more than 90 percent in twenty-four months, making voice-first, offline AI co-pilots economically viable in primary healthcare, tutoring, agricultural advisory, SME bookkeeping, and public-sector auditing.",
+    "Controlled trials show AI assistance raises novice worker productivity by 14 to 35 percent, with the largest gains accruing to lower-experience staff, positioning AI as a complement to scarce specialists rather than a substitute for them."
+  ],
+  "jel": [
+    {
+      "code": "O33",
+      "label": "Technological Change: Choices and Consequences"
+    },
+    {
+      "code": "J24",
+      "label": "Human Capital; Skills; Labor Productivity"
+    },
+    {
+      "code": "O47",
+      "label": "Empirical Studies of Economic Growth"
+    }
+  ],
+  "method": "The report synthesizes institutional data from the IMF AI Preparedness Index (2024), World Bank development indicators, ILO labor exposure estimates, and UNESCO education assessments with randomized controlled trial evidence from Brynjolfsson, Li, and Raymond (2023) and Noy and Zhang (2023). Sectoral uplift figures are illustrative syntheses drawn from published field pilots and peer-reviewed diffusion studies, calibrated to low-resource deployment contexts.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-23",
+  "updated": "2026-12-23",
+  "readingTime": 13,
+  "charts": true,
+  "topics": [
+    "AI Development",
+    "AI Diffusion",
+    "Productivity",
+    "Global South"
+  ],
+  "keywords": [
+    "AI adoption",
+    "Global South productivity",
+    "frugal AI",
+    "open-weight models",
+    "IMF AI Preparedness Index",
+    "specialist augmentation"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "preparedness-gap",
+      "label": "The Global AI Preparedness & Compute Divide"
+    },
+    {
+      "id": "frugal-ai",
+      "label": "Frugal AI & Specialist-Shortage Augmentation"
+    },
+    {
+      "id": "case-studies",
+      "label": "Field Evidence: India Bhashini, Kenya Agri-AI & Health Triage"
+    },
+    {
+      "id": "spillovers",
+      "label": "Multi-Order Spillovers"
+    },
+    {
+      "id": "policy",
+      "label": "Compute, Language & Diffusion Strategy"
+    }
+  ],
+  "highlights": [
+    {
+      "kicker": "Preparedness Gap",
+      "value": "0.32 vs 0.68",
+      "unit": "LIC vs. Advanced (IMF)",
+      "label": "Low-income economies trail advanced peers on digital infra, human capital, and AI readiness (IMF AIPI)"
+    },
+    {
+      "kicker": "Inference Cost Drop",
+      "value": ">90%",
+      "unit": "decline in 24 months",
+      "label": "Open-weight quantized models have slashed frontier-grade AI inference costs, enabling frugal Global South deployment"
+    },
+    {
+      "kicker": "Task Uplift",
+      "value": "+14–35%",
+      "unit": "novice productivity",
+      "label": "Controlled field trials show AI co-pilots lift lower-experience workers' productivity most sharply (Brynjolfsson et al.)"
+    },
+    {
+      "kicker": "Labor Complement",
+      "value": "26% vs 60%",
+      "unit": "job exposure (IMF)",
+      "label": "Developing economies face lower immediate automation displacement and higher complementary augmentation upside"
+    }
+  ],
+  "number": "2026-369",
+  "themeColor": "#1B4332"
+}
