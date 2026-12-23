@@ -1,0 +1,99 @@
+{
+  "title": "Expanding Access to Affordable Credit and Productive Capital Across Underserved Global Markets",
+  "subtitle": "A Macro-Financial Synthesis of MSME Credit Constraints, Collateral Infrastructure, and Productive Capital Deployment in Emerging Markets",
+  "dek": "This report synthesizes IFC, World Bank, IMF, and CGAP evidence to quantify the MSME credit gap, evaluate collateral and underwriting reforms, and model the productivity spillovers of expanding affordable credit across underserved global markets.",
+  "abstract": [
+    "The IFC estimates a $5.7 trillion MSME finance gap across emerging markets, driven by collateral scarcity, thin credit histories, and weak information infrastructure.",
+    "Movable collateral registries, cash-flow underwriting, and open-banking account aggregators can compress interest-rate spreads and expand productive capital deployment.",
+    "Targeted credit guarantees and digital rails generate multi-order spillovers in firm productivity, employment formalization, and clean economic convergence."
+  ],
+  "jel": [
+    {
+      "code": "G21",
+      "label": "Banks; Depository Institutions; Micro Finance Institutions; Mortgages"
+    },
+    {
+      "code": "O16",
+      "label": "Financial Markets; Saving and Capital Investment"
+    },
+    {
+      "code": "L26",
+      "label": "Entrepreneurship"
+    }
+  ],
+  "method": "Empirical synthesis drawing on the IFC MSME Finance Gap database, World Bank Enterprise Surveys, IMF Financial Access Survey, and CGAP microfinance evidence, cross-validated with country-level policy experiments in India, Brazil, Kenya, Mexico, Colombia, and Ghana.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-23",
+  "updated": "2026-12-23",
+  "readingTime": 12,
+  "charts": true,
+  "topics": [
+    "Credit Access",
+    "MSME Finance",
+    "Financial Inclusion",
+    "Emerging Markets"
+  ],
+  "keywords": [
+    "affordable credit",
+    "MSME finance gap",
+    "movable collateral registries",
+    "credit guarantee schemes",
+    "alternative credit scoring",
+    "productive capital"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "msme-credit-gap",
+      "label": "The $5.7 Trillion MSME Credit Gap & Collateral Barriers"
+    },
+    {
+      "id": "underwriting-rails",
+      "label": "Credit Bureaus, Movable Collateral & Cash-Flow Underwriting"
+    },
+    {
+      "id": "case-studies",
+      "label": "Country Evidence: India Account Aggregator, Brazil Pix Credit, Kenya & Mexico"
+    },
+    {
+      "id": "spillovers",
+      "label": "Multi-Order Productivity, Employment & Formalization Spillovers"
+    },
+    {
+      "id": "policy",
+      "label": "Partial Credit Guarantees, Open Banking & Interest-Rate Compression"
+    }
+  ],
+  "highlights": [
+    {
+      "kicker": "MSME Finance Gap",
+      "value": "5.7",
+      "unit": "trillion USD",
+      "label": "Estimated unmet credit demand for formal and informal MSMEs in emerging markets (IFC)"
+    },
+    {
+      "kicker": "Collateral Constraints",
+      "value": "48",
+      "unit": "percent of firms",
+      "label": "Share of emerging-market enterprises identifying collateral as a major obstacle to investment (World Bank Enterprise Surveys)"
+    },
+    {
+      "kicker": "Credit-to-GDP Ratio",
+      "value": "42",
+      "unit": "percent",
+      "label": "Average private credit-to-GDP in low-income economies versus 161 percent in high-income economies (IMF FAS)"
+    },
+    {
+      "kicker": "Productivity Spillover",
+      "value": "12",
+      "unit": "percent",
+      "label": "Estimated increase in MSME total factor productivity following sustained access to formal productive capital (CGAP synthesis)"
+    }
+  ],
+  "number": "2026-431",
+  "themeColor": "#1E293B"
+}
