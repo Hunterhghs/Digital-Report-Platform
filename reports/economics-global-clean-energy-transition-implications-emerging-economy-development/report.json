@@ -1,0 +1,99 @@
+{
+  "title": "The Economics of the Global Clean Energy Transition and Its Implications for Emerging Economy Development",
+  "subtitle": "Global capital reallocation, CapEx-vs-OpEx shifts, and asymmetric trade effects across emerging markets",
+  "dek": "Global clean energy investment has surpassed $2 trillion annually, nearly doubling fossil fuel spending, yet emerging economies outside China capture only about 15 percent of these flows despite holding roughly two-thirds of the world's population. This report analyzes how the shift from volatile fuel operating expenditures to upfront clean technology capital expenditures reshapes development trajectories, separating fossil-importing sunbelt winners from vulnerable fossil-exporting states.",
+  "abstract": [
+    "Clean energy now attracts nearly twice the annual global capital of oil, gas, and coal combined, creating a structural reallocation of investment from operating expenditures to upfront capital expenditures.",
+    "Emerging market and developing economies excluding China receive only about 15 percent of global clean energy investment despite holding roughly two-thirds of the world's population, leaving a massive financing gap.",
+    "Fossil fuel importing emerging economies can slash import bills and capture mineral and manufacturing value chains, while fossil exporting states face urgent fiscal diversification imperatives as demand for hydrocarbons structurally declines."
+  ],
+  "jel": [
+    {
+      "code": "Q42",
+      "label": "Alternative Energy Sources"
+    },
+    {
+      "code": "Q43",
+      "label": "Energy and the Macroeconomy"
+    },
+    {
+      "code": "O13",
+      "label": "Agriculture; Natural Resources; Energy; Environment"
+    }
+  ],
+  "method": "This report synthesizes data from the IEA World Energy Investment 2024 and 2025, IRENA Renewable Power Generation Costs 2024, BloombergNEF energy transition investment data, IMF fiscal and debt sustainability analyses, and World Bank development indicators. The analytical framework distinguishes between capital expenditure intensive clean energy systems and operating expenditure intensive fossil fuel systems, applying weighted average cost of capital differentials to assess emerging market investment viability. Case studies draw on national energy balance data, trade statistics, and fiscal accounts for India, Kenya, Morocco, Nigeria, and Iraq.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-23",
+  "updated": "2026-12-23",
+  "readingTime": 14,
+  "charts": true,
+  "topics": [
+    "Clean Transition",
+    "Clean Energy",
+    "Emerging Economies",
+    "Clean Development Finance"
+  ],
+  "keywords": [
+    "clean energy transition",
+    "emerging economy development",
+    "energy investment gap",
+    "CapEx vs OpEx",
+    "clean transition economics",
+    "WACC"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "capital-reallocation",
+      "label": "The $2 Trillion Clean Capital Shift & The EMDE Gap"
+    },
+    {
+      "id": "capex-opex",
+      "label": "From Volatile Fuel OpEx to Upfront Clean CapEx"
+    },
+    {
+      "id": "case-studies",
+      "label": "Divergent Impacts: Importers (India, Kenya, Morocco) vs. Exporters (Nigeria, Iraq)"
+    },
+    {
+      "id": "spillovers",
+      "label": "Multi-Order Macro & Trade Spillovers"
+    },
+    {
+      "id": "policy",
+      "label": "Closing the EMDE Clean-Investment Divide"
+    }
+  ],
+  "highlights": [
+    {
+      "kicker": "Global Clean Spend",
+      "value": "$2.0T+/yr",
+      "unit": "vs. $1.1T fossil fuels",
+      "label": "Clean energy now attracts nearly twice the annual global capital of oil, gas, and coal combined (IEA WEI 2024)"
+    },
+    {
+      "kicker": "EMDE Share Gap",
+      "value": "~15%",
+      "unit": "EMDE ex-China share",
+      "label": "Emerging economies outside China hold ~65% of world population but capture only ~15% of global clean investment (IEA)"
+    },
+    {
+      "kicker": "Cost Crossover",
+      "value": "80%+",
+      "unit": "of new utility capacity",
+      "label": "Over four-fifths of new utility-scale solar and wind projects globally undercut new fossil generation (IRENA)"
+    },
+    {
+      "kicker": "Transition Need",
+      "value": "$1.6T/yr",
+      "unit": "EMDE ex-China by 2030",
+      "label": "Requires tripling annual clean energy capital flows into developing economies via WACC compression (IEA / IHLEG)"
+    }
+  ],
+  "number": "2026-416",
+  "themeColor": "#3730A3"
+}

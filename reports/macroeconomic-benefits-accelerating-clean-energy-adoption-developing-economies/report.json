@@ -1,0 +1,101 @@
+{
+  "title": "The Macroeconomic Benefits of Accelerating Clean Energy Adoption in Developing Economies",
+  "subtitle": "Balance-of-payments relief, inflation anchoring, fiscal space, and job creation from clean energy",
+  "dek": "Accelerating clean energy adoption in developing economies delivers measurable macroeconomic gains by reducing fossil fuel import bills by 3–6 percent of GDP, insulating consumer price indices from volatile global energy shocks, and freeing 2–5 percent of GDP in fiscal space currently absorbed by regressive fossil fuel subsidies.",
+  "abstract": [
+    "Net fossil-importing developing economies drain 3–6 percent of GDP annually on oil, diesel, coal, and LNG imports, depleting scarce foreign exchange reserves and weakening external balances.",
+    "Phasing out explicit fossil fuel subsidies, which cost 2–5 percent of GDP in many emerging markets, expands fiscal space for productive public investment in grids, health, and education.",
+    "Clean energy deployment generates 2.5–3 times more jobs per million dollars invested than fossil fuel infrastructure while reducing urban PM2.5 pollution that costs 4–6 percent of GDP in health and lost labor productivity.",
+    "Zero-marginal-cost renewable generation anchors inflation by decoupling domestic power tariffs from global oil and gas price cycles, supporting central bank price stability mandates.",
+    "Sovereign credit spreads and borrowing costs improve as current account positions strengthen and energy import volatility declines, lowering the cost of capital for development."
+  ],
+  "jel": [
+    {
+      "code": "Q43",
+      "label": "Energy and the Macroeconomy"
+    },
+    {
+      "code": "F32",
+      "label": "Current Account Adjustment; Short-Term Capital Movements"
+    },
+    {
+      "code": "E31",
+      "label": "Price Level; Inflation; Deflation"
+    }
+  ],
+  "method": "This report synthesizes macroeconomic indicators from the IMF World Economic Outlook and Fiscal Monitor, World Bank World Development Indicators and health cost assessments, IEA World Energy Outlook and employment databases, IRENA renewable energy cost and job statistics, and Ember electricity generation data. Country-level case studies draw on national central bank publications, ministry of finance budget documents, and utility regulatory filings. Estimates are expressed as percent of GDP where possible to ensure cross-country comparability and are anchored to 2022–2024 average observations unless otherwise noted.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-23",
+  "updated": "2026-12-23",
+  "readingTime": 18,
+  "charts": true,
+  "topics": [
+    "Clean Energy",
+    "Macroeconomics",
+    "Clean Convergence",
+    "Fiscal Policy"
+  ],
+  "keywords": [
+    "clean energy macroeconomics",
+    "balance of payments",
+    "inflation stabilization",
+    "fossil fuel subsidies",
+    "developing economies",
+    "FX reserves"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "bop-fx",
+      "label": "Balance-of-Payments Relief & FX Sovereignty"
+    },
+    {
+      "id": "inflation-fiscal",
+      "label": "Inflation Anchoring, Subsidy Reform & Jobs"
+    },
+    {
+      "id": "case-studies",
+      "label": "Macro Proof: Uruguay, India, Kenya & Morocco"
+    },
+    {
+      "id": "spillovers",
+      "label": "Health, Sovereign Spread & Credit Spillovers"
+    },
+    {
+      "id": "policy",
+      "label": "Central-Bank & Finance-Ministry Playbook"
+    }
+  ],
+  "highlights": [
+    {
+      "kicker": "Import Bill Relief",
+      "value": "3–6% GDP",
+      "unit": "fossil import burden",
+      "label": "Net fossil-importing developing economies drain scarce FX reserves on oil, diesel, and LNG imports (IMF / World Bank)"
+    },
+    {
+      "kicker": "Subsidy Drain",
+      "value": "$1.5T",
+      "unit": "explicit global subsidies",
+      "label": "Redirecting explicit fossil-fuel subsidies frees 2–5% of GDP in fiscal space for grids, health, and schools (IMF)"
+    },
+    {
+      "kicker": "Air-Quality Gain",
+      "value": "4–6% GDP",
+      "unit": "annual PM2.5 welfare cost",
+      "label": "Cutting coal and diesel pollution directly lifts urban worker productivity and lowers public health costs (World Bank)"
+    },
+    {
+      "kicker": "Job Multiplier",
+      "value": "2.5–3x",
+      "unit": "jobs per $1M invested",
+      "label": "Solar, wind, grids, and efficiency generate far more local construction and O&M jobs than fossil extraction (IEA)"
+    }
+  ],
+  "number": "2026-420",
+  "themeColor": "#8B1E2D"
+}
