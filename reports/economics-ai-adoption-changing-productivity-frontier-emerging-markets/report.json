@@ -1,0 +1,99 @@
+{
+  "title": "The Economics of AI Adoption and the Changing Productivity Frontier of Emerging Markets",
+  "subtitle": "Firm-level ROI, frontier-laggard dispersion, and SME adoption economics across emerging economies",
+  "dek": "Artificial intelligence is widening the productivity gap between frontier firms and laggard SMEs in emerging markets. This report analyzes the micro-economics of AI adoption, from fixed compute costs to organizational redesign, across India, Brazil, Mexico, Indonesia, Poland, and Kenya.",
+  "abstract": [
+    "AI adoption is creating a bifurcated productivity frontier in emerging markets, where frontier movers in software, finance, logistics, and manufacturing achieve 3–5x TFP gains over median SMEs.",
+    "Mobile-native SaaS and AI bundles are lowering adoption thresholds for 10–100 employee firms, cutting payback periods to 6–14 months through embedded workflow integration.",
+    "Targeted policy interventions in digital infrastructure, data hygiene, and credit access are required to prevent a permanent two-tier economy and accelerate broad-based living standards."
+  ],
+  "jel": [
+    {
+      "code": "D24",
+      "label": "Production; Cost; Capital; Total Factor Productivity"
+    },
+    {
+      "code": "O33",
+      "label": "Technological Change: Choices and Consequences"
+    },
+    {
+      "code": "L25",
+      "label": "Firm Performance: Size, Diversification, and Scope"
+    }
+  ],
+  "method": "This report synthesizes firm-level adoption data from World Bank Enterprise Surveys, OECD AI adoption metrics, IMF regional economic outlooks, McKinsey productivity benchmarks, and randomized controlled trials by Brynjolfsson and Dell'Acqua et al. to model the micro-economics of AI diffusion across six emerging markets.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-23",
+  "updated": "2026-12-23",
+  "readingTime": 12,
+  "charts": true,
+  "topics": [
+    "AI Diffusion",
+    "Innovation Adoption",
+    "Productivity",
+    "Emerging Economies"
+  ],
+  "keywords": [
+    "AI adoption economics",
+    "productivity frontier",
+    "emerging markets",
+    "SME adoption",
+    "firm dispersion",
+    "workflow redesign"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "frontier-dispersion",
+      "label": "Frontier Movers vs. The Long Tail of EMDE Firms"
+    },
+    {
+      "id": "adoption-calculus",
+      "label": "Firm-Level ROI, Data Readiness & Payback Economics"
+    },
+    {
+      "id": "case-studies",
+      "label": "Sector Evidence: Fintech, Logistics, Retail & Light Manufacturing"
+    },
+    {
+      "id": "spillovers",
+      "label": "Multi-Order Market & Wage Spillovers"
+    },
+    {
+      "id": "policy",
+      "label": "Accelerating Broad SME AI Adoption"
+    }
+  ],
+  "highlights": [
+    {
+      "kicker": "Frontier Gap",
+      "value": "3–5x",
+      "unit": "top vs. median firm TFP",
+      "label": "Productivity dispersion between top-decile digital firms and median SMEs is widest in emerging markets (World Bank)"
+    },
+    {
+      "kicker": "SME Payback",
+      "value": "6–14 mos",
+      "unit": "embedded AI SaaS",
+      "label": "Bundling AI into existing accounting, WhatsApp-commerce, and inventory apps cuts SME payback below one year"
+    },
+    {
+      "kicker": "Quality Lift",
+      "value": "+25–40%",
+      "unit": "output quality & speed",
+      "label": "Controlled trials show generative AI boosts knowledge-task speed and quality most for non-elite performers (Dell'Acqua et al.)"
+    },
+    {
+      "kicker": "Adoption Gap",
+      "value": "55% vs 12%",
+      "unit": "large vs. small firms",
+      "label": "Large emerging-market corporates adopt AI 4–5x faster than domestic SMEs without extension support (OECD / World Bank)"
+    }
+  ],
+  "number": "2026-401",
+  "themeColor": "#1E293B"
+}

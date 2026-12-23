@@ -1,0 +1,100 @@
+{
+  "title": "Closing the Global Intelligence Gap Through Affordable AI Systems and Distributed Computing Infrastructure",
+  "subtitle": "Model efficiency, edge inference, and federated compute pools to end global disparities in AI access",
+  "dek": "A $20 monthly AI subscription consumes 15 to 25 percent of median income in low-income countries. Quantization, sparse MoE architectures, and edge NPUs are cutting inference costs by roughly 10x per year, while public compute pools and solar-powered edge servers are bringing frontier reasoning to clinics, schools, and universities without reliable broadband.",
+  "abstract": [
+    "The Global Intelligence Gap is the widening divergence between economies with abundant, low-cost AI inference and those priced out by hyperscaler subscriptions and compute concentration.",
+    "Model quantization, distillation, and sparse mixture-of-experts architectures now deliver frontier reasoning at roughly one-twentieth the FLOPs, collapsing the cost of cognitive tooling.",
+    "Distributed edge NPUs, solar-powered village servers, and pooled multilateral development bank compute can convert AI from a luxury SaaS product into a public-good infrastructure layer.",
+    "IndiaAI Mission GPU subsidies below $1 per hour demonstrate that public-private pooled compute can make fine-tuning and inference affordable for domestic researchers and startups."
+  ],
+  "jel": [
+    {
+      "code": "O33",
+      "label": "Technological Change: Choices and Consequences"
+    },
+    {
+      "code": "D63",
+      "label": "Equity, Justice, Inequality, and Other Normative Criteria"
+    },
+    {
+      "code": "H41",
+      "label": "Public Goods"
+    }
+  ],
+  "method": "This report synthesizes institutional data from the UN AI Advisory Body, IndiaAI Mission, World Bank, ITU, and Epoch AI with engineering benchmarks for model quantization, mixture-of-experts sparsity, and edge inference. Cost ratios are derived from public SaaS pricing, GNI per capita estimates, and published inference cost curves. Case studies draw on documented public compute procurement and offline edge deployments.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-23",
+  "updated": "2026-12-23",
+  "readingTime": 12,
+  "charts": true,
+  "topics": [
+    "AI Diffusion",
+    "Digital Infrastructure",
+    "Inequality",
+    "Frugal Innovation"
+  ],
+  "keywords": [
+    "global intelligence gap",
+    "affordable AI",
+    "distributed computing",
+    "edge inference",
+    "MoE quantization",
+    "public compute pools"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "intelligence-divide",
+      "label": "Anatomy of the Global Intelligence Gap"
+    },
+    {
+      "id": "distributed-compute",
+      "label": "Model Efficiency, Edge NPUs & Federated Compute"
+    },
+    {
+      "id": "case-studies",
+      "label": "Proof Points: IndiaAI GPU Subsidies, Offline Clinic Edge & University Pools"
+    },
+    {
+      "id": "spillovers",
+      "label": "Multi-Order Spillovers"
+    },
+    {
+      "id": "policy",
+      "label": "Financing Public-Good & Distributed Compute"
+    }
+  ],
+  "highlights": [
+    {
+      "kicker": "Affordability Wall",
+      "value": "15–25%",
+      "unit": "of LIC monthly income",
+      "label": "A $20/month proprietary AI subscription is prohibitively expensive for median workers in low-income economies"
+    },
+    {
+      "kicker": "Efficiency Curve",
+      "value": "10x/yr",
+      "unit": "algorithmic price drop",
+      "label": "Quantization, distillation, and sparse MoE architectures cut inference cost per capability level ~10x annually (Epoch AI)"
+    },
+    {
+      "kicker": "IndiaAI Benchmark",
+      "value": "<$1/hr",
+      "unit": "subsidized GPU access",
+      "label": "Public-private pooled compute portals make frontier fine-tuning affordable for domestic startups and researchers"
+    },
+    {
+      "kicker": "Offline Edge",
+      "value": "Zero",
+      "unit": "connectivity needed",
+      "label": "4-bit quantized SLMs running on solar-charged edge boxes deliver reliable medical and educational AI offline"
+    }
+  ],
+  "number": "2026-403",
+  "themeColor": "#0F4C5C"
+}

@@ -1,0 +1,99 @@
+{
+  "title": "AI Infrastructure as a Foundation for Long-Term Economic Convergence and Technological Leapfrogging",
+  "subtitle": "Clean power, fiber IXPs, regional data centers, and digital public infrastructure as 21st-century convergence rails",
+  "dek": "AI infrastructure is emerging as the defining convergence technology of the twenty-first century. Global data-center electricity demand is projected to roughly double by 2030, while emerging economies with renewable abundance are positioning themselves as competitive compute hubs.",
+  "abstract": [
+    "AI infrastructure functions as the 21st-century successor to rail, electrification, and fiber, comprising five interlocking layers: clean power, subsea and terrestrial fiber with Internet Exchange Points, regional data centers, interoperable digital public infrastructure, and sovereign AI sandboxes.",
+    "Renewable-rich emerging economies including Kenya, Morocco, Brazil, Malaysia, India, and the UAE are converting clean-energy abundance into competitive AI infrastructure hubs, challenging the geographic concentration of compute in legacy OECD corridors.",
+    "Strategic investment in regional AI infrastructure can reduce latency, lower bandwidth costs, expand digital public services, and generate multi-order productivity spillovers that support long-term economic convergence and technological leapfrogging."
+  ],
+  "jel": [
+    {
+      "code": "H54",
+      "label": "Infrastructures; Other Public Investment"
+    },
+    {
+      "code": "O33",
+      "label": "Technological Change: Choices and Consequences"
+    },
+    {
+      "code": "Q42",
+      "label": "Alternative Energy Sources"
+    }
+  ],
+  "method": "This report synthesizes institutional data from the IEA Electricity & Data Centers 2024/2025 publications, World Bank digital development indicators, ITU connectivity statistics, UNCTAD digital economy assessments, and OECD infrastructure investment frameworks. The analysis combines quantitative capacity and electricity-demand projections with qualitative case-study evidence from renewable-rich emerging markets. Chart data are illustrative benchmarks drawn from Cloudscene, Uptime Institute, ISOC, and industry TCO estimates, calibrated to institutional sources where available.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-23",
+  "updated": "2026-12-23",
+  "readingTime": 12,
+  "charts": true,
+  "topics": [
+    "AI Development",
+    "Digital Infrastructure",
+    "Clean Convergence",
+    "Infrastructure"
+  ],
+  "keywords": [
+    "AI infrastructure",
+    "data centers",
+    "clean energy compute",
+    "Internet Exchange Points",
+    "economic convergence",
+    "technological leapfrogging"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "five-layers",
+      "label": "The Five-Layer AI Infrastructure Stack"
+    },
+    {
+      "id": "energy-compute",
+      "label": "Clean Energy Meets Compute: The Global South Advantage"
+    },
+    {
+      "id": "case-studies",
+      "label": "Emerging Hubs: Johor (Malaysia), Kenya Geothermal, Brazil & India"
+    },
+    {
+      "id": "spillovers",
+      "label": "Multi-Order Infrastructure Spillovers"
+    },
+    {
+      "id": "policy",
+      "label": "Financing & Regionalizing AI Infrastructure"
+    }
+  ],
+  "highlights": [
+    {
+      "kicker": "Data Center Power",
+      "value": "2x by 2030",
+      "unit": "global electricity demand",
+      "label": "Global data-center and AI power demand is projected to roughly double by 2030, creating grid bottlenecks in OECD hubs (IEA)"
+    },
+    {
+      "kicker": "Africa DC Share",
+      "value": "<2%",
+      "unit": "of global colocation",
+      "label": "Africa holds ~18% of world population but <2% of global data-center capacity—creating acute latency & sovereignty gaps (Africa Data Centres)"
+    },
+    {
+      "kicker": "IXP Impact",
+      "value": "-50–70%",
+      "unit": "local latency & transit cost",
+      "label": "Keeping domestic and regional AI/cloud traffic local via IXPs slashes bandwidth costs and improves responsiveness (ISOC)"
+    },
+    {
+      "kicker": "Green Compute Edge",
+      "value": "$0.04–$0.06",
+      "unit": "renewable power / kWh",
+      "label": "Geothermal, hydro, and solar-rich EMDEs offer lower clean-power costs than congested European/US data-center corridors"
+    }
+  ],
+  "number": "2026-402",
+  "themeColor": "#8B1E2D"
+}
