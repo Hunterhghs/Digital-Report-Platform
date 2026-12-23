@@ -1,0 +1,100 @@
+{
+  "title": "The Economics of Technological Abundance and the Reduction of Global Material Deprivation",
+  "subtitle": "Collapsing marginal costs in energy, water, diagnostics, and housing eliminating extreme deprivation",
+  "dek": "Technological abundance is rewriting the economics of poverty. Collapsing marginal costs in solar generation, lithium iron phosphate batteries, clean cooking, solar water purification, AI diagnostics, and modular shelter are making essential services affordable at scale. This report synthesizes UNDP MPI, World Bank, WHO, and IRENA evidence to quantify how marginal-cost collapse is eroding multidimensional material deprivation.",
+  "abstract": [
+    "Collapsing marginal costs in solar-plus-storage, electric cooking, solar water purification, AI triage, and modular housing are making essential services affordable at previously unreachable income levels.",
+    "UNDP MPI benchmarks indicate approximately 1.1 billion people live in acute multidimensional poverty, while World Bank data show roughly 700 million remain below the $2.15 per day extreme income threshold.",
+    "Empirical case studies from India, Rwanda, Kenya, Bangladesh, and Brazil demonstrate that last-mile distribution subsidies, open patents, and outcome-based financing can convert technical abundance into measurable deprivation reduction.",
+    "Multi-order spillovers include accelerated child survival, expanded household disposable income, and restored human dignity through reliable access to energy, water, health, and shelter."
+  ],
+  "jel": [
+    {
+      "code": "I32",
+      "label": "Measurement and Analysis of Poverty"
+    },
+    {
+      "code": "O33",
+      "label": "Technological Change: Choices and Consequences; Diffusion Processes"
+    },
+    {
+      "code": "Q42",
+      "label": "Alternative Energy Sources"
+    }
+  ],
+  "method": "This report employs an empirical synthesis approach drawing on UNDP Global Multidimensional Poverty Index country profiles, World Bank extreme-poverty trajectories, World Health Organization essential diagnostics and maternal mortality benchmarks, IRENA renewable energy cost curves, and SEforALL energy-access datasets. Qualitative case-study evidence from national clean-cooking and sanitation programs is triangulated with cost-benefit parameters for frugal diagnostics and modular shelter to estimate the deprivation-reducing elasticity of technological abundance.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-23",
+  "updated": "2026-12-23",
+  "readingTime": 12,
+  "charts": true,
+  "topics": [
+    "Technological Abundance",
+    "Material Deprivation",
+    "Poverty Reduction",
+    "Essential Access"
+  ],
+  "keywords": [
+    "technological abundance",
+    "material deprivation",
+    "multidimensional poverty",
+    "clean cooking and water",
+    "frugal diagnostics",
+    "marginal cost collapse"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "deprivation-economics",
+      "label": "The Structure of Global Material Deprivation: Why Essential Services Remain Artificially Scarce"
+    },
+    {
+      "id": "cost-collapse-stack",
+      "label": "Five Deprivation-Busting Technologies: Solar+LFP, e-Cooking, Solar Water, AI Triage & Modular Housing"
+    },
+    {
+      "id": "case-studies",
+      "label": "Deprivation Reduction Evidence: India Swachh/Ujjwala/Solar, Rwanda Health Drones, Kenya PAYGO, Bangladesh & Brazil"
+    },
+    {
+      "id": "spillovers",
+      "label": "Multi-Order Child-Survival, Household-Disposable-Income & Dignity Spillovers"
+    },
+    {
+      "id": "policy",
+      "label": "Last-Mile Distribution Subsidies, Open Patents & Outcome-Based Deprivation Financing"
+    }
+  ],
+  "highlights": [
+    {
+      "kicker": "Acute multidimensional poverty",
+      "value": "1.1B",
+      "unit": "people",
+      "label": "UNDP MPI estimate of acute multidimensional deprivation"
+    },
+    {
+      "kicker": "Extreme income poverty",
+      "value": "700M",
+      "unit": "people",
+      "label": "World Bank estimate below $2.15 per day"
+    },
+    {
+      "kicker": "Indoor air pollution mortality",
+      "value": "3.2M",
+      "unit": "deaths per year",
+      "label": "WHO-attributable mortality from household solid-fuel combustion"
+    },
+    {
+      "kicker": "Maternal hemorrhage reduction",
+      "value": ">50%",
+      "unit": "deaths reduced",
+      "label": "Zipline drone delivery impact on postpartum hemorrhage in Rwanda and Ghana"
+    }
+  ],
+  "number": "2026-493",
+  "themeColor": "#0F4C5C"
+}
