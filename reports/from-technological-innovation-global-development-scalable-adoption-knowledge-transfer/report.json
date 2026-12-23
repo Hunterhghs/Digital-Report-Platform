@@ -1,0 +1,99 @@
+{
+  "title": "From Technological Innovation to Global Development Through Scalable Adoption and Knowledge Transfer",
+  "subtitle": "Bridging the gap between frontier R&D and mass household and firm adoption across developing economies",
+  "dek": "Frontier inventions rarely raise living standards unless they clear the valley of death between pilot and mass adoption. Drawing on Innovation Adoption Economics and Knowledge Diffusion Economics, this report shows why distribution business models, last-mile maintenance networks, and tacit knowledge transfer are the decisive variables that determine whether R&D spending translates into global development impact.",
+  "abstract": [
+    "Most development technology pilots fail to scale because they optimize for technical performance while neglecting distribution, financing, maintenance, and tacit knowledge transfer.",
+    "Pay-as-you-go financing, mobile-money micro-subscriptions, and outcome-based public procurement can raise household take-up by three to five times and accelerate S-curve inflection.",
+    "Institutionalizing scalable adoption requires treating adoption as a systems design problem, with local operators, spare-parts supply chains, and regulatory sandboxes embedded from the earliest pilot stage."
+  ],
+  "jel": [
+    {
+      "code": "O33",
+      "label": "Technological Change: Choices and Consequences; Diffusion Processes"
+    },
+    {
+      "code": "O31",
+      "label": "Innovation and Invention: Processes and Incentives"
+    },
+    {
+      "code": "D83",
+      "label": "Search; Learning; Information and Knowledge"
+    }
+  ],
+  "method": "This report synthesizes peer-reviewed evidence from Innovation Adoption Economics, including Rogers’ diffusion-of-innovations S-curve, Suri’s heterogeneous-returns adoption model, and Kremer and Miguel’s work on health-technology adoption, alongside institutional evidence from the World Bank, J-PAL, and WIPO. It combines meta-analytic findings on adoption barriers with illustrative case-study evidence from solar home systems, oral rehydration therapy, and mobile banking to identify the institutional conditions under which frontier technologies achieve mass adoption and development impact.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-23",
+  "updated": "2026-12-23",
+  "readingTime": 14,
+  "charts": true,
+  "topics": [
+    "Innovation Adoption",
+    "Knowledge Diffusion",
+    "Technology Diffusion",
+    "Development Economics"
+  ],
+  "keywords": [
+    "scalable adoption",
+    "knowledge transfer",
+    "innovation adoption economics",
+    "last-mile distribution",
+    "S-curve",
+    "global development"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "adoption-chasm",
+      "label": "The Chasm Between Invention and Mass Adoption"
+    },
+    {
+      "id": "scaling-mechanisms",
+      "label": "PAYGO, Demand Pull & Local Maintenance Networks"
+    },
+    {
+      "id": "case-studies",
+      "label": "Scaling Proof: Solar Home Systems, Oral Rehydration & Mobile Banking"
+    },
+    {
+      "id": "spillovers",
+      "label": "Multi-Order Spillovers"
+    },
+    {
+      "id": "policy",
+      "label": "Institutionalizing Scalable Adoption"
+    }
+  ],
+  "highlights": [
+    {
+      "kicker": "Scaling Gap",
+      "value": "<5%",
+      "unit": "of pilots reach scale",
+      "label": "Overwhelming majority of development tech pilots stall before reaching national adoption due to distribution and O&M gaps"
+    },
+    {
+      "kicker": "Liquidity Unlock",
+      "value": "3–5x",
+      "unit": "higher household take-up",
+      "label": "Splitting upfront hardware costs via PAYGO or micro-leasing dramatically accelerates S-curve inflection (World Bank / GOGLA)"
+    },
+    {
+      "kicker": "Local O&M",
+      "value": "+60%",
+      "unit": "asset lifespan",
+      "label": "Training local technicians and stocking spare parts doubles operational longevity of rural clean-tech and health assets"
+    },
+    {
+      "kicker": "Public Pull",
+      "value": "10–15% GDP",
+      "unit": "procurement leverage",
+      "label": "Outcome-based public procurement is the single largest demand-pull lever for scaling proven innovations"
+    }
+  ],
+  "number": "2026-391",
+  "themeColor": "#0F4C5C"
+}
