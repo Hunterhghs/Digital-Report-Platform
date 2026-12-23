@@ -1,0 +1,99 @@
+{
+  "title": "Digital Public Infrastructure as a Foundation for Accelerated Economic Development and Financial Inclusion",
+  "subtitle": "Open-protocol digital identity, fast payment rails, and consent-based data exchange across developing economies",
+  "dek": "Digital Public Infrastructure (DPI) is emerging as the foundational layer of the modern digital economy. By deploying verifiable digital identity, fast interoperable payment rails, and consent-based data exchange, low- and middle-income countries can accelerate GDP growth by 20 to 33 percent while slashing KYC costs by over 95 percent.",
+  "abstract": [
+    "Open-protocol DPI prevents private-platform monopolies by ensuring interoperability across identity, payments, and data exchange layers.",
+    "Digital identity and e-KYC reduce customer onboarding costs from approximately $15 to $0.10, unlocking formal financial services for hundreds of millions of unbanked individuals and MSMEs.",
+    "Direct benefit transfers over digital ID and payment rails cut subsidy leakage and ghost beneficiaries, generating cumulative fiscal savings of $40 billion or more while expanding credit access for small enterprises."
+  ],
+  "jel": [
+    {
+      "code": "H41",
+      "label": "Public Goods"
+    },
+    {
+      "code": "G21",
+      "label": "Banks; Depository Institutions; Micro Finance Institutions"
+    },
+    {
+      "code": "O33",
+      "label": "Technological Change: Choices and Consequences"
+    }
+  ],
+  "method": "This report synthesizes institutional evidence from the World Bank ID4D initiative, UNDP and Dalberg DPI acceleration analysis, IMF fiscal and inclusion studies, BIS payments innovation research, and G20 DPI frameworks. It combines macroeconomic growth estimates with micro-level cost and inclusion data from India, Brazil, Estonia, and Thailand to evaluate the economic returns of open-protocol digital infrastructure.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-23",
+  "updated": "2026-12-23",
+  "readingTime": 12,
+  "charts": true,
+  "topics": [
+    "Digital Infrastructure",
+    "Digital Finance",
+    "Financial Inclusion",
+    "GovTech"
+  ],
+  "keywords": [
+    "digital public infrastructure",
+    "DPI",
+    "digital identity",
+    "interoperable payments",
+    "financial inclusion",
+    "data exchange"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "three-layers",
+      "label": "The Three-Layer DPI Stack & Open-Protocol Economics"
+    },
+    {
+      "id": "inclusion-fiscal",
+      "label": "KYC Compression, G2P Efficiency & Active Financial Inclusion"
+    },
+    {
+      "id": "case-studies",
+      "label": "Global Proof: India Stack, Brazil Pix, Estonia X-Road & Thailand PromptPay"
+    },
+    {
+      "id": "spillovers",
+      "label": "Multi-Order Spillovers"
+    },
+    {
+      "id": "policy",
+      "label": "Privacy-by-Design, Interoperability & Global DPI Financing"
+    }
+  ],
+  "highlights": [
+    {
+      "kicker": "KYC Cost Drop",
+      "value": "$15 → $0.10",
+      "unit": "per customer onboarded",
+      "label": "Digital e-KYC via verifiable identity slashes bank and fintech onboarding costs by over 95% (World Bank / BIS)"
+    },
+    {
+      "kicker": "GDP Acceleration",
+      "value": "+20–33%",
+      "unit": "faster LMIC growth",
+      "label": "Full-stack DPI adoption can accelerate GDP growth in low- and middle-income countries by a fifth to a third (UNDP / Dalberg)"
+    },
+    {
+      "kicker": "Identity Gap",
+      "value": "850M",
+      "unit": "people without legal ID",
+      "label": "Closing the legal identity gap unlocks banking, property titling, healthcare, and social protection (World Bank ID4D)"
+    },
+    {
+      "kicker": "G2P Leakage Cut",
+      "value": "$40B+",
+      "unit": "cumulative fiscal savings",
+      "label": "Direct benefit transfers over digital ID + payment rails dramatically curb ghost beneficiaries and subsidy diversion (IMF)"
+    }
+  ],
+  "number": "2026-406",
+  "themeColor": "#7C2D12"
+}

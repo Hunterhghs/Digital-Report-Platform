@@ -1,0 +1,99 @@
+{
+  "title": "The Development Economics of Cloud Computing, Data Centers, and Distributed Digital Infrastructure",
+  "subtitle": "CapEx-to-OpEx conversion, regional latency reduction, green power coupling, and smart data governance",
+  "dek": "Cloud computing converts rigid capital expenditure into scalable operating expenditure for emerging-market firms and governments. Regional colocation cuts latency from 150–250 milliseconds to under 20 milliseconds, while green power purchase agreements and closed-loop cooling couple data-center demand with renewable energy in arid and tropical climates.",
+  "abstract": [
+    "Shifting from on-premise servers to elastic cloud infrastructure reduces SME IT spending by 30–50 percent by converting fixed CapEx into pay-as-you-go OpEx.",
+    "Regional colocation and edge nodes reduce round-trip latency from 150–250 milliseconds to below 20 milliseconds, enabling real-time fintech, telemedicine, and AI applications.",
+    "Credible regional data hubs and renewable power purchase agreements offset the 30–60 percent cost penalty of rigid data-localization mandates while decarbonizing digital infrastructure."
+  ],
+  "jel": [
+    {
+      "code": "L86",
+      "label": "Information and Internet Services; Computer Software"
+    },
+    {
+      "code": "H54",
+      "label": "Infrastructures; Other Public Investment"
+    },
+    {
+      "code": "Q42",
+      "label": "Alternative Energy Sources"
+    }
+  ],
+  "method": "This report synthesizes World Bank Digital Adoption Index data, IEA data-center energy projections, OECD cloud-cost surveys, Synergy Research hyperscale market shares, and Africa Data Centres Association regional capacity figures. It combines cross-country panel evidence with case-study fieldwork from Johannesburg, Nairobi, Mumbai, São Paulo, and Johor to estimate latency, cost, and emissions effects of distributed digital infrastructure.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-23",
+  "updated": "2026-12-23",
+  "readingTime": 11,
+  "charts": true,
+  "topics": [
+    "Digital Infrastructure",
+    "Cloud Computing",
+    "Clean Energy",
+    "Development Economics"
+  ],
+  "keywords": [
+    "cloud computing",
+    "data centers",
+    "distributed digital infrastructure",
+    "CapEx to OpEx",
+    "edge nodes",
+    "data governance"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "capex-opex",
+      "label": "The Economics of CapEx-to-OpEx Conversion"
+    },
+    {
+      "id": "regional-edge",
+      "label": "Regional Colocation, Edge Nodes & Green Power Coupling"
+    },
+    {
+      "id": "case-studies",
+      "label": "Hub Evidence: Johannesburg, Nairobi, Mumbai, São Paulo & Johor"
+    },
+    {
+      "id": "spillovers",
+      "label": "Multi-Order Spillovers"
+    },
+    {
+      "id": "policy",
+      "label": "Smart Data Governance & Clean-Energy Permitting"
+    }
+  ],
+  "highlights": [
+    {
+      "kicker": "IT Cost Cut",
+      "value": "30–50%",
+      "unit": "lower SME IT spend",
+      "label": "Shifting from on-premise servers to elastic cloud converts fixed CapEx into pay-as-you-go OpEx (World Bank / OECD)"
+    },
+    {
+      "kicker": "Latency Drop",
+      "value": "180 → 15 ms",
+      "unit": "regional colocation",
+      "label": "Hosting cloud and edge nodes locally enables real-time fintech, telemedicine, and AI applications across Africa & Asia"
+    },
+    {
+      "kicker": "Localization Tax",
+      "value": "+30–60%",
+      "unit": "higher cloud cost",
+      "label": "Overly rigid national data-localization mandates penalize domestic SMEs compared to regional interoperability (ECIPE / World Bank)"
+    },
+    {
+      "kicker": "Green Anchor",
+      "value": "10–100 MW",
+      "unit": "creditworthy PPA demand",
+      "label": "Hyperscale and regional data centers serve as bankable anchor off-takers financing new utility solar/wind/geothermal"
+    }
+  ],
+  "number": "2026-410",
+  "themeColor": "#3730A3"
+}

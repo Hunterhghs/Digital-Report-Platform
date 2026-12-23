@@ -1,0 +1,99 @@
+{
+  "title": "The Global Digital Infrastructure Gap and Its Implications for Economic Convergence Through 2050",
+  "subtitle": "Bandwidth, fiber backhaul, IXPs, and cloud capacity as decisive determinants of 2050 convergence",
+  "dek": "International bandwidth per user in Europe exceeds Sub-Saharan Africa by roughly twenty times. Less than forty percent of Sub-Saharan Africans live within ten kilometers of a terrestrial fiber node. Without coordinated investment in open-access fiber, local exchange points, renewable-powered towers, and regional cloud capacity, low- and middle-income economies risk permanent exclusion from AI-driven digital trade and a halt to income convergence through 2050.",
+  "abstract": [
+    "The Global Digital Infrastructure Gap spans five measurable layers: international bandwidth per user, terrestrial fiber reach, local internet exchange points, Tier-3 and Tier-4 cloud and AI data-center capacity, and reliable power for telecom towers.",
+    "ITU and TeleGeography data show Europe enjoys roughly twenty times the international internet bandwidth per user of Sub-Saharan Africa, while World Bank estimates indicate fewer than forty percent of Sub-Saharan Africans live within ten kilometers of an operational fiber node.",
+    "Scenario modeling suggests failure to close the gap could forfeit fifteen to twenty percent of emerging-market and developing-economy GDP by 2050, whereas universal digital convergence could raise the digital economy share of GDP in low- and lower-middle-income countries from roughly seven percent to twenty-six percent."
+  ],
+  "jel": [
+    {
+      "code": "L96",
+      "label": "Telecommunications"
+    },
+    {
+      "code": "H54",
+      "label": "Infrastructures; Other Public Investment"
+    },
+    {
+      "code": "O47",
+      "label": "Empirical Studies of Economic Growth"
+    }
+  ],
+  "method": "This report synthesizes ITU World Telecommunication/ICT Indicators, World Bank Digital Progress and Trends, TeleGeography global bandwidth research, GSMA mobile connectivity intelligence, and UNCTAD Digital Economy assessments. A scenario framework projects 2025–2050 outcomes under Bifurcated Digital World and Universal Digital Convergence trajectories, applying infrastructure-to-productivity elasticities from the growth literature to EMDE income convergence paths.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-23",
+  "updated": "2026-12-23",
+  "readingTime": 13,
+  "charts": true,
+  "topics": [
+    "Digital Infrastructure",
+    "Economic Convergence",
+    "Global Outlook",
+    "Infrastructure"
+  ],
+  "keywords": [
+    "digital infrastructure gap",
+    "2050 convergence",
+    "fiber backhaul",
+    "international bandwidth",
+    "digital divide",
+    "cloud capacity"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "multi-layer-gap",
+      "label": "Measuring the Five-Layer Digital Infrastructure Deficit"
+    },
+    {
+      "id": "convergence-2050",
+      "label": "2025–2050 Convergence vs. Digital Bifurcation"
+    },
+    {
+      "id": "case-studies",
+      "label": "Regional Proof: 2Africa Subsea, Indonesia Palapa Ring & Chile Fiber"
+    },
+    {
+      "id": "spillovers",
+      "label": "Multi-Order Spillovers"
+    },
+    {
+      "id": "policy",
+      "label": "Closing the Gap by 2035–2050"
+    }
+  ],
+  "highlights": [
+    {
+      "kicker": "Bandwidth Divide",
+      "value": "20x",
+      "unit": "Europe vs. Africa",
+      "label": "International internet bandwidth per user in Europe exceeds Sub-Saharan Africa by an order of magnitude (ITU / TeleGeography)"
+    },
+    {
+      "kicker": "Fiber Proximity",
+      "value": "<40%",
+      "unit": "within 10 km in SSA",
+      "label": "Limited terrestrial middle-mile fiber keeps wholesale data expensive even after subsea cables land (World Bank)"
+    },
+    {
+      "kicker": "2050 Income Risk",
+      "value": "-15–20%",
+      "unit": "foregone EMDE GDP",
+      "label": "Failing to close fiber, cloud, and AI-compute infrastructure gaps could stall digital-era convergence through 2050"
+    },
+    {
+      "kicker": "Open-Access Cut",
+      "value": "-40–60%",
+      "unit": "wholesale transit price",
+      "label": "Open-access fiber sharing and local IXPs dramatically lower retail broadband prices across emerging markets"
+    }
+  ],
+  "number": "2026-408",
+  "themeColor": "#8B1E2D"
+}

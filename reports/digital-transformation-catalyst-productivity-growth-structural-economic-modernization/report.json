@@ -1,0 +1,99 @@
+{
+  "title": "Digital Transformation as a Catalyst for Productivity Growth and Structural Economic Modernization",
+  "subtitle": "Digitizing firms, public administration, and market rails to cut transaction costs and lift TFP",
+  "dek": "Economy-wide digital transformation compresses transaction costs, shrinks informality, and lifts total factor productivity across emerging markets. Firm-level evidence from the OECD shows cloud computing and high-speed broadband raise productivity by 5 to 15 percent over three years, while mandatory e-invoicing in Brazil, Chile, and Peru lifted VAT compliance by 5 to 10 percent.",
+  "abstract": [
+    "Digital transformation compresses search, bargaining, monitoring, and enforcement costs across firms, governments, and markets, directly raising total factor productivity.",
+    "Firm digitization through cloud ERP, digital invoicing, and e-commerce delivers measurable TFP gains of 5 to 15 percent over three years, while e-invoicing mandates lift VAT compliance by 5 to 10 percent.",
+    "Digital public administration and interoperable market rails accelerate formalization, expand credit access for SMEs, and support structural modernization across emerging markets."
+  ],
+  "jel": [
+    {
+      "code": "O33",
+      "label": "Technological Change: Choices and Consequences"
+    },
+    {
+      "code": "D24",
+      "label": "Production; Cost; Capital; Total Factor Productivity"
+    },
+    {
+      "code": "O17",
+      "label": "Formal and Informal Sectors; Shadow Economy"
+    }
+  ],
+  "method": "This report synthesizes firm-level panel evidence from OECD Digital Economy papers, World Bank Digital Progress and Trends 2024, IMF Fiscal Monitor analyses of e-invoicing, and national administrative case studies. It applies transaction-cost economics to digital infrastructure and uses difference-in-differences and event-study logic where available to isolate causal productivity effects.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-23",
+  "updated": "2026-12-23",
+  "readingTime": 14,
+  "charts": true,
+  "topics": [
+    "Digital Development",
+    "Productivity",
+    "Structural Transformation",
+    "GovTech"
+  ],
+  "keywords": [
+    "digital transformation",
+    "productivity growth",
+    "structural modernization",
+    "e-invoicing",
+    "firm digitization",
+    "formalization"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "transaction-costs",
+      "label": "Digital Transformation as Transaction-Cost Compression"
+    },
+    {
+      "id": "three-arenas",
+      "label": "Firm Digitization, GovTech & Market Formalization"
+    },
+    {
+      "id": "case-studies",
+      "label": "Country Evidence: Estonia, Brazil E-Invoicing, India ONDC & Vietnam"
+    },
+    {
+      "id": "spillovers",
+      "label": "Multi-Order Spillovers"
+    },
+    {
+      "id": "policy",
+      "label": "SME Digital Vouchers, Interoperability & Cybersecurity"
+    }
+  ],
+  "highlights": [
+    {
+      "kicker": "Firm TFP Lift",
+      "value": "+5–15%",
+      "unit": "3-year productivity gain",
+      "label": "Adopting cloud computing, CRM/ERP, and broadband raises firm-level TFP measurably across industries (OECD)"
+    },
+    {
+      "kicker": "E-Invoicing Gain",
+      "value": "+5–10%",
+      "unit": "VAT compliance lift",
+      "label": "Mandatory electronic invoicing in Brazil, Chile, and Peru cut tax evasion and unlocked SME invoice factoring (IMF)"
+    },
+    {
+      "kicker": "Business Setup",
+      "value": "45 → 2 days",
+      "unit": "digital registration",
+      "label": "Single-window digital business registries slash administrative friction and accelerate SME formalization (World Bank)"
+    },
+    {
+      "kicker": "Informality Drag",
+      "value": "50–70%",
+      "unit": "informal EMDE jobs",
+      "label": "Digital payments and verifiable transaction histories provide the lowest-friction bridge into formal credit and markets"
+    }
+  ],
+  "number": "2026-409",
+  "themeColor": "#0F4C5C"
+}

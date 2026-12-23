@@ -1,0 +1,100 @@
+{
+  "title": "The Economic Returns of Expanding Broadband Connectivity Across Underserved and Emerging Markets",
+  "subtitle": "Causal employment gains, poverty reduction, and last-mile economics of universal high-speed internet",
+  "dek": "Expanding broadband penetration in low- and middle-income economies raises GDP by 1.4 to 2.5 percent per 10 percent increase in penetration, while causal evidence from Africa shows formal employment gains of 7 to 13 percent following subsea cable arrival and Nigeria's mobile broadband rollout lifted household consumption by 6 to 9 percent.",
+  "abstract": [
+    "Causal econometric evidence demonstrates that broadband connectivity generates substantial formal employment gains, firm productivity improvements, and household consumption increases in developing economies.",
+    "Last-mile technology choices—terrestrial fiber backhaul, 4G/5G fixed wireless access, LEO satellite constellations, neutral-host tower sharing, and TV white space—present distinct cost and coverage trade-offs that determine the speed and scale of universal connectivity.",
+    "Spectrum reform, efficient universal service funds, and handset affordability policies are necessary complements to infrastructure investment to realize the full macroeconomic payoff of universal broadband.",
+    "Universal meaningful broadband by 2030 requires an estimated $428 billion in cumulative investment, a sum justified by multi-order spillovers in education, health, financial inclusion, and climate resilience."
+  ],
+  "jel": [
+    {
+      "code": "L96",
+      "label": "Telecommunications"
+    },
+    {
+      "code": "O33",
+      "label": "Technological Change: Choices and Consequences"
+    },
+    {
+      "code": "H54",
+      "label": "Infrastructures; Other Public Investment"
+    }
+  ],
+  "method": "This report synthesizes peer-reviewed causal econometric studies, World Bank microeconometric household panel analysis, ITU and Broadband Commission econometric panels, and GSMA industry cost models. It employs difference-in-differences and instrumental-variable identification strategies from Hjort and Poulsen (2019), consumption and poverty regressions from Bahia et al., and cross-country GDP elasticity estimates from Katz and Callorda. Technology cost comparisons draw on rural connectivity capex models from the World Bank, GSMA, and ITU.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-23",
+  "updated": "2026-12-23",
+  "readingTime": 13,
+  "charts": true,
+  "topics": [
+    "Digital Infrastructure",
+    "Broadband",
+    "Development Multipliers",
+    "Emerging Markets"
+  ],
+  "keywords": [
+    "broadband connectivity",
+    "economic returns",
+    "Hjort and Poulsen",
+    "subsea cables",
+    "LEO satellite",
+    "universal connectivity"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "causal-evidence",
+      "label": "Causal Evidence: Jobs, Consumption & Poverty Reduction"
+    },
+    {
+      "id": "last-mile-economics",
+      "label": "Backhaul, 4G/5G, LEO Satellites & Neutral-Host Sharing"
+    },
+    {
+      "id": "case-studies",
+      "label": "Country Proof: Africa Subsea Cables, India Jio, Brazil & Rwanda"
+    },
+    {
+      "id": "spillovers",
+      "label": "Multi-Order Spillovers"
+    },
+    {
+      "id": "policy",
+      "label": "Spectrum Policy, Universal Service Funds & Handset Affordability"
+    }
+  ],
+  "highlights": [
+    {
+      "kicker": "Employment Gain",
+      "value": "+7–13%",
+      "unit": "formal employment rate",
+      "label": "Arrival of high-speed subsea internet cables significantly boosted employment and firm exports in Africa (Hjort & Poulsen, AER)"
+    },
+    {
+      "kicker": "GDP Elasticity",
+      "value": "+1.4–2.5%",
+      "unit": "per 10% penetration",
+      "label": "Expanding mobile and fixed broadband yields outsized GDP returns in low- and middle-income economies (ITU / World Bank)"
+    },
+    {
+      "kicker": "Poverty Impact",
+      "value": "-4–7 pp",
+      "unit": "extreme poverty cut",
+      "label": "Mobile broadband rollout in Nigeria raised household consumption 6–9% and lifted families out of poverty (Bahia et al.)"
+    },
+    {
+      "kicker": "Universal Cost",
+      "value": "$428B",
+      "unit": "global 2030 capex",
+      "label": "Estimated 10-year investment required to achieve universal meaningful broadband globally—a fraction of its GDP payoff (ITU)"
+    }
+  ],
+  "number": "2026-407",
+  "themeColor": "#1E293B"
+}
