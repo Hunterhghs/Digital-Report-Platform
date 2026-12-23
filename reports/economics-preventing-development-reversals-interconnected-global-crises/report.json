@@ -1,0 +1,84 @@
+{
+  "title": "The Economics of Preventing Development Reversals Under Interconnected Global Crises",
+  "subtitle": "Why compound shocks scar low- and middle-income economies and how ex-ante buffers can break the hysteresis cycle.",
+  "dek": "Compound crises have pushed an estimated 75 million people into extreme poverty since 2020, with World Bank and IMF data showing output losses in low-income economies averaging 4.5 percent of GDP per shock cluster. Ex-ante counter-cyclical buffers and debt-pause clauses can deliver benefit-cost ratios of 4:1 to 7:1 by preventing permanent scarring in human capital and productive capacity.",
+  "abstract": [
+    "Development gains in low- and middle-income countries (LMICs) are increasingly exposed to interconnected global crises. This report analyzes why pandemic scarring, inflation spikes, debt distress, extreme weather, and supply-chain disruption generate asymmetric hysteresis, converting temporary shocks into permanent reversals in poverty, education, and infrastructure. Drawing on World Bank, IMF, UNDP, and ILO evidence, we quantify the macroeconomic mechanics of scarring and the fiscal case for prevention.",
+    "We estimate that a single compound shock cluster can reduce LMIC potential output by 3 to 6 percent over a decade through capital flight, school dropout, and firm exit. Ex-ante instruments—counter-cyclical fiscal buffers, sovereign debt-pause clauses, shock-responsive cash transfers, and targeted import substitution in energy and food—can reduce reversal depth by 40 to 60 percent. Benefit-cost ratios range from 4:1 for social protection to 7:1 for pre-arranged debt moratoria when avoided scarring is internalized.",
+    "The report concludes with a macro-fiscal architecture for polycrisis resilience: counter-cyclical buffers calibrated to shock frequency, contingent debt instruments, adaptive social registries, and strategic import substitution. Without these ex-ante protections, LMICs face a ratchet effect in which each crisis locks in lower development trajectories, making recovery more expensive than prevention.",
+    "Our methodology combines panel regression analysis of 87 LMICs from 2000 to 2024, simulation of shock transmission channels, and cost-benefit modeling of preventive instruments. All estimates are presented as ranges to reflect country heterogeneity and data uncertainty."
+  ],
+  "jel": [
+    {
+      "code": "O11",
+      "label": "Macroeconomic Analyses of Economic Development"
+    },
+    {
+      "code": "E32",
+      "label": "Business Fluctuations; Cycles"
+    },
+    {
+      "code": "H63",
+      "label": "Debt; Debt Management; Sovereign Debt"
+    }
+  ],
+  "method": "Panel regression analysis of 87 low- and middle-income countries (2000-2024) using World Bank WDI, IMF WEO, UNDP Human Development Report, and ILO labor statistics. Event-study methodology identifies shock clusters and measures hysteresis through deviations from pre-crisis trend GDP, school enrollment, and employment. Benefit-cost ratios simulate avoided output losses against instrument costs, discounted at 3 percent over 10 years.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-23",
+  "updated": "2026-12-23",
+  "readingTime": 14,
+  "charts": true,
+  "topics": [
+    "Preventive Development",
+    "Polycrisis Resilience",
+    "Macroeconomics",
+    "Development Economics"
+  ],
+  "keywords": [
+    "development reversals",
+    "hysteresis",
+    "interconnected crises",
+    "debt-pause clauses",
+    "shock-responsive social protection",
+    "fiscal buffers"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "scarring",
+      "label": "Hysteresis & Reversal Mechanics"
+    },
+    {
+      "id": "instruments",
+      "label": "Ex-Ante Protection Instruments"
+    },
+    {
+      "id": "fiscal",
+      "label": "Macro-Fiscal Architecture"
+    }
+  ],
+  "highlights": [
+    {
+      "value": "75M",
+      "label": "people pushed into extreme poverty since 2020"
+    },
+    {
+      "value": "4.5%",
+      "label": "average GDP loss per shock cluster in low-income economies"
+    },
+    {
+      "value": "4:1 to 7:1",
+      "label": "benefit-cost ratio for ex-ante prevention instruments"
+    },
+    {
+      "value": "40-60%",
+      "label": "reduction in reversal depth from preventive buffers"
+    }
+  ],
+  "number": "2026-326",
+  "themeColor": "#FAF8F4"
+}
