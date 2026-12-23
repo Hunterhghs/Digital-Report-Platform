@@ -1,0 +1,99 @@
+{
+  "title": "The Relationship Between Energy Access, Productivity Growth, and Long-Term Poverty Reduction",
+  "subtitle": "Reconciling short-run connection RCTs with long-run productive-use and poverty-exit evidence",
+  "dek": "Rural electrification alone rarely lifts incomes in the first two years, but over one to two decades, reliable power combined with appliances, irrigation, milling, and SME credit raises earnings by 10 to 20 percent and permanently reduces poverty.",
+  "abstract": [
+    "Short-run randomized trials in Kenya show that grid connections alone produce modest immediate household income gains because households lack appliances, credit, and complementary infrastructure.",
+    "Long-run macro and panel studies from Brazil, South Africa, India, Bangladesh, and Vietnam demonstrate that electrification generates large, persistent earnings gains, female employment growth, and poverty reduction once productive uses of energy mature.",
+    "Poverty exit requires a sequenced policy bundle: reliable generation, appliance and irrigation finance, rural roads, and SME credit, rather than pole-and-wire deployment in isolation."
+  ],
+  "jel": [
+    {
+      "code": "O13",
+      "label": "Agriculture; Natural Resources; Energy; Environment"
+    },
+    {
+      "code": "I32",
+      "label": "Measurement and Analysis of Poverty"
+    },
+    {
+      "code": "Q41",
+      "label": "Demand and Supply; Prices"
+    }
+  ],
+  "method": "This report synthesizes causal identification from randomized controlled trials and long-run panel econometrics, drawing on difference-in-differences and instrumental-variables strategies that exploit staggered grid rollout and geographic variation in electrification timing.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-23",
+  "updated": "2026-12-23",
+  "readingTime": 12,
+  "charts": true,
+  "topics": [
+    "Energy Access",
+    "Poverty Reduction",
+    "Productivity",
+    "Development Economics"
+  ],
+  "keywords": [
+    "energy access",
+    "productivity growth",
+    "poverty reduction",
+    "productive use of energy",
+    "rural electrification",
+    "appliance financing"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "empirical-debate",
+      "label": "Reconciling Short-Run RCTs and Long-Run Macro Evidence"
+    },
+    {
+      "id": "complements",
+      "label": "Why Reliability, Appliances & Credit Unlock Poverty Exit"
+    },
+    {
+      "id": "case-studies",
+      "label": "Longitudinal Proof: Brazil, South Africa, Vietnam, Bangladesh & Kenya"
+    },
+    {
+      "id": "spillovers",
+      "label": "Multi-Order Health, Education & Gender Spillovers"
+    },
+    {
+      "id": "policy",
+      "label": "Designing Poverty-Reducing Electrification Programs"
+    }
+  ],
+  "highlights": [
+    {
+      "kicker": "Long-Run HDI",
+      "value": "+15–20%",
+      "unit": "county income gain",
+      "label": "Decades-long grid expansion in Brazil significantly lifted county-level HDI, schooling, and wages (Lipscomb et al., AEJ)"
+    },
+    {
+      "kicker": "Short-Run Lesson",
+      "value": "Poles ≠ Income",
+      "unit": "Kenya RCT insight",
+      "label": "Connections alone yield low short-run returns unless paired with productive appliances and SME credit (Lee, Miguel & Wolfram)"
+    },
+    {
+      "kicker": "Vietnam Poverty",
+      "value": "58% → <5%",
+      "unit": "rural poverty drop",
+      "label": "Universal rural electrification (14% to 99% in 20 years) anchored Vietnam's rural agro-processing and manufacturing boom"
+    },
+    {
+      "kicker": "Power Threshold",
+      "value": "1,000 kWh/yr",
+      "unit": "modern energy minimum",
+      "label": "No country has achieved high-income living standards below ~1,000–1,500 kWh per capita of reliable electricity (CGD)"
+    }
+  ],
+  "number": "2026-422",
+  "themeColor": "#3730A3"
+}

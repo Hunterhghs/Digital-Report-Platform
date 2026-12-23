@@ -1,0 +1,99 @@
+{
+  "title": "The Economics of Energy Storage, Grid Modernization, and Renewable Integration in Emerging Markets",
+  "subtitle": "Sub-$100/kWh LFP batteries, grid-enhancing technologies, and overcoming curtailment in fast-growing grids",
+  "dek": "Lithium-iron-phosphate battery pack prices have fallen below $65–$100 per kilowatt-hour, making four-hour solar-plus-storage cheaper than new peaking gas turbines and diesel across India, South Africa, Chile, Brazil, and the Middle East. Grid-enhancing technologies such as dynamic line rating and composite-core reconductoring can double transmission capacity on existing towers, while storage auctions and ancillary-market design are reducing curtailment that currently wastes 10–20 percent of clean power in grid-constrained hubs.",
+  "abstract": [
+    "LFP battery cost declines below $100/kWh have triggered an economic crossover where solar-plus-storage undercuts new gas and diesel peakers in major emerging markets.",
+    "Grid-enhancing technologies and reconductoring provide faster, cheaper transmission capacity than new lines, directly addressing 10–20 percent renewable curtailment in constrained hubs.",
+    "Storage auctions, ancillary-service market design, and transmission finance are the institutional levers required to scale firm, dispatchable clean power across fast-growing grids."
+  ],
+  "jel": [
+    {
+      "code": "Q42",
+      "label": "Alternative Energy Sources"
+    },
+    {
+      "code": "L94",
+      "label": "Electric Utilities"
+    },
+    {
+      "code": "H54",
+      "label": "Infrastructures; Other Public Investment"
+    }
+  ],
+  "method": "This report synthesizes publicly available data from the IEA Batteries and Secure Energy Transitions 2024, BloombergNEF battery price surveys, IRENA renewable cost databases, Ember electricity generation reviews, and World Bank energy sector assessments. Engineering-economic comparisons use levelized cost of storage, levelized cost of electricity for hybrid solar-plus-storage, and peaker turbine operating costs across India, South Africa, Chile, Brazil, and the Middle East. Grid-enhancing technology impacts are drawn from GridLab and IEA transmission studies. Case-study evidence is based on tender results, regulatory filings, and grid operator curtailment disclosures.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-23",
+  "updated": "2026-12-23",
+  "readingTime": 12,
+  "charts": true,
+  "topics": [
+    "Clean Energy",
+    "Energy Infrastructure",
+    "Clean Transition",
+    "Emerging Markets"
+  ],
+  "keywords": [
+    "energy storage economics",
+    "LFP batteries",
+    "grid modernization",
+    "renewable integration",
+    "grid-enhancing technologies",
+    "curtailment"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "battery-crossover",
+      "label": "The LFP Battery Cost Crossover & Peaker Displacement"
+    },
+    {
+      "id": "grid-modernization",
+      "label": "GETs, Reconductoring & Smart Grid Economics"
+    },
+    {
+      "id": "case-studies",
+      "label": "Market Proof: Chile Atacama, India FDRE Auctions, South Africa & Brazil"
+    },
+    {
+      "id": "spillovers",
+      "label": "Multi-Order Reliability & Industrial Spillovers"
+    },
+    {
+      "id": "policy",
+      "label": "Storage Auctions, Ancillary Markets & Transmission Finance"
+    }
+  ],
+  "highlights": [
+    {
+      "kicker": "Battery Plunge",
+      "value": "-85%",
+      "unit": "cost drop since 2013",
+      "label": "Utility-scale LFP battery systems have fallen to record lows, making solar+storage cheaper than gas/diesel peakers (BNEF/IEA)"
+    },
+    {
+      "kicker": "Reconductoring",
+      "value": "2x",
+      "unit": "line capacity at 1/2 time",
+      "label": "Advanced composite-core reconductoring doubles transmission capacity on existing towers in 18–24 months (GridLab / IEA)"
+    },
+    {
+      "kicker": "Curtailment Tax",
+      "value": "10–20%",
+      "unit": "wasted clean power",
+      "label": "Without storage and transmission upgrades, booming solar/wind hubs in Chile, Brazil, and Vietnam lose massive clean output"
+    },
+    {
+      "kicker": "India FDRE",
+      "value": "$0.05–$0.06",
+      "unit": "per kWh firm clean power",
+      "label": "India's Firm and Dispatchable Renewable Energy (FDRE) tenders deliver round-the-clock hybrid power below new coal"
+    }
+  ],
+  "number": "2026-423",
+  "themeColor": "#1B4332"
+}
