@@ -1,0 +1,99 @@
+{
+  "title": "Measuring the Development Multipliers of Digital Infrastructure, Artificial Intelligence, and Clean Technology Adoption",
+  "subtitle": "Quantifying super-additive cross-sectoral returns when broadband, frugal AI, and clean energy are deployed together",
+  "dek": "Standard cost-benefit analyses treat digital infrastructure, artificial intelligence, and clean technology as separate line items. H Heuristics shows that co-deploying these technologies generates super-additive development multipliers 1.6x to 2.8x larger than isolated investments, driven by intersectoral spillovers in health, labor productivity, and fiscal stability.",
+  "abstract": [
+    "Co-deployment of digital infrastructure, frugal AI, and clean technology produces super-additive returns exceeding the sum of isolated sector investments.",
+    "A transparent measurement framework integrates fiscal multipliers, DALY monetization, time-poverty dividends, SME revenue uplift, and avoided import bills.",
+    "Integrated capital budgeting and multilateral development bank scoring must capture second-, third-, and fourth-order spillovers to avoid systematic undervaluation of bundled technology projects."
+  ],
+  "jel": [
+    {
+      "code": "D61",
+      "label": "Allocative Efficiency; Cost-Benefit Analysis"
+    },
+    {
+      "code": "O33",
+      "label": "Technological Change: Choices and Consequences"
+    },
+    {
+      "code": "H54",
+      "label": "Infrastructures; Other Public Investment"
+    }
+  ],
+  "method": "H Heuristics Development Multiplier Economics combines project-level fiscal multipliers with monetized health outcomes measured in disability-adjusted life years, household time-poverty relief, SME revenue uplift from digital payment and broadband access, and macroeconomic avoided import bills from clean energy substitution. Super-additive stack multipliers are estimated as the ratio of observed bundled-project social benefits to the arithmetic sum of standalone sector counterfactuals, adjusted for complementarity effects in service delivery, credit intermediation, and grid stability.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-23",
+  "updated": "2026-12-23",
+  "readingTime": 14,
+  "charts": true,
+  "topics": [
+    "Development Multipliers",
+    "Digital Infrastructure",
+    "AI Development",
+    "Clean Convergence"
+  ],
+  "keywords": [
+    "development multipliers",
+    "digital infrastructure",
+    "artificial intelligence",
+    "clean technology adoption",
+    "super-additive returns",
+    "intersectoral spillovers"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "measurement-problem",
+      "label": "Why Siloed Cost-Benefit Models Undervalue Coupled Tech"
+    },
+    {
+      "id": "super-additive",
+      "label": "Quantifying Super-Additive Stack Multipliers"
+    },
+    {
+      "id": "case-studies",
+      "label": "Empirical Bundles: Solar+PAYGO, Digital Clinics & Smart Agro-Hubs"
+    },
+    {
+      "id": "spillovers",
+      "label": "2nd-, 3rd-, and 4th-Order Spillover Accounting"
+    },
+    {
+      "id": "policy",
+      "label": "Integrated Capital Budgeting & MDB Scoring"
+    }
+  ],
+  "highlights": [
+    {
+      "kicker": "Stack Premium",
+      "value": "1.6–2.8x",
+      "unit": "super-additive return",
+      "label": "Co-deploying clean power, broadband/PAYGO, and AI services multiplies returns over siloed projects"
+    },
+    {
+      "kicker": "Unmeasured Value",
+      "value": "40–60%",
+      "unit": "missed by GDP-only CBA",
+      "label": "Standard project appraisals omit health DALYs, female time-poverty relief, and FX balance-of-payments gains"
+    },
+    {
+      "kicker": "Clinic Uptime",
+      "value": "+85%",
+      "unit": "diagnostic throughput",
+      "label": "Solarized rural clinics paired with broadband and AI triage/records double effective patient capacity"
+    },
+    {
+      "kicker": "PAYGO Telemetry",
+      "value": "-50%",
+      "unit": "default & servicing cost",
+      "label": "Digital payment rails + IoT telemetry make clean energy and solar irrigation bankable for unbanked households"
+    }
+  ],
+  "number": "2026-389",
+  "themeColor": "#1E293B"
+}

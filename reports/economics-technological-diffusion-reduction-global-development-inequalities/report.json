@@ -1,0 +1,99 @@
+{
+  "title": "The Economics of Technological Diffusion and the Reduction of Global Development Inequalities",
+  "subtitle": "How inclusive technology diffusion compresses global gaps in health, energy, finance, and human welfare",
+  "dek": "Global between-country inequality has fallen sharply since 1990 as emerging economies absorbed industrial and digital technologies. Welfare indicators such as life expectancy, literacy, and energy access are converging far faster than GDP per capita alone, driven by frugal, modular, and near-zero-marginal-cost technologies that reach low-income households first.",
+  "abstract": [
+    "Frontier technologies initially concentrate in high-income skill hubs, widening gaps through skill-biased technical change.",
+    "Frugal and modular diffusion—vaccines, mobile money, solar PV, and open-weight AI—compresses between-country welfare inequality faster than income convergence.",
+    "Public-good infrastructure, interoperable digital rails, and targeted regulation determine whether technology narrows or widens human development gaps this century."
+  ],
+  "jel": [
+    {
+      "code": "O33",
+      "label": "Technological Change: Choices and Consequences; Diffusion Processes"
+    },
+    {
+      "code": "D63",
+      "label": "Equity, Justice, Inequality, and Other Normative Criteria and Measurement"
+    },
+    {
+      "code": "O15",
+      "label": "Human Resources; Human Development; Income Distribution"
+    }
+  ],
+  "method": "This report synthesizes World Bank World Development Indicators, Milanovic’s global inequality series, UNCTAD technology assessments, WHO health statistics, UNESCO education data, and the Comin and Mestieri framework on technology diffusion. It distinguishes between income convergence and welfare convergence, using household survey microdata where available to assess bottom-quintile and gender-specific gains.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-23",
+  "updated": "2026-12-23",
+  "readingTime": 13,
+  "charts": true,
+  "topics": [
+    "Technology Diffusion",
+    "Inequality",
+    "Human Development",
+    "Clean Convergence"
+  ],
+  "keywords": [
+    "technological diffusion",
+    "global development inequalities",
+    "inclusive innovation",
+    "welfare convergence",
+    "skill-biased change",
+    "frugal technology"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "divergent-vs-equalizing",
+      "label": "When Technology Widens vs. Narrows Inequality"
+    },
+    {
+      "id": "welfare-convergence",
+      "label": "Faster Convergence in Welfare Than in GDP"
+    },
+    {
+      "id": "case-studies",
+      "label": "Equalizing Proof: Immunization, Mobile Finance, Off-Grid Solar & AI Tutors"
+    },
+    {
+      "id": "spillovers",
+      "label": "Distributional & Gender Spillovers"
+    },
+    {
+      "id": "policy",
+      "label": "Pro-Equity Diffusion Policy & Public Goods"
+    }
+  ],
+  "highlights": [
+    {
+      "kicker": "Global Gini Shift",
+      "value": "70 → 60",
+      "unit": "global Gini (1990–2022)",
+      "label": "Between-country inequality fell sharply as emerging Asia absorbed industrial and digital tech (Milanovic / World Bank)"
+    },
+    {
+      "kicker": "Longevity Narrowing",
+      "value": "35 → 15 yrs",
+      "unit": "life-expectancy gap",
+      "label": "Global diffusion of vaccines, antibiotics, and clean water cut the rich-poor longevity divide more than in half (UN / WHO)"
+    },
+    {
+      "kicker": "Bottom-Quintile Lift",
+      "value": "2–3x",
+      "unit": "higher marginal gain",
+      "label": "Frugal mobile money, solar lighting, and AI translation deliver their largest welfare gains to the lowest-income households"
+    },
+    {
+      "kicker": "Gender Gap Cut",
+      "value": "-40%",
+      "unit": "financial access gap",
+      "label": "Interoperable digital payment rails disproportionately expand women’s independent financial agency (World Bank Findex)"
+    }
+  ],
+  "number": "2026-388",
+  "themeColor": "#7C2D12"
+}
