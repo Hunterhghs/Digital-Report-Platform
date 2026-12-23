@@ -1,0 +1,48 @@
+/* ===========================================================================
+   Theme — Report 2026-323: The Role of Critical Minerals, Battery Supply Chains, and Clean Technology Manufacturing in Global Development
+   Archetype: Cobalt Long-Horizon Dispatch (Midnight Indigo & Copper)
+   =========================================================================== */
+
+:root {
+  --bg: #f6f7fb;
+  --bg-card: #ffffff;
+  --bg-accent: #ebedf7;
+  --bg-dark: #161b33;
+  --bg-dark-2: #0e1224;
+
+  --text: #161b33;
+  --text-secondary: #3b4260;
+  --text-muted: #68708f;
+  --text-inverse: #f4f6fc;
+
+  --primary: #161b33;
+  --primary-light: #3730a3;
+  --accent: #c2591a;
+  --accent-light: #f59e0b;
+
+  --border: #d5daec;
+  --border-light: #e7eaf5;
+  --rule: #bcc3dc;
+
+  --chart-blue: #3730a3;
+  --chart-blue-light: #818cf8;
+  --chart-gold: #c2591a;
+  --chart-red: #be123c;
+  --chart-teal: #1e6b7b;
+  --chart-gray: #68708f;
+  --chart-orange: #d97706;
+  --chart-purple: #6d28d9;
+
+  --serif: "Sora", -apple-system, BlinkMacSystemFont, sans-serif;
+  --sans: "Albert Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, Menlo, monospace;
+}
+
+.progress__bar { background: linear-gradient(90deg, var(--primary-light), var(--accent)); }
+
+.masthead {
+  background: radial-gradient(ellipse at 90% 10%, #2b3467, transparent 58%), linear-gradient(180deg, #161b33, #0e1224);
+  border-bottom: 4px solid var(--accent);
+}
+.masthead h1 { font-family: var(--serif); font-weight: 800; letter-spacing: -0.03em; }
+section > h2 { font-family: var(--serif); font-weight: 700; border-bottom: 2px solid var(--primary-light); padding-bottom: 0.35rem; }

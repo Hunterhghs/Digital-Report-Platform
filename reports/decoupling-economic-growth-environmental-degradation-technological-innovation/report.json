@@ -1,0 +1,85 @@
+{
+  "title": "Decoupling Economic Growth From Environmental Degradation Through Technological Innovation and Structural Transformation",
+  "subtitle": "The empirical case for absolute decoupling: how 40+ economies grew GDP while cutting emissions, and the technology levers that can scale the model globally.",
+  "strapline": "Absolute decoupling is no longer theoretical. Between 2005 and 2022, more than 40 economies expanded real GDP while reducing territorial CO2 emissions, proving that rising living standards and falling environmental pressure can coexist when electrification, efficiency, and structural transformation advance together.",
+  "dek": "Analysis of IEA, Global Carbon Project, World Bank, Our World in Data, and UNEP data shows 43 economies achieved absolute decoupling of GDP from CO2 between 2005 and 2022. Heat pumps and EVs cut primary energy demand by 50–70 percent versus combustion alternatives, while digital services and circular materials reduce material intensity per dollar of output. Scaling these Kaya identity levers offers a viable path to high-income growth within planetary boundaries.",
+  "abstract": [
+    "This report examines the empirical record of decoupling economic growth from environmental degradation across more than 40 economies that have increased real GDP while reducing CO2 emissions and material intensity. Drawing on data from the IEA, Global Carbon Project, World Bank, Our World in Data, and UNEP, we distinguish relative decoupling—where emissions grow more slowly than GDP—from absolute decoupling, where emissions fall while output rises. The evidence shows absolute decoupling is achievable at national scale, but remains uneven across regions and insufficiently rapid to meet climate targets without accelerated technology diffusion.",
+    "We decompose emissions trends using the Kaya identity, isolating the contributions of population, GDP per capita, energy intensity, and carbon intensity. The analysis finds that decarbonization of power generation, electrification of transport and heat, industrial efficiency gains, and the structural shift toward digital and knowledge-based services are the dominant drivers of absolute decoupling in advanced economies. Consumption-based emissions accounting reveals important caveats: imported emissions can offset territorial gains, underscoring the need for border-adjusted climate policy and global technology transfer.",
+    "The report concludes with a policy framework for accelerating global decoupling through public R&D, carbon pricing, technology diffusion, and circular economy standards. Electrification efficiency gains of 50–70 percent in heat pumps and electric vehicles, combined with falling costs for renewables and batteries, make the decoupling pathway increasingly cost-effective. The central challenge is no longer whether growth can be decoupled from environmental degradation, but how quickly the proven levers can be deployed across all income levels."
+  ],
+  "jel": [
+    {
+      "code": "Q55",
+      "label": "Technological Innovation"
+    },
+    {
+      "code": "Q56",
+      "label": "Environment and Development"
+    },
+    {
+      "code": "O44",
+      "label": "Environment and Growth"
+    }
+  ],
+  "method": "The report synthesizes country-level panel data from the IEA, Global Carbon Project, World Bank, Our World in Data, and UNEP covering 40+ economies between 2005 and 2022. Absolute decoupling is identified where real GDP and CO2 emissions move in opposite directions over the sample period. Territorial and consumption-based emissions are compared to assess carbon leakage. The Kaya identity decomposes emissions into population, affluence, energy intensity, and carbon intensity. Technology efficiency estimates for heat pumps, EVs, and industrial processes are drawn from engineering literature and IEA technology roadmaps.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-23",
+  "updated": "2026-12-23",
+  "readingTime": 14,
+  "charts": true,
+  "topics": [
+    "Clean Convergence",
+    "Sustainable Development",
+    "Technological Innovation",
+    "Macroeconomics"
+  ],
+  "keywords": [
+    "absolute decoupling",
+    "carbon intensity",
+    "structural transformation",
+    "electrification efficiency",
+    "Kaya identity",
+    "sustainable growth"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "evidence",
+      "label": "Empirical Decoupling Record"
+    },
+    {
+      "id": "mechanisms",
+      "label": "Innovation & Efficiency Levers"
+    },
+    {
+      "id": "strategy",
+      "label": "Accelerating Global Decoupling"
+    }
+  ],
+  "highlights": [
+    {
+      "value": "43 economies",
+      "label": "achieved absolute decoupling of GDP from territorial CO2, 2005–2022"
+    },
+    {
+      "value": "50–70%",
+      "label": "primary energy demand reduction from heat pumps and EVs versus combustion"
+    },
+    {
+      "value": "1.8%",
+      "label": "average annual decline in energy intensity across decoupling economies"
+    },
+    {
+      "value": "2.3 Gt",
+      "label": "annual CO2 reduction among absolute decouplers while GDP rose 22%"
+    }
+  ],
+  "number": "2026-322",
+  "designVersion": 3,
+  "archetype": "forest-monograph"
+}

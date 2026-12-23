@@ -1,0 +1,75 @@
+/* ===========================================================================
+   Theme — Report 2026-319: Clean Cooking, Household Electrification, and the Development Multipliers of Universal Energy Access
+   Archetype: Broadsheet Ledger (Economist / Financial Times Print-Digital)
+   =========================================================================== */
+
+:root {
+  --bg: #fbf6f0;
+  --bg-card: #ffffff;
+  --bg-accent: #f3eae0;
+  --bg-dark: #1c1917;
+  --bg-dark-2: #111827;
+
+  --text: #111827;
+  --text-secondary: #374151;
+  --text-muted: #6b7280;
+  --text-inverse: #fbf6f0;
+
+  --primary: #881337;
+  --primary-light: #0d5c63;
+  --accent: #881337;
+  --accent-light: #e11d48;
+
+  --border: #dfd3c3;
+  --border-light: #ede4d8;
+  --rule: #111827;
+
+  --chart-blue: #0d5c63;
+  --chart-blue-light: #5ea3a8;
+  --chart-gold: #926c15;
+  --chart-red: #881337;
+  --chart-teal: #1d6f5a;
+  --chart-gray: #6b7280;
+  --chart-orange: #c2410c;
+  --chart-purple: #5b21b6;
+
+  --serif: "Newsreader", Georgia, "Times New Roman", serif;
+  --sans: "Source Sans 3", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+}
+
+.progress__bar { background: var(--accent); }
+
+.masthead {
+  background: var(--bg);
+  color: var(--text);
+  border-top: 6px solid var(--accent);
+  border-bottom: 3px double var(--text);
+  padding: 3rem var(--gutter) 2.6rem;
+}
+
+.masthead .overline { color: var(--accent); font-weight: 600; }
+.masthead h1 {
+  font-family: var(--serif);
+  font-weight: 700;
+  font-size: clamp(2.4rem, 5vw, 3.7rem);
+  line-height: 1.05;
+  color: var(--text);
+  max-width: 24ch;
+}
+.masthead .subtitle { color: var(--text-secondary); font-weight: 400; font-size: 1.2rem; }
+.masthead .strapline {
+  color: var(--text-secondary);
+  border-left: 3px solid var(--accent);
+  font-style: italic;
+}
+.masthead .meta-row { border-top: 1px solid var(--border); color: var(--text-muted); }
+.masthead .meta-row strong { color: var(--text); }
+
+section > h2 {
+  font-family: var(--serif);
+  font-size: clamp(1.65rem, 2.9vw, 2.15rem);
+  border-top: 2px solid var(--text);
+  border-bottom: 1px solid var(--border);
+  padding: 0.65rem 0 0.5rem;
+}

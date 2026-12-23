@@ -1,0 +1,61 @@
+/* ===========================================================================
+   Theme — Report 2026-316: Sustainable Economic Convergence Through the Diffusion of Affordable Clean Technologies Across Developing Economies
+   Archetype: Forest Field Monograph (Parchment & Pine Ecological Atlas)
+   =========================================================================== */
+
+:root {
+  --bg: #f5f2ea;
+  --bg-card: #fdfcf9;
+  --bg-accent: #eae4d6;
+  --bg-dark: #163026;
+  --bg-dark-2: #0f221b;
+
+  --text: #192620;
+  --text-secondary: #3c4d44;
+  --text-muted: #66776e;
+  --text-inverse: #f5f2ea;
+
+  --primary: #163026;
+  --primary-light: #2b5947;
+  --accent: #a8492a;
+  --accent-light: #e08d6c;
+
+  --border: #d5cebe;
+  --border-light: #e5dfd1;
+  --rule: #b8b09e;
+
+  --chart-blue: #24576b;
+  --chart-blue-light: #7fb0c0;
+  --chart-gold: #9a7426;
+  --chart-red: #a8492a;
+  --chart-teal: #2b5947;
+  --chart-gray: #6d7a73;
+  --chart-orange: #c05621;
+  --chart-purple: #5b4376;
+
+  --serif: "Newsreader", Georgia, serif;
+  --sans: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+}
+
+.progress__bar { background: var(--accent); }
+
+.masthead {
+  background: var(--bg);
+  color: var(--text);
+  border-top: 8px solid var(--primary);
+  border-bottom: 2px solid var(--primary);
+}
+.masthead .overline { color: var(--accent); font-weight: 600; }
+.masthead h1 { color: var(--primary); font-size: clamp(2.25rem, 5vw, 3.45rem); }
+.masthead .subtitle { color: var(--text-secondary); }
+.masthead .strapline { color: var(--text-secondary); border-left: 3px solid var(--accent); }
+.masthead .meta-row { border-top: 1px solid var(--border); color: var(--text-muted); }
+.masthead .meta-row strong { color: var(--primary); }
+
+section > h2 {
+  border-bottom: 0;
+  border-left: 4px solid var(--accent);
+  padding-left: 0.85rem;
+  color: var(--primary);
+}
