@@ -1,0 +1,99 @@
+{
+  "title": "The Global Productivity Challenge and the Economics of Accelerating Output Per Worker Through 2050",
+  "subtitle": "Closing total factor productivity gaps amid demographic aging and technological diffusion",
+  "dek": "Global output per worker growth has decelerated since the global financial crisis, leaving emerging market and developing economies trapped below twenty percent of advanced-economy labor productivity. This report synthesizes World Bank, Penn World Table, ILOSTAT, OECD, and IMF evidence to identify total factor productivity drivers, structural reallocation levers, and demographic spillovers that will determine living standards through 2050.",
+  "abstract": [
+    "Output per worker growth in advanced economies has halved since 2008, while emerging market and developing economies remain stuck below twenty percent of frontier productivity levels despite decades of capital deepening.",
+    "Total factor productivity convergence requires accelerated structural reallocation from low-productivity agriculture and informal services toward high-productivity manufacturing and digital services, supported by clean energy and artificial intelligence diffusion.",
+    "Demographic aging shrinks the effective labor force in high-income and upper-middle-income economies, making output-per-worker acceleration the only sustainable path to preserve fiscal solvency and living standards through 2050.",
+    "Competition policy, firm-scale reform, and technology-absorption ecosystems are necessary complements to capital investment, because misallocated credit and weak managerial capacity erode the returns to physical and human capital accumulation."
+  ],
+  "jel": [
+    {
+      "code": "O47",
+      "label": "Empirical Studies of Economic Growth; Aggregate Productivity; Cross-Country Output Convergence"
+    },
+    {
+      "code": "J24",
+      "label": "Human Capital; Skills; Occupational Choice; Labor Productivity"
+    },
+    {
+      "code": "O33",
+      "label": "Technological Change: Choices and Consequences; Diffusion Processes"
+    }
+  ],
+  "method": "This report synthesizes empirical evidence from the World Bank Global Productivity dataset, Penn World Table version 10.01, ILOSTAT output-per-worker series in purchasing-power-parity dollars, OECD productivity statistics, and IMF World Economic Outlook total factor productivity estimates. The analysis combines cross-country panel regressions, growth-accounting decompositions, and convergence regressions covering 1990 through 2024, with scenario projections extended to 2050 under alternative technology-diffusion and demographic assumptions.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-23",
+  "updated": "2026-12-23",
+  "readingTime": 12,
+  "charts": true,
+  "topics": [
+    "Productivity Growth",
+    "Macroeconomics",
+    "Economic Convergence",
+    "Demographics"
+  ],
+  "keywords": [
+    "global productivity challenge",
+    "output per worker",
+    "total factor productivity",
+    "sectoral reallocation",
+    "demographic aging",
+    "economic convergence"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "productivity-slowdown",
+      "label": "Anatomy of the Global Productivity Slowdown & EMDE Catch-Up Gaps"
+    },
+    {
+      "id": "reallocation-levers",
+      "label": "TFP Drivers: Structural Reallocation, Clean Energy & Digital-AI Diffusion"
+    },
+    {
+      "id": "case-studies",
+      "label": "Comparative Trajectories: South Korea, Poland, Vietnam, India & Brazil"
+    },
+    {
+      "id": "spillovers",
+      "label": "Multi-Order Real-Wage, Fiscal-Sustainability & Living-Standards Spillovers"
+    },
+    {
+      "id": "policy",
+      "label": "Competition Policy, Firm-Scale Reform & Technology-Absorption Ecosystems"
+    }
+  ],
+  "highlights": [
+    {
+      "kicker": "EMDE Productivity Gap",
+      "value": "20",
+      "unit": "percent",
+      "label": "EMDE labor productivity relative to advanced-economy average"
+    },
+    {
+      "kicker": "Advanced-Economy TFP Growth",
+      "value": "0.4",
+      "unit": "percent per year",
+      "label": "Post-2008 average total factor productivity growth in high-income economies"
+    },
+    {
+      "kicker": "Required Output-Per-Worker Growth",
+      "value": "2.5",
+      "unit": "percent per year",
+      "label": "Annual growth needed through 2050 to offset demographic aging and raise living standards"
+    },
+    {
+      "kicker": "Clean Energy Investment",
+      "unit": "trillion USD",
+      "label": "Annual clean-energy investment required through 2030 to support productivity-compatible decarbonization"
+    }
+  ],
+  "number": "2026-444",
+  "themeColor": "#8B1E2D"
+}

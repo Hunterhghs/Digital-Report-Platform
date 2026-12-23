@@ -1,0 +1,100 @@
+{
+  "title": "The Future of Work in Emerging Economies and the Economic Implications of AI-Driven Automation",
+  "subtitle": "Task exposure, BPO transformation, and AI-enabled labor augmentation across the Global South",
+  "dek": "This report synthesizes IMF occupational exposure data, ILO generative AI assessments, World Bank informality estimates, and firm-level evidence from business-process outsourcing hubs to show how artificial intelligence is reshaping labor demand in emerging economies. It argues that AI-driven automation will not simply displace workers but will reconfigure task bundles, compress wage differentials across service exports, and create new pathways for informal micro-enterprise productivity. The central thesis is that proactive reskilling, portable benefits, and pro-augmentation governance can convert AI exposure into broad-based living-standard gains across the Global South.",
+  "abstract": [
+    "AI occupational exposure is substantially lower in emerging markets than in advanced economies, yet the speed of diffusion and the structure of informal labor create distinct transition risks and augmentation opportunities.",
+    "Business-process outsourcing and IT-enabled services in India and the Philippines are shifting from routine voice and data tasks toward AI-augmented customer experience, anomaly detection, and high-value technical support.",
+    "Informal micro-enterprises in Kenya, Brazil, and South Africa can leverage generative AI copilots for bookkeeping, marketing, and regulatory compliance, but only if digital infrastructure and skills gaps are addressed.",
+    "Wage compression, service-export reallocation, and social-protection gaps require portable benefits, rapid reskilling programs, and AI governance that prioritizes worker complementarity over pure automation."
+  ],
+  "jel": [
+    {
+      "code": "J23",
+      "label": "Labor Demand"
+    },
+    {
+      "code": "O33",
+      "label": "Technological Change: Choices and Consequences; Diffusion Processes"
+    },
+    {
+      "code": "J24",
+      "label": "Human Capital; Skills; Occupational Choice; Labor Productivity"
+    }
+  ],
+  "method": "This report synthesizes cross-country empirical evidence from the IMF AI Occupational Exposure and Complementarity Index, ILO generative AI labor-market assessments, World Bank informality and enterprise datasets, and firm-level case evidence from business-process outsourcing and IT-enabled services providers in India, the Philippines, Kenya, Brazil, and South Africa. The analysis combines macro-level exposure estimates with micro-level productivity findings, including Brynjolfsson et al. evidence on generative AI gains for less-experienced support workers, to construct a task-based framework for understanding labor-demand shifts, wage compression, and informality dynamics in emerging economies.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-23",
+  "updated": "2026-12-23",
+  "readingTime": 12,
+  "charts": true,
+  "topics": [
+    "Future of Work",
+    "Artificial Intelligence",
+    "Labor Economics",
+    "Emerging Markets"
+  ],
+  "keywords": [
+    "future of work",
+    "AI occupational exposure",
+    "labor augmentation",
+    "BPO transformation",
+    "informal sector productivity",
+    "AI preparedness"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "exposure-complementarity",
+      "label": "AI Exposure vs. Complementarity in Advanced, Emerging & Low-Income Labor Markets"
+    },
+    {
+      "id": "services-and-informality",
+      "label": "BPO/IT-Services Restructuring & AI Copilots for Informal Micro-Enterprises"
+    },
+    {
+      "id": "case-studies",
+      "label": "Labor-Market Evidence: India, Philippines, Kenya, Brazil & South Africa"
+    },
+    {
+      "id": "spillovers",
+      "label": "Multi-Order Wage-Compression, Service-Export & Social-Protection Spillovers"
+    },
+    {
+      "id": "policy",
+      "label": "Portable Benefits, Rapid Reskilling & Pro-Augmentation AI Governance"
+    }
+  ],
+  "highlights": [
+    {
+      "kicker": "Advanced Economy AI Job Exposure",
+      "value": "60",
+      "unit": "percent",
+      "label": "of jobs exposed to AI in advanced economies per IMF estimates"
+    },
+    {
+      "kicker": "Emerging Market AI Job Exposure",
+      "value": "40",
+      "unit": "percent",
+      "label": "of jobs exposed to AI in emerging markets per IMF estimates"
+    },
+    {
+      "kicker": "Low-Income Economy AI Job Exposure",
+      "value": "26",
+      "unit": "percent",
+      "label": "of jobs exposed to AI in low-income economies per IMF estimates"
+    },
+    {
+      "kicker": "Support-Worker Productivity Gain",
+      "value": "14",
+      "unit": "percent",
+      "label": "productivity increase for less-experienced customer support workers using generative AI tools"
+    }
+  ],
+  "number": "2026-447",
+  "themeColor": "#1B4332"
+}
