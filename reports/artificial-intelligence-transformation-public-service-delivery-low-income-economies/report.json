@@ -1,0 +1,99 @@
+{
+  "title": "Artificial Intelligence and the Transformation of Public Service Delivery Across Low-Income Economies",
+  "subtitle": "Community health triage, adaptive schools, satellite-targeted transfers, and procurement auditing",
+  "dek": "Low-income governments face severe shortages of physicians, teachers, tax auditors, judges, and agricultural extension officers. Frugal, human-in-the-loop AI can extend the reach of scarce public servants across community health, education, social protection, procurement, and citizen services. Evidence from Togo's Novissi satellite-targeted cash transfers, Brazil's ALICE procurement auditing, and Rwanda's diagnostic AI suggests efficiency gains of 20 to 40 percent while reducing leakage and expanding coverage.",
+  "abstract": [
+    "Low-income economies operate with fewer than 0.5 physicians per 1,000 people and acute deficits in teachers, tax auditors, judges, and extension officers, creating a binding constraint on public service delivery.",
+    "Frugal, human-in-the-loop AI deployments across community health triage, adaptive tutoring, satellite-targeted cash transfers, procurement red-flagging, and multilingual citizen portals can raise delivery efficiency by 20 to 40 percent without replacing frontline public servants.",
+    "Realizing these gains requires offline-capable infrastructure, multilingual voice interfaces, algorithmic transparency, and strong data-privacy governance to prevent exclusion and preserve citizen trust."
+  ],
+  "jel": [
+    {
+      "code": "H41",
+      "label": "Public Goods"
+    },
+    {
+      "code": "O33",
+      "label": "Technological Change: Choices and Consequences"
+    },
+    {
+      "code": "H83",
+      "label": "Public Administration; Public Sector Accounting and Audits"
+    }
+  ],
+  "method": "This report synthesizes peer-reviewed evidence from the World Bank GovTech program, Aiken and Blumenstock's Nature study on Togo's Novissi program, WHO Global Health Observatory data, IMF fiscal technology assessments, and OECD digital government guidelines. It applies an institutional-economics framework to assess how low-income governments can deploy frugal AI within existing public-sector capacity constraints, emphasizing human-in-the-loop design, offline resilience, and equity safeguards.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-23",
+  "updated": "2026-12-23",
+  "readingTime": 14,
+  "charts": true,
+  "topics": [
+    "GovTech",
+    "AI Development",
+    "Institutional Capacity",
+    "Low-Income Economies"
+  ],
+  "keywords": [
+    "AI public service delivery",
+    "GovTech",
+    "low-income economies",
+    "satellite targeting",
+    "Novissi Togo",
+    "procurement auditing"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "capacity-gap",
+      "label": "The Public-Sector Specialist Shortage in LICs"
+    },
+    {
+      "id": "five-services",
+      "label": "Five High-ROI Public-Service AI Deployments"
+    },
+    {
+      "id": "case-studies",
+      "label": "Field Proof: Togo Novissi, Rwanda Health, Brazil Audits & Nigeria Tutoring"
+    },
+    {
+      "id": "spillovers",
+      "label": "Trust, Fiscal & Equity Spillovers"
+    },
+    {
+      "id": "policy",
+      "label": "Human-in-the-Loop Governance & Privacy Safeguards"
+    }
+  ],
+  "highlights": [
+    {
+      "kicker": "Specialist Deficit",
+      "value": "0.2 vs 3.5",
+      "unit": "doctors per 1,000 people",
+      "label": "Low-income countries operate with more than 15 times fewer physicians per capita than OECD peers, making AI triage vital according to WHO data."
+    },
+    {
+      "kicker": "Togo Novissi",
+      "value": "+14–22%",
+      "unit": "better poverty targeting",
+      "label": "Satellite and mobile machine-learning targeting outperformed geographic registries in reaching Togo's poorest households rapidly during the COVID-19 crisis, as documented in Nature."
+    },
+    {
+      "kicker": "Leakage Cut",
+      "value": "15–30%",
+      "unit": "public-spend savings",
+      "label": "AI procurement red-flagging and e-tax anomaly detection recover substantial fiscal leakage, according to World Bank and IMF assessments of digital government programs."
+    },
+    {
+      "kicker": "Service Speed",
+      "value": "-60%",
+      "unit": "case processing time",
+      "label": "Multilingual voice portals and AI document triage cut citizen wait times for permits, benefits, and court filings by an estimated 60 percent in pilot deployments."
+    }
+  ],
+  "number": "2026-400",
+  "themeColor": "#7C2D12"
+}

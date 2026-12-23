@@ -1,0 +1,99 @@
+{
+  "title": "Democratizing Artificial Intelligence and Expanding Access to Advanced Productive Capabilities Across the Global South",
+  "subtitle": "Open-weight small models, multilingual voice interfaces, and green regional compute for inclusive AI access",
+  "dek": "Frontier AI remains concentrated behind expensive APIs and English-language training corpora. Open-weight small language models, voice-first datasets for thousands of under-represented languages, and renewable-powered regional compute can lower inference costs by an order of magnitude while extending advanced productive capabilities to low-income households, smallholder farmers, and informal enterprises across the Global South.",
+  "abstract": [
+    "Distilled open-weight small language models of 3B to 30B parameters can run locally on $200 to $1,000 hardware or regional micro-data-centers, reducing inference costs by 10 to 50 times relative to legacy frontier APIs.",
+    "Public multilingual voice-first datasets covering 2,000-plus African, South Asian, and indigenous languages can close the language gap that currently excludes most of humanity from advanced AI.",
+    "Renewable-powered regional compute cooperatives in Kenya, Ethiopia, Morocco, and Brazil can provide low-cost baseload inference capacity while keeping data, value, and model governance within regional jurisdictions."
+  ],
+  "jel": [
+    {
+      "code": "O33",
+      "label": "Technological Change: Choices and Consequences"
+    },
+    {
+      "code": "H41",
+      "label": "Public Goods"
+    },
+    {
+      "code": "O14",
+      "label": "Industrialization; Manufacturing and Service Industries"
+    }
+  ],
+  "method": "This report synthesizes institutional data from UNESCO, the World Bank, the International Telecommunication Union, IndiaAI/Bhashini, Masakhane NLP, Lelapa AI, Epoch AI, and Artificial Analysis. It combines cost-per-token inference benchmarks, linguistic corpora coverage estimates, renewable energy capacity data, and case-study evidence from national language missions and green data-center projects to assess the technical and economic architecture of democratized AI access.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-23",
+  "updated": "2026-12-23",
+  "readingTime": 13,
+  "charts": true,
+  "topics": [
+    "AI Diffusion",
+    "AI Development",
+    "Global South",
+    "Digital Infrastructure"
+  ],
+  "keywords": [
+    "democratizing AI",
+    "open-weight models",
+    "small language models",
+    "multilingual voice AI",
+    "green compute",
+    "Global South"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "access-barriers",
+      "label": "Compute, Language & Pricing Barriers to Frontier AI"
+    },
+    {
+      "id": "open-stack",
+      "label": "SLMs, Voice-First Interfaces & Green Regional Compute"
+    },
+    {
+      "id": "case-studies",
+      "label": "Pioneers: India Bhashini, Masakhane, Kenya Geothermal Compute & Brazil"
+    },
+    {
+      "id": "spillovers",
+      "label": "Multi-Order Productive Spillovers"
+    },
+    {
+      "id": "policy",
+      "label": "Public-Interest Compute & Open Dataset Architecture"
+    }
+  ],
+  "highlights": [
+    {
+      "kicker": "SLM Efficiency",
+      "value": "10–50x",
+      "unit": "lower inference cost",
+      "label": "Distilled open-weight models match legacy frontier quality at a fraction of API and hardware costs"
+    },
+    {
+      "kicker": "Language Gap",
+      "value": "2,000+",
+      "unit": "under-represented languages",
+      "label": "African and South Asian languages make up <1% of legacy web training corpora—requiring public voice datasets"
+    },
+    {
+      "kicker": "Green Compute",
+      "value": "100%",
+      "unit": "geothermal / hydro hubs",
+      "label": "Kenya, Ethiopia, Brazil, and Morocco can power regional inference data centers with low-cost baseload renewables"
+    },
+    {
+      "kicker": "Voice Reach",
+      "value": "750M+",
+      "unit": "low-literacy adults",
+      "label": "Speech-to-speech local-language AI unlocks expert agronomy, health, and financial advice without reading barriers"
+    }
+  ],
+  "number": "2026-398",
+  "themeColor": "#3730A3"
+}

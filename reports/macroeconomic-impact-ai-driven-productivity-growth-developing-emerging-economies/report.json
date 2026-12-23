@@ -1,0 +1,99 @@
+{
+  "title": "The Macroeconomic Impact of AI-Driven Productivity Growth in Developing and Emerging Economies",
+  "subtitle": "Reconciling TFP forecasts, fiscal multipliers, disinflation, and balance-of-payments effects across EMDEs",
+  "dek": "Artificial intelligence could lift annual total factor productivity in emerging and developing economies by 0.3 to 1.2 percentage points over the next decade, depending on digital infrastructure, skills, and institutional complementarities. This report reconciles conservative estimates from Acemoglu (2024) with broader IMF, OECD, Goldman Sachs, and McKinsey projections, modeling five transmission channels and profiling India, Brazil, Poland, Kenya, and Indonesia.",
+  "abstract": [
+    "AI-driven total factor productivity gains in emerging and developing economies are estimated at 0.3 to 1.2 percentage points annually over ten years, exceeding conservative US baselines when organizational complements and catch-up dynamics are included.",
+    "Five transmission channels—capital crowding-in, labor-share compression, fiscal revenue expansion, service-sector disinflation, and terms-of-trade shifts—jointly determine the macroeconomic distribution of AI dividends across EMDEs.",
+    "Macroeconomic and monetary policy must prioritize digital infrastructure, skills upgrading, tax administration modernization, and flexible inflation targeting to capture productivity gains while managing labor displacement and external balance risks."
+  ],
+  "jel": [
+    {
+      "code": "E23",
+      "label": "Production"
+    },
+    {
+      "code": "O47",
+      "label": "Empirical Studies of Economic Growth; Aggregate Productivity"
+    },
+    {
+      "code": "O33",
+      "label": "Technological Change: Choices and Consequences"
+    }
+  ],
+  "method": "This report synthesizes peer-reviewed macroeconomic estimates and institutional modeling from the IMF, OECD, World Bank, BIS, Goldman Sachs, McKinsey Global Institute, and Acemoglu (2024). It constructs a five-channel transmission framework calibrated to EMDE structural characteristics, including informality, digital infrastructure gaps, and sectoral composition. Country profiles draw on World Bank macro-fiscal data and IMF Article IV surveillance. Chart values are illustrative model outputs intended for directional comparison rather than point forecasts.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-23",
+  "updated": "2026-12-23",
+  "readingTime": 15,
+  "charts": true,
+  "topics": [
+    "AI Development",
+    "Macroeconomics",
+    "Productivity",
+    "Emerging Economies"
+  ],
+  "keywords": [
+    "AI macroeconomic impact",
+    "AI productivity growth",
+    "total factor productivity",
+    "emerging economies",
+    "fiscal space",
+    "disinflation"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "forecast-debate",
+      "label": "Reconciling Macro AI Productivity Forecasts"
+    },
+    {
+      "id": "five-channels",
+      "label": "Five Macroeconomic Transmission Channels in EMDEs"
+    },
+    {
+      "id": "case-studies",
+      "label": "Macro Profiles: India, Brazil, Poland, Kenya & Indonesia"
+    },
+    {
+      "id": "spillovers",
+      "label": "Fiscal, Debt & Balance-of-Payments Spillovers"
+    },
+    {
+      "id": "policy",
+      "label": "Macroeconomic & Monetary Policy for the AI Transition"
+    }
+  ],
+  "highlights": [
+    {
+      "kicker": "TFP Range",
+      "value": "0.3–1.2 pp/yr",
+      "unit": "EMDE growth uplift",
+      "label": "Plausible annual productivity range in adopting emerging markets depending on digital infra and skills (IMF / OECD)"
+    },
+    {
+      "kicker": "Skill Compression",
+      "value": "+15–30%",
+      "unit": "novice output gain",
+      "label": "Because AI raises lower-tenure worker productivity most, it can compress within-firm wage inequality"
+    },
+    {
+      "kicker": "Fiscal Revenue",
+      "value": "+1–2% GDP",
+      "unit": "tax compliance lift",
+      "label": "AI-assisted e-invoicing, customs valuation, and audit targeting expand EMDE fiscal space without raising rates (IMF)"
+    },
+    {
+      "kicker": "Service Disinflation",
+      "value": "-20–40%",
+      "unit": "unit delivery cost",
+      "label": "AI augmentation in healthcare, education, and financial underwriting lowers real costs of essential services"
+    }
+  ],
+  "number": "2026-399",
+  "themeColor": "#1B4332"
+}
