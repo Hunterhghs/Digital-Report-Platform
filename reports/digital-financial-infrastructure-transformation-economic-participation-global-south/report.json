@@ -1,0 +1,99 @@
+{
+  "title": "Digital Financial Infrastructure and the Transformation of Economic Participation Across the Global South",
+  "subtitle": "Digital identity, e-KYC, open data rails, and universal account activation",
+  "dek": "This report examines how digital financial infrastructure reduces onboarding costs, expands active account usage, and unlocks multi-order economic participation across the Global South. Drawing on World Bank Findex, BIS DPI research, IMF access surveys, and country-level evidence, it shows that digital identity and consent-based data exchange are reshaping inclusion from passive ownership to meaningful economic engagement.",
+  "abstract": [
+    "Digital identity and e-KYC protocols have collapsed customer onboarding costs from roughly fifteen dollars to under ten cents in leading economies, enabling account activation at speeds traditional branch banking cannot match.",
+    "Active financial inclusion, measured by regular account usage rather than mere ownership, drives female labor-force participation, reduces social-transfer leakage, and deepens rural economic engagement.",
+    "Open data rails and consent-based exchange create spillovers into credit access, insurance penetration, and small-enterprise formalization, supporting broader clean economic convergence across developing markets."
+  ],
+  "jel": [
+    {
+      "code": "O16",
+      "label": "Financial Markets; Saving and Capital Investment"
+    },
+    {
+      "code": "G28",
+      "label": "Government Policy and Regulation"
+    },
+    {
+      "code": "O33",
+      "label": "Technological Change: Choices and Consequences; Diffusion Processes"
+    }
+  ],
+  "method": "This report synthesizes empirical evidence from the World Bank Global Findex database, Bank for International Settlements digital public infrastructure working papers, International Monetary Fund Financial Access Survey country panels, and national e-KYC cost-reduction audits from India, Brazil, the Philippines, Peru, and Togo. The analysis combines macro-level inclusion trends with micro-level onboarding cost estimates, transfer leakage calculations, and gender-disaggregated usage statistics to assess how digital financial infrastructure transforms economic participation.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-23",
+  "updated": "2026-12-23",
+  "readingTime": 12,
+  "charts": true,
+  "topics": [
+    "Digital Financial Infrastructure",
+    "Economic Participation",
+    "Digital Public Infrastructure",
+    "Global South"
+  ],
+  "keywords": [
+    "digital financial infrastructure",
+    "digital public infrastructure",
+    "e-KYC onboarding",
+    "economic participation",
+    "active financial inclusion",
+    "open finance"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "exclusion-costs",
+      "label": "The Structural Economics of Financial Exclusion & KYC Onboarding Friction"
+    },
+    {
+      "id": "dpi-architecture",
+      "label": "Layered Digital Financial Infrastructure: Biometric ID, e-KYC & Consent-Based Data Exchange"
+    },
+    {
+      "id": "case-studies",
+      "label": "Country Evidence: India Jan Dhan-Aadhaar, Brazil Open Finance, Philippines PhilSys, Peru & Togo Novissi"
+    },
+    {
+      "id": "spillovers",
+      "label": "Multi-Order Female-Agency, Social-Transfer-Leakage & Rural-Participation Spillovers"
+    },
+    {
+      "id": "policy",
+      "label": "Open Standards, Offline Resilience, Data Privacy & Agent-Network Governance"
+    }
+  ],
+  "highlights": [
+    {
+      "kicker": "Onboarding Cost Reduction",
+      "value": "99",
+      "unit": "%",
+      "label": "Drop in e-KYC customer acquisition cost from approximately $15 to under $0.10 in leading digital identity economies"
+    },
+    {
+      "kicker": "Developing Economy Account Ownership",
+      "value": "71",
+      "unit": "%",
+      "label": "Adult account ownership in developing economies in 2021, up from 42 percent in 2011 per World Bank Findex"
+    },
+    {
+      "kicker": "Remaining Unbanked Adults",
+      "value": "1.4",
+      "unit": "billion",
+      "label": "Adults globally who remain without a formal account, concentrated in rural and low-income Global South markets"
+    },
+    {
+      "kicker": "Active Account Usage Gap",
+      "value": "35",
+      "unit": "%",
+      "label": "Share of accounts in developing economies classified as inactive, highlighting the difference between ownership and participation"
+    }
+  ],
+  "number": "2026-476",
+  "themeColor": "#3730A3"
+}

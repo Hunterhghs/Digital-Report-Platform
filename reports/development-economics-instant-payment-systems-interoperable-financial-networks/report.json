@@ -1,0 +1,99 @@
+{
+  "title": "The Development Economics of Instant Payment Systems and Interoperable Financial Networks",
+  "subtitle": "Zero-fee retail settlement, QR interoperability, and cross-border fast-payment linkages",
+  "dek": "This report examines how instant payment systems and interoperable financial networks reduce transaction costs, accelerate liquidity velocity, and expand financial inclusion across emerging economies. Drawing on telemetry from India's UPI, Brazil's Pix, Thailand's PromptPay, Indonesia's QRIS, and Ghana's GhIPSS, alongside BIS Project Nexus design principles, it demonstrates that open, interoperable rails compress merchant discount rates, shrink cash-handling costs, and generate cross-border trade spillovers that lift living standards.",
+  "abstract": [
+    "Instant payment systems compress retail transaction costs by replacing batch settlement with real-time, 24/7 clearing at near-zero consumer fees.",
+    "Interoperable QR standards and open API participation break walled gardens, driving merchant MDR compression from roughly 2.2 percent on credit cards to under 0.25 percent on instant rails.",
+    "Cross-border fast-payment linkages under BIS Project Nexus reduce remittance friction and trade settlement latency, supporting cleaner economic convergence across emerging markets."
+  ],
+  "jel": [
+    {
+      "code": "E42",
+      "label": "Monetary Systems; Standards; Regimes; Payment Systems"
+    },
+    {
+      "code": "L14",
+      "label": "Transactional Relationships; Contracts and Reputation; Networks"
+    },
+    {
+      "code": "O16",
+      "label": "Financial Markets; Saving and Capital Investment"
+    }
+  ],
+  "method": "This report synthesizes empirical evidence from the BIS Committee on Payments and Market Infrastructures, World Bank Project FASTT, central bank instant-payment telemetry from NPCI, the Central Bank of Brazil, and the Bank of Thailand, and BIS Innovation Hub Project Nexus design documentation. It combines transaction volume benchmarks, merchant fee schedules, and network topology analysis to assess the development economics of interoperable instant payment rails.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-23",
+  "updated": "2026-12-23",
+  "readingTime": 12,
+  "charts": true,
+  "topics": [
+    "Instant Payments",
+    "Interoperability",
+    "Digital Finance",
+    "Development Economics"
+  ],
+  "keywords": [
+    "instant payment systems",
+    "interoperable financial networks",
+    "UPI",
+    "Pix",
+    "QR interoperability",
+    "Project Nexus"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "network-economics",
+      "label": "Why Interoperability Breaks Walled Gardens: Merchant MDR Compression & Liquidity Velocity"
+    },
+    {
+      "id": "cross-border-rails",
+      "label": "24/7 Retail Settlement, Unified QR Standards & Cross-Border Fast-Payment Linkages"
+    },
+    {
+      "id": "case-studies",
+      "label": "System Benchmarks: India UPI, Brazil Pix, Thailand PromptPay, Indonesia QRIS & Ghana GhIPSS"
+    },
+    {
+      "id": "spillovers",
+      "label": "Multi-Order Micro-Merchant, Competition, Cash-Handling & Cross-Border Trade Spillovers"
+    },
+    {
+      "id": "policy",
+      "label": "Central-Bank Public-Utility Governance, Fraud Telemetry & Open API Participation"
+    }
+  ],
+  "highlights": [
+    {
+      "kicker": "UPI Monthly Volume",
+      "value": "14B+",
+      "unit": "transactions",
+      "label": "India UPI monthly transaction volume exceeding fourteen billion with near-zero consumer merchant discount rates."
+    },
+    {
+      "kicker": "Pix MDR Advantage",
+      "value": "0.22%",
+      "unit": "merchant fee",
+      "label": "Brazil Pix average merchant fee of roughly zero point two two percent versus two point two percent for credit card acceptance."
+    },
+    {
+      "kicker": "QRIS Merchant Reach",
+      "value": "30M+",
+      "unit": "merchants",
+      "label": "Indonesia QRIS interoperable QR standard connecting more than thirty million merchants across bank and e-wallet rails."
+    },
+    {
+      "kicker": "Project Nexus Reach",
+      "value": "ASEAN+",
+      "unit": "jurisdictions",
+      "label": "BIS Project Nexus linking ASEAN, India, and additional fast-payment systems for instant cross-border retail settlement."
+    }
+  ],
+  "number": "2026-478",
+  "themeColor": "#7C2D12"
+}
