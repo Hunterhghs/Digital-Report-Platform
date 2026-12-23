@@ -1,0 +1,99 @@
+{
+  "title": "The Intergenerational Economics of Poverty Reduction, Human Capital Formation, and Social Mobility",
+  "subtitle": "Why aggregate growth is not enough to lift the next generation out of poverty",
+  "dek": "The World Bank Fair Progress database shows absolute educational mobility has stalled across much of the developing world. Children born into the bottom half of the income distribution face sharply lower odds of reaching the top than their peers in high-mobility economies. Breaking this persistence requires simultaneous investment in maternal and early-childhood health, foundational schooling, productive asset transfers, and spatial market access.",
+  "abstract": [
+    "Intergenerational mobility has stalled in many low- and middle-income countries despite decades of aggregate growth, trapping households at the bottom of the income distribution.",
+    "The World Bank Fair Progress database covering 148 countries documents wide gaps in absolute educational and income mobility between high- and low-mobility economies.",
+    "Rigorous evidence from BRAC-style graduation programs, conditional cash transfers, and mobility hubs shows that simultaneous investment across nutrition, schooling, assets, and market access can generate persistent earnings gains and break poverty traps."
+  ],
+  "jel": [
+    {
+      "code": "I32",
+      "label": "Measurement and Analysis of Poverty"
+    },
+    {
+      "code": "J62",
+      "label": "Job, Occupational, and Intergenerational Mobility"
+    },
+    {
+      "code": "J24",
+      "label": "Human Capital; Skills"
+    }
+  ],
+  "method": "This report synthesizes the World Bank Fair Progress global intergenerational mobility database covering 148 countries, peer-reviewed randomized controlled trials of graduation and asset-transfer programs, and canonical work on intergenerational mobility by Chetty et al. and Banerjee & Duflo. It combines descriptive mobility statistics with benefit-cost analysis and institutional policy design.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-23",
+  "updated": "2026-12-23",
+  "readingTime": 11,
+  "charts": true,
+  "topics": [
+    "Poverty Reduction",
+    "Human Capital",
+    "Social Mobility",
+    "Development Economics"
+  ],
+  "keywords": [
+    "intergenerational mobility",
+    "poverty reduction",
+    "human capital formation",
+    "graduation programs",
+    "social mobility",
+    "poverty traps"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "mobility-gap",
+      "label": "Global Intergenerational Mobility"
+    },
+    {
+      "id": "poverty-traps",
+      "label": "Transmission Channels & Poverty Traps"
+    },
+    {
+      "id": "case-studies",
+      "label": "Empirical Proof: Graduation RCTs, CCTs & Mobility Hubs"
+    },
+    {
+      "id": "spillovers",
+      "label": "Multi-Order Spillovers"
+    },
+    {
+      "id": "policy",
+      "label": "Policy & Fiscal Design for Mobility"
+    }
+  ],
+  "highlights": [
+    {
+      "kicker": "Mobility Gap",
+      "value": "12% vs 50%",
+      "unit": "bottom-to-top odds",
+      "label": "Children from bottom-half families in low-mobility LMICs face far lower upward mobility than high-mobility peers (World Bank)"
+    },
+    {
+      "kicker": "Graduation ROI",
+      "value": "133–433%",
+      "unit": "benefit-cost return",
+      "label": "Multi-country RCT returns to BRAC-style ultra-poor asset + coaching graduation programs (Banerjee et al., Science)"
+    },
+    {
+      "kicker": "Extreme Poverty",
+      "value": "~700M",
+      "unit": "people worldwide",
+      "label": "Living below $2.15/day, increasingly concentrated in high-persistence rural & fragile regions (World Bank)"
+    },
+    {
+      "kicker": "Maternal Spillover",
+      "value": "+1.5 yrs",
+      "unit": "next-gen schooling",
+      "label": "Additional schooling attained by children when mothers complete secondary education"
+    }
+  ],
+  "number": "2026-341",
+  "themeColor": "#1E293B"
+}
