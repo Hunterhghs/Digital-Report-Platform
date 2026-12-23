@@ -1,0 +1,99 @@
+{
+  "title": "Closing the Global Productivity Gap Through Technological Adoption and Capital Deepening",
+  "subtitle": "Embodied capital goods, firm-level technology adoption, and narrowing the 20-to-1 global output-per-worker divide",
+  "dek": "Output per worker in low-income countries averages roughly 5 percent of the OECD frontier. Closing this divide requires coordinated capital deepening in power, machinery, logistics, and digital infrastructure, paired with intensive-margin technology adoption that embeds frontier efficiency directly into production.",
+  "abstract": [
+    "Global labor productivity remains starkly unequal: low-income countries produce roughly one-twentieth of output per worker relative to the OECD frontier, while emerging markets average about one-fifth.",
+    "Capital deepening in clean power, industrial machinery, logistics, and digital infrastructure raises the capital-to-labor ratio and delivers embodied technological progress directly to the shop floor.",
+    "Firm-level adoption of software, precision manufacturing, and AI co-pilots closes total factor productivity gaps, creating complementarities with new equipment that amplify output per worker beyond what either channel achieves alone."
+  ],
+  "jel": [
+    {
+      "code": "O47",
+      "label": "Empirical Studies of Economic Growth; Aggregate Productivity"
+    },
+    {
+      "code": "E22",
+      "label": "Investment; Capital; Intangible Capital; Capacity"
+    },
+    {
+      "code": "O33",
+      "label": "Technological Change: Choices and Consequences"
+    }
+  ],
+  "method": "The report decomposes cross-country labor productivity gaps using Penn World Table growth accounting, World Bank enterprise surveys, ILOSTAT employment and output series, and IMF investment data. It applies a Solow-Greenwood-Hercowitz-Krusell framework in which equipment investment embodies frontier technology, estimating the contribution of capital deepening versus residual technology adoption to catch-up growth across country groups.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-23",
+  "updated": "2026-12-23",
+  "readingTime": 13,
+  "charts": true,
+  "topics": [
+    "Productivity",
+    "Technology Adoption",
+    "Capital Deepening",
+    "Economic Convergence"
+  ],
+  "keywords": [
+    "global productivity gap",
+    "capital deepening",
+    "technological adoption",
+    "embodied technological change",
+    "output per worker",
+    "total factor productivity"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "productivity-chasm",
+      "label": "The 20-to-1 Global Output-per-Worker Divide"
+    },
+    {
+      "id": "embodied-capital",
+      "label": "Capital Deepening & Embodied Technology"
+    },
+    {
+      "id": "case-studies",
+      "label": "Country Evidence: South Korea, Poland, Vietnam & India"
+    },
+    {
+      "id": "spillovers",
+      "label": "Multi-Order Spillovers"
+    },
+    {
+      "id": "policy",
+      "label": "Financing Equipment, Grids & SME Tech Adoption"
+    }
+  ],
+  "highlights": [
+    {
+      "kicker": "Frontier Gap",
+      "value": "20:1",
+      "unit": "OECD vs. LIC output/worker",
+      "label": "Average labor productivity in low-income countries stands at roughly 5% of the OECD frontier (World Bank / ILO)"
+    },
+    {
+      "kicker": "Capital per Worker",
+      "value": "<10%",
+      "unit": "of OECD capital stock",
+      "label": "Workers in low-income economies operate with a fraction of the power, machinery, and digital capital per worker (PWT)"
+    },
+    {
+      "kicker": "Equipment Effect",
+      "value": "+0.3 pp/yr",
+      "unit": "per 1% GDP in equipment",
+      "label": "Machinery and equipment investment carries 2–3x stronger growth returns than non-equipment structures (De Long & Summers)"
+    },
+    {
+      "kicker": "Embodied TFP",
+      "value": "50–60%",
+      "unit": "of productivity catch-up",
+      "label": "Modern capital goods embed frontier software, energy efficiency, and automation directly into production"
+    }
+  ],
+  "number": "2026-381",
+  "themeColor": "#1B4332"
+}
