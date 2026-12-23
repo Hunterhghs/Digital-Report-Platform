@@ -1,0 +1,99 @@
+{
+  "title": "The Macroeconomic Value of Digital Public Goods and Open Technological Infrastructure",
+  "subtitle": "Non-rival public-goods economics, sovereign procurement savings, and sustainable open-source maintenance",
+  "dek": "Digital public goods and open-source infrastructure generate trillions in demand-side value at a fraction of supply cost. Hoffmann et al. estimate widely used open-source software creates $8.8 trillion in global economic value against roughly $4 billion in supply cost. Reusing verified building blocks can cut sovereign total cost of ownership by 60 to 80 percent over five years while eliminating recurring license rents and vendor lock-in.",
+  "abstract": [
+    "Widely used open-source software generates approximately $8.8 trillion in global demand-side value against roughly $4 billion in supply cost, a demand-to-supply ratio exceeding 2,000 to 1.",
+    "National reuse of verified digital public goods can reduce sovereign five-year total cost of ownership by 60 to 80 percent compared with bespoke proprietary builds.",
+    "Chronic under-maintenance of critical open-source libraries threatens trillions in macroeconomic value and requires coordinated global co-financing mechanisms."
+  ],
+  "jel": [
+    {
+      "code": "H41",
+      "label": "Public Goods"
+    },
+    {
+      "code": "O34",
+      "label": "Intellectual Property and Intellectual Capital"
+    },
+    {
+      "code": "L86",
+      "label": "Information and Internet Services; Computer Software"
+    }
+  ],
+  "method": "This report synthesizes firm-level and macroeconomic estimates from Hoffmann, Nagle, and Zhou (Harvard Business School, 2024), World Bank GovTech and digital development benchmarks, UNDP and Digital Public Goods Alliance implementation data, and institutional evidence from DHIS2, MOSIP, OpenStreetMap, Mojaloop, and open-weight AI deployments. Relative cost figures are modeled on five-year sovereign total cost of ownership including licensing, customization, integration, and maintenance.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-23",
+  "updated": "2026-12-23",
+  "readingTime": 12,
+  "charts": true,
+  "topics": [
+    "Digital Infrastructure",
+    "Knowledge Diffusion",
+    "Public Goods",
+    "Macroeconomics"
+  ],
+  "keywords": [
+    "digital public goods",
+    "open-source economics",
+    "open technological infrastructure",
+    "DHIS2",
+    "MOSIP",
+    "vendor lock-in"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "public-goods-math",
+      "label": "The Non-Rival Economics of Digital Public Goods"
+    },
+    {
+      "id": "fiscal-sovereignty",
+      "label": "Ending Duplicated Procurement & Vendor Lock-In"
+    },
+    {
+      "id": "case-studies",
+      "label": "Global Proof: DHIS2, MOSIP, OpenStreetMap & Open-Weight AI"
+    },
+    {
+      "id": "spillovers",
+      "label": "Multi-Order Innovation & Maintenance Economics"
+    },
+    {
+      "id": "policy",
+      "label": "Global Co-Financing for Open-Source Infrastructure"
+    }
+  ],
+  "highlights": [
+    {
+      "kicker": "OSS Demand Value",
+      "value": "$8.8T",
+      "unit": "global economic value",
+      "label": "Firms would need to spend 3.5x more on software without widely used open-source codebases (Hoffmann et al., HBS)"
+    },
+    {
+      "kicker": "DHIS2 Scale",
+      "value": "80+ nations",
+      "unit": "3.2B people covered",
+      "label": "Open-source DHIS2 powers national health management across developing economies at a fraction of proprietary ERP cost"
+    },
+    {
+      "kicker": "Procurement Cut",
+      "value": "60–80%",
+      "unit": "lower TCO over 5 yrs",
+      "label": "Reusing verified DPG building blocks avoids bespoke contractor builds and recurring license rents (UNDP / DPGA)"
+    },
+    {
+      "kicker": "Maintenance Gap",
+      "value": "<0.1%",
+      "unit": "of value reinvested",
+      "label": "Critical open-source libraries are chronically underfunded relative to their trillion-dollar macroeconomic value"
+    }
+  ],
+  "number": "2026-412",
+  "themeColor": "#7C2D12"
+}

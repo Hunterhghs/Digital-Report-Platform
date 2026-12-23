@@ -1,0 +1,99 @@
+{
+  "title": "Building Digital Economies Through Affordable Connectivity, Digital Identity, and Interoperable Public Systems",
+  "subtitle": "Sequencing broadband affordability, verifiable identity, and open interoperability for inclusive digital growth",
+  "dek": "Affordable broadband below 2 percent of monthly GNI per capita, privacy-preserving digital identity, and open interoperable public systems together lower transaction costs, formalize small enterprises, and crowd in private fintech and govtech innovation across emerging markets.",
+  "abstract": [
+    "Connectivity affordability remains the primary gatekeeper: the UN Broadband Commission target of less than 2 percent of monthly GNI per capita for 2 gigabytes of mobile data is still missed in more than 40 low-income countries, excluding hundreds of millions from digital markets.",
+    "Inclusive digital identity systems such as ID4D, MOSIP, Aadhaar, and PhilSys reduce service onboarding costs by up to 90 percent when they are privacy-preserving, interoperable, and linked to civil registration.",
+    "Interoperable public systems built on X-Road-style data exchanges, open APIs, and fast payment rails save an estimated 2 percent of GDP annually in Estonia and create modular infrastructure that private startups can build upon at 5 to 10 times ecosystem leverage."
+  ],
+  "jel": [
+    {
+      "code": "L96",
+      "label": "Telecommunications"
+    },
+    {
+      "code": "H41",
+      "label": "Public Goods"
+    },
+    {
+      "code": "O33",
+      "label": "Technological Change: Choices and Consequences"
+    }
+  ],
+  "method": "This report synthesizes ITU ICT Price Baskets, World Bank ID4D and Findex data, UNDP digital transformation assessments, UN Broadband Commission affordability benchmarks, and OECD digital government case studies. Comparative institutional analysis contrasts siloed e-government projects with modular interoperable architectures using transaction-cost economics and network-externality frameworks.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-23",
+  "updated": "2026-12-23",
+  "readingTime": 14,
+  "charts": true,
+  "topics": [
+    "Digital Development",
+    "Digital Infrastructure",
+    "GovTech",
+    "Financial Inclusion"
+  ],
+  "keywords": [
+    "digital economies",
+    "affordable connectivity",
+    "digital identity",
+    "interoperable public systems",
+    "X-Road",
+    "Broadband Commission"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "affordability-wall",
+      "label": "The Connectivity Affordability & Identity Deficit"
+    },
+    {
+      "id": "interoperability",
+      "label": "Why Interoperable Open Systems Outperform Silos"
+    },
+    {
+      "id": "case-studies",
+      "label": "Country Proof: Estonia, India, Philippines & Rwanda"
+    },
+    {
+      "id": "spillovers",
+      "label": "Multi-Order Spillovers"
+    },
+    {
+      "id": "policy",
+      "label": "Sequencing Implementation & Privacy Safeguards"
+    }
+  ],
+  "highlights": [
+    {
+      "kicker": "Affordability Target",
+      "value": "<2% GNI",
+      "unit": "monthly data basket",
+      "label": "UN Broadband Commission benchmark for affordable entry-level mobile broadband—still missed in >40 LICs (ITU)"
+    },
+    {
+      "kicker": "Once-Only Rule",
+      "value": "2% GDP/yr",
+      "unit": "saved in Estonia",
+      "label": "Estonia's X-Road interoperable exchange saves an estimated 2% of GDP annually via digital signatures and once-only data"
+    },
+    {
+      "kicker": "ID Verification",
+      "value": "-90%",
+      "unit": "service onboarding cost",
+      "label": "Interoperable digital ID unlocks instant bank accounts, SIM registration, health records, and land titling (World Bank)"
+    },
+    {
+      "kicker": "Private Crowding-In",
+      "value": "5–10x",
+      "unit": "ecosystem leverage",
+      "label": "Open public APIs allow hundreds of private startups to build credit, insurance, and commerce on shared rails"
+    }
+  ],
+  "number": "2026-411",
+  "themeColor": "#1B4332"
+}
