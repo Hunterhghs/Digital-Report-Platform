@@ -1,0 +1,99 @@
+{
+  "title": "Transforming Global Agriculture Through Precision Technologies, Mechanization, and Affordable Digital Infrastructure",
+  "subtitle": "Precision inputs, agricultural drones, IoT telemetry, and rural connectivity",
+  "dek": "This report synthesizes global evidence on precision agriculture, mechanization, and rural digital infrastructure to show how targeted technology adoption can raise farm productivity, reduce input waste, and improve rural incomes. Drawing on FAO, USDA, OECD, GSMA, and industry cost datasets, it maps deployment benchmarks across Brazil, China, India, Argentina, and Kenya. The central thesis is that affordable digital rails and precision hardware together enable Clean Economic Convergence in agriculture.",
+  "abstract": [
+    "Precision technologies including GNSS guidance, variable-rate fertilization, and IoT soil sensors can reduce nitrogen runoff by 15 to 25 percent and cut irrigation water use by 25 to 40 percent while maintaining or raising yields.",
+    "Agricultural drone fleets, led by China with more than 200,000 spraying units covering over 140 million hectares annually, are dramatically lowering labor costs and expanding timely input application to smallholder farms.",
+    "Affordable rural connectivity through 4G expansion, LEO satellite backhaul, and digital public infrastructure such as India's AgriStack is essential to unlock telemetry, equipment leasing, and open agronomic data for underserved farming communities."
+  ],
+  "jel": [
+    {
+      "code": "Q16",
+      "label": "R&D; Agricultural Technology; Biofuels; Agricultural Extension Services"
+    },
+    {
+      "code": "O33",
+      "label": "Technological Change: Choices and Consequences; Diffusion Processes"
+    },
+    {
+      "code": "Q12",
+      "label": "Micro Analysis of Farm Firms, Farm Households, and Farm Input Markets"
+    }
+  ],
+  "method": "This report relies on an empirical synthesis of publicly available data from FAO Digital Agriculture reports, USDA and OECD precision-agriculture adoption surveys, GSMA rural connectivity benchmarks, and agricultural robotics and drone cost datasets. The analysis combines macro-level adoption trends with micro-level farm-firm input-use evidence, cross-referencing deployment benchmarks from Brazil, China, India, Argentina, and Kenya to identify scalable patterns in precision hardware diffusion and digital infrastructure investment.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-23",
+  "updated": "2026-12-23",
+  "readingTime": 12,
+  "charts": true,
+  "topics": [
+    "Precision Agriculture",
+    "Mechanization",
+    "Digital Infrastructure",
+    "AgTech"
+  ],
+  "keywords": [
+    "precision agriculture",
+    "agricultural drones",
+    "IoT soil sensors",
+    "rural broadband",
+    "variable-rate fertilization",
+    "mechanization leasing"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "precision-stack",
+      "label": "The Modern Precision Stack: GNSS Guidance, Drones, Soil IoT & Variable-Rate Inputs"
+    },
+    {
+      "id": "rural-digital-rails",
+      "label": "Rural 4G, LEO Satellite & Digital Public Infrastructure for Farms"
+    },
+    {
+      "id": "case-studies",
+      "label": "Deployment Benchmarks: Brazil Cerrado, China Drone Fleets, India Kisan Drones, Argentina & Kenya"
+    },
+    {
+      "id": "spillovers",
+      "label": "Multi-Order Water-Efficiency, Fertilizer-Runoff & Farm-Margin Spillovers"
+    },
+    {
+      "id": "policy",
+      "label": "Open Agronomic Data Rails, Rural Connectivity Subsidies & Equipment Finance"
+    }
+  ],
+  "highlights": [
+    {
+      "kicker": "Nitrogen Runoff Reduction",
+      "value": "15-25",
+      "unit": "percent",
+      "label": "from variable-rate fertilization adoption"
+    },
+    {
+      "kicker": "Irrigation Water Savings",
+      "value": "25-40",
+      "unit": "percent",
+      "label": "from IoT drip irrigation and soil telemetry"
+    },
+    {
+      "kicker": "China Spraying Drones",
+      "value": "200,000+",
+      "unit": "units",
+      "label": "agricultural drones covering 140M+ hectares annually"
+    },
+    {
+      "kicker": "Farm Margin Improvement",
+      "value": "8-12",
+      "unit": "percent",
+      "label": "from precision input optimization and mechanization leasing"
+    }
+  ],
+  "number": "2026-452",
+  "themeColor": "#3730A3"
+}
