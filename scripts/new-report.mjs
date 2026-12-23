@@ -81,7 +81,6 @@ fs.writeFileSync(
       archetype: arch.key,
       title,
       subtitle: 'TODO — concise consulting/economist subtitle framing the empirical question',
-      strapline: 'TODO — central empirical thesis in one crisp, high-signal paragraph.',
       dek: 'TODO — two or three quantitative sentences for homepage cards, RSS, and social previews.',
       abstract: [
         'TODO — paragraph 1: empirical scope, core dataset, and headline finding.',

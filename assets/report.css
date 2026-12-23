@@ -122,65 +122,69 @@ img { max-width: 100%; height: auto; }
 /* --- masthead ------------------------------------------------------------- */
 
 .masthead {
-  background: var(--bg-dark);
+  background: linear-gradient(180deg, var(--bg-dark) 0%, var(--bg-dark-2, var(--bg-dark)) 100%);
   color: var(--text-inverse);
-  padding: 3rem var(--gutter) 3rem;
-  border-bottom: 4px solid var(--accent);
+  padding: 2.5rem var(--gutter) 2.25rem;
+  border-bottom: 3px solid var(--accent);
 }
 .masthead-inner { max-width: var(--max-width); margin: 0 auto; }
 
 .masthead .overline {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
   font-family: var(--mono);
   font-size: 0.7rem;
-  letter-spacing: 0.18em;
+  font-weight: 600;
+  letter-spacing: 0.16em;
   text-transform: uppercase;
   color: var(--accent-light);
-  margin-bottom: 1.2rem;
+  margin: 0 0 0.95rem;
+}
+.masthead .overline::before {
+  content: "";
+  display: inline-block;
+  width: 18px;
+  height: 2px;
+  background: currentColor;
 }
 .masthead h1 {
   font-family: var(--serif);
-  font-size: clamp(2rem, 5vw, 2.8rem);
+  font-size: clamp(2.05rem, 4.4vw, 2.95rem);
   font-weight: 600;
-  line-height: 1.15;
-  letter-spacing: -0.01em;
-  max-width: 900px;
-  margin: 0 0 0.8rem;
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+  max-width: 920px;
+  margin: 0 0 0.75rem;
 }
 .masthead .subtitle {
-  font-size: clamp(1rem, 2.2vw, 1.15rem);
-  font-weight: 300;
-  color: rgba(240, 237, 230, 0.75);
-  max-width: 700px;
-  line-height: 1.5;
-  margin: 0;
-}
-.masthead .strapline {
-  margin: 1.4rem 0 0;
-  padding-left: 1rem;
-  border-left: 2px solid var(--accent);
   font-family: var(--serif);
   font-style: italic;
-  font-size: 1rem;
-  color: rgba(240, 237, 230, 0.62);
-  max-width: 660px;
+  font-size: clamp(1.04rem, 2vw, 1.2rem);
+  font-weight: 400;
+  color: rgba(240, 237, 230, 0.82);
+  max-width: 740px;
+  line-height: 1.48;
+  margin: 0;
 }
 .masthead .meta-row {
   display: flex; flex-wrap: wrap;
-  gap: 1.25rem 3rem;
-  margin-top: 2rem; padding-top: 1.5rem;
-  border-top: 1px solid rgba(240, 237, 230, 0.18);
+  gap: 0.9rem 2.4rem;
+  margin-top: 1.55rem; padding-top: 1.15rem;
+  border-top: 1px solid rgba(240, 237, 230, 0.16);
   font-size: 0.8rem;
-  color: rgba(240, 237, 230, 0.6);
+  color: rgba(240, 237, 230, 0.72);
 }
 .masthead .meta-row div { min-width: 0; }
 .masthead .meta-row strong {
   display: block;
   color: var(--accent-light);
+  font-family: var(--mono);
   font-weight: 500;
-  font-size: 0.72rem;
-  letter-spacing: 0.06em;
+  font-size: 0.68rem;
+  letter-spacing: 0.09em;
   text-transform: uppercase;
-  margin-bottom: 0.15rem;
+  margin-bottom: 0.18rem;
 }
 
 /* --- sticky section nav --------------------------------------------------- */
