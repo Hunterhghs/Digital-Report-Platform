@@ -1,0 +1,100 @@
+{
+  "title": "Accelerating Educational Convergence Through Artificial Intelligence, Digital Learning, and Low-Cost Knowledge Access",
+  "subtitle": "How adaptive AI tutoring and offline-first digital infrastructure can compress the cost of personalized instruction and close global learning gaps.",
+  "dek": "Roughly 70 percent of ten-year-olds in low- and middle-income countries cannot read a simple text. Randomized evaluations of adaptive digital and AI tutoring show gains of 0.3 to 0.6 standard deviations at annualized costs as low as five to twenty dollars per student.",
+  "abstract": [
+    "Learning poverty remains concentrated in low- and middle-income countries, where structural constraints on teacher supply and instructional time prevent foundational skill acquisition.",
+    "Adaptive AI tutoring, structured pedagogy, and offline-first edge devices can compress the marginal cost of personalized instruction while delivering measurable test-score gains in randomized trials.",
+    "Scaling these interventions requires coordinated public investment in connectivity, hardware, multilingual content, and teacher co-pilot integration rather than hardware-only deployment.",
+    "Second- and third-order spillovers include accelerated labor-market convergence, reduced fertility and health externalities, and strengthened fiscal capacity through higher human capital formation."
+  ],
+  "jel": [
+    {
+      "code": "I25",
+      "label": "Education and Economic Development"
+    },
+    {
+      "code": "O33",
+      "label": "Technological Change: Choices and Consequences"
+    },
+    {
+      "code": "J24",
+      "label": "Human Capital; Skills"
+    }
+  ],
+  "method": "This report synthesizes World Bank and UNESCO learning poverty estimates, randomized controlled trials from J-PAL and the Global Education Evidence Advisory Panel, and implementation data from Mindspark, Onebillion, Kolibri, and national AI tutoring pilots in Nigeria, Kenya, and India. Effect sizes are reported in standard deviations of student test scores; cost figures are annualized per-student operating estimates at scale.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-23",
+  "updated": "2026-12-23",
+  "readingTime": 11,
+  "charts": true,
+  "topics": [
+    "AI Diffusion",
+    "Education Economics",
+    "Digital Development",
+    "Human Capital"
+  ],
+  "keywords": [
+    "educational convergence",
+    "AI tutoring",
+    "digital learning",
+    "learning poverty",
+    "offline-first edtech",
+    "knowledge access"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "learning-crisis",
+      "label": "The Global Learning Deficit"
+    },
+    {
+      "id": "ai-economics",
+      "label": "Economics of Adaptive AI Tutoring"
+    },
+    {
+      "id": "case-studies",
+      "label": "Field Evidence & RCT Benchmarks"
+    },
+    {
+      "id": "spillovers",
+      "label": "Multi-Order Spillovers"
+    },
+    {
+      "id": "policy",
+      "label": "Scaling & Infrastructure Strategy"
+    }
+  ],
+  "highlights": [
+    {
+      "kicker": "Learning Poverty",
+      "value": "~70%",
+      "unit": "of 10-year-olds in LMICs",
+      "label": "Unable to read and understand a simple text by age 10 (World Bank / UNESCO)"
+    },
+    {
+      "kicker": "RCT Effect Size",
+      "value": "0.3–0.6 SD",
+      "unit": "learning gain",
+      "label": "Measured test-score uplift from structured adaptive digital & AI tutoring interventions"
+    },
+    {
+      "kicker": "Marginal Cost",
+      "value": "$5–$20",
+      "unit": "per student / year",
+      "label": "Annualized operating cost of offline-first adaptive digital learning at scale"
+    },
+    {
+      "kicker": "Teacher Multiplier",
+      "value": "2–3x",
+      "unit": "effective instructional reach",
+      "label": "AI co-pilots and structured pedagogy amplify constrained teaching workforces"
+    }
+  ],
+  "number": "2026-335",
+  "themeColor": "#1E293B"
+}

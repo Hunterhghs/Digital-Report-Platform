@@ -1,0 +1,101 @@
+{
+  "title": "The Global Economic Returns to Early Childhood Development, Nutrition, and Foundational Education",
+  "subtitle": "Investing in the first 1,000 days and foundational learning is among the highest-return public investments available to governments seeking durable gains in living standards.",
+  "dek": "Early childhood interventions generate annual internal rates of return of 7 to 13 percent. Core maternal and child nutrition packages return roughly $16 for every $1 invested, while salt iodization and iron fortification can reach benefit-cost ratios of 20:1 to 40:1. With approximately 148 million children under five affected by stunting globally, closing these gaps could lift lifetime earnings and reduce GDP losses of 7 to 10 percent in high-burden economies.",
+  "abstract": [
+    "Early childhood development, nutrition, and foundational education produce compounding returns through dynamic complementarity, where early biological and cognitive capital raises the productivity of later schooling and health investments.",
+    "Empirical benchmarks from the Jamaica early stimulation trial show a 25 percent adult earnings premium, while Peru halved stunting in under a decade through multisectoral nutrition programs.",
+    "Fiscal architecture should prioritize prenatal care, breastfeeding support, micronutrient fortification, structured pedagogy such as Teaching at the Right Level, and integrated delivery through existing health and education platforms.",
+    "Intergenerational spillovers mean that gains in maternal health and child development transmit across generations, breaking cycles of poverty and raising long-run aggregate productivity.",
+    "The policy window is narrow but open: investments concentrated in the first 1,000 days and early primary years yield the highest social returns, while delayed remediation is substantially more expensive and less effective."
+  ],
+  "jel": [
+    {
+      "code": "I15",
+      "label": "Health and Economic Development"
+    },
+    {
+      "code": "I25",
+      "label": "Education and Economic Development"
+    },
+    {
+      "code": "J13",
+      "label": "Economics of Children & Youth"
+    }
+  ],
+  "method": "This report synthesizes longitudinal randomized controlled trials, national administrative data, and meta-analyses from the World Bank, Lancet, IFPRI, and Copenhagen Consensus. It applies benefit-cost analysis and internal rate of return methods to early childhood interventions, adjusting for discounting, heterogeneity across country income groups, and dynamic complementarity between health, nutrition, and education inputs.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-23",
+  "updated": "2026-12-23",
+  "readingTime": 9,
+  "charts": true,
+  "topics": [
+    "Human Capital",
+    "Early Childhood",
+    "Nutrition Economics",
+    "Development Multipliers"
+  ],
+  "keywords": [
+    "early childhood development",
+    "child nutrition",
+    "stunting reduction",
+    "Heckman curve",
+    "foundational education",
+    "biological capital"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "biology-economics",
+      "label": "First 1,000 Days & Cognitive Capital"
+    },
+    {
+      "id": "returns",
+      "label": "Empirical Benefit-Cost Benchmarks"
+    },
+    {
+      "id": "case-studies",
+      "label": "Country Evidence: Peru, Jamaica & Beyond"
+    },
+    {
+      "id": "spillovers",
+      "label": "Intergenerational Spillovers"
+    },
+    {
+      "id": "policy",
+      "label": "Fiscal & Delivery Architecture"
+    }
+  ],
+  "highlights": [
+    {
+      "kicker": "Nutrition ROI",
+      "value": "16:1",
+      "unit": "benefit-cost ratio",
+      "label": "Average economic return per $1 invested in scaling core maternal & child nutrition (IFPRI / World Bank)"
+    },
+    {
+      "kicker": "Adult Earnings",
+      "value": "+25%",
+      "unit": "wage premium",
+      "label": "Long-run adult earnings boost from early childhood stimulation in the Jamaica longitudinal RCT (Gertler et al.)"
+    },
+    {
+      "kicker": "Global Stunting",
+      "value": "148M",
+      "unit": "children under 5",
+      "label": "Children affected by stunting globally, imposing 7–10% lifetime GDP losses in high-burden economies (UNICEF/WHO)"
+    },
+    {
+      "kicker": "Heckman IRR",
+      "value": "7–13%",
+      "unit": "annual rate of return",
+      "label": "Annualized social return to high-quality early childhood investments across the life cycle"
+    }
+  ],
+  "number": "2026-336",
+  "themeColor": "#8B1E2D"
+}
