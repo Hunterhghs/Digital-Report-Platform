@@ -1,0 +1,100 @@
+{
+  "title": "Clean Energy Infrastructure Economics",
+  "subtitle": "Grid flexibility, storage economics, and investment requirements for system reliability",
+  "dek": "Analysis of transmission bottlenecks, storage cost trajectories, and infrastructure investment needs through 2040.",
+  "abstract": [
+    "Transmission grid congestion costs in the United States averaged $5.2 billion/year (2018-2022) due to renewable integration constraints.",
+    "Utility-scale battery storage LCOE declined 65% between 2018 and 2023, reaching $140/kWh for 4-hour duration systems.",
+    "Distributed microgrids in remote communities deliver 2.8x higher reliability metrics compared to grid extension at 40% lower capital cost.",
+    "Grid digitalization investments of 2-3% of peak capacity can reduce curtailment by 15-20% in high-renewable penetration scenarios.",
+    "Total infrastructure investment required for clean energy transitions globally is estimated at $21 trillion through 2040, with 45% allocated to grid modernization."
+  ],
+  "highlights": [
+    {
+      "kicker": "Transmission Congestion Cost",
+      "value": "5.2",
+      "unit": "USD Billions/Year",
+      "label": "US grid congestion costs 2018-2022"
+    },
+    {
+      "kicker": "Battery Storage LCOE",
+      "value": "140",
+      "unit": "USD/kWh",
+      "label": "Utility-scale 4-hour duration 2023"
+    },
+    {
+      "kicker": "Microgrid Reliability",
+      "value": "2.8",
+      "unit": "Ratio",
+      "label": "Reliability improvement vs. grid extension"
+    },
+    {
+      "kicker": "Digitalization Impact",
+      "value": "17",
+      "unit": "Percentage Points",
+      "label": "Curtailment reduction from 2-3% grid digitalization"
+    }
+  ],
+  "jel": [
+    {
+      "code": "R1",
+      "label": "Regional Science"
+    },
+    {
+      "code": "Q2",
+      "label": "Environmental and Resource Economics"
+    },
+    {
+      "code": "R2",
+      "label": "Resource and Energy Economics"
+    }
+  ],
+  "method": "Systems engineering cost-benefit analysis combining NREL grid models, EPRI storage cost data, and McKinsey infrastructure investment frameworks across 34 country case studies.",
+  "readingTime": 15,
+  "topics": [
+    "Infrastructure Economics",
+    "Grid Flexibility",
+    "Storage Costs"
+  ],
+  "keywords": [
+    "Transmission",
+    "Battery Storage",
+    "Microgrids",
+    "Grid Digitalization",
+    "Infrastructure Investment",
+    "System Reliability"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "transmission-grid-bottlenecks",
+      "label": "Transmission Grid Bottlenecks"
+    },
+    {
+      "id": "utility-scale-battery-storage",
+      "label": "Utility-Scale Battery Storage"
+    },
+    {
+      "id": "distributed-microgrids",
+      "label": "Distributed Microgrids"
+    },
+    {
+      "id": "grid-digitalization-flexibility",
+      "label": "Grid Digitalization and Flexibility"
+    },
+    {
+      "id": "infrastructure-investment-outlook",
+      "label": "Infrastructure Investment Outlook"
+    }
+  ],
+  "number": "2026-723",
+  "themeColor": "#1E3A5F",
+  "published": "2026-12-26",
+  "updated": "2026-12-26",
+  "author": "Hunter Hughes, Founder, H Heuristics",
+  "institution": "H Heuristics",
+  "charts": true
+}

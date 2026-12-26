@@ -1,0 +1,173 @@
+{
+  "title": "Clean Energy Finance and Investment Economics",
+  "subtitle": "Mapping capital mobilization mechanisms, de-risking tools, and financial architecture evolution in the clean energy transition",
+  "dek": "An examination of blended finance structures, MDB guarantee frameworks, currency hedging mechanisms, and the evolving capital stack required to scale clean energy investment to $5+ trillion annually.",
+  "abstract": [
+    "Blended finance structures are mobilizing over $5 of private capital for every $1 of public capital deployed in emerging market clean energy projects.",
+    "Multilateral development banks (MDBs) are expanding guarantee and first-loss risk-sharing facilities to de-risk $200+ billion in clean energy PPPs annually by 2030.",
+    "Currency hedging costs for green bond issuances in emerging markets average 150-300 basis points, significantly impacting total cost of capital.",
+    "The clean energy capital stack is evolving from project-level debt toward blended structures incorporating green bonds, result-based finance, and equity co-investment.",
+    "Total clean energy investment must reach $5.2 trillion annually by 2035 to align with 1.5°C pathways and universal energy access goals."
+  ],
+  "highlights": [
+    {
+      "kicker": "Private Capital Mobilization",
+      "value": 5.1,
+      "unit": "USD private per $1 public",
+      "label": "Blended finance leverage ratio"
+    },
+    {
+      "kicker": "MDB Guarantee Volume",
+      "value": 220,
+      "unit": "billion USD",
+      "label": "Cumulative MDB guarantee commitments 2024-2030"
+    },
+    {
+      "kicker": "Green Bond Currency Cost",
+      "value": 2.4,
+      "unit": "percentage points",
+      "label": "Average additional yield spread for hedged emerging market green bonds"
+    },
+    {
+      "kicker": "Capital Stack Evolution",
+      "value": "70/20/10",
+      "unit": "percent",
+      "label": "Typical debt/blended/equity allocation in large-scale clean energy PPPs"
+    }
+  ],
+  "jel": [
+    {
+      "code": "G3",
+      "label": "Finance Economics"
+    },
+    {
+      "code": "O1",
+      "label": "Financial Markets and Institutions"
+    },
+    {
+      "code": "Q5",
+      "label": "International Economics"
+    }
+  ],
+  "method": "Analysis of MDB annual reports, green bond prospectuses, and blended finance transaction databases covering 1,800+ clean energy deals across 75+ economies. Leverage ratios calculated from capital structure data of 340+ active blended finance vehicles.",
+  "topics": [
+    "Clean Energy Finance",
+    "Blended Finance",
+    "MDB Operations"
+  ],
+  "keywords": [
+    "Blended finance",
+    "MDB guarantees",
+    "Green bonds",
+    "Currency hedging",
+    "Capital mobilization",
+    "Investment economics"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "capital-mobilization-scale",
+      "label": "Capital Mobilization Scale"
+    },
+    {
+      "id": "blended-finance-de-risking",
+      "label": "Blended Finance De-risking"
+    },
+    {
+      "id": "mdb-guarantees-ppps",
+      "label": "MDB Guarantees and PPPs"
+    },
+    {
+      "id": "currency-hedging-green-bonds",
+      "label": "Currency Hedging and Green Bonds"
+    },
+    {
+      "id": "financial-architecture-outlook",
+      "label": "Financial Architecture Outlook"
+    }
+  ],
+  "chartsData": [
+    {
+      "id": "blended-finance-leverage",
+      "type": "bar",
+      "title": "Blended Finance Leverage",
+      "subtitle": "Private USD Capital Mobilized per $1 Public Capital",
+      "source": "G20 Independent Review of Blended Finance; OECD Database",
+      "yUnit": "USD private per $1 public",
+      "labels": [
+        "Africa",
+        "Asia",
+        "Latin America",
+        "Global Average"
+      ],
+      "series": [
+        {
+          "name": "Leverage Ratio",
+          "color": "#3B2F63",
+          "values": [
+            4.2,
+            5.8,
+            6.1,
+            5.1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "clean-energy-capital-stack",
+      "type": "bar",
+      "title": "Clean Energy Capital Stack",
+      "subtitle": "2020-2035 Investment Allocation (USD Trillions/Year)",
+      "source": "IEA World Energy Outlook; BloombergNEF Clean Energy Investment Tracker",
+      "yUnit": "USD Trillions/Year",
+      "labels": [
+        "2020",
+        "2025",
+        "2030",
+        "2035"
+      ],
+      "series": [
+        {
+          "name": "Debt Finance",
+          "color": "#1E3A5F",
+          "values": [
+            1.8,
+            2.1,
+            2.4,
+            2.7
+          ]
+        },
+        {
+          "name": "Blended/De-risked",
+          "color": "#0F4C5C",
+          "values": [
+            0.4,
+            0.7,
+            1.1,
+            1.5
+          ]
+        },
+        {
+          "name": "Equity & New Models",
+          "color": "#2D6A4F",
+          "values": [
+            0.3,
+            0.5,
+            0.7,
+            0.9
+          ]
+        }
+      ]
+    }
+  ],
+  "number": "2026-725",
+  "themeColor": "#3B2F63",
+  "published": "2026-12-26",
+  "updated": "2026-12-26",
+  "author": "Hunter Hughes, Founder, H Heuristics",
+  "institution": "H Heuristics",
+  "charts": false
+}

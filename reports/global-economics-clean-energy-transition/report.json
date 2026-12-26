@@ -1,0 +1,100 @@
+{
+  "title": "The Global Economics of Clean Energy Transition",
+  "subtitle": "Cost trajectories, macroeconomic impacts, and workforce implications from 2010 to 2030",
+  "dek": "Analysis of levelized cost of energy crossover points, capital reallocation needs, and labor market shifts across the global clean energy transition.",
+  "abstract": [
+    "LCOE for utility-scale solar photovoltaics fell 85% between 2010 and 2023, crossing below combined-cycle gas turbine costs by 2025 in most regions.",
+    "Annual clean energy investment must reach $4.5 trillion by 2030 to align with Net Zero pathways, representing a 3.5x increase over 2022 levels.",
+    "Global GDP could gain 1.2% by 2030 under accelerated transition scenarios, driven by reduced fossil fuel import bills and efficiency gains.",
+    "The clean energy sector employed 12.7 million people globally in 2023, with solar PV accounting for 4.4 million jobs across the value chain.",
+    "Projected workforce displacement in fossil fuel extraction could reach 5 million workers by 2030 without targeted reskilling programs."
+  ],
+  "highlights": [
+    {
+      "kicker": "LCOE Crossover",
+      "value": "28",
+      "unit": "USD/MWh",
+      "label": "Utility-scale solar vs. gas combined cycle in 2030"
+    },
+    {
+      "kicker": "Annual Investment",
+      "value": "4.5",
+      "unit": "USD Trillions",
+      "label": "Required by 2030 for Net Zero alignment"
+    },
+    {
+      "kicker": "GDP Impact",
+      "value": "1.2",
+      "unit": "Percentage Points",
+      "label": "Global GDP change by 2030 under accelerated scenario"
+    },
+    {
+      "kicker": "Job Creation",
+      "value": "12.7",
+      "unit": "Million",
+      "label": "Clean energy jobs globally in 2023"
+    }
+  ],
+  "jel": [
+    {
+      "code": "Q2",
+      "label": "Environmental and Resource Economics"
+    },
+    {
+      "code": "J2",
+      "label": "Microeconomic Theory"
+    },
+    {
+      "code": "J3",
+      "label": "Labor and Demographic Economics"
+    }
+  ],
+  "method": "Comprehensive system dynamics modeling combining IEA World Energy Outlook datasets, NREL LCOE projections, and OECD input-output analysis of labor reallocation effects.",
+  "readingTime": 15,
+  "topics": [
+    "Energy Economics",
+    "Cost Analysis",
+    "Macroeconomic Impacts"
+  ],
+  "keywords": [
+    "LCOE",
+    "Clean Energy Investment",
+    "Workforce Transition",
+    "Levelized Cost",
+    "Macroeconomics",
+    "Energy Security"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "cost-curves-lcoe",
+      "label": "LCOE Cost Curves"
+    },
+    {
+      "id": "macroeconomic-capital-reallocation",
+      "label": "Macroeconomic Capital Reallocation"
+    },
+    {
+      "id": "energy-security-trade",
+      "label": "Energy Security and Trade"
+    },
+    {
+      "id": "labor-productivity-effects",
+      "label": "Labor and Productivity Effects"
+    },
+    {
+      "id": "long-term-transition-outlook",
+      "label": "Long-Term Transition Outlook"
+    }
+  ],
+  "number": "2026-721",
+  "themeColor": "#0F4C5C",
+  "published": "2026-12-26",
+  "updated": "2026-12-26",
+  "author": "Hunter Hughes, Founder, H Heuristics",
+  "institution": "H Heuristics",
+  "charts": true
+}

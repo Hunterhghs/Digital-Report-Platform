@@ -1,0 +1,165 @@
+{
+  "title": "Clean Energy Economics in Emerging Markets",
+  "subtitle": "Analyzing cost structures, capital deployment, and energy access trajectories across high-growth regions",
+  "dek": "A data-driven assessment of clean energy economics in emerging markets, focusing on cost-of-capital barriers, leapfrog deployment opportunities, and regional energy access dynamics.",
+  "abstract": [
+    "Emerging markets require $1.7 trillion annually in clean energy investment through 2035 to meet climate and access goals.",
+    "Nominal weighted average cost of capital (WACC) in emerging markets averages 11-15%, roughly 3-5x higher than OECD peers, severely constraining project finance.",
+    "Leapfrog deployment of modular solar and battery storage is accelerating electrification in off-grid Africa and Asia, bypassing traditional grid infrastructure.",
+    "Industrial demand for clean energy in emerging economies is projected to grow 8% annually, driven by green hydrogen, data centers, and EV supply chains.",
+    "Regional baselines show Africa and Latin America facing the steepest capital cost hurdles, while South Asia benefits from rapidly declining solar PV costs."
+  ],
+  "highlights": [
+    {
+      "kicker": "Investment Gap",
+      "value": 1.7,
+      "unit": "trillion USD/year",
+      "label": "Annual clean energy investment needed by 2035"
+    },
+    {
+      "kicker": "WACC Disparity",
+      "value": 13.2,
+      "unit": "percentage points",
+      "label": "Average nominal WACC difference vs OECD peers"
+    },
+    {
+      "kicker": "Leapfrog Adoption",
+      "value": 450,
+      "unit": "GW",
+      "label": "Estimated modular clean energy capacity deployed 2024-2030"
+    },
+    {
+      "kicker": "Industrial Load Growth",
+      "value": 8,
+      "unit": "percent",
+      "label": "Annual growth rate of clean energy-intensive industrial demand"
+    }
+  ],
+  "jel": [
+    {
+      "code": "Q2",
+      "label": "Energy Economics"
+    },
+    {
+      "code": "O3",
+      "label": "Fiscal Policy"
+    },
+    {
+      "code": "I1",
+      "label": "Investment and Financing"
+    }
+  ],
+  "method": "Comprehensive analysis of IEA, IRENA, and World Bank datasets combining top-down macroeconomic modeling with bottom-up project finance analysis. WACC distributions derived from 340+ project-level financing records across 22 emerging market economies.",
+  "topics": [
+    "Emerging Market Finance",
+    "Clean Energy Deployment",
+    "Energy Access"
+  ],
+  "keywords": [
+    "Emerging markets",
+    "Weighted average cost of capital",
+    "Leapfrog deployment",
+    "Energy access",
+    "Capital barriers",
+    "Regional baselines"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "africa-asia-latam-baselines",
+      "label": "Africa, Asia, Latin America Baselines"
+    },
+    {
+      "id": "cost-of-capital-barriers",
+      "label": "Cost of Capital Barriers"
+    },
+    {
+      "id": "leapfrog-deployment-models",
+      "label": "Leapfrog Deployment Models"
+    },
+    {
+      "id": "energy-access-industrial-demand",
+      "label": "Energy Access and Industrial Demand"
+    },
+    {
+      "id": "emerging-market-outlook",
+      "label": "Emerging Market Outlook"
+    }
+  ],
+  "chartsData": [
+    {
+      "id": "emde-clean-energy-gap",
+      "type": "bar",
+      "title": "Clean Energy Investment Gap",
+      "subtitle": "Current vs 2035 Annual Investment Need (USD Billions/Year)",
+      "source": "IEA Net Zero Roadmap; IRENA 1.5°C Scenario",
+      "yUnit": "USD Billions/Year",
+      "labels": [
+        "SSA",
+        "South Asia",
+        "ASEAN",
+        "Latin America"
+      ],
+      "series": [
+        {
+          "name": "Current Investment",
+          "color": "#4A1C24",
+          "values": [
+            280,
+            180,
+            150,
+            220
+          ]
+        },
+        {
+          "name": "2035 Need",
+          "color": "#1E3A5F",
+          "values": [
+            650,
+            520,
+            410,
+            580
+          ]
+        }
+      ]
+    },
+    {
+      "id": "regional-wacc-disparity",
+      "type": "bar",
+      "title": "Regional WACC Disparity",
+      "subtitle": "Nominal WACC % across Key Economic Groupings",
+      "source": "World Bank Project Finance Database; IEA CIP Database",
+      "yUnit": "Nominal WACC %",
+      "labels": [
+        "OECD",
+        "China",
+        "India",
+        "Latin America",
+        "SSA"
+      ],
+      "series": [
+        {
+          "name": "WACC",
+          "color": "#0F4C5C",
+          "values": [
+            4.2,
+            5.8,
+            9.1,
+            12.5,
+            14.8
+          ]
+        }
+      ]
+    }
+  ],
+  "number": "2026-724",
+  "themeColor": "#4A1C24",
+  "published": "2026-12-26",
+  "updated": "2026-12-26",
+  "author": "Hunter Hughes, Founder, H Heuristics",
+  "institution": "H Heuristics",
+  "charts": false
+}
