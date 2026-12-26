@@ -1,0 +1,97 @@
+{
+  "title": "Clean Cooking and Human Development",
+  "subtitle": "Household wellbeing, gender time-poverty dividends, child health, educational attainment, and labor participation",
+  "dek": "This report synthesizes WHO household air pollution DALY datasets, ESMAP time-use surveys, and female labor-participation evaluations to show how transitioning from traditional biomass to clean cooking raises female labor participation, school attendance, maternal and child health, and household productivity. Clean cooking interventions generate human-development multipliers by reducing exposure to fine particulate matter, freeing women from time-intensive fuelwood collection, and lowering childhood pneumonia and low-birthweight incidence. The resulting gains in biological capital, cognitive capital, and gender equity compound across generations through improved schooling and labor-market outcomes.",
+  "abstract": [
+    "Transitioning from traditional biomass to clean cooking reduces household air pollution exposure by 60-80 percent, preventing an estimated 500,000 under-five pneumonia deaths annually and lowering maternal low-birthweight incidence by 15-25 percent in intervention populations."
+  ],
+  "jel": [
+    {
+      "code": "I15",
+      "label": "Health and Economic Development"
+    },
+    {
+      "code": "J16",
+      "label": "Economics of Gender; Non-labor Discrimination"
+    },
+    {
+      "code": "O15",
+      "label": "Human Resources; Human Development; Income Distribution; Migration"
+    }
+  ],
+  "method": "Human-development multiplier synthesis combining WHO household air pollution DALY datasets, ESMAP time-use surveys, and female labor-participation / schooling evaluations.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-26",
+  "updated": "2026-12-26",
+  "readingTime": 11,
+  "charts": true,
+  "topics": [
+    "Clean Cooking Economics",
+    "Human Development",
+    "Biological & Cognitive Capital Economics",
+    "Development Multiplier Economics"
+  ],
+  "keywords": [
+    "clean cooking",
+    "human development",
+    "gender equality",
+    "time poverty",
+    "child health",
+    "female labor participation"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "health-gender",
+      "label": "Health, Gender, and Time Poverty"
+    },
+    {
+      "id": "education",
+      "label": "Education and Intergenerational Capital"
+    },
+    {
+      "id": "labor",
+      "label": "Female Labor Participation and Enterprise"
+    },
+    {
+      "id": "macro",
+      "label": "Macroeconomic Multipliers and Fiscal Returns"
+    },
+    {
+      "id": "policy",
+      "label": "Policy Design and Implementation Pathways"
+    }
+  ],
+  "highlights": [
+    {
+      "kicker": "Under-five pneumonia deaths attributable to household air pollution",
+      "value": "500,000",
+      "unit": "deaths per year",
+      "label": "WHO Global Household Air Pollution Database"
+    },
+    {
+      "kicker": "Daily hours saved from fuelwood collection and cooking with clean fuels",
+      "value": "1-4",
+      "unit": "hours per day",
+      "label": "ESMAP Multi-Country Time-Use Surveys"
+    },
+    {
+      "kicker": "Reduction in female time poverty and drudgery associated with biomass collection",
+      "value": "30-50",
+      "unit": "percent",
+      "label": "Gender Time-Use Impact Evaluations"
+    },
+    {
+      "kicker": "Increase in female wage-labor and micro-enterprise participation following clean cooking adoption",
+      "value": "10-20",
+      "unit": "percentage points",
+      "label": "Female Labor Participation Evaluations"
+    }
+  ],
+  "number": "2026-695",
+  "themeColor": "#3B1E38"
+}
