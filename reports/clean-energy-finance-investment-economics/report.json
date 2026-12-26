@@ -89,85 +89,11 @@
       "label": "Financial Architecture Outlook"
     }
   ],
-  "chartsData": [
-    {
-      "id": "blended-finance-leverage",
-      "type": "bar",
-      "title": "Blended Finance Leverage",
-      "subtitle": "Private USD Capital Mobilized per $1 Public Capital",
-      "source": "G20 Independent Review of Blended Finance; OECD Database",
-      "yUnit": "USD private per $1 public",
-      "labels": [
-        "Africa",
-        "Asia",
-        "Latin America",
-        "Global Average"
-      ],
-      "series": [
-        {
-          "name": "Leverage Ratio",
-          "color": "#3B2F63",
-          "values": [
-            4.2,
-            5.8,
-            6.1,
-            5.1
-          ]
-        }
-      ]
-    },
-    {
-      "id": "clean-energy-capital-stack",
-      "type": "bar",
-      "title": "Clean Energy Capital Stack",
-      "subtitle": "2020-2035 Investment Allocation (USD Trillions/Year)",
-      "source": "IEA World Energy Outlook; BloombergNEF Clean Energy Investment Tracker",
-      "yUnit": "USD Trillions/Year",
-      "labels": [
-        "2020",
-        "2025",
-        "2030",
-        "2035"
-      ],
-      "series": [
-        {
-          "name": "Debt Finance",
-          "color": "#1E3A5F",
-          "values": [
-            1.8,
-            2.1,
-            2.4,
-            2.7
-          ]
-        },
-        {
-          "name": "Blended/De-risked",
-          "color": "#0F4C5C",
-          "values": [
-            0.4,
-            0.7,
-            1.1,
-            1.5
-          ]
-        },
-        {
-          "name": "Equity & New Models",
-          "color": "#2D6A4F",
-          "values": [
-            0.3,
-            0.5,
-            0.7,
-            0.9
-          ]
-        }
-      ]
-    }
-  ],
   "number": "2026-725",
   "themeColor": "#3B2F63",
   "published": "2026-12-26",
   "updated": "2026-12-26",
   "author": "Hunter Hughes, Founder, H Heuristics",
   "institution": "H Heuristics",
-  "charts": false
+  "charts": true
 }
