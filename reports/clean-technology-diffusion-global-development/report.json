@@ -1,0 +1,101 @@
+{
+  "title": "Clean Technology Diffusion and Global Development",
+  "subtitle": "Solar PV, batteries, electric mobility, clean cooking, technology transfer, and affordability-driven catch-up",
+  "dek": "This report investigates how rapidly cheapening clean technologies spread across countries, industries, and households to accelerate global economic development. Drawing on learning-curve data, adoption trajectories, and affordability benchmarks, it examines the mechanisms through which solar PV, batteries, electric mobility, and clean cooking technologies diffuse from frontier adopters to emerging markets.",
+  "abstract": [
+    "Utility-scale and rooftop solar PV have experienced learning rates exceeding 20 percent per cumulative doubling, driving module prices below $0.20 per watt and enabling unsubsidized competitiveness with coal in fossil-importing developing economies.",
+    "Battery pack prices have fallen from above $1,100 per kWh in 2010 to roughly $139 per kWh in 2023, with LFP and sodium-ion chemistries accelerating affordable stationary storage and two- and three-wheeler electrification across India, ASEAN, and East Africa.",
+    "Pay-as-you-go consumer credit and distributed O&M technician networks have unlocked clean cooking and off-grid solar adoption for low-income households, demonstrating that affordability tipping points are reached faster where import dependence on fossil fuels is high.",
+    "Broad clean-technology diffusion generates Clean Economic Convergence by reducing energy import bills, creating local installation and maintenance jobs, and lowering household energy expenditures, thereby raising disposable income and productivity in developing regions."
+  ],
+  "jel": [
+    {
+      "code": "O33",
+      "label": "Technological Change: Choices and Consequences; Diffusion Processes"
+    },
+    {
+      "code": "Q42",
+      "label": "Alternative Energy Sources"
+    },
+    {
+      "code": "O10",
+      "label": "Economic Development: General"
+    }
+  ],
+  "method": "Cross-technology diffusion synthesis combining IEA/BNEF learning-curve datasets, emerging-market S-curve adoption trajectories, and household affordability elasticity benchmarks.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-26",
+  "updated": "2026-12-26",
+  "readingTime": 10,
+  "charts": true,
+  "topics": [
+    "Technology Diffusion Economics",
+    "Clean Economic Convergence",
+    "Clean Transition Economics",
+    "Global Development"
+  ],
+  "keywords": [
+    "clean technology diffusion",
+    "solar PV",
+    "batteries",
+    "electric vehicles",
+    "clean cooking",
+    "affordability",
+    "technology transfer"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "solar-pv-diffusion",
+      "label": "Solar PV Diffusion"
+    },
+    {
+      "id": "batteries-storage",
+      "label": "Batteries and Storage"
+    },
+    {
+      "id": "electric-mobility",
+      "label": "Electric Mobility"
+    },
+    {
+      "id": "clean-cooking",
+      "label": "Clean Cooking"
+    },
+    {
+      "id": "convergence-implications",
+      "label": "Convergence and Implications"
+    }
+  ],
+  "highlights": [
+    {
+      "kicker": "Solar PV module price decline",
+      "value": "90",
+      "unit": "percent",
+      "label": "since 2010"
+    },
+    {
+      "kicker": "Battery pack price decline",
+      "value": "87",
+      "unit": "percent",
+      "label": "since 2010"
+    },
+    {
+      "kicker": "Off-grid solar households served",
+      "value": "490",
+      "unit": "million",
+      "label": "people"
+    },
+    {
+      "kicker": "Clean cooking access gap",
+      "value": "2.3",
+      "unit": "billion",
+      "label": "people without access"
+    }
+  ],
+  "number": "2026-703",
+  "themeColor": "#2D4A3E"
+}
