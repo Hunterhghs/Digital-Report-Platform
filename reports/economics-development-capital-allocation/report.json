@@ -1,0 +1,95 @@
+{
+  "title": "The Economics of Development Capital Allocation",
+  "subtitle": "Lucas paradox dynamics, marginal product of capital, intersectoral multipliers, and portfolio optimization",
+  "dek": "Global savings systematically under-allocate to capital-scarce developing economies despite higher marginal returns, a pattern known as the Lucas paradox. Institutional risk wedges, sovereign credit home bias, and weak public investment management distort capital flows away from high-productivity sectors. Targeted portfolio reforms and intersectoral multiplier analysis can improve allocative efficiency and raise development outcomes.",
+  "abstract": [
+    "The marginal product of capital in low-income economies is estimated at 2 to 4 times that of high-income economies, yet net private capital flows remain concentrated in advanced markets, confirming the Lucas paradox.",
+    "Institutional quality and sovereign-risk wedges explain approximately half of the observed capital-allocation gap, with rating-agency home bias amplifying under-allocation to Sub-Saharan Africa and South Asia.",
+    "Public investment management inefficiencies absorb roughly 30 percent of development capital before projects deliver productive output, varying sharply by sector and country PIMA score.",
+    "Social benefit-cost ratios rank clean cooking and water sanitation interventions highest in low-income settings, while clean energy and digital infrastructure generate larger intersectoral multipliers in middle-income economies.",
+    "Portfolio-level optimization that weights expected returns by institutional quality and sectoral multipliers can raise risk-adjusted development impact by an estimated 25 to 40 percent relative to unweighted allocations."
+  ],
+  "jel": [
+    {
+      "code": "F21",
+      "label": "International Investment; Long-Term Capital Movements"
+    },
+    {
+      "code": "O16",
+      "label": "Financial Markets; Saving and Capital Investment; Corporate Finance and Governance"
+    },
+    {
+      "code": "O40",
+      "label": "Economic Growth and Aggregate Productivity: General"
+    }
+  ],
+  "method": "Cross-country capital-allocation analysis synthesizing Lucas-paradox empirical literature, IMF/World Bank public-investment efficiency (PIMA) scores, and sectoral benefit-cost ratios.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-26",
+  "updated": "2026-12-26",
+  "readingTime": 10,
+  "charts": true,
+  "topics": [
+    "Development Optimization Economics",
+    "Development Multiplier Economics",
+    "Clean Development Finance",
+    "Macroeconomics"
+  ],
+  "keywords": [
+    "capital allocation",
+    "Lucas paradox",
+    "marginal product of capital",
+    "public investment efficiency",
+    "development multipliers",
+    "emerging markets"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "lucas-paradox",
+      "label": "The Lucas Paradox and Capital Scarcity"
+    },
+    {
+      "id": "institutional-wedges",
+      "label": "Institutional Wedges and Sovereign Risk"
+    },
+    {
+      "id": "sector-multipliers",
+      "label": "Sectoral Benefit-Cost Ratios and Multipliers"
+    },
+    {
+      "id": "public-investment",
+      "label": "Public Investment Management and Efficiency Losses"
+    },
+    {
+      "id": "portfolio-optimization",
+      "label": "Portfolio-Level Development Optimization"
+    }
+  ],
+  "highlights": [
+    {
+      "kicker": "Marginal Product Gap",
+      "value": "2–4x",
+      "unit": "return multiple",
+      "label": "Developing vs advanced economy MPK"
+    },
+    {
+      "kicker": "PIMA Efficiency Loss",
+      "value": "30%",
+      "unit": "average loss",
+      "label": "Public investment absorbed before productive output"
+    },
+    {
+      "kicker": "Optimization Upside",
+      "value": "25–40%",
+      "unit": "impact gain",
+      "label": "Risk-weighted portfolio improvement"
+    }
+  ],
+  "number": "2026-613",
+  "themeColor": "#2D4A3E"
+}

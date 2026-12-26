@@ -1,0 +1,101 @@
+{
+  "title": "Digital Development Finance in Emerging Economies",
+  "subtitle": "Instant payment rails, active financial inclusion, tokenized green bonds, and SME credit expansion",
+  "dek": "This monograph analyzes how digital public infrastructure, instant payment rails, and programmable financial instruments expand active financial inclusion and lower intermediation costs across emerging economies. Drawing on World Bank Global Findex, BIS instant-payment statistics, and digital SME credit benchmarks, it demonstrates how open payment architectures transform passive account ownership into active credit, savings, and insurance usage while compressing cross-border remittance costs toward the Sustainable Development Goal target of 3 percent.",
+  "abstract": [
+    "Instant payment rails such as India's UPI, Brazil's Pix, and Kenya's M-Pesa have reduced retail transaction costs by 40-60 percent and shifted transaction volumes from cash to digital channels, with UPI alone processing over 12 billion monthly transactions by 2024.",
+    "Active financial inclusion—measured by credit, savings, micro-insurance, and merchant payment usage—has expanded more rapidly than passive account ownership, with adult account usage rising from 63 percent in 2017 to 76 percent in 2021 across emerging economies.",
+    "Cross-border remittance costs have fallen from approximately 6.3 percent in 2018 to an estimated 4.8 percent in 2024, with instant-payment corridors and stablecoin-enabled rails compressing costs further toward the 3 percent Sustainable Development Goal target.",
+    "Consent-based data aggregators and cash-flow-based underwriting have expanded SME credit access by 15-25 percent in pilot markets, while tokenized green bonds and programmable sustainability-linked instruments are emerging as new clean development finance channels."
+  ],
+  "jel": [
+    {
+      "code": "G21",
+      "label": "Banks; Depository Institutions; Micro Finance Institutions; Mortgages"
+    },
+    {
+      "code": "O33",
+      "label": "Technological Change: Choices and Consequences; Diffusion Processes"
+    },
+    {
+      "code": "O16",
+      "label": "Financial Markets; Saving and Capital Investment; Corporate Finance and Governance"
+    }
+  ],
+  "method": "Cross-country digital-finance synthesis combining World Bank Global Findex, BIS instant-payment statistics (UPI, Pix, M-Pesa), and digital SME credit benchmarks.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-26",
+  "updated": "2026-12-26",
+  "readingTime": 12,
+  "charts": true,
+  "topics": [
+    "Digital Finance Economics",
+    "Digital Development Economics",
+    "Clean Development Finance",
+    "Emerging Markets"
+  ],
+  "keywords": [
+    "digital development finance",
+    "instant payments",
+    "active financial inclusion",
+    "UPI",
+    "Pix",
+    "DPI",
+    "SME credit"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "instant-payment-rails",
+      "label": "Instant Payment Rails and Digital Public Infrastructure"
+    },
+    {
+      "id": "active-financial-inclusion",
+      "label": "From Passive Ownership to Active Financial Inclusion"
+    },
+    {
+      "id": "remittances",
+      "label": "Cross-Border Remittances and Cost Compression"
+    },
+    {
+      "id": "sme-credit",
+      "label": "Cash-Flow-Based SME Lending and Data Aggregators"
+    },
+    {
+      "id": "governance",
+      "label": "Consumer Protection, Cybersecurity, and Green Finance Governance"
+    }
+  ],
+  "highlights": [
+    {
+      "kicker": "Transaction Volume",
+      "value": "12B+",
+      "unit": "monthly transactions",
+      "label": "UPI monthly transaction volume (2024)"
+    },
+    {
+      "kicker": "Account Usage",
+      "value": "76%",
+      "unit": "of adults",
+      "label": "Active account usage in emerging economies (2021)"
+    },
+    {
+      "kicker": "Remittance Cost",
+      "value": "4.8%",
+      "unit": "average cost",
+      "label": "Cross-border remittance cost (2024, toward 3% SDG target)"
+    },
+    {
+      "kicker": "SME Credit Expansion",
+      "value": "15-25%",
+      "unit": "credit access increase",
+      "label": "SME credit expansion via cash-flow underwriting (pilot markets)"
+    }
+  ],
+  "number": "2026-616",
+  "themeColor": "#1F3A3D"
+}

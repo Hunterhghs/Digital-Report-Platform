@@ -1,0 +1,100 @@
+{
+  "title": "Global R&D Investment Allocation and Development Returns",
+  "subtitle": "Closing the geographic R&D skew, mission-oriented portfolios, global public goods, and century-scale welfare gains",
+  "dek": "Global research and development spending exceeds $2.5 trillion annually, yet more than 80 percent is concentrated in ten economies while Sub-Saharan Africa accounts for less than one percent. This report quantifies the extreme geographic and sectoral skew of R&D investment and estimates the development returns of reallocating marginal resources toward neglected global public goods. Drawing on UNESCO UIS intensity data, CGIAR agricultural return estimates, global-health innovation evaluations, and prize-mechanism evidence, it shows that mission-oriented portfolios in tropical agriculture, infectious disease, passive cooling, clean cooking, and low-resource-language AI can deliver benefit-cost ratios exceeding ten to one and generate century-scale welfare gains.",
+  "abstract": [
+    "More than 80 percent of global R&D expenditure is concentrated in ten high-income economies, while Sub-Saharan Africa accounts for less than one percent despite bearing a disproportionate share of the global disease and climate burden.",
+    "Marginal R&D directed at neglected global public goods—tropical agriculture, malaria and tuberculosis vaccines, passive cooling, clean cooking, and low-resource-language AI—yields benefit-cost ratios commonly exceeding ten to one, far above the social returns of incremental innovation in already saturated markets.",
+    "CGIAR-style international agricultural research has historically delivered approximately ten dollars in farmer and consumer benefits for every dollar invested, demonstrating the development payoff of mission-oriented, publicly funded R&D.",
+    "Advance Market Commitments and innovation prizes can correct private-sector underinvestment by guaranteeing demand for products whose beneficiaries cannot pay market prices, while international R&D co-funding compacts can close the geographic skew without duplicating national science budgets."
+  ],
+  "jel": [
+    {
+      "code": "O32",
+      "label": "Management of Technological Innovation and R&D"
+    },
+    {
+      "code": "O38",
+      "label": "Government Policy"
+    },
+    {
+      "code": "H41",
+      "label": "Public Goods"
+    }
+  ],
+  "method": "Global R&D portfolio analysis synthesizing UNESCO UIS R&D intensity data, CGIAR/G-FINDER global-health and tropical-agriculture return estimates, and innovation-prize evaluations.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-26",
+  "updated": "2026-12-26",
+  "readingTime": 10,
+  "charts": true,
+  "topics": [
+    "Knowledge Diffusion Economics",
+    "Development Optimization Economics",
+    "Innovation Economics",
+    "Global Outlook"
+  ],
+  "keywords": [
+    "global R&D allocation",
+    "development returns",
+    "global public goods",
+    "CGIAR",
+    "Advance Market Commitments",
+    "R&D intensity"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "geographic-skew",
+      "label": "The Geographic Skew of Global R&D"
+    },
+    {
+      "id": "neglected-domains",
+      "label": "Neglected Domains and High Development Returns"
+    },
+    {
+      "id": "mechanisms",
+      "label": "Mechanisms for Reallocation"
+    },
+    {
+      "id": "century-scale",
+      "label": "Century-Scale Welfare Gains"
+    },
+    {
+      "id": "conclusion",
+      "label": "Conclusion"
+    }
+  ],
+  "highlights": [
+    {
+      "kicker": "Geographic Concentration",
+      "value": "80+",
+      "unit": "percent",
+      "label": "of global R&D spending concentrated in ten economies"
+    },
+    {
+      "kicker": "Sub-Saharan Africa Share",
+      "value": "<1",
+      "unit": "percent",
+      "label": "of global R&D expenditure"
+    },
+    {
+      "kicker": "CGIAR Return",
+      "value": "10:1",
+      "unit": "benefit-cost",
+      "label": "typical return on international agricultural research"
+    },
+    {
+      "kicker": "Neglected-Domain R&D",
+      "value": "10:1+",
+      "unit": "benefit-cost",
+      "label": "common ratio for malaria, TB, cooling, and cooking R&D"
+    }
+  ],
+  "number": "2026-619",
+  "themeColor": "#1E3A5F"
+}

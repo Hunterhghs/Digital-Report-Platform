@@ -1,0 +1,101 @@
+{
+  "title": "The Economics of Blended Finance for Sustainable Development",
+  "subtitle": "Concessionality discipline, first-loss tranches, risk-return calibration, and avoiding private-sector crowd-out",
+  "dek": "This report analyzes the economic theory and empirical performance of blended finance structures across clean energy, water, adaptation, and social infrastructure. It evaluates concessionality discipline, first-loss tranche design, risk-return calibration, and strategies to avoid private-sector crowd-out.",
+  "abstract": [
+    "Blended finance mobilizes private capital for sustainable development by using concessional public or philanthropic funds to absorb first-loss risk and improve risk-return profiles for private investors.",
+    "Empirical evidence from the Convergence transaction database indicates average leverage ratios of 3x-4x in middle-income markets, compared to less than 1x in least developed countries, reflecting higher perceived risk and weaker project pipelines.",
+    "Financial additionality remains a critical challenge, with many blended transactions subsidizing projects that would have been bankable without public intervention, undermining development impact.",
+    "Minimum-concessionality discipline and standardized portfolio platforms are essential to ensure that public funds are used efficiently and do not crowd out private investment.",
+    "The four core blended archetypes—subordinated/first-loss equity, concessional debt, guarantees/risk insurance, and technical-assistance grants—each play distinct roles in risk allocation and capital mobilization."
+  ],
+  "jel": [
+    {
+      "code": "F35",
+      "label": "Foreign Aid"
+    },
+    {
+      "code": "G23",
+      "label": "Non-bank Financial Institutions; Financial Instruments; Institutional Investors"
+    },
+    {
+      "code": "Q01",
+      "label": "Sustainable Development"
+    }
+  ],
+  "method": "Empirical blended-finance evaluation synthesizing Convergence transaction database, OECD DAC blended-finance principles, and tranche-level leverage modeling.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-26",
+  "updated": "2026-12-26",
+  "readingTime": 10,
+  "charts": true,
+  "topics": [
+    "Clean Development Finance",
+    "Blended Finance",
+    "Sustainable Development",
+    "Capital Markets"
+  ],
+  "keywords": [
+    "blended finance",
+    "first-loss tranche",
+    "concessionality",
+    "leverage ratio",
+    "additionality",
+    "sustainable development"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "archetypes",
+      "label": "Core Blended Finance Archetypes"
+    },
+    {
+      "id": "leverage",
+      "label": "Leverage Ratios and Market Segmentation"
+    },
+    {
+      "id": "additionality",
+      "label": "Additionality and Crowd-Out Risks"
+    },
+    {
+      "id": "concessionality",
+      "label": "Concessionality Discipline and Pricing"
+    },
+    {
+      "id": "platforms",
+      "label": "Standardized Portfolio Platforms and Future Directions"
+    }
+  ],
+  "highlights": [
+    {
+      "kicker": "Average Leverage",
+      "value": "3x-4x",
+      "unit": "leverage ratio",
+      "label": "Middle-income markets blended finance leverage"
+    },
+    {
+      "kicker": "LDC Leverage",
+      "value": "<1x",
+      "unit": "leverage ratio",
+      "label": "Least developed countries blended finance leverage"
+    },
+    {
+      "kicker": "Concessionality",
+      "value": "10-30%",
+      "unit": "grant equivalent",
+      "label": "Minimum concessionality threshold for additionality"
+    },
+    {
+      "kicker": "First-Loss Absorption",
+      "value": "15-25%",
+      "unit": "of capital stack",
+      "label": "Typical first-loss tranche size in blended structures"
+    }
+  ],
+  "number": "2026-617",
+  "themeColor": "#2B3A42"
+}

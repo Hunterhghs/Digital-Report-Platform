@@ -1,0 +1,100 @@
+{
+  "title": "Mobilizing Private Investment for Global Development",
+  "subtitle": "Institutional capital pools, originate-to-distribute securitization, credit enhancement, and crowd-in ratios",
+  "dek": "Public-to-private mobilization ratios have persistently lagged historical targets despite more than $100 trillion in institutional assets under management. This report evaluates the structural, regulatory, and data barriers that constrain institutional capital flows to emerging markets and details the financial instruments—originate-to-distribute securitization, credit enhancement, and blended finance structures—that unlock institutional capital at scale.",
+  "abstract": [
+    "OECD private-finance mobilization statistics show that public development finance has achieved crowd-in ratios well below the historical 1:5 target, averaging closer to 1:1.5 in infrastructure sectors despite more than $100 trillion in institutional assets under management globally.",
+    "GEMs Global Emerging Markets Risk Database evidence demonstrates that EMDE infrastructure default rates are materially lower than perceived risk premiums suggest, with recovery rates on senior secured project loans exceeding 70 percent in most vintage years.",
+    "Originate-to-distribute securitization, exemplified by the Room2Run portfolio transaction, enables MDBs to recycle balance-sheet capacity while offering institutional investors AAA-rated tranches backed by diversified emerging-market loan pools.",
+    "Basel III and Solvency II capital-charge reforms, combined with credit guarantees and first-loss equity tranches, are necessary but insufficient conditions; domestic pension-fund mobilization and local-currency hedging facilities remain the critical missing links for scalable private mobilization."
+  ],
+  "jel": [
+    {
+      "code": "G23",
+      "label": "Non-bank Financial Institutions; Financial Instruments; Institutional Investors"
+    },
+    {
+      "code": "F21",
+      "label": "International Investment; Long-Term Capital Movements"
+    },
+    {
+      "code": "O16",
+      "label": "Financial Markets; Saving and Capital Investment; Corporate Finance and Governance"
+    }
+  ],
+  "method": "Institutional capital-mobilization analysis synthesizing OECD private-finance mobilization statistics, GEMs default/recovery database evidence, and MDB securitization case studies.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-26",
+  "updated": "2026-12-26",
+  "readingTime": 12,
+  "charts": true,
+  "topics": [
+    "Clean Development Finance",
+    "Capital Markets",
+    "Blended Finance",
+    "Economic Development"
+  ],
+  "keywords": [
+    "private investment mobilization",
+    "institutional investors",
+    "GEMs database",
+    "securitization",
+    "credit guarantees",
+    "crowd-in ratio"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "capital-pool-gap",
+      "label": "The Institutional Capital Pool Gap"
+    },
+    {
+      "id": "risk-evidence",
+      "label": "Empirical Risk Evidence from GEMs"
+    },
+    {
+      "id": "securitization",
+      "label": "Originate-to-Distribute Securitization"
+    },
+    {
+      "id": "credit-enhancement",
+      "label": "Credit Enhancement and Crowd-In Ratios"
+    },
+    {
+      "id": "domestic-pension",
+      "label": "Domestic Pension Funds and Local Currency Mobilization"
+    }
+  ],
+  "highlights": [
+    {
+      "kicker": "Institutional AUM",
+      "value": "100+",
+      "unit": "trillion USD",
+      "label": "Global institutional assets under management with minimal EMDE infrastructure allocation"
+    },
+    {
+      "kicker": "Crowd-in Ratio",
+      "value": "1:1.5",
+      "unit": "average",
+      "label": "Observed public-to-private mobilization ratio versus the 1:5 historical target"
+    },
+    {
+      "kicker": "EMDE Default Rate",
+      "value": "<2",
+      "unit": "percent",
+      "label": "GEMs evidence on senior secured infrastructure loan default rates in emerging markets"
+    },
+    {
+      "kicker": "Recovery Rate",
+      "value": ">70",
+      "unit": "percent",
+      "label": "Average recovery rate on defaulted EMDE infrastructure loans in the GEMs database"
+    }
+  ],
+  "number": "2026-614",
+  "themeColor": "#1B2A4A"
+}
