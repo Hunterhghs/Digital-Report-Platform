@@ -1,0 +1,79 @@
+{
+  "title": "The Potential Extinction of Exclusively European Ancestry as a Distinct Ancestry Category",
+  "subtitle": "Strict 100%-threshold dynamics, multi-century sensitivity analysis, measurement limitations, and endogamous floors",
+  "dek": "This report evaluates the hypothetical disappearance of a strict 100% European-ancestry statistical category between 2000 and 2500. Drawing on UN World Population Prospects 2024, Eurostat 2026 baselines, and illustrative multi-century mathematical extrapolations, it presents sensitivity modeling across total fertility rate and exogamy regimes, examines measurement limitations of strict ancestry thresholds, and distinguishes category disappearance from biological extinction.",
+  "abstract": [
+    "A strict 100% European-ancestry category declines from 1,050 million in 2000 to 980 million in 2025, 810 million in 2050, 515 million in 2100, 220 million in 2200, 105 million in 2300, and 38 million in 2500 under baseline extrapolation, representing a 96.4 percent reduction over five centuries.",
+    "Sixteen-generation sensitivity analysis shows that sub-replacement fertility combined with even modest exogamy drives the category toward statistical zero: at TFR 1.50 and 20 percent exogamy, only 0.1 million remains by generation 16, whereas replacement fertility with 5 percent exogamy retains 431.3 million.",
+    "Category disappearance is not biological extinction; European genetic ancestry diffuses into a broader admixed population, and endogamous reservoirs in rural Eastern and Northern Europe plus high-fertility traditionalist sub-populations create a durable demographic floor that makes total disappearance by 2500 unlikely.",
+    "Measurement limitations—including genetic noise, reference-panel boundaries, self-identification versus genomic thresholds, and admixture estimation error—mean that the 100 percent threshold functions as a one-way shrinking mathematical subset rather than a direct measure of biological continuity."
+  ],
+  "jel": [
+    {
+      "code": "J11",
+      "label": "Demographic Trends, Macroeconomic Effects, and Forecasts"
+    },
+    {
+      "code": "C18",
+      "label": "Methodological Issues: General"
+    },
+    {
+      "code": "Z13",
+      "label": "Economic Sociology; Social and Economic Stratification"
+    }
+  ],
+  "method": "Multi-century sensitivity modeling across TFR (1.30-2.30) and exogamy (0%-40%) over 16 generations, paired with measurement-theory and demographic-selection analysis.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-26",
+  "updated": "2026-12-26",
+  "readingTime": 14,
+  "charts": true,
+  "topics": [
+    "Demography",
+    "Population Genetics",
+    "Statistical Methodology",
+    "Long-Term Outlook"
+  ],
+  "keywords": [
+    "ancestry category",
+    "100% European ancestry",
+    "sensitivity matrix",
+    "endogamous floor",
+    "measurement limitations",
+    "multi-century extrapolation"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "trajectory",
+      "label": "Demographic Trajectory 2000-2500"
+    },
+    {
+      "id": "sensitivity",
+      "label": "Sensitivity Analysis: Fertility and Exogamy"
+    },
+    {
+      "id": "measurement",
+      "label": "Measurement Limitations of Strict Ancestry Thresholds"
+    },
+    {
+      "id": "extinction",
+      "label": "Category Disappearance Is Not Biological Extinction"
+    },
+    {
+      "id": "conclusion",
+      "label": "Conclusion and Methodological Implications"
+    }
+  ],
+  "highlights": [
+    "Baseline 100% European-ancestry population falls from 1,050M in 2000 to 38M in 2500 (-96.4%)",
+    "Sensitivity matrix: TFR 1.50 + 20% exogamy leaves 0.1M by generation 16; TFR 2.10 + 5% exogamy retains 431.3M",
+    "Endogamous reservoirs and high-fertility traditionalist sub-populations make total disappearance by 2500 unlikely"
+  ],
+  "number": "2026-589",
+  "themeColor": "#4A1C24"
+}

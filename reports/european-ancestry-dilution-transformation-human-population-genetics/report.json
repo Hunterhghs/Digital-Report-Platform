@@ -1,0 +1,78 @@
+{
+  "title": "European Ancestry Dilution and the Transformation of Human Population Genetics",
+  "subtitle": "Ancestry proportions, genetic recombination, admixture dynamics, and multigenerational inheritance",
+  "dek": "This report analyzes how recombination and multigenerational admixture reduce strict single-ancestry prevalence while dispersing European genetic segments across an expanding admixed global population. It contrasts the contraction of strict 100%-ancestry cohorts with the expansion of mixed-lineage populations, drawing on demographic projections and population-genetic theory.",
+  "abstract": [
+    "Strict single-ancestry European populations decline from 1,050 million in 2000 to 515 million in 2100 and 38 million in 2500 under illustrative extrapolations, while the global share falls from 17.0% to 5.1% and 0.6%.",
+    "Autosomal recombination fragments continental ancestry tracts across generations, reducing the probability of intact 100%-ancestry transmission while dispersing European alleles into admixed descendant pools.",
+    "Historical precedents such as the absorption of Western Hunter-Gatherers, Early European Farmers, and Steppe Pastoralists demonstrate that category disappearance reflects genetic diffusion into broader admixed populations rather than biological extinction."
+  ],
+  "jel": [
+    {
+      "code": "J11",
+      "label": "Demographic Trends, Macroeconomic Effects, and Forecasts"
+    },
+    {
+      "code": "I10",
+      "label": "Health: General"
+    },
+    {
+      "code": "Z13",
+      "label": "Economic Sociology; Social and Economic Stratification"
+    }
+  ],
+  "method": "Population-genetics modeling of ancestry-proportion distributions, chromosomal recombination, and historical-to-future admixture regimes.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-26",
+  "updated": "2026-12-26",
+  "readingTime": 12,
+  "charts": true,
+  "topics": [
+    "Population Genetics",
+    "Human Evolution",
+    "Demography",
+    "Genetic Admixture"
+  ],
+  "keywords": [
+    "ancestry proportions",
+    "genetic recombination",
+    "admixture",
+    "multigenerational inheritance",
+    "population genetics",
+    "allele diffusion"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "mechanics",
+      "label": "Mechanics of Ancestry Dilution"
+    },
+    {
+      "id": "demographic-trajectories",
+      "label": "Demographic Trajectories and Regional Divergence"
+    },
+    {
+      "id": "admixture-models",
+      "label": "Generational Admixture Models"
+    },
+    {
+      "id": "historical-parallels",
+      "label": "Historical Parallels: WHG, EEF, and Steppe Ancestry"
+    },
+    {
+      "id": "implications",
+      "label": "Implications and Methodological Caveats"
+    }
+  ],
+  "highlights": [
+    "Strict 100% European-ancestry population contracts from 1,050 million in 2000 to 38 million in 2500, a decline of 96.4%.",
+    "Admixed descendants expand from 1% to 81% of the modeled regional population by 2500 under baseline admixture parameters.",
+    "After 16 generations at 20% exogamy per generation, exogamy-only retention falls to 2.8%, leaving 97.2% of lineages admixed."
+  ],
+  "number": "2026-586",
+  "themeColor": "#3B1E38"
+}
