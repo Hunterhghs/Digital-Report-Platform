@@ -1,0 +1,101 @@
+{
+  "title": "Global Innovation Diffusion and Long-Term Productivity Growth",
+  "subtitle": "S-curve compression, total factor productivity spillovers, tacit know-how networks, and century-scale growth",
+  "dek": "This report analyzes how the speed and breadth of global innovation diffusion govern long-run total factor productivity growth across economies. Drawing on cross-country growth accounting and historical technology-diffusion lags, it shows that while arrival lags have compressed from decades to years, usage-intensity gaps and tacit-knowledge barriers continue to shape century-scale divergence.",
+  "abstract": [
+    "Global technology arrival lags have compressed from more than fifty years in the nineteenth century to under five years today, yet total factor productivity convergence remains incomplete because adoption intensity and complementary organizational capital adjust far more slowly than physical installation.",
+    "S-curve compression raises the short-run growth payoff of early adopters but widens frontier-to-laggard firm productivity dispersion, as tacit know-how networks and management quality determine how much of a new technology's potential is actually realized.",
+    "Cross-country TFP growth accounting using Penn World Table, Comin-Hobijn CHAT, and WIPO GII indicators indicates that diffusion bottlenecks, rather than invention alone, explain the majority of long-run productivity divergence between advanced and emerging economies.",
+    "Policy architectures that compress diffusion lags—through digital infrastructure, managerial training, intellectual-property balance, and open tacit-knowledge networks—raise century-scale growth trajectories more than subsidies focused narrowly on domestic R&D.",
+    "The intensive margin of diffusion, measured by usage per worker and capital-embodied technology intensity, has emerged as the binding constraint on long-run productivity growth in the twenty-first century."
+  ],
+  "jel": [
+    {
+      "code": "O33",
+      "label": "Technological Change: Choices and Consequences; Diffusion Processes"
+    },
+    {
+      "code": "O40",
+      "label": "Economic Growth and Aggregate Productivity: General"
+    },
+    {
+      "code": "O30",
+      "label": "Innovation; Research and Development; Technological Change; Intellectual Property Rights: General"
+    }
+  ],
+  "method": "Cross-country TFP growth accounting and historical technology-diffusion lag analysis synthesizing Penn World Table, Comin-Hobijn CHAT dataset, and WIPO GII indicators.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-26",
+  "updated": "2026-12-26",
+  "readingTime": 13,
+  "charts": true,
+  "topics": [
+    "Innovation Diffusion Economics",
+    "Productivity Growth",
+    "Knowledge Diffusion Economics",
+    "Global Outlook"
+  ],
+  "keywords": [
+    "innovation diffusion",
+    "total factor productivity",
+    "adoption lags",
+    "S-curves",
+    "tacit knowledge",
+    "long-term growth"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "diffusion-dynamics",
+      "label": "Diffusion Dynamics"
+    },
+    {
+      "id": "tfp-spillovers",
+      "label": "TFP Spillovers"
+    },
+    {
+      "id": "tacit-knowledge",
+      "label": "Tacit Knowledge"
+    },
+    {
+      "id": "firm-dispersion",
+      "label": "Firm Dispersion"
+    },
+    {
+      "id": "policy-implications",
+      "label": "Policy Implications"
+    }
+  ],
+  "highlights": [
+    {
+      "kicker": "Arrival Lag Compression",
+      "value": "50+",
+      "unit": "years to <5 years",
+      "label": "Technology arrival lag reduction since the 19th century"
+    },
+    {
+      "kicker": "TFP Contribution",
+      "value": "60",
+      "unit": "percent of long-run growth",
+      "label": "Share of long-run productivity growth attributable to diffusion-driven TFP"
+    },
+    {
+      "kicker": "Usage Gap",
+      "value": "40",
+      "unit": "percent below frontier",
+      "label": "Average laggard-firm usage intensity relative to technology frontier"
+    },
+    {
+      "kicker": "S-Curve Steepness",
+      "value": "2x",
+      "unit": "faster than historical average",
+      "label": "Compression of modern technology adoption S-curves"
+    }
+  ],
+  "number": "2026-593",
+  "themeColor": "#2D4A3E"
+}

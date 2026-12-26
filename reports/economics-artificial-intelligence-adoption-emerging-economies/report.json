@@ -1,0 +1,109 @@
+{
+  "title": "The Economics of Artificial Intelligence Adoption in Emerging Economies",
+  "subtitle": "Firm-level unit economics, SME formalization, inference-cost collapse, and institutional bottlenecks",
+  "dek": "This report analyzes the microeconomic calculus of artificial intelligence adoption across emerging economies, focusing on firm-level unit economics, SME formalization pathways, and the institutional prerequisites for diffusion. Drawing on enterprise survey benchmarks and comparative case evidence from India, Brazil, Kenya, Vietnam, and Indonesia, it examines how collapsing inference costs interact with credit constraints, digital infrastructure gaps, and absorptive capacity to shape adoption decisions. The analysis distinguishes between labor-complementary and labor-displacing AI applications while offering policy levers for accelerating productive AI integration in low- and middle-income settings.",
+  "abstract": [
+    "Inference costs for large language models have fallen by roughly 90 percent since 2022, reducing the marginal cost of AI-powered customer service, bookkeeping, and marketing for emerging-market SMEs from prohibitive to accessible levels.",
+    "Firm-level adoption remains concentrated among formal, larger enterprises; informal microenterprises face compounding barriers from credit constraints, limited digital literacy, and weak data-governance frameworks.",
+    "Mobile-first voice-AI interfaces are emerging as a critical adoption pathway for low-literacy entrepreneurs, bypassing text-based literacy requirements and enabling informal-sector formalization through digital transaction records.",
+    "AI adoption exhibits strong labor-complementarity in administrative and customer-facing tasks, while displacement risks concentrate in routine data-entry and basic business-process outsourcing roles.",
+    "Broadband reliability, uninterrupted power, and institutional data-governance capacity function as binding prerequisites that determine whether falling inference costs translate into measurable productivity gains.",
+    "Targeted policy levers—including working-capital guarantees, digital public infrastructure, regulatory sandboxes, and absorptive-capacity investments—can accelerate enterprise AI adoption without exacerbating labor-market displacement.",
+    "Cross-country evidence from India, Brazil, Kenya, Vietnam, and Indonesia reveals heterogeneous adoption patterns shaped by institutional quality, mobile penetration, and the availability of local-language AI models."
+  ],
+  "jel": [
+    {
+      "code": "O33",
+      "label": "Technological Change: Choices and Consequences; Diffusion Processes"
+    },
+    {
+      "code": "D24",
+      "label": "Production; Cost; Capital; Capital, Total Factor, and Multifactor Productivity; Capacity"
+    },
+    {
+      "code": "O12",
+      "label": "Microeconomic Analyses of Economic Development"
+    }
+  ],
+  "method": "Microeconomic adoption analysis combining enterprise survey benchmarks, inference-cost curves, and comparative case evidence across India, Brazil, Kenya, Vietnam, and Indonesia.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-26",
+  "updated": "2026-12-26",
+  "readingTime": 17,
+  "charts": true,
+  "topics": [
+    "AI Development Economics",
+    "Innovation Adoption Economics",
+    "Emerging Markets",
+    "Productivity"
+  ],
+  "keywords": [
+    "AI adoption",
+    "emerging economies",
+    "SME productivity",
+    "inference costs",
+    "frugal AI",
+    "absorptive capacity"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "inference-costs-unit-economics",
+      "label": "Inference Cost Collapse and Firm-Level Unit Economics"
+    },
+    {
+      "id": "sme-formalization-voice-ai",
+      "label": "SME Formalization and Mobile-First Voice AI"
+    },
+    {
+      "id": "credit-constraints-infrastructure",
+      "label": "Credit Constraints, Digital Infrastructure, and Institutional Bottlenecks"
+    },
+    {
+      "id": "labor-complementarity-displacement",
+      "label": "Labor Complementarity, Task Displacement, and Workforce Transitions"
+    },
+    {
+      "id": "policy-levers-conclusion",
+      "label": "Policy Levers and Conclusion"
+    }
+  ],
+  "highlights": [
+    {
+      "kicker": "Inference Cost Decline",
+      "value": "90%",
+      "unit": "since 2022",
+      "label": "LLM inference cost reduction"
+    },
+    {
+      "kicker": "Formal Enterprise Adoption",
+      "value": "12-18%",
+      "unit": "of formal SMEs",
+      "label": "active AI adoption rate"
+    },
+    {
+      "kicker": "Informal Sector Share",
+      "value": "60-80%",
+      "unit": "of non-agricultural employment",
+      "label": "informal employment in emerging economies"
+    },
+    {
+      "kicker": "Broadband Penetration",
+      "value": "45-65%",
+      "unit": "of population",
+      "label": "fixed broadband in surveyed countries"
+    },
+    {
+      "kicker": "Mobile Voice AI Users",
+      "value": "25M+",
+      "unit": "users",
+      "label": "estimated voice-AI SME users in India and Kenya"
+    }
+  ],
+  "number": "2026-592",
+  "themeColor": "#1E3A5F"
+}

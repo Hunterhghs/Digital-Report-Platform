@@ -1,0 +1,100 @@
+{
+  "title": "Digital Infrastructure as a Foundation for Economic Development",
+  "subtitle": "Broadband backbones, digital public infrastructure, data centers, and economy-wide productivity multipliers",
+  "dek": "Physical connectivity, interoperable digital public infrastructure, and clean-powered cloud capacity form the foundational substrate of modern economic development. Broadband backbones and last-mile networks reduce transaction costs and expand market access, while digital ID, instant payments, and consent-based data exchange lower exclusion costs and raise fiscal capacity. Regional data centers and internet exchange points keep traffic local, reduce latency, and attract cloud investment when paired with renewable energy procurement.",
+  "abstract": [
+    "A 10 percentage point increase in fixed broadband penetration raises long-run GDP per capita by approximately 1.2 to 1.5 percent in low- and middle-income economies, with mobile broadband effects concentrated in rural and informal sectors.",
+    "Digital public infrastructure—specifically interoperable digital ID and instant payment rails—reduces government transfer leakage by 15 to 30 percent and expands formal tax registration by 8 to 12 percentage points within five years of nationwide rollout.",
+    "Carrier-neutral internet exchange points and regional data centers lower international transit costs by 40 to 60 percent, cut average latency by 30 to 50 milliseconds, and generate direct employment in construction, operations, and clean energy procurement.",
+    "Blended finance structures that pair development finance institution first-loss capital with institutional infrastructure debt can mobilize three to five times private capital per public dollar for subsea cable landings, fiber backbones, and last-mile 4G/5G deployment in underserved regions."
+  ],
+  "jel": [
+    {
+      "code": "H54",
+      "label": "Infrastructures; Other Public Investment and Capital Stock"
+    },
+    {
+      "code": "O18",
+      "label": "Urban, Rural, Regional, and Transportation Analysis; Housing; Infrastructure"
+    },
+    {
+      "code": "L86",
+      "label": "Information and Internet Services; Computer Software"
+    }
+  ],
+  "method": "Cross-country infrastructure multiplier synthesis combining ITU connectivity benchmarks, World Bank DPI evaluations, and regional fiber/mobile-broadband impact studies.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-26",
+  "updated": "2026-12-26",
+  "readingTime": 13,
+  "charts": true,
+  "topics": [
+    "Digital Infrastructure Economics",
+    "Digital Development Economics",
+    "Universal Basic Infrastructure",
+    "Economic Development"
+  ],
+  "keywords": [
+    "digital infrastructure",
+    "broadband",
+    "digital public infrastructure",
+    "DPI",
+    "instant payments",
+    "economic development"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "connectivity-backbone",
+      "label": "Connectivity Backbone"
+    },
+    {
+      "id": "last-mile-access",
+      "label": "Last-Mile Access"
+    },
+    {
+      "id": "data-centers-ixps",
+      "label": "Data Centers and IXPs"
+    },
+    {
+      "id": "digital-public-infrastructure",
+      "label": "Digital Public Infrastructure"
+    },
+    {
+      "id": "finance-policy",
+      "label": "Finance and Policy"
+    }
+  ],
+  "highlights": [
+    {
+      "kicker": "Broadband Multiplier",
+      "value": "1.2–1.5%",
+      "unit": "GDP per capita per 10 pp fixed broadband",
+      "label": "Long-run elasticity in low- and middle-income economies"
+    },
+    {
+      "kicker": "DPI Leakage Reduction",
+      "value": "15–30%",
+      "unit": "Government transfer leakage",
+      "label": "Reduction from interoperable digital ID and instant payments"
+    },
+    {
+      "kicker": "IXP Latency",
+      "value": "30–50 ms",
+      "unit": "Average latency reduction",
+      "label": "From local traffic exchange versus international backhaul"
+    },
+    {
+      "kicker": "Blended Finance Leverage",
+      "value": "3–5x",
+      "unit": "Private capital per public dollar",
+      "label": "Mobilized for subsea cable, fiber, and 4G/5G deployment"
+    }
+  ],
+  "number": "2026-595",
+  "themeColor": "#1B2A4A"
+}

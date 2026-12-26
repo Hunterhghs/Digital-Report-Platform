@@ -1,0 +1,94 @@
+{
+  "title": "Global Productivity Convergence Through Artificial Intelligence",
+  "subtitle": "Task-level skill compression, service-sector tradability, and narrowing cross-country output-per-worker gaps",
+  "dek": "This report evaluates whether artificial intelligence acts as a force for global productivity divergence or convergence. It identifies task-level skill compression, service-sector tradability, and institutional catch-up as the principal channels through which AI narrows cross-country output-per-worker gaps, while flagging concentrated frontier compute as a countervailing divergence risk.",
+  "abstract": [
+    "AI-driven task-level skill compression raises novice and mid-tier worker output fastest, compressing within-occupation productivity gaps across countries.",
+    "Generative AI reduces language and translation barriers, expanding tradable service exports from lower-income economies and lifting service-sector productivity.",
+    "Cross-country output-per-worker gaps narrow most rapidly in health, schooling, retail, construction, and public administration where AI augments routine cognitive tasks.",
+    "Concentrated frontier compute and digital infrastructure disparities create a divergence risk that requires coordinated policy architecture for broad-based convergence."
+  ],
+  "jel": [
+    {
+      "code": "O47",
+      "label": "Empirical Studies of Economic Growth; Cross-Country Output Convergence"
+    },
+    {
+      "code": "O33",
+      "label": "Technological Change: Choices and Consequences; Diffusion Processes"
+    },
+    {
+      "code": "J24",
+      "label": "Human Capital; Skills; Occupational Choice; Labor Productivity"
+    }
+  ],
+  "method": "Task-based productivity convergence modeling combining empirical AI skill-compression RCTs, ILOSTAT labor-productivity baselines, and cross-country service-export benchmarks.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-26",
+  "updated": "2026-12-26",
+  "readingTime": 12,
+  "charts": true,
+  "topics": [
+    "AI Development Economics",
+    "AI Diffusion Economics",
+    "Productivity Convergence",
+    "Global Outlook"
+  ],
+  "keywords": [
+    "productivity convergence",
+    "artificial intelligence",
+    "skill compression",
+    "service tradability",
+    "output per worker",
+    "global convergence"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "skill-compression",
+      "label": "Task-Level Skill Compression"
+    },
+    {
+      "id": "service-tradability",
+      "label": "Service-Sector Tradability"
+    },
+    {
+      "id": "nontradable-productivity",
+      "label": "Non-Tradable Service Productivity"
+    },
+    {
+      "id": "divergence-risk",
+      "label": "Divergence Risk and Frontier Compute"
+    },
+    {
+      "id": "policy-architecture",
+      "label": "Policy Architecture for Convergence"
+    }
+  ],
+  "highlights": [
+    {
+      "kicker": "Skill Compression Effect",
+      "value": "22-38%",
+      "unit": "percent",
+      "label": "Novice and mid-tier worker output gain from AI task augmentation"
+    },
+    {
+      "kicker": "Service Trade Elasticity",
+      "value": "0.45",
+      "unit": "elasticity",
+      "label": "AI language-barrier reduction impact on cross-border service exports"
+    },
+    {
+      "kicker": "Convergence Coefficient",
+      "value": "0.018",
+      "unit": "annual",
+      "label": "Projected annual narrowing of output-per-worker gaps under broad AI diffusion"
+    }
+  ],
+  "number": "2026-598",
+  "themeColor": "#2B3A42"
+}

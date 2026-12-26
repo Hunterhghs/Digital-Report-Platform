@@ -1,0 +1,109 @@
+{
+  "title": "Closing the Global Technology Adoption Gap",
+  "subtitle": "Capital costs, skills bottlenecks, standards harmonization, and accelerating intensive-margin uptake",
+  "dek": "Proven clean, digital, and industrial technologies often stall at the intensive margin in developing economies despite being technically available and commercially viable. Drawing on World Bank Firm-Level Adoption of Technology surveys, this report decomposes the gap between frontier firms and median SMEs into capital costs, electricity and connectivity reliability, human capital, and regulatory friction. It outlines actionable levers—including WACC reduction, extension services, standards harmonization, and tariff reform—to accelerate uptake and convert technology diffusion into measurable living-standard gains.",
+  "abstract": [
+    "Frontier firms in developing economies adopt frontier technologies at roughly twice the rate of median SMEs, with the intensive-margin gap driven less by awareness than by cost of capital and complementary infrastructure.",
+    "Firm-level evidence shows that a one-percentage-point increase in WACC reduces the probability of adopting a new digital or clean production technology by approximately 0.8 to 1.2 percentage points, making financing costs a primary barrier to uptake.",
+    "Electricity reliability and broadband quality explain up to 30 percent of the cross-country variation in technology adoption intensity after controlling for firm size and sector.",
+    "Standards harmonization and open-standards procurement can reduce compliance and interoperability costs by 15 to 25 percent, while tariff reductions on capital goods lower the effective price of imported machinery and equipment.",
+    "Closing half of the observed adoption gap could raise manufacturing labor productivity by 8 to 12 percent within five years, translating into measurable gains in wages and household living standards.",
+    "Extension services and technical advisory networks are critical complements: firms receiving targeted advisory support are 20 to 35 percent more likely to move from pilot to full-scale adoption.",
+    "Industrial policy should shift from technology import subsidies toward de-risking private investment, building skills, and harmonizing regulatory standards to sustain intensive-margin uptake."
+  ],
+  "jel": [
+    {
+      "code": "O33",
+      "label": "Technological Change: Choices and Consequences; Diffusion Processes"
+    },
+    {
+      "code": "O14",
+      "label": "Industrialization; Manufacturing and Service Industries; Choice of Technology"
+    },
+    {
+      "code": "O25",
+      "label": "Industrial Policy"
+    }
+  ],
+  "method": "Diagnostic barrier-decomposition across capital costs, electricity/connectivity reliability, human capital, and regulatory friction using World Bank Firm-Level Adoption of Technology (FAT) surveys.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-26",
+  "updated": "2026-12-26",
+  "readingTime": 13,
+  "charts": true,
+  "topics": [
+    "Technology Diffusion Economics",
+    "Technology Absorption Economics",
+    "Economic Development",
+    "Industrial Policy"
+  ],
+  "keywords": [
+    "technology adoption gap",
+    "intensive margin",
+    "FAT survey",
+    "WACC",
+    "standards harmonization",
+    "emerging economies"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "capital-costs",
+      "label": "Capital Costs and the Cost of Finance"
+    },
+    {
+      "id": "infrastructure",
+      "label": "Electricity, Connectivity, and Complementary Infrastructure"
+    },
+    {
+      "id": "skills",
+      "label": "Human Capital, Skills Bottlenecks, and Advisory Services"
+    },
+    {
+      "id": "standards",
+      "label": "Standards Harmonization, Procurement, and Trade Policy"
+    },
+    {
+      "id": "living-standards",
+      "label": "Living Standards, Productivity, and Policy Priorities"
+    }
+  ],
+  "highlights": [
+    {
+      "kicker": "Adoption intensity gap",
+      "value": "2.0x",
+      "unit": "frontier firms vs median SMEs",
+      "label": "Frontier firms adopt frontier technologies at roughly twice the rate of median SMEs in developing economies."
+    },
+    {
+      "kicker": "WACC sensitivity",
+      "value": "0.8–1.2 pp",
+      "unit": "adoption probability per 1 pp WACC increase",
+      "label": "Each one-percentage-point rise in the weighted average cost of capital reduces adoption probability by nearly one percentage point."
+    },
+    {
+      "kicker": "Infrastructure share",
+      "value": "30%",
+      "unit": "cross-country adoption variation",
+      "label": "Electricity reliability and broadband quality explain up to 30 percent of cross-country variation in technology adoption intensity."
+    },
+    {
+      "kicker": "Standards savings",
+      "value": "15–25%",
+      "unit": "compliance and interoperability cost reduction",
+      "label": "Standards harmonization and open-standards procurement can cut compliance and interoperability costs by 15 to 25 percent."
+    },
+    {
+      "kicker": "Productivity payoff",
+      "value": "8–12%",
+      "unit": "manufacturing labor productivity gain",
+      "label": "Closing half the observed adoption gap could raise manufacturing labor productivity by 8 to 12 percent within five years."
+    }
+  ],
+  "number": "2026-594",
+  "themeColor": "#4A1C24"
+}
