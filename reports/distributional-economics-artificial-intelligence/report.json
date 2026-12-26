@@ -1,0 +1,101 @@
+{
+  "title": "The Distributional Economics of Artificial Intelligence",
+  "subtitle": "Labor-capital income shares, skill compression, rent concentration, and broad-based prosperity",
+  "dek": "This report examines how artificial intelligence redistributes income between labor and capital, compresses skill gaps within occupations, and concentrates compute rents across borders. Drawing on IMF simulations, task-framework research, and randomized controlled trials, it evaluates whether AI will erode the middle class or expand it through targeted augmentation.",
+  "abstract": [
+    "AI-driven skill compression can raise novice productivity by roughly one-third while leaving experienced workers largely unchanged, potentially rebuilding middle-skill career ladders.",
+    "Capital-income concentration and compute rent capture threaten to widen the labor-capital income divide unless tax neutrality and broad ownership mechanisms are implemented.",
+    "Cross-border exposure varies sharply, with advanced economies benefiting from service exports while developing economies face commodity terms-of-trade and automation displacement risks.",
+    "Fiscal-base erosion, social-cohesion pressures, and consumer-surplus gains create multi-order effects that require portable benefits, open-model competition, and progressive redistribution.",
+    "Policy neutrality between capital and labor, combined with portable benefits and broad-based equity ownership, offers the most viable path to inclusive AI-driven prosperity."
+  ],
+  "jel": [
+    {
+      "code": "D33",
+      "label": "Factor Income Distribution"
+    },
+    {
+      "code": "J24",
+      "label": "Human Capital; Skills; Occupational Choice; Labor Productivity"
+    },
+    {
+      "code": "O33",
+      "label": "Technological Change: Choices and Consequences; Diffusion Processes"
+    }
+  ],
+  "method": "This report synthesizes IMF Distributional Impact of AI simulations, Autor and Acemoglu task-framework studies, ILO occupational-exposure datasets, and firm-level skill-compression randomized controlled trials to map how artificial intelligence reshapes factor income shares, occupational wage structures, and cross-border income distribution.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-25",
+  "updated": "2026-12-25",
+  "readingTime": 13,
+  "charts": true,
+  "topics": [
+    "Distributional Economics",
+    "Artificial Intelligence",
+    "Labor Markets",
+    "Inequality"
+  ],
+  "keywords": [
+    "distributional economics of AI",
+    "labor share of income",
+    "skill compression",
+    "capital rent concentration",
+    "pro-worker AI",
+    "inclusive growth"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "within-vs-between",
+      "label": "Within-Occupation Skill Compression vs. Between-Factor Capital-Labor Divergence"
+    },
+    {
+      "id": "north-south-distribution",
+      "label": "Cross-Border Distributional Risks: Compute Rents, Service Exports & Commodity Terms of Trade"
+    },
+    {
+      "id": "case-studies",
+      "label": "Empirical Evidence: Customer-Support & Coding RCTs, OECD Wage Polarization, India & Philippines"
+    },
+    {
+      "id": "spillovers",
+      "label": "Multi-Order Fiscal-Base, Social-Cohesion, Consumer-Surplus & Middle-Class Spillovers"
+    },
+    {
+      "id": "policy",
+      "label": "Tax Neutrality Between Capital & Labor, Open-Model Competition, Portable Benefits & Broad Ownership"
+    }
+  ],
+  "highlights": [
+    {
+      "kicker": "Novice productivity gain",
+      "value": "34",
+      "unit": "percent",
+      "label": "Customer-support AI RCT effect for novice workers versus near-zero for veterans"
+    },
+    {
+      "kicker": "Capital-income Gini risk",
+      "value": "15",
+      "unit": "points",
+      "label": "Potential rise in capital-income concentration absent broad ownership and progressive fiscal rails"
+    },
+    {
+      "kicker": "Advanced-economy exposure",
+      "value": "60",
+      "unit": "percent",
+      "label": "Share of jobs in advanced economies with significant AI task exposure per ILO occupational datasets"
+    },
+    {
+      "kicker": "Developing-economy risk",
+      "value": "40",
+      "unit": "percent",
+      "label": "Share of service-export jobs in India and Philippines exposed to generative AI automation within five years"
+    }
+  ],
+  "number": "2026-539",
+  "themeColor": "#1E293B"
+}

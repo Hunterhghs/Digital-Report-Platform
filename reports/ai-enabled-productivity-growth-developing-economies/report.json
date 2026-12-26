@@ -1,0 +1,99 @@
+{
+  "title": "AI-Enabled Productivity Growth in Developing Economies",
+  "subtitle": "High-leverage sectoral gains across healthcare, agriculture, education, logistics, and public administration",
+  "dek": "This report examines how frugal offline-first edge AI delivers outsized marginal productivity gains in specialist-scarce developing economies. Drawing on sectoral evaluations from the World Bank, IFC, WHO, J-PAL, and firm-level surveys, it quantifies high-leverage gains across primary healthcare, adaptive tutoring, smallholder agronomy, logistics, and public administration. The analysis demonstrates that AI-enabled productivity growth is not merely a technology story but a development economics story about overcoming human-capital scarcity at scale.",
+  "abstract": [
+    "AI-enabled productivity growth generates the largest marginal returns in developing economies where specialist scarcity binds most tightly.",
+    "Field evidence from Kenya, Nigeria, India, Brazil, and Rwanda shows validated gains in diagnostic accuracy, learning outcomes, farmer yields, logistics efficiency, and public-service delivery.",
+    "Offline-first edge AI, local-language validation, and public-model infrastructure are essential preconditions for scaling these gains without deepening digital inequality."
+  ],
+  "jel": [
+    {
+      "code": "O47",
+      "label": "Empirical Studies of Economic Growth; Aggregate Productivity"
+    },
+    {
+      "code": "O33",
+      "label": "Technological Change: Choices and Consequences; Diffusion Processes"
+    },
+    {
+      "code": "I15",
+      "label": "Health and Economic Development"
+    }
+  ],
+  "method": "This report synthesizes empirical evidence from World Bank and IFC sectoral AI evaluations, WHO digital-health AI diagnostics trials, J-PAL randomized controlled trials of AI tutoring, and developing-economy firm productivity surveys. The methodology combines quasi-experimental impact estimates, clinical validation benchmarks, and sectoral productivity accounting to isolate AI-specific contributions to output per worker, while controlling for complementary investments in connectivity, training, and institutional capacity.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-25",
+  "updated": "2026-12-25",
+  "readingTime": 13,
+  "charts": true,
+  "topics": [
+    "AI Productivity",
+    "Developing Economies",
+    "Sectoral AI",
+    "AI Development Economics"
+  ],
+  "keywords": [
+    "AI-enabled productivity",
+    "developing economies",
+    "AI healthcare diagnostics",
+    "AI tutoring",
+    "precision agronomy AI",
+    "frugal edge AI"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "scarcity-multiplier",
+      "label": "The Scarcity Multiplier: Why AI Yields Larger Marginal Returns Where Specialists Are Scarce"
+    },
+    {
+      "id": "five-sectors",
+      "label": "Five High-Impact Sectors: Primary Healthcare, Adaptive Tutoring, Smallholder Agronomy, Logistics & GovTech"
+    },
+    {
+      "id": "case-studies",
+      "label": "Field Evidence: Kenya Jacaranda Health & Penda AI, Nigeria EdTech AI, India Wadhwani AI, Brazil & Rwanda"
+    },
+    {
+      "id": "spillovers",
+      "label": "Multi-Order Human-Capital, Rural-Income, Public-Budget & Informal-Firm Spillovers"
+    },
+    {
+      "id": "policy",
+      "label": "Offline-First Edge Deployment, Clinical/Educational Validation & Local-Language Public Models"
+    }
+  ],
+  "highlights": [
+    {
+      "kicker": "Diagnostic Error Reduction",
+      "value": "16",
+      "unit": "percent",
+      "label": "AI clinical copilot cutting diagnostic errors in Kenyan primary care"
+    },
+    {
+      "kicker": "Learning Gain Equivalent",
+      "value": "2",
+      "unit": "years",
+      "label": "AI tutoring RCT producing roughly two years of learning in six weeks"
+    },
+    {
+      "kicker": "Smallholder Yield Increase",
+      "value": "20",
+      "unit": "percent",
+      "label": "Smartphone vision pest detection raising cotton farmer yields in India"
+    },
+    {
+      "kicker": "TB X-Ray Triage Cost",
+      "value": "1",
+      "unit": "dollar",
+      "label": "AI-enabled TB X-ray screening triaging rural clinics at under one dollar per scan"
+    }
+  ],
+  "number": "2026-540",
+  "themeColor": "#8B1E2D"
+}

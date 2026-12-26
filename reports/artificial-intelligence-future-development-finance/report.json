@@ -1,0 +1,99 @@
+{
+  "title": "Artificial Intelligence and the Future of Development Finance",
+  "subtitle": "AI credit underwriting, satellite project verification, automated procurement, and MDB velocity",
+  "dek": "This report synthesizes empirical evidence on how artificial intelligence can compress multilateral development bank project cycles, compress emerging-market risk premia through transparent credit underwriting, and verify clean-energy outcomes using satellite-based measurement, reporting, and verification. The central thesis is that AI-enabled development finance can accelerate clean economic convergence by reducing appraisal timelines, lowering transaction costs, and expanding SME access to capital.",
+  "abstract": [
+    "Multilateral development banks face average project preparation cycles of 18 to 27 months, creating significant velocity constraints for clean infrastructure deployment in emerging markets.",
+    "AI applications including alternative credit scoring, satellite-based MRV, automated project preparation, and algorithmic procurement auditing can reduce preparation timelines by 30 to 50 percent while expanding MSME loan approval rates by 20 to 35 percent.",
+    "Institutional evidence from World Bank satellite monitoring, IFC MSME AI credit programs, Climate TRACE emissions tracking, Ukraine Prozorro procurement, and Brazilian public finance pilots demonstrates measurable reductions in leakage, default rates, and transaction costs."
+  ],
+  "jel": [
+    {
+      "code": "F35",
+      "label": "Foreign Aid"
+    },
+    {
+      "code": "G20",
+      "label": "Financial Institutions and Services: General"
+    },
+    {
+      "code": "O19",
+      "label": "International Linkages to Development; Role of International Organizations"
+    }
+  ],
+  "method": "This report synthesizes empirical evidence from World Bank and IFC evaluations of AI in finance, BIS Innovation Hub RegTech and SupTech pilots, peer-reviewed satellite-MRV studies for carbon and infrastructure verification, and multilateral development bank project-cycle analytics. The methodology combines descriptive statistics on appraisal timelines and default rates with case-study evidence from institutional pilots and quasi-experimental estimates of procurement anomaly detection and credit underwriting performance.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-25",
+  "updated": "2026-12-25",
+  "readingTime": 13,
+  "charts": true,
+  "topics": [
+    "Development Finance",
+    "Artificial Intelligence",
+    "Risk Underwriting",
+    "Clean Development Finance"
+  ],
+  "keywords": [
+    "AI in development finance",
+    "satellite MRV verification",
+    "AI credit underwriting",
+    "MDB project acceleration",
+    "parametric finance AI",
+    "clean development finance"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "mdb-friction",
+      "label": "The Development-Finance Bottleneck: 24-Month Appraisal Cycles, Risk Opacity & High Transaction Costs"
+    },
+    {
+      "id": "ai-finance-stack",
+      "label": "Four AI Applications: Alternative Credit Scoring, Satellite-AI MRV, Automated Project Prep & Anti-Corruption Auditing"
+    },
+    {
+      "id": "case-studies",
+      "label": "Institutional Evidence: World Bank Satellite Monitoring, IFC MSME AI Credit, Climate TRACE, Ukraine Prozorro & Brazil"
+    },
+    {
+      "id": "spillovers",
+      "label": "Multi-Order WACC-Compression, Disbursement-Speed, Carbon-Market-Integrity & SME-Access Spillovers"
+    },
+    {
+      "id": "policy",
+      "label": "Algorithmic Auditability, Open GEMs Training Data & Human-in-the-Loop Fiduciary Standards"
+    }
+  ],
+  "highlights": [
+    {
+      "kicker": "Project Preparation",
+      "value": "30-50",
+      "unit": "percent",
+      "label": "AI document copilots cut MDB appraisal cycle time"
+    },
+    {
+      "kicker": "MSME Loan Approvals",
+      "value": "20-35",
+      "unit": "percent",
+      "label": "Alternative cash-flow underwriting expands approval rates"
+    },
+    {
+      "kicker": "Public Contract Leakage",
+      "value": "10-20",
+      "unit": "percent",
+      "label": "AI procurement anomaly detection reduces contract leakage"
+    },
+    {
+      "kicker": "Emissions Sources",
+      "value": "660M",
+      "unit": "sources",
+      "label": "Climate TRACE satellite-AI tracks global emissions sources"
+    }
+  ],
+  "number": "2026-542",
+  "themeColor": "#3730A3"
+}

@@ -1,0 +1,100 @@
+{
+  "title": "The Economics of Global AI Infrastructure Access",
+  "subtitle": "Compute pricing, data sovereignty, regional cloud nodes, and equitable access to frontier models",
+  "dek": "This report maps the global compute divide and evaluates four access models for closing the AI infrastructure gap.",
+  "abstract": [
+    "More than 150 countries lack a single hyperscale AI data center, while Africa holds less than two percent of global data-center capacity.",
+    "USD-denominated cloud API bills create purchasing-power barriers of three to five times for emerging-market startups relative to developers in North America.",
+    "Regional clean-powered compute pools, subsidized research GPUs, edge-NPU inference, and open-weights deployment offer complementary pathways to equitable AI diffusion.",
+    "Cross-border compute alliances and tiered API pricing can rebalance infrastructure access without requiring every economy to build sovereign hyperscale facilities."
+  ],
+  "jel": [
+    {
+      "code": "L86",
+      "label": "Information and Internet Services; Computer Software"
+    },
+    {
+      "code": "H54",
+      "label": "Infrastructures; Other Public Investment and Capital Stock"
+    },
+    {
+      "code": "F13",
+      "label": "Trade Policy; International Trade Organizations"
+    }
+  ],
+  "method": "This empirical synthesis draws on UN AI Advisory Body compute-equity reports, OECD AI Compute and Climate analyses, TeleGeography cloud-region maps, and GPU-pricing and export-control assessments to quantify regional infrastructure gaps and evaluate access interventions.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-25",
+  "updated": "2026-12-25",
+  "readingTime": 13,
+  "charts": true,
+  "topics": [
+    "AI Infrastructure Access",
+    "Compute Equity",
+    "Cloud Economics",
+    "AI Diffusion Economics"
+  ],
+  "keywords": [
+    "global AI infrastructure access",
+    "compute divide",
+    "regional cloud nodes",
+    "open-weights edge inference",
+    "sovereign compute pools",
+    "AI diffusion economics"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "compute-divide",
+      "label": "Mapping the Global Compute Divide: GPU Concentration, Latency Penalties & FX Cloud Costs"
+    },
+    {
+      "id": "access-models",
+      "label": "Four Equitable Access Models: Pooled Regional Clusters, Subsidized Research Compute, Edge NPUs & Open Weights"
+    },
+    {
+      "id": "case-studies",
+      "label": "Access Initiatives: IndiaAI Common Compute, Africa Cassava/NVIDIA Factories, EuroHPC, Brazil & UAE"
+    },
+    {
+      "id": "spillovers",
+      "label": "Multi-Order Local-AI-Talent, Data-Sovereignty, Clean-Power-Anchor & Startup-Ecosystem Spillovers"
+    },
+    {
+      "id": "policy",
+      "label": "Cross-Border Compute Alliances, Tiered API Pricing & Open Hardware Interoperability"
+    }
+  ],
+  "highlights": [
+    {
+      "kicker": "Countries Without Hyperscale AI Data Centers",
+      "value": "150+",
+      "unit": "countries",
+      "label": "UN AI Advisory Body compute-equity assessment"
+    },
+    {
+      "kicker": "Africa Share of Global Data-Center Capacity",
+      "value": "<2",
+      "unit": "percent",
+      "label": "TeleGeography cloud-region mapping"
+    },
+    {
+      "kicker": "EMDE Cloud API Purchasing-Power Barrier",
+      "value": "3–5x",
+      "unit": "multiple",
+      "label": "OECD AI Compute and Climate analysis"
+    },
+    {
+      "kicker": "IndiaAI Subsidized GPU Rate",
+      "value": "<1",
+      "unit": "USD per hour",
+      "label": "IndiaAI Common Compute Pool pricing"
+    }
+  ],
+  "number": "2026-541",
+  "themeColor": "#0F4C5C"
+}
