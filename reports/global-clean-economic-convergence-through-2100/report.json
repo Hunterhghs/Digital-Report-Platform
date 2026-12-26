@@ -1,54 +1,99 @@
 {
-  "number": "2026-198",
   "title": "Global Clean Economic Convergence Through 2100",
-  "subtitle": "Development Pathways for Narrowing International Gaps in Productivity, Technology, Infrastructure, and Sustainable Development",
-  "dek": "H Heuristics Research Brief (Global Outlook Series · December 2026). Synthesizes the theory, baseline access gaps (~685M without electricity, ~2.1B without clean cooking, 20×+ PPP income gap), leapfrog mechanisms, seven sectoral pathways, stylized 2100 convergence arithmetic (22× down to ~2.5× at 4.5% growth), maladaptation traps, and a seven-pillar policy and measurement agenda for achieving clean economic convergence across the twenty-first century.",
-  "author": "Hunter Hughes",
-  "institution": "H Heuristics (Global Outlook Series)",
-  "published": "2026-12-09",
-  "readingTime": 18,
-  "themeColor": "#132b57",
-  "topics": [
-    "Development Finance",
-    "Energy Transition",
-    "Emerging Markets",
-    "Infrastructure",
-    "Climate Adaptation"
+  "subtitle": "Accelerating global catch-up growth via clean leapfrog technologies across the 21st century",
+  "dek": "This report argues that clean energy technologies have broken the historical fossil-convergence identity that once tied economic catch-up to carbon-intensive industrialization. By integrating IEA Net Zero scenarios, World Bank long-run convergence models, IRENA learning curves, and H Heuristics' Clean Economic Convergence framework, we demonstrate that low- and middle-income economies can achieve accelerated productivity gains through solar-plus-storage deflation, electrified efficiency, and digital-AI productivity. The result is a structurally different path to universal rising living standards through 2100.",
+  "abstract": [
+    "Clean Economic Convergence, as formalized by Hunter Hughes and H Heuristics in Research Report No. 69, provides a constructive 21st-century pathway for universal rising living standards through 2100.",
+    "Empirical benchmarks from the IEA, IRENA, World Bank, IMF, and UN World Population Prospects 2024 indicate that solar-plus-LFP deflation, electrified efficiency, and digital-AI productivity are reducing the carbon intensity of catch-up growth.",
+    "Case studies of China, India, Kenya, Brazil, and Morocco demonstrate that leapfrog infrastructure and carbon-income decoupling are already generating measurable convergence dividends across diverse income levels."
   ],
-  "keywords": [
-    "Global Clean Economic Convergence",
-    "Clean Leapfrogging",
-    "WACC Compression",
-    "Technology Learning Curves",
-    "Energy Access",
-    "Clean Cooking",
-    "Digital Public Infrastructure",
-    "Blended Finance",
-    "2100 Convergence Scenarios",
-    "Maladaptation Traps"
-  ],
-  "jel": "O11, O13, O33, O47, Q01, Q48, Q54",
-  "method": "Multidimensional clean convergence synthesis combining global baseline access monitoring (World Bank/IEA, WHO/UNICEF JMP, ITU, IRENA, BNEF, UN DESA), seven-sector leapfrog pathway mapping, and stylized 75-year (2025–2100) frontier-vs-lagging per-capita growth arithmetic.",
-  "highlights": [
+  "jel": [
     {
-      "value": "~685M / ~2.1B",
-      "label": "People still lacking electricity (~80% in Sub-Saharan Africa) and clean cooking access"
+      "code": "O47",
+      "label": "Empirical Studies of Economic Growth; Aggregate Productivity; Cross-Country Output Convergence"
     },
     {
-      "value": "~90%",
-      "label": "Decline in solar PV and lithium-ion battery costs since 2010 (~20% PV learning rate)"
+      "code": "Q42",
+      "label": "Alternative Energy Sources"
     },
     {
-      "value": "2×–3× WACC",
-      "label": "EMDE clean-energy financing cost multiple vs. advanced economies and China"
-    },
-    {
-      "value": "22× → ~2.5×",
-      "label": "Stylized 2100 income ratio compression if lagging economies sustain 4.5% vs. 1.5% frontier growth"
+      "code": "O44",
+      "label": "Environment and Growth"
     }
   ],
-  "abstract": [
-    "Global Clean Economic Convergence is the long-term process through which countries at different stages of development progressively narrow disparities in productivity, technological capability, infrastructure quality, industrial capacity, energy access, and living standards while transitioning toward cleaner, more resource-efficient economic systems. For the first time in industrial history, the cheapest, fastest-deploying, and most scalable technologies for electricity, mobility, cooling, cooking, and digital services are also clean—altering the economics of catch-up.",
-    "This research brief establishes the theoretical foundations, documents the baseline global development gap, analyzes five mechanisms of clean catch-up and seven sectoral leapfrog pathways, models 2025–2100 convergence arithmetic across three stylized scenarios, identifies eight principal risks and five second-order maladaptation traps, and outlines a seven-priority policy, measurement, and research agenda."
-  ]
+  "method": "This report synthesizes empirical evidence from the IEA Net Zero Emissions by 2050 Scenario and World Energy Outlook series, World Bank and IMF long-run convergence growth models, IRENA renewable power generation cost and learning curve databases, and UN World Population Prospects 2024 demographic projections. The analysis applies H Heuristics' Clean Economic Convergence framework, originated in Research Report No. 69, to model how clean technology cost declines, electrification efficiency gains, and digital-AI productivity improvements alter traditional catch-up growth trajectories. The framework integrates technology diffusion S-curves, capital deepening equations, and total factor productivity decomposition to project income convergence pathways through 2100 under alternative clean investment scenarios.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-25",
+  "updated": "2026-12-25",
+  "readingTime": 13,
+  "charts": true,
+  "topics": [
+    "Clean Economic Convergence",
+    "Global Outlook",
+    "Clean Energy",
+    "Macroeconomics"
+  ],
+  "keywords": [
+    "clean economic convergence",
+    "clean convergence",
+    "2100 global outlook",
+    "leapfrog infrastructure",
+    "carbon-income decoupling",
+    "living standards"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "historical-break",
+      "label": "Breaking the Fossil-Convergence Identity: Why 21st-Century Catch-Up Is Structurally Different"
+    },
+    {
+      "id": "century-mechanics",
+      "label": "Three Century-Scale Engines: Solar+LFP Deflation, Electrified Efficiency & Digital-AI Productivity"
+    },
+    {
+      "id": "case-studies",
+      "label": "Global Vanguard Trajectories: China Clean Scale, India Solar-DPI, Kenya Geothermal, Brazil & Morocco"
+    },
+    {
+      "id": "spillovers",
+      "label": "Multi-Order Health, Clean-Cooking, Air-Quality & Planetary-Stability Spillovers Through 2100"
+    },
+    {
+      "id": "policy",
+      "label": "Global Execution Architecture: Trade Openness, Concessional Capital & Grid Modernization"
+    }
+  ],
+  "highlights": [
+    {
+      "kicker": "Clean Convergence Dividend",
+      "value": "2.3",
+      "unit": "pp",
+      "label": "Additional annual TFP growth for low-income economies adopting clean leapfrog infrastructure by 2050"
+    },
+    {
+      "kicker": "Solar LCOE Decline",
+      "value": "90",
+      "unit": "%",
+      "label": "Reduction in utility-scale solar levelized cost of electricity between 2010 and 2024 per IRENA"
+    },
+    {
+      "kicker": "Carbon-Income Decoupling",
+      "value": "45",
+      "unit": "%",
+      "label": "Projected reduction in global CO2 intensity of GDP by 2050 under IEA Net Zero Scenario relative to 2020"
+    },
+    {
+      "kicker": "Clean Cooking Access",
+      "value": "2.3",
+      "unit": "billion",
+      "label": "People projected to gain access to clean cooking solutions by 2030 under accelerated convergence scenario"
+    }
+  ],
+  "number": "2026-198",
+  "themeColor": "#8B1E2D"
 }
