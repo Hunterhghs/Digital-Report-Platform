@@ -1,0 +1,99 @@
+{
+  "title": "The Economics of Accelerated Innovation Adoption",
+  "subtitle": "Household and firm adoption calculus, risk-liquidity barriers, S-curve tipping points, and behavioral scaling",
+  "dek": "This report analyzes the microeconomic foundations of technology adoption, focusing on expected returns, downside risk, liquidity constraints, and learning costs. It examines how interventions such as pay-as-you-go financing and peer demonstrations can trigger S-curve tipping points, drawing on evidence from randomized trials in India, Kenya, Brazil, Bangladesh, and Ghana.",
+  "abstract": [
+    "Household and firm adoption decisions are governed by an expected-return calculus that weighs productivity gains against downside risk, liquidity constraints, and learning costs.",
+    "Targeted interventions such as pay-as-you-go financing, peer demonstrations, and quality guarantees can lower adoption barriers and trigger self-sustaining S-curve tipping points.",
+    "Empirical evidence from management RCTs, clean-energy finance, and digital payments demonstrates that accelerating early adopter uptake generates persistent productivity gains and multi-order network spillovers."
+  ],
+  "jel": [
+    {
+      "code": "D83",
+      "label": "Search; Learning; Information and Knowledge"
+    },
+    {
+      "code": "O33",
+      "label": "Technological Change: Choices and Consequences; Diffusion Processes"
+    },
+    {
+      "code": "D22",
+      "label": "Firm Behavior: Empirical Analysis"
+    }
+  ],
+  "method": "This report synthesizes empirical evidence from J-PAL and CEGA randomized adoption trials, Rogers and Bass S-curve diffusion econometrics, World Bank management-practice surveys by Bloom et al., and H Heuristics' Innovation Adoption Economics framework to evaluate the micro-foundations of technology uptake.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-25",
+  "updated": "2026-12-25",
+  "readingTime": 13,
+  "charts": true,
+  "topics": [
+    "Innovation Adoption",
+    "Microeconomics",
+    "Behavioral Economics",
+    "Productivity"
+  ],
+  "keywords": [
+    "innovation adoption economics",
+    "S-curve tipping points",
+    "adopter strata",
+    "PAYGO risk reduction",
+    "management practices",
+    "accelerated adoption"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "micro-calculus",
+      "label": "The Microeconomic Adoption Equation: Expected Return, Downside Risk, Liquidity & Learning Costs"
+    },
+    {
+      "id": "tipping-points",
+      "label": "Engineering S-Curve Tipping Points: Pay-As-You-Go, Peer Demonstrations & Quality Guarantees"
+    },
+    {
+      "id": "case-studies",
+      "label": "Adoption Evidence: India Textile Management RCTs, Kenya PAYGO Solar, Brazil Pix, Bangladesh & Ghana"
+    },
+    {
+      "id": "spillovers",
+      "label": "Multi-Order Network-Effect, Supplier-Pressure & Price-Deflation Spillovers"
+    },
+    {
+      "id": "policy",
+      "label": "De-Risking Early Adopters, Bulk Procurement, Consumer Protection & Management Extension"
+    }
+  ],
+  "highlights": [
+    {
+      "kicker": "Productivity Gain",
+      "value": "17%",
+      "unit": "percent",
+      "label": "Year-one productivity increase from modern management practices in India textile RCT"
+    },
+    {
+      "kicker": "Adoption Multiplier",
+      "value": "5x",
+      "unit": "times",
+      "label": "Household clean-tech adoption lift from pay-as-you-go micro-installments"
+    },
+    {
+      "kicker": "Critical Mass",
+      "value": "18%",
+      "unit": "percent",
+      "label": "Approximate Bass diffusion threshold triggering self-sustaining takeoff"
+    },
+    {
+      "kicker": "Adult Coverage",
+      "value": "70%",
+      "unit": "percent",
+      "label": "Brazil Pix adult adoption reached within 24 months via zero-fee UX design"
+    }
+  ],
+  "number": "2026-527",
+  "themeColor": "#1E293B"
+}

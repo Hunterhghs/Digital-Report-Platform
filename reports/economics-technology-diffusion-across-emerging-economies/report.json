@@ -1,0 +1,100 @@
+{
+  "title": "The Economics of Technology Diffusion Across Emerging Economies",
+  "subtitle": "Extensive and intensive hardware spread, six-pillar diffusion capacity, and firm-level upgrading",
+  "dek": "This report examines how technology diffusion shapes productivity convergence across emerging economies, distinguishing between the extensive margin of technology arrival and the intensive margin of daily utilization. Drawing on World Bank Firm-Level Adoption of Technology surveys across more than twenty developing economies, it demonstrates that hardware presence does not automatically translate into productivity gains. A six-pillar framework identifies power reliability, digital connectivity, capital-goods cost, trade openness, workforce skills, and standards compliance as the binding constraints that determine whether firms can climb the technological ladder.",
+  "abstract": [
+    "Extensive adoption is widespread across emerging markets, but intensive daily utilization remains far below frontier levels, creating a substantial diffusion gap.",
+    "Firms that advance one point on the World Bank FAT sophistication index experience an estimated 11 to 14 percent increase in value-added per worker.",
+    "Six structural pillars—power, connectivity, capital cost, trade, skills, and standards—jointly explain cross-country variation in technology diffusion capacity.",
+    "Targeted reductions in capital-goods tariffs, technology extension services, and upgrading credit can close the intensive-margin gap and accelerate clean economic convergence."
+  ],
+  "jel": [
+    {
+      "code": "O33",
+      "label": "Technological Change: Choices and Consequences; Diffusion Processes"
+    },
+    {
+      "code": "O14",
+      "label": "Industrialization; Manufacturing and Service Industries"
+    },
+    {
+      "code": "F14",
+      "label": "Empirical Studies of Trade"
+    }
+  ],
+  "method": "This report synthesizes firm-level evidence from World Bank Firm-Level Adoption of Technology surveys covering more than twenty developing economies, complemented by UNCTAD Technology and Innovation Reports and H Heuristics' Technology Diffusion Economics framework. The analysis distinguishes between extensive margins, measured by the share of firms using a given technology, and intensive margins, measured by the frequency and sophistication of daily utilization. Regression-based benchmarks link one-point movements on the FAT sophistication index to value-added per worker gains, while case-study evidence from Brazil, India, Vietnam, Kenya, Senegal, and Poland illustrates how pillar-specific constraints bind differently across regions.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-25",
+  "updated": "2026-12-25",
+  "readingTime": 13,
+  "charts": true,
+  "topics": [
+    "Technology Diffusion",
+    "Emerging Economies",
+    "Firm Productivity",
+    "Clean Economic Convergence"
+  ],
+  "keywords": [
+    "technology diffusion economics",
+    "emerging economies",
+    "extensive vs intensive margin",
+    "firm adoption of technology",
+    "six-pillar diffusion capacity",
+    "HDRI"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "extensive-vs-intensive",
+      "label": "Extensive vs. Intensive Margins: Why Arrival of a Technology Does Not Guarantee Scale"
+    },
+    {
+      "id": "six-pillars",
+      "label": "The Six Pillars of Diffusion Capacity: Power, Connectivity, Capital Cost, Trade, Skills & Standards"
+    },
+    {
+      "id": "case-studies",
+      "label": "Firm-Level Evidence: Brazil, India, Vietnam, Kenya, Senegal & Poland (World Bank FAT Surveys)"
+    },
+    {
+      "id": "spillovers",
+      "label": "Multi-Order Supply-Chain, SME-Productivity & Domestic-Competition Spillovers"
+    },
+    {
+      "id": "policy",
+      "label": "Lowering Capital-Goods Tariffs, Technology Extension Services & Credit for Upgrading"
+    }
+  ],
+  "highlights": [
+    {
+      "kicker": "Extensive Adoption",
+      "value": "84",
+      "unit": "percent",
+      "label": "of emerging-market firms report using at least one digital production technology"
+    },
+    {
+      "kicker": "Intensive Utilization",
+      "value": "41",
+      "unit": "percent",
+      "label": "of those firms use the technology daily at frontier-level sophistication"
+    },
+    {
+      "kicker": "Productivity Return",
+      "value": "11-14",
+      "unit": "percent",
+      "label": "increase in value-added per worker per one-point FAT index gain"
+    },
+    {
+      "kicker": "Self-Assessment Gap",
+      "value": "80",
+      "unit": "percent",
+      "label": "of developing-economy firms overestimate their technological sophistication"
+    }
+  ],
+  "number": "2026-525",
+  "themeColor": "#1B4332"
+}

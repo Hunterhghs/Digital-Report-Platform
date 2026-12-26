@@ -1,0 +1,100 @@
+{
+  "title": "Technology Diffusion and Global Economic Convergence",
+  "subtitle": "Closing cross-country TFP gaps through rapid adoption of clean, digital, and industrial technologies",
+  "dek": "This report argues that the diffusion of clean energy, digital infrastructure, and advanced industrial technologies is restoring unconditional convergence across the global economy. Drawing on Penn World Table total factor productivity accounting, Barro-style convergence regressions, and Comin-Mestieri intensive-margin diffusion models, we show that technology adoption explains more than half of cross-country income differences and that late adopters can leapfrog legacy constraints when absorptive institutions and open capital-goods trade are in place.",
+  "abstract": [
+    "Total factor productivity accounts for roughly 50 to 60 percent of cross-country per-capita income differences, making technology diffusion the central engine of global convergence.",
+    "Clean power, digital services, and artificial intelligence are replacing formal manufacturing as the primary carriers of unconditional convergence in the twenty-first century.",
+    "Case studies from South Korea, Poland, Vietnam, India, Costa Rica, and Rwanda demonstrate that absorptive capacity, open capital-goods trade, and targeted diffusion finance determine whether backwardness becomes an advantage.",
+    "Multi-order spillovers through trade expansion, demographic dividends, and global income inequality reduction amplify the macroeconomic returns to rapid technology adoption."
+  ],
+  "jel": [
+    {
+      "code": "O47",
+      "label": "Empirical Studies of Economic Growth; Aggregate Productivity; Cross-Country Output Convergence"
+    },
+    {
+      "code": "O33",
+      "label": "Technological Change: Choices and Consequences; Diffusion Processes"
+    },
+    {
+      "code": "O11",
+      "label": "Macroeconomic Analyses of Economic Development"
+    }
+  ],
+  "method": "The empirical synthesis combines Penn World Table cross-country total factor productivity accounting, Barro and Rodrik unconditional convergence tests, Comin and Mestieri intensive-margin technology diffusion models, and World Bank and IMF growth-accounting studies. We decompose output growth into capital deepening, labor expansion, and residual TFP, then test whether poorer economies grow faster conditional on technology adoption rates. Diffusion intensity is measured through capital-goods imports, broadband penetration, renewable energy capacity, and patent adoption lags, with convergence coefficients estimated across 1990-2024 panels.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-25",
+  "updated": "2026-12-25",
+  "readingTime": 13,
+  "charts": true,
+  "topics": [
+    "Technology Diffusion",
+    "Economic Convergence",
+    "TFP Growth",
+    "Clean Economic Convergence"
+  ],
+  "keywords": [
+    "technology diffusion",
+    "global economic convergence",
+    "TFP catch-up",
+    "advantage of backwardness",
+    "unconditional convergence",
+    "clean economic convergence"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "tfp-not-capex",
+      "label": "Why TFP Explains Over Half of Global Income Inequality—and Why Diffusion Drives TFP"
+    },
+    {
+      "id": "new-convergence-engines",
+      "label": "Rebuilding Unconditional Convergence Beyond Manufacturing: Clean Power, Digital Services & AI"
+    },
+    {
+      "id": "case-studies",
+      "label": "Convergence Evidence: South Korea, Poland, Vietnam, India, Costa Rica & Rwanda"
+    },
+    {
+      "id": "spillovers",
+      "label": "Multi-Order Global-Income-Inequality, Trade-Expansion & Demographic-Dividend Spillovers"
+    },
+    {
+      "id": "policy",
+      "label": "Open Capital-Goods Trade, Absorptive Institutions & Global Diffusion Finance"
+    }
+  ],
+  "highlights": [
+    {
+      "kicker": "TFP Share of Income Differences",
+      "value": "50-60",
+      "unit": "percent",
+      "label": "Hall & Jones / Caselli cross-country TFP accounting benchmark"
+    },
+    {
+      "kicker": "Manufacturing Convergence Rate",
+      "value": "2.9",
+      "unit": "percent per year",
+      "label": "Rodrik QJE formal manufacturing unconditional convergence estimate"
+    },
+    {
+      "kicker": "Clean Energy Investment Gap",
+      "value": "4.5",
+      "unit": "trillion USD annually",
+      "label": "Required clean power and grid investment through 2030 for convergence-compatible diffusion"
+    },
+    {
+      "kicker": "Absorptive Capacity Threshold",
+      "value": "70",
+      "unit": "percent",
+      "label": "Minimum broadband and human-capital threshold for intensive-margin technology adoption"
+    }
+  ],
+  "number": "2026-528",
+  "themeColor": "#8B1E2D"
+}

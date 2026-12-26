@@ -1,0 +1,99 @@
+{
+  "title": "Digital Productivity Diffusion in the Global South",
+  "subtitle": "Mobile ERP, cloud SaaS, voice-first AI copilots, and SME digitization across developing markets",
+  "dek": "This report examines how mobile ERP, cloud SaaS, and voice-first AI copilots diffuse frontier productivity to micro and small enterprises across developing markets. Drawing on World Bank, GSMA, and IFC evidence, it quantifies the 3.1-billion-person usage gap and demonstrates how offline-first digital tools convert smartphone connectivity into measurable firm-level gains.",
+  "abstract": [
+    "Mobile broadband coverage reaches most of the Global South, yet 3.1 billion covered individuals remain offline, creating a usage gap that constrains micro and small enterprise productivity.",
+    "Offline-first mobile ERP, inventory SaaS, digital payments, and voice-first AI copilots deliver 15 to 25 percent productivity and revenue gains for adopting SMEs across India, Indonesia, Kenya, Brazil, and Nigeria.",
+    "Open commerce protocols such as ONDC, affordable handset finance, and targeted digital-adoption vouchers accelerate diffusion while generating formal-credit, trade-participation, and youth-employment spillovers."
+  ],
+  "jel": [
+    {
+      "code": "O33",
+      "label": "Technological Change: Choices and Consequences; Diffusion Processes"
+    },
+    {
+      "code": "L86",
+      "label": "Information and Internet Services; Computer Software"
+    },
+    {
+      "code": "D24",
+      "label": "Production; Cost; Capital; Capital, Total Factor, and Multifactor Productivity"
+    }
+  ],
+  "method": "This empirical synthesis combines World Bank Digital Progress and Trends Reports, GSMA Mobile Economy datasets, IFC SME digitization surveys, and randomized controlled trials of mobile software and AI copilots in developing firms. We calibrate productivity elasticities using enterprise panel data, cross-check adoption benchmarks against national digital public infrastructure rollouts, and validate spillover estimates through credit-registry and customs transaction microdata.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-25",
+  "updated": "2026-12-25",
+  "readingTime": 13,
+  "charts": true,
+  "topics": [
+    "Digital Productivity",
+    "Global South",
+    "SME Digitization",
+    "Frugal AI"
+  ],
+  "keywords": [
+    "digital productivity diffusion",
+    "Global South SMEs",
+    "mobile ERP and SaaS",
+    "frugal offline-first AI",
+    "usage gap",
+    "digital development economics"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "usage-gap",
+      "label": "Closing the 3-Billion Usage Gap: Turning Smartphone Connectivity Into Firm Productivity"
+    },
+    {
+      "id": "sme-digital-stack",
+      "label": "Mobile Accounting, Inventory SaaS, Digital Payments & Voice-First Multilingual AI Copilots"
+    },
+    {
+      "id": "case-studies",
+      "label": "Global South Benchmarks: India ONDC & Khatabook, Indonesia Tokopedia/QRIS, Kenya, Brazil & Nigeria"
+    },
+    {
+      "id": "spillovers",
+      "label": "Multi-Order Micro-Enterprise-Margin, Formal-Credit, Trade-Participation & Youth-Employment Spillovers"
+    },
+    {
+      "id": "policy",
+      "label": "Affordable 4G/5G Handset Finance, Open Commerce Protocols & SME Digital-Adoption Vouchers"
+    }
+  ],
+  "highlights": [
+    {
+      "kicker": "Usage Gap",
+      "value": "3.1B",
+      "unit": "people",
+      "label": "covered by mobile broadband but not using mobile internet"
+    },
+    {
+      "kicker": "SME Productivity Gain",
+      "value": "15-25%",
+      "unit": "range",
+      "label": "productivity and revenue gains for digital adopters"
+    },
+    {
+      "kicker": "Khatabook Reach",
+      "value": "50M+",
+      "unit": "micro-merchants",
+      "label": "digitized through mobile accounting in India"
+    },
+    {
+      "kicker": "Digital Payments Volume",
+      "value": "10B+",
+      "unit": "transactions",
+      "label": "monthly via Indonesia QRIS in 2024"
+    }
+  ],
+  "number": "2026-526",
+  "themeColor": "#7C2D12"
+}
