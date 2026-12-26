@@ -1,0 +1,100 @@
+{
+  "title": "The Economics of Global Innovation Diffusion",
+  "subtitle": "Non-rival ideas, cross-border patent licensing, open-source ecosystems, and global welfare multipliers",
+  "dek": "This report synthesizes endogenous growth theory and cross-border diffusion evidence to show how non-rival ideas generate global welfare multipliers when rapidly adopted across nations. It evaluates four diffusion channels—trade in capital goods, foreign direct investment linkages, open-source software, and voluntary patent pools—and applies the Innovation Diffusion Economics framework to benchmark cases ranging from Green Revolution seeds to open-weights AI. The analysis concludes that tiered licensing, open science mandates, and absorptive-capacity investment are essential to balance private incentives with global welfare maximization.",
+  "abstract": [
+    "Non-rival ideas generate social returns to R&D that far exceed private appropriation, with global diffusion amplifying welfare multipliers by an order of magnitude.",
+    "Four cross-border channels—capital-goods trade, FDI linkages, open-source software, and voluntary patent pools—account for the bulk of international technology transfer.",
+    "Benchmark cases including Green Revolution seeds, the Medicines Patent Pool, Linux and open-weights AI, solar PV, and mobile money demonstrate that rapid diffusion raises productivity, expands consumer surplus, and enables reverse innovation.",
+    "Optimal policy combines strong baseline IP protection with tiered licensing, open science mandates, and targeted absorptive-capacity investment in low-income economies."
+  ],
+  "jel": [
+    {
+      "code": "O31",
+      "label": "Innovation and Invention: Processes and Incentives"
+    },
+    {
+      "code": "O33",
+      "label": "Technological Change: Choices and Consequences; Diffusion Processes"
+    },
+    {
+      "code": "O34",
+      "label": "Intellectual Property and Intellectual Capital"
+    }
+  ],
+  "method": "This report employs an empirical synthesis grounded in Romer and Jones endogenous-growth diffusion models, WIPO global IP licensing and patent-pool datasets, Comin and Mestieri cross-country diffusion series, and H Heuristics' Innovation Diffusion Economics framework. The analysis integrates macro-level R&D social return estimates with micro-level diffusion case studies to quantify welfare multipliers across trade, FDI, open-source, and patent-pool channels.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-25",
+  "updated": "2026-12-25",
+  "readingTime": 13,
+  "charts": true,
+  "topics": [
+    "Innovation Diffusion Economics",
+    "Endogenous Growth",
+    "Open Innovation",
+    "Global Welfare"
+  ],
+  "keywords": [
+    "economics of global innovation diffusion",
+    "non-rival ideas",
+    "patent pools",
+    "open-source ecosystems",
+    "absorptive capacity",
+    "global welfare multipliers"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "non-rival-multiplier",
+      "label": "The Economics of Non-Rival Ideas: Why Global Diffusion Multiplies the Social Return of R&D 5–10x"
+    },
+    {
+      "id": "diffusion-channels",
+      "label": "Four Cross-Border Channels: Trade in Capital Goods, FDI Linkages, Open-Source Software & Voluntary Patent Pools"
+    },
+    {
+      "id": "case-studies",
+      "label": "Diffusion Benchmarks: Green Revolution Seeds, Medicines Patent Pool, Linux/Open-Weights AI, Solar PV & Mobile Money"
+    },
+    {
+      "id": "spillovers",
+      "label": "Multi-Order Global-Productivity, Reverse-Innovation & Consumer-Surplus Spillovers"
+    },
+    {
+      "id": "policy",
+      "label": "Balancing IP Incentives with Tiered Licensing, Open Science Mandates & Absorptive-Capacity Investment"
+    }
+  ],
+  "highlights": [
+    {
+      "kicker": "Social return to R&D",
+      "value": "4–20x",
+      "unit": "private return",
+      "label": "Jones & Summers NBER estimate of R&D social returns, amplified under global diffusion"
+    },
+    {
+      "kicker": "Green Revolution cereal output",
+      "value": ">200%",
+      "unit": "increase",
+      "label": "High-yield seed diffusion across Asia and Latin America"
+    },
+    {
+      "kicker": "Open-source software value",
+      "value": "$8.8T",
+      "unit": "global economic value",
+      "label": "Harvard/Linux Foundation estimate of open-source contribution to world GDP"
+    },
+    {
+      "kicker": "Medicines Patent Pool savings",
+      "value": "$1.5B+",
+      "unit": "LMIC savings",
+      "label": "Cumulative cost savings from voluntary patent-pool licensing in low- and middle-income countries"
+    }
+  ],
+  "number": "2026-577",
+  "themeColor": "#0F4C5C"
+}

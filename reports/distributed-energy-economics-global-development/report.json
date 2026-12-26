@@ -1,0 +1,99 @@
+{
+  "title": "Distributed Energy Economics and Global Development",
+  "subtitle": "Modular solar-storage meshes, productive rural loads, and grid-edge capital efficiency",
+  "dek": "This report synthesizes World Bank ESMAP mini-grid cost curves, IRENA distributed-renewable benchmarks, AMDA utility-performance data, and IEA energy-access datasets to demonstrate that modular solar-storage architectures outperform centralized transmission extensions in dispersed developing regions. It quantifies how pairing generation with cold storage, agro-processing, irrigation, and e-cooking transforms electrons into rural income, and it evaluates field evidence from Nigeria DARES, India Husk Power, Kenya commercial and industrial solar, and solar-home-system programs in Tanzania and Bangladesh. The analysis concludes with policy recommendations for integrated grid-microgrid planning, results-based grants, and local-currency distributed renewable energy debt.",
+  "abstract": [
+    "Distributed solar-storage systems achieve levelized costs of $0.20 to $0.28 per kilowatt-hour in ESMAP mini-grid benchmarks, undercutting diesel backup at $0.40 or more per kilowatt-hour while avoiding the capital intensity of long-distance grid extension.",
+    "Productive-load pairing—cold storage, milling, irrigation, and e-cooking—raises rural capacity utilization from below 20 percent to above 50 percent, converting distributed generation into enterprise income and clean economic convergence.",
+    "Field programs including Nigeria DARES, India Husk Power, Kenya C&I solar, and Bangladesh solar home systems demonstrate that results-based financing and local-currency debt can scale grid-edge power without fiscal stress on national utilities."
+  ],
+  "jel": [
+    {
+      "code": "Q42",
+      "label": "Alternative Energy Sources"
+    },
+    {
+      "code": "O13",
+      "label": "Agriculture; Natural Resources; Energy; Environment"
+    },
+    {
+      "code": "L94",
+      "label": "Electric Utilities"
+    }
+  ],
+  "method": "This report employs an empirical synthesis of World Bank ESMAP mini-grid cost curves, IRENA distributed-renewable benchmarks, AMDA utility-performance data, and IEA emerging-economy energy access datasets. The methodology combines levelized cost of energy comparisons, capacity-utilization modeling for productive loads, and case-study evidence from operational distributed renewable energy programs across Sub-Saharan Africa and South Asia.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-25",
+  "updated": "2026-12-25",
+  "readingTime": 13,
+  "charts": true,
+  "topics": [
+    "Distributed Energy",
+    "Global Development",
+    "Energy Access Economics",
+    "Clean Economic Convergence"
+  ],
+  "keywords": [
+    "distributed energy economics",
+    "global development",
+    "solar-battery microgrids",
+    "grid-edge power",
+    "productive energy loads",
+    "clean economic convergence"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "modular-economics",
+      "label": "Why Modular Grid-Edge Power Beats Long-Distance Transmission in Dispersed Developing Regions"
+    },
+    {
+      "id": "productive-ecosystem",
+      "label": "Pairing Distributed Generation with Cold Storage, Agro-Processing, Irrigation & e-Cooking"
+    },
+    {
+      "id": "case-studies",
+      "label": "Field Evidence: Nigeria DARES, India Husk Power, Kenya C&I Solar, Tanzania & Bangladesh SHS"
+    },
+    {
+      "id": "spillovers",
+      "label": "Multi-Order Rural-Enterprise, Diesel-Displacement, Clinic-Uptime & Utility-Relief Spillovers"
+    },
+    {
+      "id": "policy",
+      "label": "Integrated Grid-Microgrid Planning, Results-Based Grants & Local-Currency DRE Debt"
+    }
+  ],
+  "highlights": [
+    {
+      "kicker": "Mini-grid LCOE",
+      "value": "$0.20–$0.28",
+      "unit": "/kWh",
+      "label": "ESMAP benchmark vs diesel backup at $0.40+/kWh"
+    },
+    {
+      "kicker": "Solar Home Systems Deployed",
+      "value": "6M+",
+      "unit": "systems",
+      "label": "Bangladesh distributed solar deployment"
+    },
+    {
+      "kicker": "Nigeria DARES Program",
+      "value": "$750M",
+      "unit": "program",
+      "label": "Distributed renewable energy access financing"
+    },
+    {
+      "kicker": "Productive Load Utilization",
+      "value": "20–50%+",
+      "unit": "capacity factor",
+      "label": "Rural load factor improvement with cold storage and agro-processing"
+    }
+  ],
+  "number": "2026-574",
+  "themeColor": "#7C2D12"
+}
