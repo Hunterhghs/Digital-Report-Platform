@@ -1,0 +1,100 @@
+{
+  "title": "Sustainable Convergence and Global Productivity Growth",
+  "subtitle": "Resource productivity, green total factor productivity, and eliminating environmental drag on labor",
+  "dek": "This report demonstrates that sustainable convergence—raising environmentally adjusted multifactor productivity while narrowing material-intensity gaps between economies—expands the global production frontier. Drawing on OECD EAMFP datasets, UNEP material-flow accounts, and WHO/ILO labor-health econometrics, we show that reducing pollution and resource waste raises true welfare-adjusted productivity and compresses cross-country labor productivity differentials.",
+  "abstract": [
+    "Environmentally adjusted total factor productivity rises when pollution abatement and clean-energy adoption reduce unpriced resource costs and expand the welfare-relevant production frontier.",
+    "Global material extraction has more than tripled since 1970 to exceed 100 billion tonnes annually, yet circular material efficiency can lower industrial raw-material input costs by 15 to 25 percent without reducing output.",
+    "China’s 2013–2023 air-quality cleanup, which cut population-weighted PM2.5 by roughly 42 percent, added approximately two years to average life expectancy and generated measurable gains in cognitive and factory-floor labor productivity.",
+    "Eliminating environmental drag on labor through air quality, water reliability, soil health, and thermal-comfort interventions narrows international productivity gaps and advances sustainable convergence."
+  ],
+  "jel": [
+    {
+      "code": "O47",
+      "label": "Empirical Studies of Economic Growth; Aggregate Productivity"
+    },
+    {
+      "code": "Q56",
+      "label": "Environment and Development; Sustainability"
+    },
+    {
+      "code": "D24",
+      "label": "Production; Cost; Capital; Total Factor Productivity"
+    }
+  ],
+  "method": "This empirical synthesis combines OECD Environmentally Adjusted Multifactor Productivity (EAMFP) accounts, which treat pollution abatement and clean-energy inputs as productivity-relevant rather than purely defensive expenditures, with UNEP Global Resources Outlook material-productivity series and WHO/ILO environmental-labor econometrics. The method decomposes measured TFP into conventional and environmental components, estimates resource-productivity elasticities across country income groups, and quantifies the labor-productivity returns to air-quality, water, soil, and thermal-comfort improvements using panel regressions and difference-in-differences designs.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-25",
+  "updated": "2026-12-25",
+  "readingTime": 13,
+  "charts": true,
+  "topics": [
+    "Sustainable Convergence",
+    "Global Productivity",
+    "Green TFP",
+    "Resource Efficiency"
+  ],
+  "keywords": [
+    "sustainable convergence",
+    "global productivity growth",
+    "environmentally adjusted TFP",
+    "resource productivity",
+    "material efficiency",
+    "clean air labor productivity"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "green-tfp",
+      "label": "Environmentally Adjusted TFP: Why Resource & Energy Efficiency Expands the Global Production Frontier"
+    },
+    {
+      "id": "environmental-drag",
+      "label": "Reversing Environmental Productivity Drag: Air Quality, Water Reliability, Soil Health & Thermal Comfort"
+    },
+    {
+      "id": "case-studies",
+      "label": "Empirical Evidence: Japan & Germany Material Efficiency, China Air-Quality Cleanup, India, Kenya & Chile"
+    },
+    {
+      "id": "spillovers",
+      "label": "Multi-Order Industrial-Margin, Healthcare-Cost-Savings & Long-Run Growth Spillovers"
+    },
+    {
+      "id": "policy",
+      "label": "Circular Design Standards, Pollution Pricing, Efficiency Benchmarks & Green R&D"
+    }
+  ],
+  "highlights": [
+    {
+      "kicker": "Global Material Extraction",
+      "value": "100+",
+      "unit": "billion tonnes per year",
+      "label": "Global material extraction has more than tripled since 1970"
+    },
+    {
+      "kicker": "Industrial Raw-Material Cost Reduction",
+      "value": "15–25",
+      "unit": "percent",
+      "label": "Circular material efficiency can cut industrial raw-material input costs without reducing output"
+    },
+    {
+      "kicker": "PM2.5 Reduction",
+      "value": "42",
+      "unit": "percent",
+      "label": "China’s population-weighted PM2.5 decline from 2013 to 2023"
+    },
+    {
+      "kicker": "Life Expectancy Gain",
+      "value": "2",
+      "unit": "years",
+      "label": "Added to average life expectancy from China’s air-quality cleanup"
+    }
+  ],
+  "number": "2026-556",
+  "themeColor": "#7C2D12"
+}
