@@ -1,0 +1,100 @@
+{
+  "title": "Clean Energy Infrastructure and Economic Transformation",
+  "subtitle": "Electricity grids, HVDC transmission, battery storage, distributed renewables, and economy-wide electrification",
+  "dek": "This report analyzes the grid, transmission, storage, and distributed-energy infrastructure required to transition national economies to clean power. It synthesizes IEA grid expansion requirements, interconnection queue backlogs, grid-enhancing technologies, battery storage economics, and regulatory reform pathways.",
+  "abstract": [
+    "The International Energy Agency estimates that approximately 80 million kilometers of electricity grids must be added or refurbished by 2040, requiring annual grid capital expenditure of roughly $600 billion to $800 billion.",
+    "Interconnection queues in major economies are stranding more than 1,500 gigawatts of ready solar and wind capacity, creating a critical bottleneck between project readiness and physical grid access.",
+    "Grid-enhancing technologies including dynamic line ratings, advanced power flow control, and reconductoring can double existing transmission capacity at approximately one-fifth the cost and time of new line construction.",
+    "Utility-scale lithium iron phosphate battery storage and distributed microgrids are becoming economically competitive for firming renewable generation, but permitting reform and standardized interconnection remain essential to unlock deployment at scale."
+  ],
+  "jel": [
+    {
+      "code": "Q42",
+      "label": "Alternative Energy Sources"
+    },
+    {
+      "code": "H54",
+      "label": "Infrastructures; Other Public Investment and Capital Stock"
+    },
+    {
+      "code": "L94",
+      "label": "Electric Utilities"
+    }
+  ],
+  "method": "Power-system infrastructure synthesis combining IEA Electricity Grids and Secure Energy Transitions datasets, BNEF storage benchmarks, and grid-modernization capex models.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-26",
+  "updated": "2026-12-26",
+  "readingTime": 11,
+  "charts": true,
+  "topics": [
+    "Clean Transition Economics",
+    "Clean Electrification Economics",
+    "Infrastructure Finance",
+    "Energy Access Economics"
+  ],
+  "keywords": [
+    "clean energy infrastructure",
+    "electricity grids",
+    "HVDC transmission",
+    "battery storage",
+    "distributed energy",
+    "electrification"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "transmission-and-grid-expansion",
+      "label": "Transmission and Grid Expansion"
+    },
+    {
+      "id": "grid-enhancing-technologies",
+      "label": "Grid-Enhancing Technologies"
+    },
+    {
+      "id": "battery-storage-and-distributed-energy",
+      "label": "Battery Storage and Distributed Energy"
+    },
+    {
+      "id": "electrification-and-sector-coupling",
+      "label": "Electrification and Sector Coupling"
+    },
+    {
+      "id": "regulatory-reform-and-infrastructure-finance",
+      "label": "Regulatory Reform and Infrastructure Finance"
+    }
+  ],
+  "highlights": [
+    {
+      "kicker": "Grid Expansion Requirement",
+      "value": "80 million km",
+      "unit": "by 2040",
+      "label": "Electricity grids to be added or refurbished globally"
+    },
+    {
+      "kicker": "Annual Grid Capex",
+      "value": "$600–$800 billion",
+      "unit": "per year",
+      "label": "Required grid infrastructure investment through 2040"
+    },
+    {
+      "kicker": "Stranded Renewable Capacity",
+      "value": ">1,500 GW",
+      "unit": "in queues",
+      "label": "Solar and wind projects awaiting interconnection"
+    },
+    {
+      "kicker": "GETs Capacity Multiplier",
+      "value": "2x",
+      "unit": "at 1/5 cost",
+      "label": "Transmission capacity gain via grid-enhancing technologies"
+    }
+  ],
+  "number": "2026-705",
+  "themeColor": "#0F4C5C"
+}
