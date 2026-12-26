@@ -1,0 +1,94 @@
+{
+  "title": "Global Manufacturing Productivity Convergence",
+  "subtitle": "Within-sector value added per worker, management practices, quality upgrading, and narrowing factory-floor gaps",
+  "dek": "This monograph analyzes empirical labor-productivity convergence across manufacturing subsectors using plant-level value-added per worker, World Management Survey scores, and World Bank Enterprise Surveys. It diagnoses why management quality, energy reliability, and export exposure govern factory-level catch-up, and shows how resource misallocation and quality infrastructure shape the speed of industrial convergence.",
+  "abstract": [
+    "Within-sector labor productivity dispersion remains wide: 90th-to-10th percentile plant TFP ratios average 5:1 in developing economies versus roughly 2:1 in the United States, implying large unrealized gains from reallocating capital and labor toward high-productivity plants.",
+    "Structured management practices explain a significant share of cross-plant productivity gaps; the Bloom-Van Reenen management RCT in Indian textile plants raised total factor productivity by approximately 17 percent within one year through lean inventory, defect tracking, and improved monitoring.",
+    "Energy unreliability and logistics drag depress factory utilization and slow convergence, while export exposure and learning-by-exporting raise plant productivity through technology transfer, quality upgrading, and competitive pressure.",
+    "Quality infrastructure—including ISO certification, metrology, and standards enforcement—reduces information asymmetries, lowers trade costs, and enables developing-country manufacturers to close value-added-per-worker gaps with frontier producers."
+  ],
+  "jel": [
+    {
+      "code": "D24",
+      "label": "Production; Cost; Capital; Capital, Total Factor, and Multifactor Productivity; Capacity"
+    },
+    {
+      "code": "O47",
+      "label": "Empirical Studies of Economic Growth; Cross-Country Output Convergence"
+    },
+    {
+      "code": "L60",
+      "label": "Industry Studies: Manufacturing: General"
+    }
+  ],
+  "method": "Plant- and sector-level productivity analysis combining UNIDO INDSTAT value-added series, World Management Survey (Bloom-Van Reenen) scores, and World Bank Enterprise Surveys.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-26",
+  "updated": "2026-12-26",
+  "readingTime": 11,
+  "charts": true,
+  "topics": [
+    "Productivity Convergence",
+    "Industrial Development",
+    "Manufacturing",
+    "Economic Convergence"
+  ],
+  "keywords": [
+    "manufacturing productivity",
+    "productivity convergence",
+    "World Management Survey",
+    "value added per worker",
+    "firm dispersion",
+    "quality upgrading"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "management-practices",
+      "label": "Management Practices and Factory Performance"
+    },
+    {
+      "id": "resource-misallocation",
+      "label": "Resource Misallocation and Plant Dispersion"
+    },
+    {
+      "id": "infrastructure-utilization",
+      "label": "Energy Reliability, Logistics, and Utilization"
+    },
+    {
+      "id": "export-learning",
+      "label": "Export Exposure, Learning, and Quality Upgrading"
+    },
+    {
+      "id": "conclusion",
+      "label": "Conclusion and Policy Implications"
+    }
+  ],
+  "highlights": [
+    {
+      "kicker": "Management RCT impact",
+      "value": "17%",
+      "unit": "TFP gain in one year",
+      "label": "Indian textile plants adopting lean inventory and defect tracking"
+    },
+    {
+      "kicker": "Plant TFP dispersion",
+      "value": "5:1",
+      "unit": "90th-to-10th percentile ratio",
+      "label": "Developing economies versus roughly 2:1 in the United States"
+    },
+    {
+      "kicker": "Power outage cost",
+      "value": "4-7%",
+      "unit": "Utilization loss",
+      "label": "Frequent outages reduce factory operating time and output per worker"
+    }
+  ],
+  "number": "2026-663",
+  "themeColor": "#4A1C24"
+}

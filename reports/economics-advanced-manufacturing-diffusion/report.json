@@ -1,0 +1,100 @@
+{
+  "title": "The Economics of Advanced Manufacturing Diffusion",
+  "subtitle": "Industrial robotics, CNC precision, additive manufacturing, smart factories, and SME upgrading",
+  "dek": "This monograph analyzes how industrial robotics, CNC machining, IIoT sensors, and additive manufacturing diffuse from frontier multinationals to emerging-market suppliers. It synthesizes IFR World Robotics density data, UNIDO Industry 4.0 readiness surveys, and manufacturing-extension case evidence to explain why automation frequently complements labor through export expansion rather than displacing it.",
+  "abstract": [
+    "Robot density dispersion remains extreme: South Korea exceeds 1,000 robots per 10,000 manufacturing workers while China sits near 470, Germany near 429, and Mexico, India, and most ASEAN economies remain below 70.",
+    "Falling cobot and machine-vision hardware prices are lowering capital barriers for SMEs and enabling quality-tolerance compliance required by global export markets.",
+    "Automation in emerging markets often complements rather than displaces factory employment because productivity gains drive export order expansion and labor reallocation toward higher-value tasks.",
+    "Manufacturing extension centers such as Fraunhofer, NIST MEP, and Taiwan ITRI are critical intermediaries that reduce information asymmetries and accelerate technology absorption among small and medium suppliers."
+  ],
+  "jel": [
+    {
+      "code": "O33",
+      "label": "Technological Change: Choices and Consequences; Diffusion Processes"
+    },
+    {
+      "code": "L60",
+      "label": "Industry Studies: Manufacturing: General"
+    },
+    {
+      "code": "D24",
+      "label": "Production; Cost; Capital; Capital, Total Factor, and Multifactor Productivity; Capacity"
+    }
+  ],
+  "method": "Cross-country industrial-automation synthesis combining IFR World Robotics density data, UNIDO Industry 4.0 readiness surveys, and SME technology-extension case evidence.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-26",
+  "updated": "2026-12-26",
+  "readingTime": 10,
+  "charts": true,
+  "topics": [
+    "Technology Diffusion Economics",
+    "Industrial Development",
+    "Productivity Growth",
+    "Manufacturing"
+  ],
+  "keywords": [
+    "advanced manufacturing",
+    "industrial robotics",
+    "Industry 4.0",
+    "CNC machining",
+    "additive manufacturing",
+    "SME upgrading"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "robot-density-dispersion",
+      "label": "Robot Density Dispersion"
+    },
+    {
+      "id": "hardware-cost-decline",
+      "label": "Hardware Cost Decline"
+    },
+    {
+      "id": "employment-complementarity",
+      "label": "Employment Complementarity"
+    },
+    {
+      "id": "extension-centers",
+      "label": "Extension Centers"
+    },
+    {
+      "id": "policy-implications",
+      "label": "Policy Implications"
+    }
+  ],
+  "highlights": [
+    {
+      "kicker": "Robot Density Frontier",
+      "value": "1,000+",
+      "unit": "robots per 10,000 manufacturing workers",
+      "label": "South Korea leads global robot density"
+    },
+    {
+      "kicker": "Emerging-Market Gap",
+      "value": "<70",
+      "unit": "robots per 10,000 manufacturing workers",
+      "label": "Mexico, India, and most ASEAN economies trail frontier adopters"
+    },
+    {
+      "kicker": "CNC Precision Threshold",
+      "value": "±5 microns",
+      "unit": "tolerance",
+      "label": "Entry-level CNC capability now accessible to SME suppliers"
+    },
+    {
+      "kicker": "Extension Center Reach",
+      "value": "Thousands",
+      "unit": "SME clients annually",
+      "label": "Fraunhofer, NIST MEP, and ITRI support technology absorption"
+    }
+  ],
+  "number": "2026-661",
+  "themeColor": "#1E3A5F"
+}

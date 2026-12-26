@@ -1,0 +1,95 @@
+{
+  "title": "AI-Enabled Industrialization in Developing Economies",
+  "subtitle": "Predictive maintenance, computer-vision QA, frugal factory copilots, and overcoming skill bottlenecks",
+  "dek": "This report analyzes how low-cost industrial AI—machine vision, predictive maintenance, digital twins, and multilingual shop-floor copilots—enables developing-economy factories to meet global export standards without waiting for greenfield lights-out plants. Drawing on UNIDO and WEF Lighthouse benchmarks, SME computer-vision trials, and emerging-market workforce evidence, it shows that retrofitting brownfield equipment with edge AI delivers faster returns than capital-intensive automation. The central finding is that frugal AI complements existing labor rather than displacing it, allowing firms to climb quality ladders while overcoming chronic skill bottlenecks.",
+  "abstract": [
+    "Edge-camera computer-vision quality assurance deployed on brownfield production lines reduced scrap and rework rates by 20 percent to 40 percent across SME trials in Southeast Asia and East Africa, with payback periods typically under twelve months.",
+    "Vibration and acoustic predictive maintenance on legacy motors and compressors cut unplanned downtime by 30 percent to 50 percent, allowing developing-economy plants to approach the delivery reliability required by global buyers.",
+    "Multilingual voice-enabled shop-floor copilots guided junior technicians through CNC and PLC troubleshooting, compressing onboarding time by roughly one-third and mitigating skilled-labor shortages without immediate headcount expansion.",
+    "Retrofit-first AI strategies delivered higher return on invested capital than greenfield automation in capital-constrained settings, because they preserve existing machine assets while adding sensing, edge inference, and production visibility layers.",
+    "Shared industrial-data sandboxes and multilingual copilot models address data-scarcity and language fragmentation, two structural barriers that otherwise prevent small manufacturers from adopting industrial AI at scale."
+  ],
+  "jel": [
+    {
+      "code": "O33",
+      "label": "Technological Change: Choices and Consequences; Diffusion Processes"
+    },
+    {
+      "code": "O14",
+      "label": "Industrialization; Manufacturing and Service Industries; Choice of Technology"
+    },
+    {
+      "code": "L60",
+      "label": "Industry Studies: Manufacturing: General"
+    }
+  ],
+  "method": "Applied industrial-AI synthesis combining UNIDO/WEF Lighthouse Factory benchmarks, SME computer-vision defect-reduction trials, and emerging-market workforce-complementarity evidence.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-26",
+  "updated": "2026-12-26",
+  "readingTime": 10,
+  "charts": true,
+  "topics": [
+    "AI Development Economics",
+    "AI Diffusion Economics",
+    "Industrial Development",
+    "Emerging Markets"
+  ],
+  "keywords": [
+    "AI industrialization",
+    "predictive maintenance",
+    "computer vision QA",
+    "shop-floor copilots",
+    "developing economies",
+    "smart factories"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "computer-vision-qa",
+      "label": "Computer-Vision Quality Assurance"
+    },
+    {
+      "id": "predictive-maintenance",
+      "label": "Predictive Maintenance on Legacy Assets"
+    },
+    {
+      "id": "shop-floor-copilots",
+      "label": "Multilingual Shop-Floor Copilots"
+    },
+    {
+      "id": "brownfield-retrofit",
+      "label": "Brownfield Retrofit versus Greenfield Automation"
+    },
+    {
+      "id": "data-sandboxes-policy",
+      "label": "Data Sandboxes and Policy Implications"
+    }
+  ],
+  "highlights": [
+    {
+      "kicker": "Scrap reduction",
+      "value": "20–40%",
+      "unit": "percent",
+      "label": "Computer-vision QA cuts scrap and rework on brownfield lines"
+    },
+    {
+      "kicker": "Downtime reduction",
+      "value": "30–50%",
+      "unit": "percent",
+      "label": "Vibration and acoustic predictive maintenance cuts unplanned downtime"
+    },
+    {
+      "kicker": "Onboarding acceleration",
+      "value": "~33%",
+      "unit": "percent",
+      "label": "Voice copilots compress junior technician onboarding time"
+    }
+  ],
+  "number": "2026-666",
+  "themeColor": "#1F3A3D"
+}
