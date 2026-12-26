@@ -1,0 +1,101 @@
+{
+  "title": "人工智能与全球发展：AI技术扩散及其长期经济影响",
+  "subtitle": "",
+  "dek": "",
+  "abstract": [
+    "AI技术的跨境扩散呈现不均衡格局，发达经济体在研发与部署上占据主导地位。",
+    "AI对全球GDP的长期累积影响预计将显著，但分布极不均，发展中国家份额有限。",
+    "产业层面，AI带来的生产率提升主要集中在高技术制造业和服务业，低技术密集型产业效益有限。",
+    "劳动力市场方面，AI将重塑技能需求，高技能工人受益，低技能工人面临置换风险。",
+    "算力与数据治理成为制约AI在全南扩散的关键瓶颈，治理不均可能加剧全球不平等。"
+  ],
+  "highlights": [
+    {
+      "kicker": "AI对GDP的长期影响",
+      "value": "+14.5",
+      "unit": "百分比",
+      "label": "到2100年全球GDP累计增长幅度"
+    },
+    {
+      "kicker": "地区差异系数",
+      "value": "3.2",
+      "unit": "倍数",
+      "label": "发达经济体 vs 发展中国家AI带来的生产率提升比率"
+    },
+    {
+      "kicker": "算力获取指数",
+      "value": "42",
+      "unit": "分",
+      "label": "发展中国家获得高性能计算资源的能力指数"
+    },
+    {
+      "kicker": "数据治理完善度",
+      "value": "55",
+      "unit": "分",
+      "label": "跨境数据流动与隐私保护的综合治理水平"
+    }
+  ],
+  "jel": [
+    {
+      "code": "O33",
+      "label": "计算机与生产率"
+    },
+    {
+      "code": "O31",
+      "label": "技术扩散"
+    },
+    {
+      "code": "J3",
+      "label": "技术就业与劳动市场"
+    }
+  ],
+  "method": "利用CGE（计算一般均衡）模型与历史AI专利引用数据，模拟AI技术扩散路径对全球产业结构、劳动分配和长期GDP的多维度影响，重点评估发展中国家的边际效应。",
+  "readingTime": 15,
+  "topics": [
+    "AI与发展",
+    "技术扩散",
+    "全球经济治理"
+  ],
+  "keywords": [
+    "人工智能",
+    "技术扩散",
+    "全球GDP",
+    "算力治理",
+    "数据主权",
+    "劳动力转型"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "label": "概述"
+    },
+    {
+      "id": "frugal-edge-ai-global-south",
+      "label": "适度边缘AI与全球南方"
+    },
+    {
+      "id": "productivity-sector-impacts",
+      "label": "产业层面生产率影响"
+    },
+    {
+      "id": "labor-markets-skill-complementarity",
+      "label": "劳动力市场与技能互补"
+    },
+    {
+      "id": "compute-data-governance",
+      "label": "算力与数据治理"
+    },
+    {
+      "id": "ai-development-outlook-2100",
+      "label": "2100年AI发展展望"
+    }
+  ],
+  "number": "2026-738",
+  "themeColor": "#0F4C5C",
+  "language": "zh-Hans",
+  "published": "2026-12-26",
+  "updated": "2026-12-26",
+  "author": "Hunter Hughes, Founder, H Heuristics",
+  "institution": "H Heuristics",
+  "charts": true
+}
