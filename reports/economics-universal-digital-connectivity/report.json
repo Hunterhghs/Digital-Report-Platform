@@ -1,0 +1,100 @@
+{
+  "title": "The Economics of Universal Digital Connectivity",
+  "subtitle": "Closing the usage gap, device affordability, LEO satellite backhaul, spectrum policy, and GDP multipliers",
+  "dek": "Despite shrinking coverage gaps, roughly 2.6 billion people remain offline primarily because of affordability and digital skills rather than lack of network signal. This report quantifies the usage gap, device costs, spectrum reform, LEO backhaul, and the broadband GDP multiplier to show how universal meaningful connectivity can be financed and delivered.",
+  "abstract": [
+    "Coverage is no longer the binding constraint: ITU data indicate that only about 4% to 5% of the global population lacks any mobile network signal, while roughly 3 billion people live within reach of 4G but do not use the internet.",
+    "Device affordability is the primary demand-side barrier: entry-level smartphones cost more than 40% of monthly income for the poorest quintile in Sub-Saharan Africa, and regressive import duties and excise taxes further inflate handset prices.",
+    "Broadband penetration carries a measurable macroeconomic return: ITU Broadband Commission estimates associate each 10-percentage-point increase in broadband penetration with roughly 1.5% to 2.0% higher GDP growth in developing economies.",
+    "LEO satellite backhaul and open-access fiber can lower rural delivery costs, but spectrum policy, spectrum refarming, and wholesale access regimes determine whether these technologies reach schools, clinics, and households at scale."
+  ],
+  "jel": [
+    {
+      "code": "L96",
+      "label": "Telecommunications"
+    },
+    {
+      "code": "O33",
+      "label": "Technological Change: Choices and Consequences; Diffusion Processes"
+    },
+    {
+      "code": "O18",
+      "label": "Urban, Rural, Regional, and Transportation Analysis; Housing; Infrastructure"
+    }
+  ],
+  "method": "Connectivity-economics synthesis combining ITU Measuring Digital Development datasets, GSMA Mobile Connectivity Index usage-gap decompositions, and broadband GDP-elasticity studies.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-26",
+  "updated": "2026-12-26",
+  "readingTime": 10,
+  "charts": true,
+  "topics": [
+    "Digital Infrastructure Economics",
+    "Essential Access Economics",
+    "Digital Development Economics",
+    "Universal Basic Infrastructure"
+  ],
+  "keywords": [
+    "universal digital connectivity",
+    "usage gap",
+    "broadband economics",
+    "LEO satellites",
+    "smartphone affordability",
+    "spectrum policy"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "usage-gap",
+      "label": "The Usage Gap and Coverage Paradox"
+    },
+    {
+      "id": "affordability",
+      "label": "Device Affordability and Demand-Side Barriers"
+    },
+    {
+      "id": "spectrum",
+      "label": "Spectrum Policy and Infrastructure Sharing"
+    },
+    {
+      "id": "leo-satellite",
+      "label": "LEO Satellite Backhaul and Remote Connectivity"
+    },
+    {
+      "id": "gdp-multipliers",
+      "label": "GDP Multipliers and Universal Access Finance"
+    }
+  ],
+  "highlights": [
+    {
+      "kicker": "Coverage gap",
+      "value": "4-5%",
+      "unit": "of global population",
+      "label": "remains without any mobile network signal"
+    },
+    {
+      "kicker": "Usage gap",
+      "value": "3 billion",
+      "unit": "people",
+      "label": "live under 4G signal but remain offline"
+    },
+    {
+      "kicker": "Handset cost",
+      "value": ">40%",
+      "unit": "of monthly income",
+      "label": "entry-level smartphone for poorest Sub-Saharan African quintile"
+    },
+    {
+      "kicker": "Broadband GDP lift",
+      "value": "1.5-2.0%",
+      "unit": "per 10-point penetration gain",
+      "label": "estimated growth effect in developing economies"
+    }
+  ],
+  "number": "2026-671",
+  "themeColor": "#1E3A5F"
+}

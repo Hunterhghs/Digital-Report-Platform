@@ -1,0 +1,101 @@
+{
+  "title": "The Economics of Smart Cities in Emerging Economies",
+  "subtitle": "Frugal urban telemetry, digital property cadastres, adaptive traffic control, and avoiding vendor lock-in",
+  "dek": "This report distinguishes high-return frugal digital-governance upgrades for emerging-market cities from capital-intensive greenfield smart-city showcase projects. It synthesizes evidence from municipal telemetry, digital cadastres, adaptive traffic control, and open-API procurement to show where limited public budgets generate the fastest urban paybacks.",
+  "abstract": [
+    "Brownfield frugal interventions such as LED streetlight retrofits and satellite-assisted property cadastres typically recover municipal costs within two to four years, whereas greenfield smart-city showcases often require ten to fifteen years and frequently stall before full occupancy.",
+    "Digital property-tax registries built with drone and satellite imagery have doubled billed municipal revenues in Freetown, Kigali, and Kampala by formalizing previously unmapped parcels without costly ground surveys.",
+    "Adaptive traffic signals and digital transit ticketing reduce peak-hour delay by 15 to 25 percent while cutting fare evasion and cash-handling losses, producing benefit-cost ratios above 2.0 in several mid-size emerging-market cities.",
+    "Open-API procurement and non-proprietary data standards reduce long-term vendor lock-in, lower maintenance costs by 20 to 35 percent, and preserve municipal bargaining power over telemetry and sensor networks.",
+    "Municipal finance constraints make payback period and fiscal risk more important than technological novelty; frugal smart upgrades that leverage existing roads, poles, and utility rights-of-way deliver higher social returns per dollar than purpose-built greenfield districts."
+  ],
+  "jel": [
+    {
+      "code": "O18",
+      "label": "Urban, Rural, Regional, and Transportation Analysis; Housing; Infrastructure"
+    },
+    {
+      "code": "H71",
+      "label": "State and Local Taxation, Subsidies, and Revenue"
+    },
+    {
+      "code": "O33",
+      "label": "Technological Change: Choices and Consequences; Diffusion Processes"
+    }
+  ],
+  "method": "Municipal-tech ROI synthesis combining India Smart Cities Mission evaluations, satellite/GIS property-tax cadastre case studies, and urban IoT transit/utility benchmarks.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-26",
+  "updated": "2026-12-26",
+  "readingTime": 10,
+  "charts": true,
+  "topics": [
+    "Digital Infrastructure Economics",
+    "Urban Economics",
+    "Digital Development Economics",
+    "Emerging Markets"
+  ],
+  "keywords": [
+    "smart cities",
+    "emerging economies",
+    "digital cadastre",
+    "urban telemetry",
+    "open standards",
+    "municipal finance"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "greenfield-versus-brownfield",
+      "label": "Greenfield Showcases versus Brownfield Retrofits"
+    },
+    {
+      "id": "digital-cadastre",
+      "label": "Digital Property Cadastres and Municipal Revenue"
+    },
+    {
+      "id": "urban-telemetry",
+      "label": "Urban Telemetry, Traffic, and Transit"
+    },
+    {
+      "id": "vendor-lock-in",
+      "label": "Open Standards and Vendor Lock-in"
+    },
+    {
+      "id": "municipal-finance",
+      "label": "Municipal Finance and Implementation Pathways"
+    }
+  ],
+  "highlights": [
+    {
+      "kicker": "Revenue impact",
+      "value": "2.0x",
+      "unit": "billed municipal revenue",
+      "label": "Digital cadastre revenue multiplier"
+    },
+    {
+      "kicker": "Energy savings",
+      "value": "50-60%",
+      "unit": "municipal power bills",
+      "label": "LED streetlight retrofit reduction"
+    },
+    {
+      "kicker": "Delay reduction",
+      "value": "15-25%",
+      "unit": "peak-hour delay",
+      "label": "Adaptive traffic signal impact"
+    },
+    {
+      "kicker": "Maintenance savings",
+      "value": "20-35%",
+      "unit": "long-term maintenance costs",
+      "label": "Open-API procurement benefit"
+    }
+  ],
+  "number": "2026-674",
+  "themeColor": "#1F3A3D"
+}

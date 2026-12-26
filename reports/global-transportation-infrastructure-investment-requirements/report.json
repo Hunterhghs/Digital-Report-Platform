@@ -1,0 +1,102 @@
+{
+  "title": "Global Transportation Infrastructure Investment Requirements",
+  "subtitle": "Rural all-weather roads, electrified freight rail, urban mass transit, and decarbonized mobility corridors",
+  "dek": "This report quantifies global capital requirements for roads, rail, urban transit, and ports through 2050, estimating cumulative investment needs between $15 trillion and $25 trillion. It compares the productivity returns of multimodal mobility networks against single-mode road expansion, emphasizing rural access, freight rail electrification, and urban transit capital efficiency.",
+  "abstract": [
+    "Cumulative global transportation infrastructure investment through 2050 is estimated at $15 trillion to $25 trillion, with roads absorbing 40-50 percent of total capital requirements.",
+    "Approximately 1 billion rural residents remain more than 2 kilometers from an all-weather road, requiring $1.2 trillion to $1.8 trillion in rural road construction and upgrading to close the Rural Access Index gap.",
+    "Bus Rapid Transit systems costing $5 million to $15 million per kilometer deliver 60-80 percent of metro person-throughput at 5-15 percent of the capital cost, making BRT the dominant mass-transit solution for emerging megacities.",
+    "Electrified freight rail corridors can reduce logistics costs by 15-25 percent and cut diesel import dependence, while every $1 billion in road maintenance prevents approximately $4 billion in future reconstruction costs.",
+    "Congestion pricing and transit-oriented land-value capture can finance 20-30 percent of urban transit capital costs while reducing vehicle kilometers traveled by 10-15 percent in dense metropolitan areas.",
+    "Multimodal mobility networks generate 1.5-2.0 times the productivity returns of road-only investment strategies when measured by GDP per capita growth and trade cost reduction."
+  ],
+  "jel": [
+    {
+      "code": "R41",
+      "label": "Transportation: Demand, Supply, and Congestion; Travel Time; Safety and Accidents; Transportation Noise"
+    },
+    {
+      "code": "H54",
+      "label": "Infrastructures; Other Public Investment and Capital Stock"
+    },
+    {
+      "code": "O18",
+      "label": "Urban, Rural, Regional, and Transportation Analysis; Housing; Infrastructure"
+    }
+  ],
+  "method": "Transport capital-budgeting synthesis combining ITF/OECD Transport Outlook, World Bank Rural Access Index (RAI), and urban BRT/metro cost-per-km benchmarks.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-26",
+  "updated": "2026-12-26",
+  "readingTime": 11,
+  "charts": true,
+  "topics": [
+    "Infrastructure Finance",
+    "Urban Economics",
+    "Trade & Logistics",
+    "Clean Transition Economics"
+  ],
+  "keywords": [
+    "transportation infrastructure",
+    "Rural Access Index",
+    "freight rail",
+    "BRT",
+    "urban mass transit",
+    "mobility investment"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "rural-roads",
+      "label": "Rural All-Weather Roads"
+    },
+    {
+      "id": "freight-rail",
+      "label": "Electrified Freight Rail"
+    },
+    {
+      "id": "urban-transit",
+      "label": "Urban Mass Transit"
+    },
+    {
+      "id": "ports-corridors",
+      "label": "Ports and Decarbonized Corridors"
+    },
+    {
+      "id": "finance-governance",
+      "label": "Finance and Governance"
+    }
+  ],
+  "highlights": [
+    {
+      "kicker": "Cumulative Investment Need",
+      "value": "$15T–$25T",
+      "unit": "USD through 2050",
+      "label": "Global transportation infrastructure capital requirements"
+    },
+    {
+      "kicker": "Rural Access Gap",
+      "value": "1 billion",
+      "unit": "people >2 km from all-weather road",
+      "label": "World Bank Rural Access Index unserved population"
+    },
+    {
+      "kicker": "BRT Capital Efficiency",
+      "value": "$5M–$15M",
+      "unit": "per km vs. $100M–$300M+ for metro",
+      "label": "Bus Rapid Transit cost per kilometer"
+    },
+    {
+      "kicker": "Maintenance ROI",
+      "value": "1:4",
+      "unit": "maintenance dollar to avoided reconstruction dollar",
+      "label": "Road maintenance cost-benefit ratio"
+    }
+  ],
+  "number": "2026-672",
+  "themeColor": "#2B3A42"
+}

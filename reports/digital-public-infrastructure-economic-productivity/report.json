@@ -1,0 +1,101 @@
+{
+  "title": "Digital Public Infrastructure and Economic Productivity",
+  "subtitle": "Interoperable digital identity, fast payment rails, consent-based data exchange, and transaction-cost collapse",
+  "dek": "Open, interoperable Digital Public Infrastructure lowers e-KYC costs from roughly $15 to under $0.15 per account, accelerates SME formalization, and reduces transaction costs across the economy. Cross-country evidence from India Stack, Brazil Pix, and Estonia X-Road indicates that DPI can drive 20%-33% faster financial inclusion and generate 1%-1.5% GDP uplift while cutting fiscal leakage in social transfers by approximately 1%-2% of GDP.",
+  "abstract": [
+    "Interoperable digital identity reduces e-KYC costs from approximately $15 to under $0.15 per account, collapsing onboarding barriers for individuals and microenterprises.",
+    "Fast payment rails such as India's UPI and Brazil's Pix drive real-time, low-cost transactions, with UPI processing over 130 billion transactions annually and Pix reaching more than 150 million users.",
+    "Consent-based data exchange frameworks, including Estonia's X-Road and India's Account Aggregator architecture, enable secure data portability that reduces information asymmetry and lowers credit intermediation costs.",
+    "UNDP and Dalberg estimates indicate DPI accelerates financial inclusion by 20%-33% and delivers 1%-1.5% GDP uplift, while direct benefit transfer leakage reductions save approximately 1%-2% of GDP annually."
+  ],
+  "jel": [
+    {
+      "code": "L86",
+      "label": "Information and Internet Services; Computer Software"
+    },
+    {
+      "code": "O33",
+      "label": "Technological Change: Choices and Consequences; Diffusion Processes"
+    },
+    {
+      "code": "H54",
+      "label": "Infrastructures; Other Public Investment and Capital Stock"
+    }
+  ],
+  "method": "Cross-country DPI productivity synthesis combining World Bank/UNDP DPI impact evaluations, India Stack/UPI, Brazil Pix, Estonia X-Road, and transaction-cost accounting.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-26",
+  "updated": "2026-12-26",
+  "readingTime": 10,
+  "charts": true,
+  "topics": [
+    "Digital Infrastructure Economics",
+    "Digital Finance Economics",
+    "Digital Development Economics",
+    "Productivity Growth"
+  ],
+  "keywords": [
+    "Digital Public Infrastructure",
+    "DPI",
+    "digital identity",
+    "UPI",
+    "Pix",
+    "X-Road",
+    "transaction costs"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "identity-layer",
+      "label": "The Identity Layer"
+    },
+    {
+      "id": "payment-rails",
+      "label": "Payment Rails and Settlement"
+    },
+    {
+      "id": "data-exchange",
+      "label": "Consent-Based Data Exchange"
+    },
+    {
+      "id": "fiscal-productivity",
+      "label": "Fiscal Leakage and Productivity"
+    },
+    {
+      "id": "governance-outlook",
+      "label": "Governance and Outlook"
+    }
+  ],
+  "highlights": [
+    {
+      "kicker": "e-KYC cost reduction",
+      "value": "99",
+      "unit": "percent",
+      "label": "Drop in digital identity onboarding cost from approximately $15 to under $0.15 per account"
+    },
+    {
+      "kicker": "Financial inclusion acceleration",
+      "value": "20-33",
+      "unit": "percent",
+      "label": "Faster financial inclusion attributed to DPI adoption in UNDP and Dalberg estimates"
+    },
+    {
+      "kicker": "GDP uplift",
+      "value": "1-1.5",
+      "unit": "percent",
+      "label": "Economy-wide GDP uplift associated with mature DPI deployment"
+    },
+    {
+      "kicker": "Fiscal leakage savings",
+      "value": "1-2",
+      "unit": "percent of GDP",
+      "label": "Annual savings from reduced leakage in social transfer payments"
+    }
+  ],
+  "number": "2026-675",
+  "themeColor": "#1B2A4A"
+}
