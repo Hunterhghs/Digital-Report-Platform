@@ -1,0 +1,100 @@
+{
+  "title": "Electricity Access and the Future of Human Productivity",
+  "subtitle": "From kilowatt-hours to output per worker: mechanization, digital tools, cooling, and cognitive bandwidth",
+  "dek": "Reliable electricity is not merely a household convenience; it is a foundational input to modern labor productivity. This report traces the causal chain from kilowatt-hours to output per worker, documenting how electrification expands female employment, extends productive hours, powers digital tools, and enables thermal comfort that preserves cognitive bandwidth.",
+  "abstract": [
+    "Electrification exhibits a strong empirical threshold: no high-income economy operates below approximately 1,500 kilowatt-hours per capita annually, while output per worker rises steeply once reliable grid access is established.",
+    "Quasi-experimental evidence from South Africa, Brazil, India, Vietnam, and Kenya demonstrates that electricity access raises female labor-force participation, increases SME productivity by 15 to 30 percent, and reduces sales losses from outages equivalent to 4 to 8 percent of revenue.",
+    "The productivity gains extend beyond the firm to schools, health clinics, and households, where reliable power improves educational outcomes, preserves vaccine cold chains, and frees cognitive bandwidth otherwise consumed by energy scarcity.",
+    "Policy must bundle Tier-4 reliable power with productive-use appliance financing and technical training, because access without end-use equipment and skills fails to translate kilowatt-hours into higher wages and GDP per capita."
+  ],
+  "jel": [
+    {
+      "code": "J24",
+      "label": "Human Capital; Skills; Occupational Choice; Labor Productivity"
+    },
+    {
+      "code": "Q43",
+      "label": "Energy and the Macroeconomy"
+    },
+    {
+      "code": "O12",
+      "label": "Microeconomic Analyses of Economic Development"
+    }
+  ],
+  "method": "This report synthesizes microeconometric evidence from World Bank Enterprise Surveys, quasi-experimental electrification studies including Dinkelman (American Economic Review), Rud, and Lipscomb, Mobarak and Barham (American Economic Journal: Applied Economics), ILOSTAT labor-productivity series, and International Energy Agency productive-use appliance research to estimate the causal relationship between electricity access and output per worker.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-25",
+  "updated": "2026-12-25",
+  "readingTime": 13,
+  "charts": true,
+  "topics": [
+    "Electricity Access",
+    "Human Productivity",
+    "Energy Access Economics",
+    "Labor Economics"
+  ],
+  "keywords": [
+    "electricity access",
+    "human productivity",
+    "output per worker",
+    "productive use appliances",
+    "female labor supply",
+    "energy-productivity elasticity"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "energy-productivity-law",
+      "label": "The Empirical Law of Electricity & Productivity: Why No High-Productivity Economy Is Energy-Poor"
+    },
+    {
+      "id": "four-micro-channels",
+      "label": "Four Microeconomic Channels: Power Tools, Extended Study/Work Hours, Digital Access & Thermal Comfort"
+    },
+    {
+      "id": "case-studies",
+      "label": "Econometric Evidence: South Africa Female Employment, Brazil Hydro Expansion, Vietnam, India & Kenya"
+    },
+    {
+      "id": "spillovers",
+      "label": "Multi-Order Micro-Enterprise, School-Performance, Healthcare-Uptime & AI-Readiness Spillovers"
+    },
+    {
+      "id": "policy",
+      "label": "Bundling Reliable Tier-4 Power with Productive-Use Appliance Financing & Technical Training"
+    }
+  ],
+  "highlights": [
+    {
+      "kicker": "Female Employment Impact",
+      "value": "9",
+      "unit": "percentage points",
+      "label": "Rural electrification in South Africa raised female employment by approximately nine percentage points, per Dinkelman (AER)."
+    },
+    {
+      "kicker": "SME Productivity Boost",
+      "value": "15-30",
+      "unit": "percent",
+      "label": "Reliable power boosts small and medium enterprise productivity by fifteen to thirty percent, according to World Bank Enterprise Surveys."
+    },
+    {
+      "kicker": "Outage Cost",
+      "value": "4-8",
+      "unit": "percent of sales",
+      "label": "Power outages cost firms between four and eight percent of annual sales, eroding competitiveness in energy-constrained markets."
+    },
+    {
+      "kicker": "High-Income Energy Threshold",
+      "value": "1,500",
+      "unit": "kWh per capita",
+      "label": "No country achieves more than $15,000 GDP per capita while consuming fewer than approximately 1,500 kilowatt-hours per capita annually."
+    }
+  ],
+  "number": "2026-523",
+  "themeColor": "#0F4C5C"
+}

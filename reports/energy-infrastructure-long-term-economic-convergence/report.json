@@ -1,0 +1,100 @@
+{
+  "title": "Energy Infrastructure and Long-Term Economic Convergence",
+  "subtitle": "High-voltage transmission, cross-border power pools, and industrial-grade grid reliability",
+  "dek": "This report demonstrates that modern electricity transmission and cross-border power pools are the primary physical determinants of long-term economic convergence. Without adequate high-voltage infrastructure, renewable generation curtailment and transmission losses prevent lagging regions from catching up to frontier productivity. The analysis quantifies grid benchmarks, industrial spillovers, and policy mechanisms required to close the infrastructure gap.",
+  "abstract": [
+    "Long-term economic convergence requires reliable, low-loss electricity transmission that connects generation to industrial demand centers.",
+    "High-voltage direct current backbones and regional power pools reduce curtailment, lower losses, and enable cross-border arbitrage that equalizes marginal costs.",
+    "Independent transmission concessions, loss reduction programs, and grid-governance reform attract private capital and accelerate convergence in emerging market and developing economies.",
+    "Grid-enhancing technologies and digital substations increase existing corridor capacity without new rights-of-way, compressing the timeline for infrastructure-led catch-up growth."
+  ],
+  "jel": [
+    {
+      "code": "H54",
+      "label": "Infrastructures; Other Public Investment and Capital Stock"
+    },
+    {
+      "code": "L94",
+      "label": "Electric Utilities"
+    },
+    {
+      "code": "O47",
+      "label": "Empirical Studies of Economic Growth; Cross-Country Output Convergence"
+    }
+  ],
+  "method": "This report synthesizes empirical evidence from the IEA Electricity Grids and Secure Energy Transitions outlook, the World Bank Utility Performance and Behavior (UPBEAT) database, IMF infrastructure multiplier models, and regional power-pool assessments. The analysis combines cross-country panel estimates of transmission capital stocks with engineering benchmarks for high-voltage losses, curtailment rates, and utility solvency. Case-study evidence from China, India, Brazil, and Southern Africa is used to validate the causal chain between grid reliability, industrial siting, and long-run output convergence.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-25",
+  "updated": "2026-12-25",
+  "readingTime": 13,
+  "charts": true,
+  "topics": [
+    "Energy Infrastructure",
+    "Economic Convergence",
+    "Transmission Grids",
+    "Clean Economic Convergence"
+  ],
+  "keywords": [
+    "energy infrastructure",
+    "long-term economic convergence",
+    "high-voltage transmission",
+    "cross-border power pools",
+    "grid modernization",
+    "utility solvency"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "transmission-bottleneck",
+      "label": "Why Generation Without Transmission Stalls Convergence: Curtailment, Losses & Reliability"
+    },
+    {
+      "id": "modern-grid-stack",
+      "label": "HVDC Backbones, Grid-Enhancing Technologies, Digital Substations & Regional Power Pools"
+    },
+    {
+      "id": "case-studies",
+      "label": "Grid Benchmarks: China UHVDC, India Green Energy Corridors, Brazil SIN, Southern African Power Pool & Morocco"
+    },
+    {
+      "id": "spillovers",
+      "label": "Multi-Order Industrial-Siting, Data-Center-Readiness, Utility-Credit & FDI Spillovers"
+    },
+    {
+      "id": "policy",
+      "label": "Independent Transmission Concessions, Loss Reduction & Regional Grid Governance"
+    }
+  ],
+  "highlights": [
+    {
+      "kicker": "Grid additions required by 2040",
+      "value": "80 million",
+      "unit": "km",
+      "label": "IEA estimate for new or replacement electricity grids globally to meet clean energy and reliability targets."
+    },
+    {
+      "kicker": "EMDE transmission and distribution losses",
+      "value": "15–25",
+      "unit": "percent",
+      "label": "Average system losses in emerging market and developing economies, compared with under 6 percent in OECD economies."
+    },
+    {
+      "kicker": "Brazil private transmission capex",
+      "value": "30 billion",
+      "unit": "USD",
+      "label": "Private capital attracted through independent transmission concessions and competitive auctions since sector liberalization."
+    },
+    {
+      "kicker": "Cross-border trade share",
+      "value": "3",
+      "unit": "percent",
+      "label": "Current share of cross-border electricity trade in total generation within the Southern African Power Pool, indicating large untapped convergence gains."
+    }
+  ],
+  "number": "2026-520",
+  "themeColor": "#7C2D12"
+}

@@ -1,0 +1,99 @@
+{
+  "title": "The Role of Energy Storage in Global Development",
+  "subtitle": "Sub-$100/kWh LFP packs, sodium-ion batteries, pumped hydro, and 24/7 firm renewable power",
+  "dek": "Energy storage is emerging as the decisive infrastructure for converting intermittent solar and wind into firm, dispatchable electricity. Falling battery costs and diversified chemistries are enabling developing economies to displace diesel generators and defer coal investment. The result is a pathway toward reliable power, improved living standards, and accelerated Clean Economic Convergence.",
+  "abstract": [
+    "Lithium-ion battery pack prices have fallen more than 85 percent since 2010, with Chinese LFP utility-scale systems now approaching or breaching $100 per kilowatt-hour.",
+    "Firm-dispatchable renewable auctions in India and large-scale battery deployments in Chile demonstrate that solar-plus-storage can undercut new coal and diesel peaker generation.",
+    "Sodium-ion batteries, thermal storage, and pumped hydro expand the storage portfolio beyond lithium, reducing critical-mineral exposure and supporting grid resilience in emerging markets."
+  ],
+  "jel": [
+    {
+      "code": "Q42",
+      "label": "Alternative Energy Sources"
+    },
+    {
+      "code": "O33",
+      "label": "Technological Change: Choices and Consequences; Diffusion Processes"
+    },
+    {
+      "code": "L94",
+      "label": "Electric Utilities"
+    }
+  ],
+  "method": "This report synthesizes empirical evidence from the International Energy Agency’s Batteries and Secure Energy Transitions outlook, BloombergNEF annual battery-price surveys, World Bank Energy Storage Partnership project documentation, and Lazard levelized cost of storage benchmarks. It combines cost curves, auction clearing prices, and deployment case studies to assess the macroeconomic and developmental implications of storage at scale.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-25",
+  "updated": "2026-12-25",
+  "readingTime": 13,
+  "charts": true,
+  "topics": [
+    "Energy Storage",
+    "Battery Economics",
+    "Firm Renewables",
+    "Clean Economic Convergence"
+  ],
+  "keywords": [
+    "energy storage economics",
+    "LFP battery deflation",
+    "sodium-ion storage",
+    "pumped hydro",
+    "24/7 firm solar",
+    "global development"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "storage-deflation",
+      "label": "The Battery Cost Collapse: How Sub-$100/kWh LFP Turns Variable Solar Into 24/7 Baseload"
+    },
+    {
+      "id": "storage-portfolio",
+      "label": "Matching Technologies to Needs: LFP, Sodium-Ion, Thermal Storage & Pumped Hydro"
+    },
+    {
+      "id": "case-studies",
+      "label": "Deployment Evidence: India Firm-Dispatchable Auctions, Chile Atacama BESS, South Africa, Morocco & China"
+    },
+    {
+      "id": "spillovers",
+      "label": "Multi-Order Diesel-Displacement, Clinic-Cold-Chain, Industrial-Uptime & Grid-Deferral Spillovers"
+    },
+    {
+      "id": "policy",
+      "label": "Capacity Markets, Ancillary-Service Compensation, Zero-Tariff BESS & Battery Recycling"
+    }
+  ],
+  "highlights": [
+    {
+      "kicker": "Battery Price Deflation",
+      "value": "85",
+      "unit": "percent",
+      "label": "Decline in lithium-ion pack prices since 2010"
+    },
+    {
+      "kicker": "LFP Utility BESS",
+      "value": "100",
+      "unit": "USD/kWh",
+      "label": "Chinese turnkey storage systems approaching this threshold"
+    },
+    {
+      "kicker": "Storage Capacity Need",
+      "value": "1200",
+      "unit": "GW",
+      "label": "Global battery storage required by 2030 per IEA"
+    },
+    {
+      "kicker": "Firm Solar Auctions",
+      "value": "24",
+      "unit": "hours",
+      "label": "Dispatchable renewable delivery in India FDRE tenders"
+    }
+  ],
+  "number": "2026-522",
+  "themeColor": "#8B1E2D"
+}
