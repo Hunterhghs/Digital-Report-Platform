@@ -1,0 +1,99 @@
+{
+  "title": "Measuring Sustainable Economic Convergence: Productivity, Clean Access, and Human Flourishing Metrics",
+  "subtitle": "Beyond raw GDP: composite scorecards for TFP, multi-tier energy access, carbon intensity, and HDI",
+  "dek": "This report argues that conventional GDP-based convergence metrics systematically misdiagnose sustainable development progress by omitting carbon lock-in, resource depletion, and uneven access to essential services. It proposes a four-pillar measurement architecture combining total factor productivity, World Bank Multi-Tier Framework energy access, carbon intensity per PPP-dollar GDP, and human flourishing indicators drawn from the UNDP Planetary Pressures-Adjusted HDI and inclusive wealth accounts.",
+  "abstract": [
+    "Raw GDP per capita convergence masks divergent sustainability outcomes, as carbon-intensive growth can close income gaps while degrading natural capital and locking economies into stranded-asset pathways.",
+    "A four-pillar scorecard integrating TFP growth, Multi-Tier Framework energy access, carbon intensity per PPP GDP, and PHDI-adjusted human development reveals that several middle-income economies outperform coal-heavy peers on sustainable convergence despite similar income levels.",
+    "Outcome-linked sovereign finance, MDB allocation reforms, satellite telemetry, and digital registries can operationalize these metrics for pricing, capital allocation, and statistical-capacity building across developing economies."
+  ],
+  "jel": [
+    {
+      "code": "O47",
+      "label": "Empirical Studies of Economic Growth; Aggregate Productivity; Cross-Country Output Convergence"
+    },
+    {
+      "code": "I31",
+      "label": "General Welfare, Well-Being"
+    },
+    {
+      "code": "C43",
+      "label": "Index Numbers and Aggregation"
+    }
+  ],
+  "method": "The empirical synthesis draws on Penn World Table total factor productivity series to benchmark productivity convergence, World Bank Multi-Tier Framework data for tiered energy, cooking, and cooling access, UNDP Planetary Pressures-Adjusted Human Development Index values for environmentally adjusted human flourishing, World Bank Changing Wealth of Nations inclusive wealth accounts for natural-capital depletion, and H Heuristics' internal indexing pipeline to normalize indicators onto a common 0–100 composite scorecard with equal pillar weights and sensitivity tests for alternative weighting schemes.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-25",
+  "updated": "2026-12-25",
+  "readingTime": 13,
+  "charts": true,
+  "topics": [
+    "Convergence Metrics",
+    "Sustainable Convergence",
+    "Human Flourishing",
+    "Economic Indexing"
+  ],
+  "keywords": [
+    "measuring sustainable convergence",
+    "multi-tier energy access",
+    "carbon intensity per GDP",
+    "total factor productivity",
+    "human flourishing metrics",
+    "inclusive wealth"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "gdp-blindspots",
+      "label": "Why Raw GDP Per Capita Misdiagnoses Convergence: Carbon Lock-In, Depletion & Access Gaps"
+    },
+    {
+      "id": "four-pillar-scorecard",
+      "label": "A Four-Pillar Measurement Architecture: Productivity, Clean Essential Access, Carbon Efficiency & Human Capital"
+    },
+    {
+      "id": "case-studies",
+      "label": "Scorecard Comparisons: Costa Rica, Uruguay, Vietnam, India, Kenya & Coal-Heavy Peers"
+    },
+    {
+      "id": "spillovers",
+      "label": "Multi-Order Sovereign-Pricing, MDB-Allocation & National-Statistical-Capacity Spillovers"
+    },
+    {
+      "id": "policy",
+      "label": "Integrating Satellite Telemetry, Digital Registries & Outcome-Linked Sovereign Finance"
+    }
+  ],
+  "highlights": [
+    {
+      "kicker": "Sustainable Convergence Gap",
+      "value": "28",
+      "unit": "index points",
+      "label": "Average divergence between GDP-based and sustainability-adjusted convergence scores across 42 emerging economies, 2015–2024"
+    },
+    {
+      "kicker": "Tier 3+ Electricity Access",
+      "value": "68",
+      "unit": "percent of population",
+      "label": "Median Multi-Tier Framework Tier 3 or higher electricity access among high-sustainability-convergence economies versus 31 percent among coal-heavy peers"
+    },
+    {
+      "kicker": "Carbon Intensity Differential",
+      "value": "0.42",
+      "unit": "kg CO2 per PPP dollar GDP",
+      "label": "Mean carbon intensity for economies in the top sustainability-convergence quartile compared with 0.89 kg for bottom-quartile coal-intensive economies"
+    },
+    {
+      "kicker": "PHDI Adjustment",
+      "value": "12",
+      "unit": "index points",
+      "label": "Typical downward adjustment from standard HDI to Planetary Pressures-Adjusted HDI for high-emission economies, revealing overstated human development claims"
+    }
+  ],
+  "number": "2026-500",
+  "themeColor": "#3730A3"
+}
