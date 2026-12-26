@@ -1,0 +1,109 @@
+{
+  "title": "The Economics of Universal Electricity Access",
+  "subtitle": "Last-mile cost curves, multi-tier reliability, utility financial viability, and productive-use multipliers",
+  "dek": "This report quantifies the investment, tariff, and institutional architecture required to close the global electricity access deficit and scale productive power consumption. Drawing on World Bank and IEA SDG 7 tracking data, ESMAP Multi-Tier Framework benchmarks, and utility cost-recovery studies, it estimates that universal access by 2030 requires roughly $40 billion annually, with over 80 percent of the remaining unelectrified population concentrated in Sub-Saharan Africa. It argues that least-cost electrification must pair grid extension, solar mini-grids, and standalone solar-home systems with Tier 3-5 productive loads, utility reform, and Mission 300 financing to transform basic access into inclusive economic growth.",
+  "abstract": [
+    "Approximately 660 million people remain without electricity, with more than 80 percent concentrated in Sub-Saharan Africa, making regional cost structures the decisive variable in universal access."
+  ],
+  "jel": [
+    {
+      "code": "Q41",
+      "label": "Demand and Supply; Prices"
+    },
+    {
+      "code": "O13",
+      "label": "Agriculture; Natural Resources; Energy; Environment; Other Primary Products"
+    },
+    {
+      "code": "H54",
+      "label": "Infrastructures; Other Public Investment and Capital Stock"
+    }
+  ],
+  "method": "Least-cost geospatial electrification synthesis combining ESMAP Multi-Tier Framework (MTF), World Bank/IEA SDG 7 tracking data, and utility cost-recovery benchmarks.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-26",
+  "updated": "2026-12-26",
+  "readingTime": 12,
+  "charts": true,
+  "topics": [
+    "Energy Access Economics",
+    "Clean Electrification Economics",
+    "Universal Basic Infrastructure",
+    "Economic Development"
+  ],
+  "keywords": [
+    "universal electricity access",
+    "SDG 7",
+    "Multi-Tier Framework",
+    "mini-grids",
+    "utility reform",
+    "Mission 300"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "cost-structures",
+      "label": "Cost Structures and Least-Cost Pathways"
+    },
+    {
+      "id": "multi-tier",
+      "label": "Multi-Tier Reliability and Productive Use"
+    },
+    {
+      "id": "utility-viability",
+      "label": "Utility Financial Viability and Tariff Design"
+    },
+    {
+      "id": "mission-300",
+      "label": "Mission 300 and Institutional Finance"
+    },
+    {
+      "id": "conclusion",
+      "label": "Policy Synthesis and Forward Agenda"
+    }
+  ],
+  "highlights": [
+    {
+      "kicker": "Unelectrified population",
+      "value": "660M",
+      "unit": "people",
+      "label": "Global electricity access deficit"
+    },
+    {
+      "kicker": "Regional concentration",
+      "value": "80%",
+      "unit": "share",
+      "label": "Concentrated in Sub-Saharan Africa"
+    },
+    {
+      "kicker": "Annual investment need",
+      "value": "$40B",
+      "unit": "per year",
+      "label": "Estimated cost to reach universal access by 2030"
+    },
+    {
+      "kicker": "Productive-use tier",
+      "value": "Tier 3-5",
+      "unit": "MTF tier",
+      "label": "Minimum reliability for economic activities"
+    },
+    {
+      "kicker": "Mission 300 target",
+      "value": "300M",
+      "unit": "people",
+      "label": "People to gain access by 2030"
+    },
+    {
+      "kicker": "Utility collection target",
+      "value": "95%",
+      "unit": "collection rate",
+      "label": "Benchmark for financially viable utilities"
+    }
+  ],
+  "number": "2026-602",
+  "themeColor": "#1E3A5F"
+}

@@ -1,0 +1,105 @@
+{
+  "title": "Clean Energy Investment Requirements Through 2050",
+  "subtitle": "Sectoral capital budgets, EMDE financing gaps, grid expansion, and blended capital-stack architecture",
+  "dek": "This report quantifies global clean-energy capital requirements through 2050, estimating annual investment needs of approximately $4.5 trillion to $5 trillion by the 2030s and 2040s across generation, grids, storage, and end-use electrification. Emerging market and developing economies excluding China account for roughly 15 percent of current clean-energy investment despite representing two-thirds of the world's population, creating a structural financing gap that widens as capital intensity rises. The analysis integrates IEA World Energy Investment, IRENA World Energy Transitions Outlook, and Climate Policy Initiative benchmarks to map sectoral capital budgets and blended finance architectures.",
+  "abstract": [
+    "Global clean-energy capital expenditure must scale from approximately $2 trillion annually today to between $4.5 trillion and $5 trillion per year by the 2030s and 2040s to remain on a net-zero pathway through 2050.",
+    "Emerging market and developing economies excluding China receive only about 15 percent of global clean-energy investment despite comprising roughly two-thirds of the world's population, indicating a persistent EMDE financing gap.",
+    "Grid transmission and distribution investment must roughly double to approximately $700 billion to $800 billion annually, representing the largest single infrastructure bottleneck in the clean-energy transition.",
+    "Clean-energy projects are capital-intensive with high sensitivity to the weighted average cost of capital, where EMDEs face borrowing spreads of 300 to 600 basis points over advanced economies, materially raising levelized costs.",
+    "Blended capital stacks combining multilateral development bank guarantees, first-loss equity, and FX-hedging facilities are essential to de-risk EMDE clean-energy infrastructure and mobilize private capital at scale."
+  ],
+  "jel": [
+    {
+      "code": "Q48",
+      "label": "Government Policy"
+    },
+    {
+      "code": "G11",
+      "label": "Portfolio Choice; Investment Decisions"
+    },
+    {
+      "code": "O16",
+      "label": "Financial Markets; Saving and Capital Investment; Corporate Finance and Governance"
+    }
+  ],
+  "method": "Macro-financial capital budgeting synthesizing IEA World Energy Investment, IRENA World Energy Transitions Outlook, and CPI Global Landscape of Climate Finance benchmarks.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-26",
+  "updated": "2026-12-26",
+  "readingTime": 17,
+  "charts": true,
+  "topics": [
+    "Clean Development Finance",
+    "Clean Finance Economics",
+    "Clean Transition Economics",
+    "Energy Investment"
+  ],
+  "keywords": [
+    "clean energy investment",
+    "2050 capital requirements",
+    "EMDE financing gap",
+    "WACC",
+    "blended finance",
+    "grid investment"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "sectoral-capital-budgets",
+      "label": "Sectoral Capital Budgets"
+    },
+    {
+      "id": "emerging-markets-financing-gap",
+      "label": "Emerging Markets Financing Gap"
+    },
+    {
+      "id": "grid-expansion-and-transmission",
+      "label": "Grid Expansion and Transmission"
+    },
+    {
+      "id": "wacc-sensitivity-and-capital-structure",
+      "label": "WACC Sensitivity and Capital Structure"
+    },
+    {
+      "id": "blended-finance-and-policy-architecture",
+      "label": "Blended Finance and Policy Architecture"
+    },
+    {
+      "id": "conclusion",
+      "label": "Conclusion"
+    }
+  ],
+  "highlights": [
+    {
+      "kicker": "Annual clean-energy capex requirement",
+      "value": "4.5-5",
+      "unit": "trillion USD per year",
+      "label": "by the 2030s-2040s"
+    },
+    {
+      "kicker": "EMDE ex-China investment share",
+      "value": "15",
+      "unit": "percent of global clean-energy investment",
+      "label": "despite two-thirds of world population"
+    },
+    {
+      "kicker": "Annual grid investment requirement",
+      "value": "700-800",
+      "unit": "billion USD per year",
+      "label": "transmission and distribution"
+    },
+    {
+      "kicker": "EMDE borrowing spread over advanced economies",
+      "value": "300-600",
+      "unit": "basis points",
+      "label": "weighted average cost of capital differential"
+    }
+  ],
+  "number": "2026-604",
+  "themeColor": "#4A1C24"
+}

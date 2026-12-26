@@ -1,0 +1,101 @@
+{
+  "title": "The Economics of Energy Abundance in Emerging Economies",
+  "subtitle": "Ultra-cheap clean electrons, industrial competitiveness, desalination, cooling, and breaking energy scarcity traps",
+  "dek": "This report analyzes how transitioning from chronic power scarcity to low-cost clean energy abundance transforms industrial productivity, water security, cooling access, and fiscal balances in emerging economies. Drawing on macro-structural energy analysis, it quantifies the productivity penalties of rationing, the balance-of-payments gains from reduced fossil imports, and the industrial unlock from flexible clean loads.",
+  "abstract": [
+    "Emerging economies that shift from chronic power scarcity to ultra-cheap clean electricity can raise manufacturing productivity by 12-18 percent by eliminating unplanned outages and removing the need for expensive backup diesel generation.",
+    "Replacing diesel backup at $0.30-$0.50 per kWh with utility solar-plus-storage at $0.03-$0.06 per kWh reduces industrial energy costs by 70-85 percent and strengthens balance-of-payments positions through lower fossil fuel import bills.",
+    "Abundant daytime electrons enable flexible industrial loads including seawater desalination, cold-chain refrigeration, green ammonia production, direct-reduced iron steelmaking, and data centers, transforming water security and cooling access while creating new export sectors.",
+    "Grid-flexibility policies—time-of-use tariffs, storage incentives, and demand-response markets—are essential to capture the full macroeconomic dividend of clean energy abundance and avoid curtailment losses.",
+    "Fiscal savings from reduced energy subsidies and import bills can be redirected toward health, education, and climate adaptation, accelerating broader development outcomes."
+  ],
+  "jel": [
+    {
+      "code": "Q43",
+      "label": "Energy and the Macroeconomy"
+    },
+    {
+      "code": "O14",
+      "label": "Industrialization; Manufacturing and Service Industries; Choice of Technology"
+    },
+    {
+      "code": "O40",
+      "label": "Economic Growth and Aggregate Productivity: General"
+    }
+  ],
+  "method": "Macro-structural energy-abundance analysis linking electricity-price elasticity of manufacturing, desalination/cooling energy budgets, and balance-of-payments fossil-import savings.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-26",
+  "updated": "2026-12-26",
+  "readingTime": 10,
+  "charts": true,
+  "topics": [
+    "Clean Development Economics",
+    "Clean Electrification Economics",
+    "Cooling Access Economics",
+    "Economic Development"
+  ],
+  "keywords": [
+    "energy abundance",
+    "emerging economies",
+    "solar-storage",
+    "industrial competitiveness",
+    "desalination",
+    "cooling access"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "scarcity-trap",
+      "label": "The Energy Scarcity Trap"
+    },
+    {
+      "id": "abundance-dividend",
+      "label": "The Abundance Dividend"
+    },
+    {
+      "id": "water-cooling",
+      "label": "Desalination and Cooling Access"
+    },
+    {
+      "id": "balance-payments",
+      "label": "Balance of Payments and Fiscal Space"
+    },
+    {
+      "id": "policy-implications",
+      "label": "Policy Implications"
+    }
+  ],
+  "highlights": [
+    {
+      "kicker": "Backup Diesel Penalty",
+      "value": "$0.30-$0.50",
+      "unit": "per kWh",
+      "label": "Cost of diesel backup generation vs. $0.03-$0.06/kWh for solar+storage"
+    },
+    {
+      "kicker": "Manufacturing Productivity Gain",
+      "value": "12-18",
+      "unit": "percent",
+      "label": "Productivity increase from eliminating power outages and rationing"
+    },
+    {
+      "kicker": "Energy Cost Reduction",
+      "value": "70-85",
+      "unit": "percent",
+      "label": "Reduction in industrial energy costs from clean energy abundance"
+    },
+    {
+      "kicker": "Desalination Energy Share",
+      "value": "3-5",
+      "unit": "kWh per cubic meter",
+      "label": "Energy intensity of reverse osmosis desalination made viable by cheap electrons"
+    }
+  ],
+  "number": "2026-605",
+  "themeColor": "#1B2A4A"
+}

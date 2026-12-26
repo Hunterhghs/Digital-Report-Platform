@@ -1,0 +1,106 @@
+{
+  "title": "Global Clean Technology Diffusion",
+  "subtitle": "Modular S-curves, manufacturing scale, trade openness, and accelerating clean-tech deployment across EMDEs",
+  "dek": "This report examines the global diffusion mechanics of solar PV, batteries, heat pumps, EVs, and clean industrial hardware across advanced and emerging markets. It explains why granular modular technologies follow faster S-curves than monolithic infrastructure and how trade openness, manufacturing scale, and WACC compression shape deployment outcomes.",
+  "abstract": [
+    "Modular clean technologies such as solar PV, lithium-ion batteries, and two- and three-wheeler EVs diffuse at materially faster rates than lumpy legacy infrastructure because their granularity permits household- and firm-level adoption without centralized coordination.",
+    "Deployment S-curves for clean hardware are driven by Wright’s Law learning effects: each cumulative doubling of installed capacity reduces module and pack costs by roughly 20–24 percent, accelerating price-driven adoption in EMDEs.",
+    "Trade openness and customs efficiency are decisive diffusion bottlenecks; tariff escalation on inverters, cells, and compressors can delay local adoption by 12–24 months even when global prices fall.",
+    "Local operations-and-maintenance technician ecosystems and WACC compression through concessional finance are as important as equipment cost in determining whether clean-tech S-curves take hold in emerging markets."
+  ],
+  "jel": [
+    {
+      "code": "O33",
+      "label": "Technological Change: Choices and Consequences; Diffusion Processes"
+    },
+    {
+      "code": "Q55",
+      "label": "Technological Innovation"
+    },
+    {
+      "code": "F18",
+      "label": "Trade and Environment"
+    }
+  ],
+  "method": "Cross-technology diffusion analysis comparing modular clean hardware S-curves against legacy lumpy infrastructure using IEA Clean Energy Technology Guide and BNEF deployment datasets.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-26",
+  "updated": "2026-12-26",
+  "readingTime": 16,
+  "charts": true,
+  "topics": [
+    "Technology Diffusion Economics",
+    "Clean Transition Economics",
+    "Clean Economic Convergence",
+    "Industrial Policy"
+  ],
+  "keywords": [
+    "clean technology diffusion",
+    "modular technologies",
+    "Wright’s Law",
+    "S-curves",
+    "EMDEs",
+    "supply chains"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "modular-s-curves",
+      "label": "Modular S-Curves and Granularity"
+    },
+    {
+      "id": "emerging-market-surge",
+      "label": "Emerging-Market Surge Cases"
+    },
+    {
+      "id": "trade-tariff-customs",
+      "label": "Trade, Tariffs, and Customs Bottlenecks"
+    },
+    {
+      "id": "local-ecosystems-wacc",
+      "label": "Local O&M Ecosystems and WACC Compression"
+    },
+    {
+      "id": "industrial-policy-convergence",
+      "label": "Industrial Policy and Clean Economic Convergence"
+    }
+  ],
+  "highlights": [
+    {
+      "kicker": "Modular cost decline",
+      "value": "20–24%",
+      "unit": "per cumulative doubling",
+      "label": "Wright’s Law learning rate for solar PV modules and battery packs"
+    },
+    {
+      "kicker": "Pakistan rooftop solar",
+      "value": "~15 GW",
+      "unit": "imported in 2023–24",
+      "label": "Distributed PV surge driven by retail tariff shocks and net metering"
+    },
+    {
+      "kicker": "Vietnam PV boom",
+      "value": "~16.5 GW",
+      "unit": "rooftop and utility solar added 2019–2021",
+      "label": "Feed-in tariff-driven modular deployment in an EMDE"
+    },
+    {
+      "kicker": "India two- and three-wheeler EV",
+      "value": ">1.5 million",
+      "unit": "annual sales by FY2024",
+      "label": "Modular EV diffusion outpacing four-wheeler adoption"
+    },
+    {
+      "kicker": "Clean-tech WACC premium",
+      "value": "3–7",
+      "unit": "percentage points",
+      "label": "Typical EMDE cost-of-capital premium over OECD clean projects"
+    }
+  ],
+  "number": "2026-603",
+  "themeColor": "#2D4A3E"
+}

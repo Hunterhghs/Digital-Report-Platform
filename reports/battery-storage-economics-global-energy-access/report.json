@@ -1,0 +1,101 @@
+{
+  "title": "Battery Storage Economics and Global Energy Access",
+  "subtitle": "LFP and sodium-ion cost curves, 24/7 solar firming, microgrid bankability, and eliminating diesel backup",
+  "dek": "Dramatic declines in lithium-iron-phosphate and sodium-ion battery costs are turning intermittent solar into dispatchable 24/7 power across emerging economies. This report quantifies the levelized cost of storage, microgrid bankability, and the economics of eliminating diesel backup.",
+  "abstract": [
+    "Lithium-iron-phosphate stationary battery pack prices have fallen more than 90 percent over fifteen years, breaching $70 to $100 per kilowatt-hour at utility scale.",
+    "Solar paired with four-to-eight-hour storage now delivers levelized costs below diesel generation and new gas or coal peakers in most emerging markets.",
+    "Microgrid and commercial-and-industrial projects using LFP and sodium-ion chemistry achieve bankable internal rates of return when tariff reforms and ancillary-service markets are present.",
+    "Second-life EV batteries and sodium-ion thermal stability extend storage viability in hot climates while reducing import dependence on diesel fuel."
+  ],
+  "jel": [
+    {
+      "code": "Q42",
+      "label": "Alternative Energy Sources"
+    },
+    {
+      "code": "O33",
+      "label": "Technological Change: Choices and Consequences; Diffusion Processes"
+    },
+    {
+      "code": "Q41",
+      "label": "Demand and Supply; Prices"
+    }
+  ],
+  "method": "Techno-economic storage modeling combining BNEF battery-pack price series, levelized cost of storage benchmarks, and emerging-market microgrid/C&I deployment data.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-26",
+  "updated": "2026-12-26",
+  "readingTime": 11,
+  "charts": true,
+  "topics": [
+    "Energy Access Economics",
+    "Clean Electrification Economics",
+    "Technology Diffusion Economics",
+    "Clean Economic Convergence"
+  ],
+  "keywords": [
+    "battery storage",
+    "LFP batteries",
+    "sodium-ion",
+    "LCOS",
+    "solar firming",
+    "energy access",
+    "microgrids"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "cost-curves-chemistries",
+      "label": "Battery Cost Curves and Cell Chemistries"
+    },
+    {
+      "id": "solar-firming-lcos",
+      "label": "Solar Firming and Levelized Cost of Storage"
+    },
+    {
+      "id": "microgrid-bankability",
+      "label": "Microgrid Bankability and C&I Resilience"
+    },
+    {
+      "id": "diesel-elimination-second-life",
+      "label": "Eliminating Diesel Backup and Second-Life Batteries"
+    },
+    {
+      "id": "policy-reforms-conclusion",
+      "label": "Tariff Reforms, Ancillary Services, and Conclusion"
+    }
+  ],
+  "highlights": [
+    {
+      "kicker": "Cost collapse",
+      "value": "90%",
+      "unit": "pack price decline",
+      "label": "LFP stationary battery packs over 15 years"
+    },
+    {
+      "kicker": "LCOS threshold",
+      "value": "$0.08",
+      "unit": "per kWh",
+      "label": "Solar-plus-storage undercutting diesel in emerging markets"
+    },
+    {
+      "kicker": "Storage duration",
+      "value": "4-8",
+      "unit": "hours",
+      "label": "Solar firming window for 24/7 power"
+    },
+    {
+      "kicker": "Thermal advantage",
+      "value": "sodium-ion",
+      "unit": "chemistry",
+      "label": "Preferred for hot-climate microgrids"
+    }
+  ],
+  "number": "2026-607",
+  "themeColor": "#1F3A3D"
+}
