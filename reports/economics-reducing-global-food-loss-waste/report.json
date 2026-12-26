@@ -1,0 +1,114 @@
+{
+  "title": "The Economics of Reducing Global Food Loss and Waste",
+  "subtitle": "Cold-chain infrastructure, hermetic storage, dynamic retail pricing, and macroeconomic resource dividends",
+  "dek": "Global food loss and waste imposes an estimated $1 trillion annual economic burden, equivalent to roughly one-third of all food produced for human consumption. This report evaluates the highest-return upstream and downstream interventions, from hermetic storage and cold-chain infrastructure to dynamic retail pricing and date-label standardization, quantifying their implications for food security, resource efficiency, and macroeconomic welfare.",
+  "abstract": [
+    "Upstream post-harvest losses in developing economies average 13% to 14% before the retail stage, driven by missing cold chains, poor roads, and inadequate storage, while downstream retail and household waste in high-income economies averages 17% to 19% of food reaching consumers.",
+    "Hermetic storage technologies such as PICS bags reduce grain storage losses from 20% or more to below 2%, delivering median benefit-cost ratios that rank among the highest in agricultural development.",
+    "Champions 12.3 analysis of 1,200 business sites finds a median 14:1 return on investment for food loss and waste reduction programs, with payback periods frequently under two years.",
+    "Solar-powered cooling-as-a-service models, including ColdHubs and Ecozen, demonstrate that off-grid cold-chain infrastructure can cut post-harvest losses by 40% to 80% while avoiding diesel emissions and upfront capital barriers.",
+    "Dynamic retail pricing and standardized date labeling can reduce downstream retail waste by 20% to 30%, generating resource dividends that lower landfill methane emissions and conserve embedded water, energy, and labor.",
+    "Macroeconomic resource dividends from halving global food loss and waste by 2030 include improved food security, reduced agricultural pressure on land and water, and meaningful contributions to climate mitigation through avoided methane and nitrous oxide emissions."
+  ],
+  "jel": [
+    {
+      "code": "Q13",
+      "label": "Agricultural Markets and Marketing; Cooperatives; Agribusiness"
+    },
+    {
+      "code": "Q18",
+      "label": "Agricultural Policy; Food Policy"
+    },
+    {
+      "code": "Q53",
+      "label": "Air Pollution; Water Pollution; Noise; Hazardous Waste; Solid Waste; Recycling"
+    }
+  ],
+  "method": "Supply-chain loss accounting combining FAO Food Loss Index, UNEP Food Waste Index, and Champions 12.3 corporate/infrastructure ROI studies.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-26",
+  "updated": "2026-12-26",
+  "readingTime": 10,
+  "charts": true,
+  "topics": [
+    "Agricultural Economics",
+    "Cooling Access Economics",
+    "Food Security",
+    "Development Optimization Economics"
+  ],
+  "keywords": [
+    "food loss and waste",
+    "cold chain",
+    "hermetic storage",
+    "post-harvest loss",
+    "supply chain efficiency",
+    "food security"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "upstream-losses",
+      "label": "Upstream Post-Harvest Losses"
+    },
+    {
+      "id": "cold-chain-infrastructure",
+      "label": "Cold-Chain Infrastructure and Cooling Access"
+    },
+    {
+      "id": "downstream-waste",
+      "label": "Downstream Retail and Household Waste"
+    },
+    {
+      "id": "macro-resource-dividends",
+      "label": "Macroeconomic Resource Dividends"
+    },
+    {
+      "id": "policy-implications",
+      "label": "Policy Implications and Priorities"
+    }
+  ],
+  "highlights": [
+    {
+      "kicker": "Annual global cost",
+      "value": "1,000,000,000,000",
+      "unit": "USD",
+      "label": "Estimated annual economic cost of global food loss and waste"
+    },
+    {
+      "kicker": "Median business ROI",
+      "value": "14:1",
+      "unit": "benefit-cost ratio",
+      "label": "Champions 12.3 median return on investment for food waste reduction programs"
+    },
+    {
+      "kicker": "Upstream loss share",
+      "value": "13-14",
+      "unit": "percent",
+      "label": "Share of food lost before retail in developing economies"
+    },
+    {
+      "kicker": "Downstream waste share",
+      "value": "17-19",
+      "unit": "percent",
+      "label": "Share of food wasted at retail and household stages in high-income economies"
+    },
+    {
+      "kicker": "Storage loss reduction",
+      "value": "20 to <2",
+      "unit": "percent",
+      "label": "PICS hermetic bag reduction in grain storage losses"
+    },
+    {
+      "kicker": "Cold-chain loss reduction",
+      "value": "40-80",
+      "unit": "percent",
+      "label": "Post-harvest loss reduction from solar-powered cold-chain infrastructure"
+    }
+  ],
+  "number": "2026-636",
+  "themeColor": "#4A1C24"
+}

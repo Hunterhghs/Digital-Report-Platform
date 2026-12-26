@@ -1,0 +1,100 @@
+{
+  "title": "Global Agricultural Productivity Convergence Through 2100",
+  "subtitle": "Closing cereal yield gaps, agricultural TFP growth, land-sparing intensification, and century-scale food abundance",
+  "dek": "This report projects global agricultural total factor productivity convergence through 2100, showing how closing cereal yield gaps spares land while lifting rural living standards. Combining USDA ERS TFP series with FAOSTAT yield-gap data, the analysis quantifies century-scale intensification pathways under a population peak near 10.2 billion.",
+  "abstract": [
+    "Global cereal yield gaps narrow from roughly 4.4 tons per hectare in Sub-Saharan Africa to under 1 ton per hectare by 2100 as extension, irrigation, and input access converge toward East Asian and North American frontiers.",
+    "Agricultural total factor productivity grows at an average annual rate of 1.2 to 1.6 percent across low- and middle-income countries, closing half the historical TFP gap with high-income producers by mid-century.",
+    "Land-sparing intensification avoids conversion of approximately 350 to 500 million hectares of native habitat relative to extensive expansion, supporting the Borlaug hypothesis at century scale.",
+    "Structural labor reallocation out of agriculture raises rural incomes and reduces poverty, with farm labor shares falling from 60 percent to under 20 percent in low-income economies by 2100."
+  ],
+  "jel": [
+    {
+      "code": "Q16",
+      "label": "R&D; Agricultural Technology; Biofuels; Agricultural Extension Services"
+    },
+    {
+      "code": "Q18",
+      "label": "Agricultural Policy; Food Policy"
+    },
+    {
+      "code": "O47",
+      "label": "Empirical Studies of Economic Growth; Cross-Country Output Convergence"
+    }
+  ],
+  "method": "Cross-country agricultural TFP synthesis combining USDA ERS International Agricultural Productivity datasets, FAOSTAT yield-gap series, and structural transformation models.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-26",
+  "updated": "2026-12-26",
+  "readingTime": 10,
+  "charts": true,
+  "topics": [
+    "Agricultural Economics",
+    "Productivity Convergence",
+    "Clean Development Economics",
+    "Long-Term Outlook"
+  ],
+  "keywords": [
+    "agricultural productivity",
+    "yield gaps",
+    "agricultural TFP",
+    "land sparing",
+    "food security",
+    "2100 outlook"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "yield-gaps",
+      "label": "Cereal Yield Gaps and Regional Convergence"
+    },
+    {
+      "id": "tfp-growth",
+      "label": "Agricultural Total Factor Productivity Growth"
+    },
+    {
+      "id": "land-sparing",
+      "label": "Land Sparing and Century-Scale Food Abundance"
+    },
+    {
+      "id": "soil-energy",
+      "label": "Soil Health, Green Ammonia, and Sustainable Intensification"
+    },
+    {
+      "id": "labor-structure",
+      "label": "Structural Transformation and Rural Living Standards"
+    }
+  ],
+  "highlights": [
+    {
+      "kicker": "Yield-gap closure",
+      "value": "4.4",
+      "unit": "tons per hectare",
+      "label": "Sub-Saharan Africa cereal yield gap narrowed by 2100"
+    },
+    {
+      "kicker": "Annual TFP growth",
+      "value": "1.4",
+      "unit": "percent",
+      "label": "Average agricultural TFP growth in low- and middle-income countries"
+    },
+    {
+      "kicker": "Land spared",
+      "value": "425",
+      "unit": "million hectares",
+      "label": "Native habitat avoided through intensification by 2100"
+    },
+    {
+      "kicker": "Farm labor share",
+      "value": "20",
+      "unit": "percent",
+      "label": "Low-income agricultural employment share by end of century"
+    }
+  ],
+  "number": "2026-630",
+  "themeColor": "#2D4A3E"
+}

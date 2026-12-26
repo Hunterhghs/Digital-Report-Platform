@@ -1,0 +1,100 @@
+{
+  "title": "The Economics of Agricultural Technology Diffusion",
+  "subtitle": "Smallholder adoption barriers, digital extension, input credit, risk insurance, and S-curve acceleration",
+  "dek": "High-return improved seeds, precision inputs, and mechanization diffuse slowly among smallholders because seasonal credit constraints, uninsured weather risk, input-quality uncertainty, last-mile logistics gaps, and weak extension systems raise the effective price and uncertainty of adoption. Market and institutional levers—mobile-money input credit bundles, satellite-based parametric insurance, digital extension, and mechanization platforms—combine with peer-network learning to compress adoption lags and accelerate the diffusion S-curve.",
+  "abstract": [
+    "Smallholders under-adopt high-return technologies even when experimental plots show large yield gains, because liquidity constraints at planting and uninsured covariate weather risk raise the effective cost of adoption beyond the purchase price.",
+    "Counterfeit seeds and adulterated fertilizer erode trust in input markets, while thin rural roads and last-mile logistics increase delivered input prices and delay timely application during narrow agronomic windows.",
+    "Digital extension delivered through mobile platforms reduces information gaps at low cost, but adoption gains are largest when bundled with input credit and when peer farmers demonstrate successful use within observable networks.",
+    "Satellite-based parametric insurance and mobile-money repayment schedules aligned with harvest cash flows reduce downside risk and relax seasonal credit constraints, shifting the adoption S-curve leftward and accelerating diffusion among risk-averse smallholders."
+  ],
+  "jel": [
+    {
+      "code": "Q16",
+      "label": "R&D; Agricultural Technology; Biofuels; Agricultural Extension Services"
+    },
+    {
+      "code": "O33",
+      "label": "Technological Change: Choices and Consequences; Diffusion Processes"
+    },
+    {
+      "code": "O13",
+      "label": "Agriculture; Natural Resources; Energy; Environment; Other Primary Products"
+    }
+  ],
+  "method": "Micro-empirical adoption synthesis combining World Bank LSMS-ISA smallholder panels, Foster-Rosenzweig learning models, and index-insurance / digital-extension RCTs.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-26",
+  "updated": "2026-12-26",
+  "readingTime": 13,
+  "charts": true,
+  "topics": [
+    "Technology Diffusion Economics",
+    "Innovation Adoption Economics",
+    "Agricultural Economics",
+    "Rural Development"
+  ],
+  "keywords": [
+    "agricultural technology diffusion",
+    "smallholder adoption",
+    "digital extension",
+    "parametric insurance",
+    "mechanization",
+    "improved seeds"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "adoption-frictions",
+      "label": "Adoption Frictions"
+    },
+    {
+      "id": "digital-extension-credit",
+      "label": "Digital Extension and Input Credit"
+    },
+    {
+      "id": "risk-insurance-mechanization",
+      "label": "Risk, Insurance, and Mechanization"
+    },
+    {
+      "id": "peer-learning-s-curve",
+      "label": "Peer Learning and the S-Curve"
+    },
+    {
+      "id": "policy-implications",
+      "label": "Policy Implications"
+    }
+  ],
+  "highlights": [
+    {
+      "kicker": "Yield gap",
+      "value": "30-60",
+      "unit": "percent",
+      "label": "Potential yield gain from improved seeds and fertilizer among smallholders"
+    },
+    {
+      "kicker": "Adoption lag",
+      "value": "5-8",
+      "unit": "years",
+      "label": "Typical delay between technology release and widespread smallholder adoption"
+    },
+    {
+      "kicker": "Credit constraint",
+      "value": "40",
+      "unit": "percent",
+      "label": "Share of smallholders citing lack of seasonal credit as primary adoption barrier"
+    },
+    {
+      "kicker": "Insurance effect",
+      "value": "25",
+      "unit": "percent",
+      "label": "Increase in input investment when parametric weather insurance is offered"
+    }
+  ],
+  "number": "2026-631",
+  "themeColor": "#0F4C5C"
+}

@@ -1,0 +1,102 @@
+{
+  "title": "Global Irrigation Infrastructure and Agricultural Productivity",
+  "subtitle": "Precision drip systems, solar pumping, watershed governance, and breaking rainfed yield volatility",
+  "dek": "This report analyzes the economics of expanding efficient irrigation infrastructure across water-stressed and rainfed agricultural regions. It evaluates drip and micro-irrigation technologies, solar pumping governance, and watershed management to break rainfed yield volatility while safeguarding groundwater sustainability.",
+  "abstract": [
+    "Irrigated cropland accounts for roughly 20 percent of global cultivated area yet produces about 40 percent of total food output, underscoring the productivity premium of controlled water delivery over rainfed systems.",
+    "Sub-Saharan Africa irrigates only about 6 percent of its cropland compared with more than 40 percent in South and East Asia, leaving African smallholders exposed to rainfall volatility and limiting aggregate agricultural growth.",
+    "Precision drip and micro-irrigation systems can reduce applied water by 30 to 60 percent while raising yields by 20 to 50 percent, delivering the highest crop-per-drop returns in water-stressed regions.",
+    "Solar pumping programs such as India's PM-KUSUM, when paired with grid-buyback incentives and groundwater governance, can expand irrigation access without accelerating aquifer depletion.",
+    "Canal lining, telemetry, and water-user associations reduce conveyance losses and improve allocation efficiency, though their success depends on secure land tenure and collective-action institutions.",
+    "Closing the irrigation infrastructure gap requires coordinated public investment, private-sector financing for precision equipment, and regulatory frameworks that price groundwater scarcity and reward conservation."
+  ],
+  "jel": [
+    {
+      "code": "Q15",
+      "label": "Land Ownership and Tenure; Land Reform; Land Use; Irrigation; Agriculture and Environment"
+    },
+    {
+      "code": "Q25",
+      "label": "Water"
+    },
+    {
+      "code": "O13",
+      "label": "Agriculture; Natural Resources; Energy; Environment; Other Primary Products"
+    }
+  ],
+  "method": "Water-agriculture infrastructure synthesis combining FAO AQUASTAT irrigation baselines, IWMI solar-irrigation studies, and precision-drip water-use efficiency benchmarks.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-26",
+  "updated": "2026-12-26",
+  "readingTime": 12,
+  "charts": true,
+  "topics": [
+    "Water Security Economics",
+    "Agricultural Economics",
+    "Climate Adaptation Economics",
+    "Rural Infrastructure"
+  ],
+  "keywords": [
+    "irrigation infrastructure",
+    "drip irrigation",
+    "solar pumping",
+    "groundwater governance",
+    "crop per drop",
+    "agricultural productivity"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "regional-divide",
+      "label": "The Regional Irrigation Divide"
+    },
+    {
+      "id": "precision-irrigation",
+      "label": "Precision Irrigation and Water-Use Efficiency"
+    },
+    {
+      "id": "solar-pumping",
+      "label": "Solar Pumping and Groundwater Governance"
+    },
+    {
+      "id": "canal-modernization",
+      "label": "Canal Modernization and Conveyance Efficiency"
+    },
+    {
+      "id": "policy-pathways",
+      "label": "Policy Pathways and Investment Priorities"
+    }
+  ],
+  "highlights": [
+    {
+      "kicker": "Irrigation Coverage Gap",
+      "value": "6",
+      "unit": "percent",
+      "label": "Sub-Saharan African cropland under irrigation versus 40-plus percent in South and East Asia"
+    },
+    {
+      "kicker": "Drip Water Savings",
+      "value": "30-60",
+      "unit": "percent",
+      "label": "Reduction in applied water from precision drip and micro-irrigation systems"
+    },
+    {
+      "kicker": "Yield Response",
+      "value": "20-50",
+      "unit": "percent",
+      "label": "Typical yield lift associated with drip irrigation adoption in water-stressed settings"
+    },
+    {
+      "kicker": "Food Output Share",
+      "value": "40",
+      "unit": "percent",
+      "label": "Global food production originating from roughly 20 percent of irrigated cropland"
+    }
+  ],
+  "number": "2026-635",
+  "themeColor": "#0F4C5C"
+}
