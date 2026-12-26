@@ -1,0 +1,100 @@
+{
+  "title": "Global Scientific Capacity and Long-Term Productivity Growth",
+  "subtitle": "Research universities, STEM talent pipelines, AI-accelerated discovery, and countering declining research productivity",
+  "dek": "This report examines how global scientific infrastructure, doctoral pipelines, and AI-assisted research tools shape long-run productivity growth. Drawing on NSF Science & Engineering Indicators, Bloom-Jones-Van Reenen-Webb research-productivity series, and bibliometric-patent linkage datasets, it shows that expanding scientific capacity and accelerating discovery can counter the rising cost of generating new ideas. Policy priorities include research-university investment, STEM pipeline expansion, translational bridging, and metascience funding reforms.",
+  "abstract": [
+    "Research productivity is declining in advanced economies: the number of researchers required to double aggregate productivity has risen sharply since the 1930s, consistent with the Bloom-Jones-Van Reenen-Webb finding that ideas are getting harder to find.",
+    "Global scientific capacity is highly unequal: OECD countries maintain roughly 4,500 researchers per million people, while Sub-Saharan Africa averages near 100 researchers per million, creating a massive latent productivity gap.",
+    "AI-for-science tools such as protein-folding prediction, generative materials discovery, and automated laboratory platforms can reduce experimental search costs and partially offset declining research productivity.",
+    "University-industry translational bottlenecks and rigid funding institutions slow the conversion of basic research into productivity-enhancing technologies; metascience reforms including lotteries, focused research organizations, and fast grants can improve allocation efficiency."
+  ],
+  "jel": [
+    {
+      "code": "O31",
+      "label": "Innovation and Invention: Processes and Incentives"
+    },
+    {
+      "code": "I23",
+      "label": "Higher Education; Research Institutions"
+    },
+    {
+      "code": "O40",
+      "label": "Economic Growth and Aggregate Productivity: General"
+    }
+  ],
+  "method": "Scientific-productivity synthesis combining NSF Science & Engineering Indicators, Bloom-Jones-Van Reenen-Webb research-productivity series, and bibliometric/patent-linkage datasets.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-26",
+  "updated": "2026-12-26",
+  "readingTime": 10,
+  "charts": true,
+  "topics": [
+    "Knowledge Diffusion Economics",
+    "Productivity Growth",
+    "Science & Innovation Policy",
+    "Long-Term Outlook"
+  ],
+  "keywords": [
+    "scientific capacity",
+    "productivity growth",
+    "research universities",
+    "AI for science",
+    "STEM pipeline",
+    "ideas getting harder to find"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "research-productivity-decline",
+      "label": "The Decline in Research Productivity"
+    },
+    {
+      "id": "global-scientific-capacity",
+      "label": "Global Scientific Capacity and STEM Pipelines"
+    },
+    {
+      "id": "ai-for-science",
+      "label": "AI-Accelerated Discovery and Automated Research"
+    },
+    {
+      "id": "translation-and-funding-reform",
+      "label": "Translation Bottlenecks and Metascience Reform"
+    },
+    {
+      "id": "long-run-outlook",
+      "label": "Long-Run Outlook and Policy Implications"
+    }
+  ],
+  "highlights": [
+    {
+      "kicker": "Researchers per million",
+      "value": "4,500",
+      "unit": "OECD average",
+      "label": "Scientific workforce density"
+    },
+    {
+      "kicker": "Researchers per million",
+      "value": "100",
+      "unit": "Sub-Saharan Africa average",
+      "label": "Scientific workforce density"
+    },
+    {
+      "kicker": "Productivity research effort",
+      "value": "23",
+      "unit": "times more researchers",
+      "label": "Increase since 1930s"
+    },
+    {
+      "kicker": "AI-for-science adoption",
+      "value": "40",
+      "unit": "percent of leading labs",
+      "label": "Experimental acceleration"
+    }
+  ],
+  "number": "2026-682",
+  "themeColor": "#1B2A4A"
+}

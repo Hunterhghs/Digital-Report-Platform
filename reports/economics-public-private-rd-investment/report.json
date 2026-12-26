@@ -1,0 +1,102 @@
+{
+  "title": "The Economics of Public and Private R&D Investment",
+  "subtitle": "Crowd-in vs. crowd-out dynamics, tax credits vs. direct grants, mission-oriented procurement, and optimal policy mix",
+  "dek": "This report analyzes the division of labor between public basic research and private commercial R&D, showing how public investment corrects Arrow's non-appropriability market failure by stimulating rather than displacing private innovation. Drawing on OECD microBeRD evaluations, NIH and DARPA crowd-in studies, and matching-grant randomized trials, it evaluates which fiscal instruments maximize additional private innovation and proposes an optimal policy mix balancing tax credits, direct grants, and mission-oriented procurement.",
+  "abstract": [
+    "Public basic research crowds in private R&D at a ratio of $1.50 to $2.50 for every public dollar, contradicting the crowd-out hypothesis across OECD panel data.",
+    "R&D tax credits deliver approximately 1.4 times the private innovation per dollar compared with direct grants for incremental R&D, while competitive grants outperform for radical, high-spillover projects in young firms.",
+    "Mission-oriented procurement and milestone-based contracts (SBIR, DARPA, ARPA-E) generate higher commercialization rates than untargeted subsidies by aligning public demand with private technology development.",
+    "Patent boxes and poorly designed R&D incentives risk rewarding inframarginal R&D and profit shifting rather than generating genuine additional innovation.",
+    "An optimal policy mix pairs stable, broad-based tax credits for incremental R&D with competitive, mission-oriented grants and procurement for breakthrough technologies.",
+    "Evaluation transparency, sunset clauses, and additionality testing are essential to prevent rent-seeking and ensure fiscal efficiency in innovation policy."
+  ],
+  "jel": [
+    {
+      "code": "O38",
+      "label": "Government Policy"
+    },
+    {
+      "code": "O32",
+      "label": "Management of Technological Innovation and R&D"
+    },
+    {
+      "code": "H25",
+      "label": "Business Taxes and Subsidies"
+    }
+  ],
+  "method": "Empirical R&D fiscal-policy synthesis combining OECD microBeRD cross-country tax-credit evaluations, NIH/NSF/DARPA crowd-in studies, and matching-grant RCTs.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-26",
+  "updated": "2026-12-26",
+  "readingTime": 10,
+  "charts": true,
+  "topics": [
+    "Innovation Economics",
+    "Public Finance",
+    "Knowledge Diffusion Economics",
+    "Industrial Policy"
+  ],
+  "keywords": [
+    "public R&D",
+    "private R&D",
+    "R&D tax credits",
+    "direct grants",
+    "crowd-in",
+    "innovation policy"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "market-failure",
+      "label": "The Market Failure and the Case for Public R&D"
+    },
+    {
+      "id": "crowd-in",
+      "label": "Crowd-In versus Crowd-Out: Empirical Evidence"
+    },
+    {
+      "id": "instruments",
+      "label": "Policy Instruments: Tax Credits, Grants, and Procurement"
+    },
+    {
+      "id": "mission",
+      "label": "Mission-Oriented Procurement and Milestone Contracts"
+    },
+    {
+      "id": "policy-mix",
+      "label": "Toward an Optimal Policy Mix"
+    }
+  ],
+  "highlights": [
+    {
+      "kicker": "Crowd-In Multiplier",
+      "value": "$1.50-$2.50",
+      "unit": "private R&D per public dollar",
+      "label": "Private R&D induced by $1 of public basic research"
+    },
+    {
+      "kicker": "Tax Credit Efficiency",
+      "value": "1.4x",
+      "unit": "bang-for-the-buck",
+      "label": "Relative efficiency of R&D tax credits versus direct grants for incremental R&D"
+    },
+    {
+      "kicker": "Patent Box Risk",
+      "value": "Inframarginal",
+      "unit": "share of subsidized R&D",
+      "label": "Portion of patent-box R&D that may be non-additional"
+    },
+    {
+      "kicker": "Report Sections",
+      "value": "6",
+      "unit": "analytical sections",
+      "label": "Comprehensive coverage of public-private R&D economics"
+    }
+  ],
+  "number": "2026-684",
+  "themeColor": "#4A1C24"
+}

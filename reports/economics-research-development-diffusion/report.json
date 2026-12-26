@@ -1,0 +1,95 @@
+{
+  "title": "The Economics of Research and Development Diffusion",
+  "subtitle": "International R&D spillovers, patent citation flows, open science, and cross-border absorptive capacity",
+  "dek": "This report analyzes how R&D conducted in frontier economies spills across borders through trade, foreign direct investment, scientific publications, and open-source software, and what determines domestic capture. It synthesizes Coe-Helpman-Hoffmaister international R&D elasticity models with WIPO patent-citation networks and open-science diffusion evidence. The central finding is that foreign R&D stocks drive the majority of total factor productivity gains in developing economies, yet domestic absorptive capacity remains the binding constraint on technology capture.",
+  "abstract": [
+    "Foreign R&D stocks account for 70 to 90 percent of total factor productivity gains in most developing economies, while domestic R&D contributes directly but primarily functions as an absorptive input.",
+    "Patent citation networks reveal asymmetric knowledge flows: frontier economies generate the bulk of cited prior art, while emerging markets cite foreign patents at rates three to five times their own outward citations.",
+    "Open science channels including preprints, open-access repositories, and open-weights AI models accelerate codified knowledge diffusion but do not eliminate geographic distance decay for tacit, firm-specific know-how.",
+    "Multinational R&D centers in Bengaluru, Warsaw, Ho Chi Minh City, and Sao Paulo demonstrate that local absorptive capacity, skilled labor density, and institutional quality determine whether spillovers are captured or leak back to headquarters.",
+    "Optimal IP design balances strong enough protection to incentivize frontier R&D with limited enforcement and compulsory licensing flexibility to permit downstream imitation and adaptation in follower economies."
+  ],
+  "jel": [
+    {
+      "code": "O33",
+      "label": "Technological Change: Choices and Consequences; Diffusion Processes"
+    },
+    {
+      "code": "O32",
+      "label": "Management of Technological Innovation and R&D"
+    },
+    {
+      "code": "F14",
+      "label": "Empirical Studies of Trade"
+    }
+  ],
+  "method": "Cross-border R&D spillover synthesis combining Coe-Helpman-Hoffmaister international R&D elasticity models, WIPO patent-citation networks, and open-science diffusion evidence.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-26",
+  "updated": "2026-12-26",
+  "readingTime": 11,
+  "charts": true,
+  "topics": [
+    "Knowledge Diffusion Economics",
+    "Technology Diffusion Economics",
+    "Innovation Economics",
+    "International Trade"
+  ],
+  "keywords": [
+    "R&D diffusion",
+    "international R&D spillovers",
+    "Coe-Helpman",
+    "absorptive capacity",
+    "open science",
+    "patent citations"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "mechanisms",
+      "label": "Mechanisms of Cross-Border R&D Spillovers"
+    },
+    {
+      "id": "absorptive-capacity",
+      "label": "Absorptive Capacity and the Two Faces of R&D"
+    },
+    {
+      "id": "open-science",
+      "label": "Open Science, Open Weights, and Codified Knowledge"
+    },
+    {
+      "id": "emerging-hubs",
+      "label": "Multinational R&D Centers in Emerging Hubs"
+    },
+    {
+      "id": "policy-implications",
+      "label": "Policy Implications and IP Balance"
+    }
+  ],
+  "highlights": [
+    {
+      "kicker": "Foreign R&D contribution to TFP",
+      "value": "70-90%",
+      "unit": "percent",
+      "label": "Share of total factor productivity gains in developing economies attributable to foreign R&D stocks"
+    },
+    {
+      "kicker": "Patent citation asymmetry",
+      "value": "3-5x",
+      "unit": "times",
+      "label": "Ratio of foreign-to-domestic patent citations in emerging markets relative to frontier economies"
+    },
+    {
+      "kicker": "Domestic R&D elasticity",
+      "value": "0.05-0.15",
+      "unit": "percent",
+      "label": "Direct output elasticity of domestic R&D once absorptive capacity effects are controlled"
+    }
+  ],
+  "number": "2026-681",
+  "themeColor": "#1E3A5F"
+}

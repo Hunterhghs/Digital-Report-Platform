@@ -1,0 +1,101 @@
+{
+  "title": "The Economic Returns of Scientific Research Investment",
+  "subtitle": "Social rates of return, basic-to-applied spillovers, biomedical and materials breakthroughs, and fiscal payoffs",
+  "dek": "This report synthesizes empirical estimates of the social and fiscal rates of return to basic and applied scientific research across advanced and emerging economies. Drawing on Jones-Summers social-return estimates and Fieldhouse-Mertens macroeconomic R&D multipliers, it documents how public investment in science generates spillovers that far exceed private appropriability, with long lags between discovery and commercial GDP impact.",
+  "abstract": [
+    "Jones and Summers (2020) estimate that even under conservative assumptions, each dollar of innovation spending yields four to twenty dollars in social benefits, with substantially higher returns when health and longevity gains are monetized.",
+    "Fieldhouse and Mertens (2023) find that non-defense public R&D generates macroeconomic returns of 150 percent to 300 percent, implying that public science investment systematically pays for itself through expanded tax bases.",
+    "Biomedical and materials breakthroughs—including mRNA platforms, CRISPR gene editing, lithium-ion batteries, and deep learning architectures—typically require ten to twenty-five years between basic discovery and measurable commercial GDP contribution.",
+    "Governments across advanced and emerging economies under-invest in basic science relative to socially optimal levels because private actors cannot capture the full diffusion value of knowledge spillovers.",
+    "Accelerating grant-review timelines and reducing administrative friction can materially raise the net present value of research portfolios by compressing the long lag between funding and breakthrough diffusion."
+  ],
+  "jel": [
+    {
+      "code": "O31",
+      "label": "Innovation and Invention: Processes and Incentives"
+    },
+    {
+      "code": "O32",
+      "label": "Management of Technological Innovation and R&D"
+    },
+    {
+      "code": "H41",
+      "label": "Public Goods"
+    }
+  ],
+  "method": "Empirical meta-analysis combining Jones-Summers social-return estimates, Fieldhouse-Mertens macroeconomic R&D multipliers, and biomedical/physical-science citation-to-patent linkages.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-26",
+  "updated": "2026-12-26",
+  "readingTime": 14,
+  "charts": true,
+  "topics": [
+    "Innovation Economics",
+    "Knowledge Diffusion Economics",
+    "Public Finance",
+    "Productivity Growth"
+  ],
+  "keywords": [
+    "scientific research returns",
+    "social rate of return",
+    "basic science",
+    "Jones-Summers",
+    "fiscal multiplier",
+    "R&D spillovers"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "social-returns",
+      "label": "Social Rates of Return and the Innovation Multiplier"
+    },
+    {
+      "id": "biomedical-materials",
+      "label": "Biomedical and Materials Breakthroughs"
+    },
+    {
+      "id": "lag-structure",
+      "label": "The Long Lag Between Discovery and GDP"
+    },
+    {
+      "id": "fiscal-payoffs",
+      "label": "Fiscal Payoffs and Public Finance"
+    },
+    {
+      "id": "policy-implications",
+      "label": "Policy Implications and Grant Review Speed"
+    }
+  ],
+  "highlights": [
+    {
+      "kicker": "Social return per dollar",
+      "value": "4 to 20",
+      "unit": "dollars of social benefit",
+      "label": "Jones-Summers conservative estimate"
+    },
+    {
+      "kicker": "Public R&D macroeconomic return",
+      "value": "150 to 300",
+      "unit": "percent",
+      "label": "Fieldhouse-Mertens non-defense public R&D"
+    },
+    {
+      "kicker": "Discovery-to-commercial lag",
+      "value": "10 to 25",
+      "unit": "years",
+      "label": "Typical interval for foundational science breakthroughs"
+    },
+    {
+      "kicker": "Optimal vs actual R&D intensity",
+      "value": "2 to 4",
+      "unit": "times current investment",
+      "label": "Estimated gap in basic science funding"
+    }
+  ],
+  "number": "2026-686",
+  "themeColor": "#3B1E38"
+}
