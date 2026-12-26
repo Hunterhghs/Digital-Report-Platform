@@ -1,0 +1,100 @@
+{
+  "title": "Global Heat Adaptation and Economic Productivity",
+  "subtitle": "Wet-bulb labor losses, passive vernacular cooling, super-efficient inverter ACs, and protecting tropical GDP",
+  "dek": "This report quantifies heat-stress labor productivity losses across construction, agriculture, and manufacturing, projecting roughly 80 million full-time job equivalents lost by 2030 and approximately $2.4 trillion in annual economic losses concentrated in South Asia and West Africa. It evaluates passive vernacular cooling and super-efficient inverter air conditioning as cost-effective adaptation pathways that protect tropical GDP while avoiding maladaptive grid strain and high-GWP refrigerant lock-in.",
+  "abstract": [
+    "ILO projections indicate heat stress could reduce total working hours by 2.2 percent globally by 2030, equivalent to 80 million full-time jobs and $2.4 trillion in economic losses, with construction and agriculture bearing 70 percent of the burden.",
+    "Wet-bulb temperatures above 28°C degrade manual labor output by 2-4 percent per additional degree, while cognitive performance in uncooled classrooms declines measurably, compounding human capital losses in tropical economies.",
+    "Passive cooling interventions—cool roofs, reflective surfaces, urban tree canopy, and vernacular thermal mass and ventilation—can reduce indoor temperatures by 2-5°C at costs under $2 per square meter, offering the highest benefit-cost ratio for low-income housing.",
+    "Super-efficient inverter ACs paired with solar photovoltaic generation match daytime cooling peaks, cut electricity use by 30-50 percent versus conventional units, and avoid the grid blackouts and high-GWP refrigerant lock-in associated with inefficient cooling expansion."
+  ],
+  "jel": [
+    {
+      "code": "Q54",
+      "label": "Climate; Natural Disasters and Their Management; Global Warming"
+    },
+    {
+      "code": "J24",
+      "label": "Human Capital; Skills; Occupational Choice; Labor Productivity"
+    },
+    {
+      "code": "Q41",
+      "label": "Demand and Supply; Prices"
+    }
+  ],
+  "method": "Heat-labor economics synthesis combining ILO Working on a Warmer Planet projections, SEforALL Chilling Prospects cooling-access datasets, and building-envelope passive-cooling trials.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-26",
+  "updated": "2026-12-26",
+  "readingTime": 12,
+  "charts": true,
+  "topics": [
+    "Cooling Access Economics",
+    "Climate Survivability Economics",
+    "Climate Adaptation Economics",
+    "Productivity Growth"
+  ],
+  "keywords": [
+    "heat adaptation",
+    "cooling access",
+    "labor productivity",
+    "wet-bulb temperature",
+    "passive cooling",
+    "inverter AC"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "wet-bulb-labor-losses",
+      "label": "Wet-Bulb Labor Losses"
+    },
+    {
+      "id": "passive-cooling-first",
+      "label": "Passive Cooling First"
+    },
+    {
+      "id": "super-efficient-active-cooling",
+      "label": "Super-Efficient Active Cooling"
+    },
+    {
+      "id": "avoiding-the-maladaptation-trap",
+      "label": "Avoiding the Maladaptation Trap"
+    },
+    {
+      "id": "policy-pathways",
+      "label": "Policy Pathways"
+    }
+  ],
+  "highlights": [
+    {
+      "kicker": "Heat-stress labor loss",
+      "value": "80 million",
+      "unit": "full-time job equivalents",
+      "label": "Projected global labor loss by 2030 due to heat stress"
+    },
+    {
+      "kicker": "Annual economic loss",
+      "value": "$2.4 trillion",
+      "unit": "per year",
+      "label": "Estimated economic cost of heat-related productivity decline by 2030"
+    },
+    {
+      "kicker": "Passive cooling temperature reduction",
+      "value": "2-5°C",
+      "unit": "indoor temperature",
+      "label": "Achievable reduction from cool roofs and vernacular design at under $2 per square meter"
+    },
+    {
+      "kicker": "Inverter AC efficiency gain",
+      "value": "30-50%",
+      "unit": "electricity savings",
+      "label": "Reduction in cooling electricity use versus conventional units when paired with solar PV"
+    }
+  ],
+  "number": "2026-652",
+  "themeColor": "#4A1C24"
+}

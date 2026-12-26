@@ -1,0 +1,95 @@
+{
+  "title": "Climate Insurance and Development Finance",
+  "subtitle": "Parametric risk pools, catastrophe bonds, basis-risk reduction, and sovereign liquidity protection",
+  "dek": "This report analyzes how parametric insurance, regional sovereign risk pools, and catastrophe bonds bridge the global disaster protection gap and stabilize public budgets. It synthesizes Swiss Re Sigma protection-gap datasets, CCRIF, ARC, and PCRAFI regional risk-pool payouts, and World Bank catastrophe-bond evaluations to assess the fiscal resilience of climate-vulnerable economies.",
+  "abstract": [
+    "Low-income economies face a disaster insurance protection gap exceeding 90 percent, compared with approximately 45 to 55 percent in high-income markets, leaving sovereign budgets exposed to recurrent climate shocks.",
+    "Regional parametric risk pools such as CCRIF SPC, ARC Limited, and PCRAFI deliver liquidity within approximately 14 days of a trigger event, dramatically faster than the 6 to 12 months typical of indemnity-based post-disaster claims.",
+    "Catastrophe bonds issued through World Bank platforms transfer tail-risk to international capital markets, reducing sovereign borrowing costs after disasters and preserving fiscal space for development spending.",
+    "Satellite imagery, AI-driven telemetry, and smart premium subsidies linked to verifiable adaptation standards are reducing basis risk and improving the affordability and accuracy of parametric covers.",
+    "A disciplined risk-layering architecture sequences domestic contingency funds for frequent minor shocks, contingent credit and Cat-DDOs for medium losses, regional parametric pools for correlated events, and cat bonds for extreme tail risks."
+  ],
+  "jel": [
+    {
+      "code": "G22",
+      "label": "Insurance; Insurance Companies; Actuarial Studies"
+    },
+    {
+      "code": "Q54",
+      "label": "Climate; Natural Disasters and Their Management; Global Warming"
+    },
+    {
+      "code": "F35",
+      "label": "Foreign Aid"
+    }
+  ],
+  "method": "Disaster risk-financing synthesis combining Swiss Re Sigma protection-gap datasets, CCRIF/ARC/PCRAFI regional risk-pool payouts, and World Bank catastrophe-bond evaluations.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-26",
+  "updated": "2026-12-26",
+  "readingTime": 10,
+  "charts": true,
+  "topics": [
+    "Climate Adaptation Economics",
+    "Clean Development Finance",
+    "Risk Finance",
+    "Emerging Markets"
+  ],
+  "keywords": [
+    "climate insurance",
+    "parametric insurance",
+    "catastrophe bonds",
+    "CCRIF",
+    "protection gap",
+    "sovereign risk pooling"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "risk-layering",
+      "label": "Risk-Layering Architecture"
+    },
+    {
+      "id": "regional-pools",
+      "label": "Regional Sovereign Risk Pools"
+    },
+    {
+      "id": "cat-bonds",
+      "label": "Catastrophe Bonds and Capital Markets"
+    },
+    {
+      "id": "basis-risk",
+      "label": "Basis-Risk Reduction and Technology"
+    },
+    {
+      "id": "policy-implications",
+      "label": "Policy Implications and Fiscal Resilience"
+    }
+  ],
+  "highlights": [
+    {
+      "kicker": "Protection Gap",
+      "value": "90+",
+      "unit": "percent",
+      "label": "Uninsured disaster losses in low-income economies"
+    },
+    {
+      "kicker": "Payout Speed",
+      "value": "14",
+      "unit": "days",
+      "label": "Parametric liquidity versus 6-12 month indemnity claims"
+    },
+    {
+      "kicker": "High-Income Gap",
+      "value": "45-55",
+      "unit": "percent",
+      "label": "Disaster insurance protection gap in high-income markets"
+    }
+  ],
+  "number": "2026-655",
+  "themeColor": "#3B1E38"
+}

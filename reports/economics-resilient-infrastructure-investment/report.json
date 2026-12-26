@@ -1,0 +1,100 @@
+{
+  "title": "The Economics of Resilient Infrastructure Investment",
+  "subtitle": "Lifelines reliability, 3% upfront resilience premiums, avoiding cascading outages, and $4.2 trillion net benefits",
+  "dek": "Building climate-resilient power, transport, water, and telecom networks adds only about 3 percent to upfront capital expenditure while generating roughly four dollars of lifetime benefits for every dollar invested, avoiding cascading outages and delivering $4.2 trillion in net benefits.",
+  "abstract": [
+    "Infrastructure disruptions cost firms and households in low- and middle-income countries between $390 billion and $520 billion annually, with power and water outages accounting for the largest share of direct losses.",
+    "Incremental upfront investment to make new infrastructure assets resilient averages approximately 3 percent of capital expenditure, yet produces benefit-cost ratios near 4:1 over asset lifetimes.",
+    "Cascading failures across power, water, and telecommunications networks amplify initial shocks by factors of two to three, making systemic resilience more valuable than asset-by-asset hardening.",
+    "Spatial risk screening in public procurement, decentralized microgrid redundancy, and dedicated lifecycle maintenance funding can convert resilience premiums into durable fiscal savings and avoided output losses."
+  ],
+  "jel": [
+    {
+      "code": "H54",
+      "label": "Infrastructures; Other Public Investment and Capital Stock"
+    },
+    {
+      "code": "Q54",
+      "label": "Climate; Natural Disasters and Their Management; Global Warming"
+    },
+    {
+      "code": "O18",
+      "label": "Urban, Rural, Regional, and Transportation Analysis; Housing; Infrastructure"
+    }
+  ],
+  "method": "Infrastructure-resilience cost-benefit synthesis combining World Bank Lifelines datasets, Hallegatte-Rentschler-Rozenberg disruption models, and asset-level engineering standards.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-26",
+  "updated": "2026-12-26",
+  "readingTime": 10,
+  "charts": true,
+  "topics": [
+    "Climate Adaptation Economics",
+    "Infrastructure Finance",
+    "Preventive Development Economics",
+    "Universal Basic Infrastructure"
+  ],
+  "keywords": [
+    "resilient infrastructure",
+    "World Bank Lifelines",
+    "power outages",
+    "transport disruption",
+    "benefit-cost ratio",
+    "procurement standards"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "empirical-evidence",
+      "label": "Empirical Evidence"
+    },
+    {
+      "id": "cascading-failures",
+      "label": "Cascading Failures"
+    },
+    {
+      "id": "procurement-design",
+      "label": "Procurement Design"
+    },
+    {
+      "id": "financing-maintenance",
+      "label": "Financing and Maintenance"
+    },
+    {
+      "id": "conclusion",
+      "label": "Conclusion"
+    }
+  ],
+  "highlights": [
+    {
+      "kicker": "Annual disruption cost",
+      "value": "$390B–$520B",
+      "unit": "per year",
+      "label": "Cost of infrastructure disruptions to firms and households in low- and middle-income countries"
+    },
+    {
+      "kicker": "Resilience premium",
+      "value": "3%",
+      "unit": "of upfront capex",
+      "label": "Incremental investment required to make new infrastructure assets climate-resilient"
+    },
+    {
+      "kicker": "Benefit-cost ratio",
+      "value": "4:1",
+      "unit": "lifetime benefits per $1 invested",
+      "label": "Return on resilient infrastructure investment across power, transport, water, and telecom networks"
+    },
+    {
+      "kicker": "Net benefits",
+      "value": "$4.2T",
+      "unit": "lifetime",
+      "label": "Aggregate net benefits from resilient infrastructure investment in low- and middle-income countries"
+    }
+  ],
+  "number": "2026-654",
+  "themeColor": "#1B2A4A"
+}
