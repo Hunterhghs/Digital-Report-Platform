@@ -71,5 +71,31 @@
     }
   ],
   "number": "2026-656",
-  "themeColor": "#1F3A3D"
+  "themeColor": "#1F3A3D",
+  "highlights": [
+    {
+      "kicker": "Climate-Tech VC Share",
+      "value": "<10%",
+      "unit": "to adaptation",
+      "label": "Chronic private venture under-allocation to physical-resilience hardware and software"
+    },
+    {
+      "kicker": "AI Forecast Compute Cut",
+      "value": "1,000x",
+      "unit": "efficiency gain",
+      "label": "ML weather models (GraphCast/GenCast) slashing medium-range hazard-forecast compute costs"
+    },
+    {
+      "kicker": "Cool-Roof Impact",
+      "value": "2–5°C",
+      "unit": "indoor drop",
+      "label": "Passive radiative roof coatings lowering peak indoor temperatures at under $2/m²"
+    },
+    {
+      "kicker": "Early Warning BCR",
+      "value": "9:1–10:1",
+      "unit": "benefit-cost",
+      "label": "Return on modular meteorological sensing and mobile hazard-alert diffusion"
+    }
+  ]
 }

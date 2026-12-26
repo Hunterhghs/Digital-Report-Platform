@@ -69,9 +69,30 @@
     }
   ],
   "highlights": [
-    "Europe is the only major world region projected to experience outright population decline from 744.0 million in 2025 to 591.8 million in 2100.",
-    "EU-27 population falls from a 2029 peak of 453.3 million to 398.8 million in 2100 with 103.7 million net migrants, compared with 299.2 million under zero migration.",
-    "A total fertility rate of 1.55 produces a 73.8 percent cohort replacement ratio per generation, compounding natural decline over time."
+    {
+      "kicker": "Europe 2025–2100",
+      "value": "-152.2M",
+      "unit": "-20.5% decline",
+      "label": "UN WPP 2024 contraction from 744.0M to 591.8M across all European sub-regions"
+    },
+    {
+      "kicker": "EU-27 Migration Offset",
+      "value": "103.7M",
+      "unit": "net migrants",
+      "label": "Eurostat 2026 inflows moderate EU-27 decline from -34.0% (zero-migration) to -12.0%"
+    },
+    {
+      "kicker": "Cohort Replacement Ratio",
+      "value": "73.8%",
+      "unit": "per generation",
+      "label": "Implied generational turnover at 1.55 baseline TFR relative to 2.10 replacement threshold"
+    },
+    {
+      "kicker": "Steepest National Drops",
+      "value": "-40% to -49%",
+      "unit": "Italy & Poland",
+      "label": "Italy (-40.1%, -23.8M) and Poland (-48.8%, -18.8M) projected through 2100"
+    }
   ],
   "number": "2026-588",
   "themeColor": "#1F3A3D"

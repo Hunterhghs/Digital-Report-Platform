@@ -71,9 +71,30 @@
     }
   ],
   "highlights": [
-    "Global 100 percent European-ancestry population falls from 1.05 billion in 2000 to 980 million in 2025, 810 million in 2050, and 515 million in 2100.",
-    "New York and Toronto are established majority-minority epicenters with estimated urban exogamy of 30 to 45 percent, leading national trends by 15 to 25 years.",
-    "Rural and high-fertility endogamous sub-populations such as Amish communities provide a demographic floor against total category disappearance."
+    {
+      "kicker": "Global 100% Eur Trajectory",
+      "value": "980M → 515M",
+      "unit": "2025 to 2100",
+      "label": "Broader global contraction context encompassing North American European-origin cohorts"
+    },
+    {
+      "kicker": "NY & Toronto Exogamy",
+      "value": "30–45%",
+      "unit": "urban rate",
+      "label": "Established majority-minority North American metros leading national averages by 15–25 years"
+    },
+    {
+      "kicker": "Baseline Fertility Regime",
+      "value": "1.55",
+      "unit": "TFR vs. 2.10",
+      "label": "Persistent sub-replacement fertility driving cohort aging across the U.S. and Canada"
+    },
+    {
+      "kicker": "Endogamous Floor",
+      "value": ">2.10",
+      "unit": "enclave TFR",
+      "label": "High-fertility rural and traditionalist communities sustaining a durable long-term floor"
+    }
   ],
   "number": "2026-587",
   "themeColor": "#2B3A42"

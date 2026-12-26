@@ -70,9 +70,30 @@
     }
   ],
   "highlights": [
-    "Strict 100%-ancestry population falls from 980 million in 2025 to roughly 5 million by 2315 under baseline exogamy and fertility parameters.",
-    "Exclusively European ancestry share drops from 95% in 2000 to effectively 0% by 2300 in the regional ancestry-mix model, while mixed ancestry reaches approximately 81% by 2500.",
-    "Urban exogamy epicenters operate 15 to 40 years ahead of national averages, with estimated rates ranging from 20% to 45% across major metropolitan marriage markets."
+    {
+      "kicker": "Net Gen Multiplier",
+      "value": "59.0%",
+      "unit": "per generation",
+      "label": "Combined 73.8% fertility ratio (1.55 TFR) and 80.0% endogamy retention (20% exogamy)"
+    },
+    {
+      "kicker": "10-Gen Pure Exogamy",
+      "value": "10.7%",
+      "unit": "retained",
+      "label": "Share remaining strictly unadmixed after 10 generations at 20% out-marriage ((1-e)^10)"
+    },
+    {
+      "kicker": "Regional Mixed Share",
+      "value": "57% → 81%",
+      "unit": "2100 to 2500",
+      "label": "Admixed cohort expansion in baseline single-region generational mixing model"
+    },
+    {
+      "kicker": "Urban Exogamy Hubs",
+      "value": "30–45%",
+      "unit": "per generation",
+      "label": "London, New York, and Toronto leading national inter-ethnic union trends by 15–40 years"
+    }
   ],
   "number": "2026-585",
   "themeColor": "#0F4C5C"

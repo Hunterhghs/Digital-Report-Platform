@@ -71,5 +71,31 @@
     }
   ],
   "number": "2026-685",
-  "themeColor": "#1F3A3D"
+  "themeColor": "#1F3A3D",
+  "highlights": [
+    {
+      "kicker": "R&D Infrastructure Gap",
+      "value": "<1%",
+      "unit": "Africa GERD share",
+      "label": "Sub-Saharan Africa share of global R&D despite 18% of world population"
+    },
+    {
+      "kicker": "Core Infra Pillars",
+      "value": "4",
+      "unit": "shared layers",
+      "label": "User labs/fab-labs, metrology/NQI, NREN/HPC compute clouds, and open data repositories"
+    },
+    {
+      "kicker": "Shared-Facility Savings",
+      "value": "40–60%",
+      "unit": "capex efficiency",
+      "label": "Cost reduction from national/regional user facilities vs. fragmented university labs"
+    },
+    {
+      "kicker": "Export Certification Lift",
+      "value": "2x+",
+      "unit": "SME compliance",
+      "label": "Accredited National Quality Infrastructure unlocking global value-chain market access"
+    }
+  ]
 }

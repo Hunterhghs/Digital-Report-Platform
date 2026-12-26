@@ -69,9 +69,30 @@
     }
   ],
   "highlights": [
-    "Strict 100% European-ancestry population contracts from 1,050 million in 2000 to 38 million in 2500, a decline of 96.4%.",
-    "Admixed descendants expand from 1% to 81% of the modeled regional population by 2500 under baseline admixture parameters.",
-    "After 16 generations at 20% exogamy per generation, exogamy-only retention falls to 2.8%, leaving 97.2% of lineages admixed."
+    {
+      "kicker": "Strict Category (2000–2500)",
+      "value": "1,050M → 38M",
+      "unit": "-96.4% change",
+      "label": "Multi-century contraction of strict 100%-ancestry statistical subset (range 15M–75M)"
+    },
+    {
+      "kicker": "Admixed Pool Growth",
+      "value": "89.3%",
+      "unit": "after 10 gens",
+      "label": "Share of descendants carrying European ancestry within admixed lineages at 20% exogamy"
+    },
+    {
+      "kicker": "Regional Mixed Cohort",
+      "value": "81%",
+      "unit": "by 2500",
+      "label": "Genetic diffusion into admixed populations rather than biological extinction"
+    },
+    {
+      "kicker": "Historical Precedent",
+      "value": "3-Way",
+      "unit": "ancestral fusion",
+      "label": "Mirrors prehistoric absorption of WHG, Early European Farmers, and Steppe lineages"
+    }
   ],
   "number": "2026-586",
   "themeColor": "#3B1E38"

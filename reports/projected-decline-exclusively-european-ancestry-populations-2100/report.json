@@ -70,9 +70,30 @@
     }
   ],
   "highlights": [
-    "1,050 million exclusively European-ancestry people in 2000 (17.0 percent of world population) projected to fall to approximately 515 million (5.1 percent) by 2100, a decline of roughly 51 percent.",
-    "Europe declines from 744.0 million in 2025 to 591.8 million in 2100 (-20.5 percent), while Africa rises from 819 million (13.3 percent) in 2000 to 3,814 million (37.5 percent) in 2100.",
-    "EU-27 population falls 12.0 percent with 103.7 million net migrants versus 34.0 percent under zero migration; Italy -40.1 percent, Poland -48.8 percent, Germany -16.3 percent by 2100."
+    {
+      "kicker": "2000 Baseline",
+      "value": "1.05B",
+      "unit": "17.0% of world",
+      "label": "Exclusively European-ancestry global population near historical peak"
+    },
+    {
+      "kicker": "2100 Midpoint Forecast",
+      "value": "515M",
+      "unit": "5.1% of world",
+      "label": "Projected 480M–550M cohort (-51.0% vs. 2000) under UN WPP 2024 / Eurostat baselines"
+    },
+    {
+      "kicker": "Europe Total Decline",
+      "value": "-152.2M",
+      "unit": "-20.5% by 2100",
+      "label": "Only major world region in outright contraction (744M in 2025 to 591.8M in 2100)"
+    },
+    {
+      "kicker": "Africa-to-Europe Ratio",
+      "value": "6.44x",
+      "unit": "by 2100",
+      "label": "Up from 1.13x in 2000 as Africa rises from 13.3% to 37.5% of global population"
+    }
   ],
   "number": "2026-584",
   "themeColor": "#1E3A5F"

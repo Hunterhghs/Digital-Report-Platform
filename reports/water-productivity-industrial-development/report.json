@@ -76,5 +76,31 @@
     }
   ],
   "number": "2026-645",
-  "themeColor": "#2B3A42"
+  "themeColor": "#2B3A42",
+  "highlights": [
+    {
+      "kicker": "Industrial Withdrawals",
+      "value": "19%",
+      "unit": "global share",
+      "label": "Industrial share of total freshwater withdrawals (exceeding 40% in high-income economies)"
+    },
+    {
+      "kicker": "GDP per Cubic Meter",
+      "value": "$5 → $100+",
+      "unit": "per m³",
+      "label": "Cross-country industrial water productivity spread between low-efficiency basins and leaders"
+    },
+    {
+      "kicker": "Semiconductor Reuse",
+      "value": ">85%",
+      "unit": "water recovery",
+      "label": "Closed-loop ultrapure water recycling achieved in frontier Asian fabrication clusters"
+    },
+    {
+      "kicker": "Dry/Liquid Cooling",
+      "value": "60–90%",
+      "unit": "water saved",
+      "label": "Freshwater withdrawal reduction in modern power plants and AI data-center cooling"
+    }
+  ]
 }

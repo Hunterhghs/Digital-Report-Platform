@@ -69,9 +69,30 @@
     }
   ],
   "highlights": [
-    "European-ancestry share falls from 17.0% in 2000 to 5.1% by 2100 and 0.6% by 2500.",
-    "Africa rises from 13.3% to 37.5% of world population between 2000 and 2100.",
-    "Mixed ancestry reaches 81% of modeled regional population by 2500."
+    {
+      "kicker": "Empirical Share (2000–2100)",
+      "value": "17.0% → 5.1%",
+      "unit": "global share",
+      "label": "UN WPP 2024 & Eurostat 2026 baseline compression before post-2100 extrapolations"
+    },
+    {
+      "kicker": "2500 Extrapolated Share",
+      "value": "0.6%",
+      "unit": "15M–75M range",
+      "label": "Illustrative multi-century contraction under persistent low TFR and urban admixture"
+    },
+    {
+      "kicker": "Regional Admixed Share",
+      "value": "81%",
+      "unit": "by 2500",
+      "label": "Deep genetic diffusion into a cosmopolitan global gene pool over millennium horizons"
+    },
+    {
+      "kicker": "Fertility Convergence",
+      "value": "Mid-22nd C.",
+      "unit": "transition shift",
+      "label": "Sub-replacement transitions in Africa and South Asia moderate long-run migration pressure"
+    }
   ],
   "number": "2026-590",
   "themeColor": "#1B2A4A"

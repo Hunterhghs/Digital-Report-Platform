@@ -70,9 +70,30 @@
     }
   ],
   "highlights": [
-    "Baseline 100% European-ancestry population falls from 1,050M in 2000 to 38M in 2500 (-96.4%)",
-    "Sensitivity matrix: TFR 1.50 + 20% exogamy leaves 0.1M by generation 16; TFR 2.10 + 5% exogamy retains 431.3M",
-    "Endogamous reservoirs and high-fertility traditionalist sub-populations make total disappearance by 2500 unlikely"
+    {
+      "kicker": "2500 Baseline Midpoint",
+      "value": "38M",
+      "unit": "0.6% of world",
+      "label": "Extrapolated strict 100% cohort (range 15M low / fast-blend to 75M high / floor)"
+    },
+    {
+      "kicker": "16-Gen Sensitivity (1.50)",
+      "value": "0.1M",
+      "unit": "at 20% exogamy",
+      "label": "Constant-rate mathematical model (~2489) vs. 431.3M at 2.10 TFR and 5% exogamy"
+    },
+    {
+      "kicker": "Category vs. Biology",
+      "value": "Diffusion",
+      "unit": "not extinction",
+      "label": "Strict 100% threshold is a one-way shrinking subset; alleles persist in admixed pools"
+    },
+    {
+      "kicker": "Endogamous Floor",
+      "value": "15M–75M",
+      "unit": "2500 range",
+      "label": "Rural Eastern/Northern Europe and high-fertility insular enclaves prevent zeroing out"
+    }
   ],
   "number": "2026-589",
   "themeColor": "#4A1C24"
