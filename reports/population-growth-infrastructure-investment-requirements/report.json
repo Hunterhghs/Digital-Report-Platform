@@ -1,0 +1,102 @@
+{
+  "title": "Population Growth and Infrastructure Investment Requirements",
+  "subtitle": "Urbanization waves, African and South Asian buildout budgets, capital-widening vs. deepening, and resilient city planning",
+  "dek": "This report projects the physical infrastructure investment requirements driven by 21st-century population growth and rapid urbanization across Africa, South Asia, and emerging regions. It combines demographic projections with per-capita infrastructure unit costs to estimate capital-widening needs and evaluates land-value capture financing options.",
+  "abstract": [
+    "The world is projected to add roughly 2 billion people by the 2080s, with Sub-Saharan Africa accounting for more than half of global net population growth and its urban population expected to triple by mid-century.",
+    "Meeting basic infrastructure demand for housing, clean power, water, sewerage, transit, schools, and clinics in these regions requires annual capital investment equivalent to 8-12 percent of regional GDP, far exceeding current municipal and national fiscal capacity.",
+    "Capital-widening investment to serve new urban residents costs substantially more per capita than capital-deepening upgrades in established cities, creating acute fiscal strain where formal land administration and property tax systems are weak.",
+    "Pre-planned arterial grids and serviced land can reduce infrastructure delivery costs by 3 to 5 times compared with retrofitting informal settlements after occupation, making advance spatial planning the highest-return public investment available.",
+    "Land-value capture, development charges, and municipal borrowing against future property tax receipts can finance 20-40 percent of buildout costs if legal frameworks and credit enhancements are established before the urbanization wave peaks.",
+    "Without coordinated investment, infrastructure backlogs will lock in congestion, pollution, and climate vulnerability, raising long-term adaptation costs and constraining productivity gains from urban agglomeration."
+  ],
+  "jel": [
+    {
+      "code": "H54",
+      "label": "Infrastructures; Other Public Investment and Capital Stock"
+    },
+    {
+      "code": "J11",
+      "label": "Demographic Trends, Macroeconomic Effects, and Forecasts"
+    },
+    {
+      "code": "R11",
+      "label": "Regional Economic Activity: Growth, Development, Environmental Issues, and Changes"
+    }
+  ],
+  "method": "Demographic-infrastructure capital-widening model combining UN WPP 2024 / World Urbanization Prospects projections with World Bank and AfDB per-capita infrastructure unit costs.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-26",
+  "updated": "2026-12-26",
+  "readingTime": 10,
+  "charts": true,
+  "topics": [
+    "Demography",
+    "Universal Basic Infrastructure",
+    "Clean Development Economics",
+    "Urban Economics"
+  ],
+  "keywords": [
+    "population growth",
+    "infrastructure investment",
+    "urbanization",
+    "capital widening",
+    "Africa cities",
+    "municipal finance"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "demographic-pressure",
+      "label": "Demographic Pressure and Urbanization Waves"
+    },
+    {
+      "id": "capital-widening",
+      "label": "Capital-Widening versus Capital-Deepening"
+    },
+    {
+      "id": "sectoral-buildout",
+      "label": "Sectoral Buildout Budgets"
+    },
+    {
+      "id": "spatial-planning",
+      "label": "Spatial Planning and Retrofit Avoidance"
+    },
+    {
+      "id": "municipal-finance",
+      "label": "Municipal Finance and Land-Value Capture"
+    }
+  ],
+  "highlights": [
+    {
+      "kicker": "Net global population addition",
+      "value": "2.0",
+      "unit": "billion people",
+      "label": "Projected net global population increase through the 2080s, concentrated in Sub-Saharan Africa and South Asia."
+    },
+    {
+      "kicker": "Sub-Saharan urban population growth",
+      "value": "3.0",
+      "unit": "times",
+      "label": "Projected increase in Sub-Saharan Africa's urban population by 2050-2060 relative to current levels."
+    },
+    {
+      "kicker": "Retrofit cost premium",
+      "value": "3-5",
+      "unit": "times",
+      "label": "Cost multiple for retrofitting infrastructure in informal settlements compared with pre-planned arterial grid development."
+    },
+    {
+      "kicker": "Land-value capture potential",
+      "value": "20-40",
+      "unit": "percent",
+      "label": "Share of urban infrastructure buildout costs that could be financed through land-value capture and development charges."
+    }
+  ],
+  "number": "2026-628",
+  "themeColor": "#0F4C5C"
+}

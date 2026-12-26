@@ -1,0 +1,95 @@
+{
+  "title": "Global Education Convergence and Productivity Growth",
+  "subtitle": "Foundational literacy, learning-adjusted schooling, teacher quality, adaptive EdTech, and cognitive skill convergence",
+  "dek": "This report demonstrates that cognitive-skill quality—rather than raw years of enrollment—drives cross-country productivity convergence. It evaluates scalable levers to close global learning gaps, including structured pedagogy, adaptive tutoring, and teacher-quality reforms.",
+  "abstract": [
+    "Cognitive skills, as measured by harmonized international test scores, explain substantially more cross-country variation in long-run productivity growth than years of schooling alone.",
+    "Learning Poverty affects approximately 70 percent of ten-year-olds in low- and middle-income countries, creating a foundational skills gap that undermines subsequent human capital accumulation.",
+    "High-return interventions such as Teaching at the Right Level, structured pedagogy programs in Kenya and Brazil, and AI-assisted adaptive tutoring can raise learning outcomes by 0.2 to 0.4 standard deviations at low cost.",
+    "Teacher quality and secondary technical-vocational alignment with industrial upgrading are critical complements to foundational literacy for sustaining productivity convergence.",
+    "Closing global cognitive-skill gaps could add several percentage points to annual growth in lagging regions and materially reduce international income divergence."
+  ],
+  "jel": [
+    {
+      "code": "I25",
+      "label": "Education and Economic Development"
+    },
+    {
+      "code": "J24",
+      "label": "Human Capital; Skills; Occupational Choice; Labor Productivity"
+    },
+    {
+      "code": "O47",
+      "label": "Empirical Studies of Economic Growth; Cross-Country Output Convergence"
+    }
+  ],
+  "method": "Cross-country cognitive-skill growth synthesis combining Hanushek-Woessmann harmonized test scores, World Bank Learning Poverty metrics, and structured-pedagogy / adaptive-tutoring RCTs.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-26",
+  "updated": "2026-12-26",
+  "readingTime": 10,
+  "charts": true,
+  "topics": [
+    "Biological & Cognitive Capital Economics",
+    "Education Economics",
+    "Productivity Growth",
+    "Economic Convergence"
+  ],
+  "keywords": [
+    "education convergence",
+    "learning poverty",
+    "cognitive skills",
+    "structured pedagogy",
+    "adaptive tutoring",
+    "productivity growth"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "learning-poverty",
+      "label": "The Learning Poverty Crisis"
+    },
+    {
+      "id": "cognitive-skills",
+      "label": "Cognitive Skills and Growth Convergence"
+    },
+    {
+      "id": "interventions",
+      "label": "High-Return Learning Interventions"
+    },
+    {
+      "id": "teacher-quality",
+      "label": "Teacher Quality and System Architecture"
+    },
+    {
+      "id": "secondary-tvet",
+      "label": "Secondary Education, TVET, and Industrial Upgrading"
+    }
+  ],
+  "highlights": [
+    {
+      "kicker": "Learning Poverty",
+      "value": "70%",
+      "unit": "of 10-year-olds in LMICs",
+      "label": "Unable to read and understand a simple text"
+    },
+    {
+      "kicker": "Cognitive Skill Elasticity",
+      "value": "0.5 to 1.0",
+      "unit": "standard deviation",
+      "label": "Associated long-run growth premium per standard deviation in test scores"
+    },
+    {
+      "kicker": "Intervention Effect",
+      "value": "0.3",
+      "unit": "standard deviations",
+      "label": "Typical gain from structured pedagogy and TaRL programs"
+    }
+  ],
+  "number": "2026-622",
+  "themeColor": "#2D4A3E"
+}

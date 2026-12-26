@@ -1,0 +1,100 @@
+{
+  "title": "Women's Economic Participation and Global Productivity",
+  "subtitle": "Talent allocation, time-poverty relief, childcare infrastructure, legal parity, and macroeconomic GDP gains",
+  "dek": "This report quantifies the macroeconomic productivity and talent-allocation dividends of closing gender gaps in labor-force participation, credit access, and entrepreneurship worldwide. Drawing on World Bank Women, Business and the Law data, ILOSTAT labor-participation series, and Hsieh-Hurst-Jones-Klenow talent-allocation models, it estimates that closing gender employment gaps could raise long-run GDP per capita by roughly 20 percent on average, with substantially larger gains in regions where legal barriers and care burdens remain most acute.",
+  "abstract": [
+    "Global female labor-force participation averages approximately 50 percent compared with roughly 75 percent for men, leaving a persistent participation gap of about 25 percentage points that widens significantly in South Asia and the Middle East and North Africa.",
+    "Talent-allocation models in the Hsieh-Hurst-Jones-Klenow tradition indicate that occupational and sectoral barriers excluding women from managerial and technical roles depress aggregate total factor productivity by an estimated 10 to 15 percent in economies with the most restrictive legal environments.",
+    "World Bank and IMF simulations suggest that closing gender employment and entrepreneurship gaps could raise long-run GDP per capita by approximately 20 percent on average, with gains exceeding 30 percent in low-income countries where legal parity and care infrastructure are weakest.",
+    "Investments in childcare, clean cooking, piped water, and safe public transit reduce unpaid care burdens and time poverty, generating intergenerational spillovers in child schooling and health while expanding women's credit access and formal entrepreneurship rates."
+  ],
+  "jel": [
+    {
+      "code": "J16",
+      "label": "Economics of Gender; Non-labor Discrimination"
+    },
+    {
+      "code": "J21",
+      "label": "Labor Force and Employment, Size, and Structure"
+    },
+    {
+      "code": "O40",
+      "label": "Economic Growth and Aggregate Productivity: General"
+    }
+  ],
+  "method": "Macro-labor misallocation synthesis combining World Bank Women, Business and the Law (WBL), ILOSTAT labor-participation series, and Hsieh-Hurst-Jones-Klenow talent-allocation models.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-26",
+  "updated": "2026-12-26",
+  "readingTime": 18,
+  "charts": true,
+  "topics": [
+    "Labor Economics",
+    "Productivity Growth",
+    "Human Development",
+    "Development Multiplier Economics"
+  ],
+  "keywords": [
+    "women's economic participation",
+    "gender gap",
+    "talent allocation",
+    "time poverty",
+    "childcare infrastructure",
+    "global productivity"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "talent-allocation",
+      "label": "Talent Allocation and Misallocation"
+    },
+    {
+      "id": "time-poverty",
+      "label": "Time Poverty and Care Infrastructure"
+    },
+    {
+      "id": "legal-parity",
+      "label": "Legal Parity and Financial Inclusion"
+    },
+    {
+      "id": "macroeconomic-gains",
+      "label": "Macroeconomic Gains and Growth Accounting"
+    },
+    {
+      "id": "policy-implications",
+      "label": "Policy Implications and Forward Agenda"
+    }
+  ],
+  "highlights": [
+    {
+      "kicker": "Participation gap",
+      "value": "25",
+      "unit": "percentage points",
+      "label": "Global female versus male labor-force participation gap"
+    },
+    {
+      "kicker": "Long-run GDP per capita gain",
+      "value": "20",
+      "unit": "percent",
+      "label": "Average gain from closing gender employment gaps"
+    },
+    {
+      "kicker": "TFP loss",
+      "value": "15",
+      "unit": "percent",
+      "label": "Maximum total factor productivity loss from occupational misallocation"
+    },
+    {
+      "kicker": "Care burden",
+      "value": "3",
+      "unit": "hours daily",
+      "label": "Average unpaid care work performed by women beyond male counterparts"
+    }
+  ],
+  "number": "2026-627",
+  "themeColor": "#2B3A42"
+}

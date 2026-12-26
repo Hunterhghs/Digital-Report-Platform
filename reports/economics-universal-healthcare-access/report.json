@@ -1,0 +1,102 @@
+{
+  "title": "The Economics of Universal Healthcare Access",
+  "subtitle": "Primary-care cost-effectiveness, financial risk protection, pooled financing, and macroeconomic health dividends",
+  "dek": "This report evaluates the fiscal architecture, primary-care delivery economics, and labor-productivity returns of universal health coverage across developing and emerging economies. It synthesizes cross-country health-financing data to assess how pooled financing and essential service packages reduce catastrophic out-of-pocket spending while generating macroeconomic health dividends. Findings indicate that primary-care-first models yield substantial full-income returns, often exceeding nine times the initial investment.",
+  "abstract": [
+    "Universal health coverage reduces catastrophic out-of-pocket health expenditure, which currently pushes approximately 100 million households into extreme poverty annually across low- and middle-income countries.",
+    "Primary-care-first delivery models, including Thailand’s Universal Coverage Scheme and Rwanda’s community-based health insurance, demonstrate that preventive and ambulatory care lower long-term system costs while expanding equitable access.",
+    "Pooled financing and centralized pharmaceutical procurement generate significant price efficiencies, reducing per-unit medicine costs by 30 to 50 percent relative to fragmented private purchasing.",
+    "Macroeconomic evidence from the Lancet Commission on Investing in Health suggests full-income returns on health investments ranging from 9:1 to 20:1 over two decades, driven by labor productivity gains and demographic dividends.",
+    "Digital health tools and AI-assisted community triage extend primary-care reach in remote areas, though their cost-effectiveness depends on workforce integration and regulatory oversight.",
+    "Fiscal sustainability of UHC requires earmarked health budgets, progressive taxation, and strategic purchasing mechanisms that align provider incentives with population health outcomes."
+  ],
+  "jel": [
+    {
+      "code": "I13",
+      "label": "Health Insurance, Public and Private"
+    },
+    {
+      "code": "I15",
+      "label": "Health and Economic Development"
+    },
+    {
+      "code": "I18",
+      "label": "Government Policy; Regulation; Public Health"
+    }
+  ],
+  "method": "Cross-country health-financing synthesis combining WHO Global Health Expenditure Database, Lancet Commission on Investing in Health, and catastrophic out-of-pocket spending benchmarks.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-26",
+  "updated": "2026-12-26",
+  "readingTime": 10,
+  "charts": true,
+  "topics": [
+    "Essential Access Economics",
+    "Human Development",
+    "Health Economics",
+    "Development Multiplier Economics"
+  ],
+  "keywords": [
+    "universal healthcare",
+    "UHC",
+    "primary healthcare",
+    "out-of-pocket expenditure",
+    "risk pooling",
+    "health economics"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "financing-architecture",
+      "label": "Financing Architecture"
+    },
+    {
+      "id": "primary-care-delivery",
+      "label": "Primary-Care Delivery"
+    },
+    {
+      "id": "risk-protection",
+      "label": "Financial Risk Protection"
+    },
+    {
+      "id": "digital-health",
+      "label": "Digital Health and AI Triage"
+    },
+    {
+      "id": "macroeconomic-dividends",
+      "label": "Macroeconomic Health Dividends"
+    }
+  ],
+  "highlights": [
+    {
+      "kicker": "Catastrophic Spending",
+      "value": "100M+",
+      "unit": "households",
+      "label": "pushed into poverty annually by out-of-pocket health costs"
+    },
+    {
+      "kicker": "Health Investment Return",
+      "value": "9:1 to 20:1",
+      "unit": "full-income return",
+      "label": "Lancet Commission estimate over two decades"
+    },
+    {
+      "kicker": "Procurement Savings",
+      "value": "30-50%",
+      "unit": "cost reduction",
+      "label": "pooled pharmaceutical purchasing versus fragmented markets"
+    },
+    {
+      "kicker": "Primary Care Share",
+      "value": "70-80%",
+      "unit": "of health needs",
+      "label": "addressable through strong first-contact services"
+    }
+  ],
+  "number": "2026-621",
+  "themeColor": "#1E3A5F"
+}
