@@ -1,0 +1,100 @@
+{
+  "title": "Financial Technology Risk and Systemic Resilience",
+  "subtitle": "Cyber threats, concentration risks, and velocity-driven runs testing the durability of digital financial infrastructure",
+  "dek": "The accelerating digitization of finance amplifies both the frequency and impact of technological shocks, requiring coordinated supervisory and architectural responses.",
+  "abstract": [
+    "Global cybercrime costs projected to reach $10.5 trillion annually by 2025, with financial services the most targeted sector at 28% of all attacks.",
+    "Cloud platform concentration: 67% of global banking API traffic routes through three hyperscalers, creating single-point-of-failure vulnerabilities.",
+    "Liquidity velocity runs: In three documented 2023 incidents, 15-22% of deposits were withdrawn within 24 hours via digital channels, exceeding traditional run thresholds.",
+    "Supervisory architecture gaps: Only 22% of jurisdictions have real-time monitoring capabilities for digital banking metrics, lagging behind rapid adoption rates.",
+    "Systemic risk scores increased 34% between 2018-2026, driven by interconnectedness of fintech platforms, crypto on-ramps, and traditional bank APIs."
+  ],
+  "highlights": [
+    {
+      "kicker": "Cybercrime Costs",
+      "value": "$10.5",
+      "unit": "Trillion",
+      "label": "annually by 2025"
+    },
+    {
+      "kicker": "Cloud Concentration",
+      "value": "67",
+      "unit": "%",
+      "label": "of banking API traffic"
+    },
+    {
+      "kicker": "Liquidity Run Speed",
+      "value": "15-22",
+      "unit": "%",
+      "label": "deposits withdrawn in 24-72h"
+    },
+    {
+      "kicker": "Supervisory Gap",
+      "value": "22",
+      "unit": "%",
+      "label": "of jurisdictions with real-time monitoring"
+    }
+  ],
+  "jel": [
+    {
+      "code": "G28",
+      "label": "Industrial Organization"
+    },
+    {
+      "code": "K22",
+      "label": "Computerized Financial Markets"
+    },
+    {
+      "code": "L11",
+      "label": "Financial Institutions"
+    }
+  ],
+  "method": "Event-study analysis of 14 major digital banking incidents (2018-2026) combined with regulatory survey data from 67 supervisory authorities. Cyber risk exposure modeled using MIT CSAIL threat-layer simulations.",
+  "readingTime": 15,
+  "topics": [
+    "Cybersecurity",
+    "Systemic risk",
+    "Supervisory architecture"
+  ],
+  "keywords": [
+    "financial technology risk",
+    "cybersecurity",
+    "systemic resilience",
+    "cloud concentration",
+    "liquidity runs",
+    "supervisory architecture"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "cybersecurity-fraud",
+      "label": "Cybersecurity & Fraud"
+    },
+    {
+      "id": "cloud-platform-concentration",
+      "label": "Cloud Platform Concentration"
+    },
+    {
+      "id": "liquidity-velocity-runs",
+      "label": "Liquidity Velocity Runs"
+    },
+    {
+      "id": "supervisory-architecture",
+      "label": "Supervisory Architecture"
+    },
+    {
+      "id": "systemic-resilience-outlook",
+      "label": "Systemic Resilience Outlook"
+    }
+  ],
+  "number": "2026-718",
+  "themeColor": "#4A1C24",
+  "published": "2026-12-26",
+  "updated": "2026-12-26",
+  "author": "Hunter Hughes, Founder, H Heuristics",
+  "institution": "H Heuristics",
+  "charts": true
+}
