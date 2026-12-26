@@ -1205,16 +1205,19 @@ details .inner p:last-child { margin-bottom: 0; }
 <script id="charts-data" type="application/json">{"four_country_recent_growth_benchmarks": {"type": "bar", "title": "Vietnam, Ethiopia, and Rwanda sustained 7.6%–9.2% growth while Bangladesh hit a 4.0% shock slowdown", "subtitle": "Verified World Bank real GDP growth benchmarks (%) across the four case-study economies, contrasting recent 2023–2026 performance against Bangladesh's 2010–2022 trend.", "source": "Compiled from World Bank Country Overviews, Macro Poverty Outlooks & Economic Updates (2024–2026): Ethiopia FY2024/25 (9.2%), Vietnam 9M 2026 (9.0%), Rwanda 2023 (8.2%) & 2024–25 avg (7.6%), Bangladesh 2010–22 avg (6.6%) vs. FY2024–25 slowdown (4.0%).", "yLabel": "Real GDP Growth (%)", "yUnit": "%", "labels": ["Ethiopia (FY24/25)", "Vietnam (9M 2026)", "Rwanda (2023)", "Rwanda (2024–25)", "Bangladesh (2010–22)", "Bangladesh (FY24/25)"], "series": [{"name": "Real GDP Growth Rate (%)", "color": "#4338CA", "values": [9.2, 9.0, 8.2, 7.6, 6.6, 4.0]}]}, "poverty_reduction_and_reversal_benchmarks": {"type": "bar", "title": "All four economies slashed poverty during growth booms—yet conflict and shocks reversed Ethiopia's gains", "subtitle": "Empirical poverty rate comparisons (% of population) across start-of-period baselines versus peak progress or latest post-shock readings (World Bank).", "source": "Compiled from World Bank (2025–2026): Bangladesh National Poverty (37.1% in 2010 → 18.7% in 2022) & Multidimensional Poverty (46.8% → 21.3%); Vietnam Extreme Poverty <$4.20/day (14.0% in 2010 → 4.0% in 2025); Ethiopia Poverty (39.0% in 2004 → 24.0% in 2016, before rebounding to 32.0% by 2021).", "yLabel": "Poverty Headcount (%)", "yUnit": "%", "labels": ["Bangladesh Multidim.", "Ethiopia (2004→2016)", "Bangladesh National", "Vietnam (<$4.20/day)"], "series": [{"name": "Baseline Poverty Rate (%)", "color": "#881337", "values": [46.8, 39.0, 37.1, 14.0]}, {"name": "Post-Growth Poverty Rate (%)", "color": "#065F46", "values": [21.3, 24.0, 18.7, 4.0]}]}, "convergence_trajectory_archetypes": {"type": "line", "title": "Export-diversified convergers compound steadily while debt-and-FX-rigid models face sharp resets", "subtitle": "Illustrative Real GDP Per Capita Convergence Index (2000 = 100; 2000–2035) across three comparative institutional archetypes derived from the four case studies. Modeled H Heuristics scenario.", "source": "Illustrative H Heuristics comparative archetype model informed by World Bank WDI/Country Overview trajectories for Vietnam ($200 → $5,066), Bangladesh (6.6% → 4.0%), Rwanda (4.5% pc growth; 73%–78% debt), and Ethiopia (2004–16 boom → 2023 default → 2024 FX reset). Not official forecasts.", "yLabel": "Real GDP/Capita Index (2000 = 100)", "yUnit": "", "labels": ["2000", "2005", "2010", "2015", "2020", "2025", "2030", "2035"], "series": [{"name": "Open Diversified Export-FDI Model (Vietnam Archetype)", "color": "#4338CA", "values": [100, 138, 186, 248, 326, 445, 595, 765]}, {"name": "Adaptation + Institutional Rebuild (Rwanda / Bangladesh Archetype)", "color": "#065F46", "values": [100, 124, 158, 206, 258, 312, 385, 470]}, {"name": "State-Led Fixed-FX Boom → Conflict/Debt Reset (Ethiopia Archetype)", "color": "#881337", "values": [100, 128, 178, 242, 274, 268, 320, 392], "dashed": true}], "scenarios": {"open_fdi": {"label": "Open Export-FDI", "series": [{"name": "Open Diversified Export-FDI Model (Vietnam Archetype)", "color": "#4338CA", "values": [100, 138, 186, 248, 326, 445, 595, 765]}]}, "state_reset": {"label": "State-Led + Reset", "series": [{"name": "State-Led Fixed-FX Boom → Conflict/Debt Reset (Ethiopia Archetype)", "color": "#881337", "values": [100, 128, 178, 242, 274, 268, 320, 392], "dashed": true}]}}}, "shock_absorption_institutional_scorecard": {"type": "line", "title": "Flexible FX, export diversity, and monetary credibility prevent permanent post-shock hysteresis", "subtitle": "Illustrative Post-Shock Output Trajectory (Pre-Shock Trend = 100; Years 0–6) following a compound climate and commodity shock. Modeled H Heuristics scenario.", "source": "Illustrative H Heuristics scenario model informed by Rwanda's post-2022 disinflation (22.7% → 4.9%) and Vietnam's 2025–26 rebound versus Ethiopia's pre-2024 parallel FX distortion (>100% spread) and debt default. Not official forecasts.", "yLabel": "Output vs. Pre-Shock Trend (100)", "yUnit": "", "labels": ["Yr 0 (Shock)", "Yr 1", "Yr 2", "Yr 3", "Yr 4", "Yr 5", "Yr 6"], "series": [{"name": "Fixed FX + Concentrated Exports + Weak Fiscal Buffers (Hysteresis)", "color": "#881337", "values": [100, 91, 88, 89, 90, 91, 92], "dashed": true}, {"name": "Single-Sector Export + Strong Local Adaptation", "color": "#B45309", "values": [100, 94, 95, 97, 98, 99, 100]}, {"name": "Diversified Exports + Flexible FX + Credible Monetary Anchor", "color": "#4338CA", "values": [100, 96, 99, 102, 104, 106, 108]}], "scenarios": {"hysteresis": {"label": "Rigid-FX Hysteresis", "series": [{"name": "Fixed FX + Concentrated Exports + Weak Fiscal Buffers (Hysteresis)", "color": "#881337", "values": [100, 91, 88, 89, 90, 91, 92], "dashed": true}]}, "rebound": {"label": "Resilient Rebound", "series": [{"name": "Diversified Exports + Flexible FX + Credible Monetary Anchor", "color": "#4338CA", "values": [100, 96, 99, 102, 104, 106, 108]}]}}}}</script>
 
 <script>
+
 (function(){
   const root = document.documentElement;
   const toggle = document.getElementById('modeToggle');
   const saved = localStorage.getItem('hh:mode');
-  if (saved === 'dark') root.classList.add('dark-mode');
+  if (saved === 'dark') { root.classList.add('dark-mode'); document.body.classList.add('dark-mode'); }
 
-  toggle.addEventListener('click', function(){
-    root.classList.toggle('dark-mode');
-    localStorage.setItem('hh:mode', root.classList.contains('dark-mode') ? 'dark' : 'paper');
-  });
+  if (toggle) {
+    toggle.addEventListener('click', function(){
+      root.classList.toggle('dark-mode'); document.body.classList.toggle('dark-mode');
+      localStorage.setItem('hh:mode', root.classList.contains('dark-mode') ? 'dark' : 'paper');
+    });
+  }
 
   // Progress bar
   function updateProgress(){
@@ -1283,20 +1286,53 @@ details .inner p:last-child { margin-bottom: 0; }
     };
   }
 
+  function parseUnit(raw){
+    const u = String(raw || '').trim();
+    if (!u) return { short: '', caption: '' };
+    if (u === '%' || /^percent(?:age)?$/i.test(u)) return { short: '%', caption: '' };
+    if (u === '
+</body>
+</html> || u === '€' || u === '£') return { short: u, caption: '' };
+    if (u.length <= 3) return { short: u, caption: '' };
+    const isPct = /^(?:%|percent)/i.test(u) && !/point/i.test(u);
+    return { short: isPct ? '%' : '', caption: u };
+  }
+
+  function fmtCompact(n, shortUnit){
+    const abs = Math.abs(n);
+    let str;
+    if (abs >= 1e6) str = (n / 1e6).toFixed(abs >= 1e7 ? 0 : 1).replace(/\.0$/, '') + 'M';
+    else if (abs >= 1e4) str = (n / 1e3).toFixed(abs >= 1e5 ? 0 : 1).replace(/\.0$/, '') + 'k';
+    else {
+      const d = Number.isInteger(n) ? 0 : (abs < 10 ? 1 : 0);
+      str = n.toLocaleString(undefined, {minimumFractionDigits: d, maximumFractionDigits: Math.max(d, 1)});
+    }
+    if (shortUnit === '%') return str + '%';
+    if (shortUnit === '
+</body>
+</html> || shortUnit === '€' || shortUnit === '£') return shortUnit + str;
+    return shortUnit ? str + ' ' + shortUnit : str;
+  }
+
   function fmtVal(n, unit){
     const d = Number.isInteger(n) ? 0 : (Math.abs(n) < 10 ? 1 : 0);
     const str = n.toLocaleString(undefined, {minimumFractionDigits: d, maximumFractionDigits: Math.max(d, 1)});
     if (unit === '%') return str + '%';
-    if (unit === '$') return '$' + str;
+    if (unit === '
+</body>
+</html>) return '
+</body>
+</html> + str;
     return unit ? str + ' ' + unit : str;
   }
 
   function wrapLabel(text, maxChars){
+    const lim = Math.max(6, maxChars);
     const words = String(text).split(/\s+/);
     const lines = [];
     let cur = '';
     words.forEach(w => {
-      if ((cur + ' ' + w).trim().length > maxChars && cur){
+      if ((cur + ' ' + w).trim().length > lim && cur){
         lines.push(cur);
         cur = w;
       } else {
@@ -1324,11 +1360,49 @@ details .inner p:last-child { margin-bottom: 0; }
       : (chart.series || []);
     const labels = chart.labels || chart.categories || [];
     const unit = chart.yUnit || '';
+    const unitInfo = parseUnit(unit);
+
+    // Compute Y range first so left padding fits ticks cleanly
+    let allVals = [];
+    if (chart.type === 'stacked_bar'){
+      const sums = labels.map((_, i) => series.reduce((acc, s) => acc + (Number(s.values[i]) || 0), 0));
+      allVals = [0, ...sums];
+    } else {
+      series.forEach(s => (s.values || []).forEach(v => allVals.push(Number(v) || 0)));
+    }
+    const rawMin = allVals.length ? Math.min(...allVals) : 0;
+    const rawMax = Math.max(...allVals, 1);
+    const yMin = chart.type === 'line' && rawMin > 60 ? Math.floor(rawMin * 0.9 / 10) * 10 : Math.min(0, rawMin);
+    const step = rawMax > 20 ? 5 : 1;
+    const yMax = Math.ceil((rawMax * 1.16) / step) * step;
+
+    const tickCount = 5;
+    let maxTickChars = 4;
+    for (let i = 0; i <= tickCount; i++){
+      const t = yMin + (yMax - yMin) * (i / tickCount);
+      const s = fmtCompact(Math.round(t * 10) / 10, unitInfo.short);
+      if (s.length > maxTickChars) maxTickChars = s.length;
+    }
 
     const containerW = Math.max(320, mount.getBoundingClientRect().width || 680);
     const width = Math.min(760, Math.max(460, containerW));
-    const height = chart.type === 'line' ? 320 : 356;
-    const pad = {top: 22, right: chart.type === 'line' ? 36 : 24, bottom: chart.type === 'line' ? 48 : 74, left: 54};
+    const padLeft = Math.min(92, Math.max(52, Math.ceil(maxTickChars * 7.2 + 16)));
+    const padRight = chart.type === 'line' ? 34 : 20;
+    const padTop = unitInfo.caption ? 34 : 24;
+
+    const estInnerW = width - padLeft - padRight;
+    let maxLabelLines = 1;
+    if (chart.type !== 'line' && labels.length){
+      const estSlotW = estInnerW / labels.length;
+      const mc = Math.max(8, Math.floor((estSlotW - 6) / 6.3));
+      labels.forEach(lab => {
+        const lines = wrapLabel(lab, mc);
+        if (lines.length > maxLabelLines) maxLabelLines = lines.length;
+      });
+    }
+    const padBottom = chart.type === 'line' ? 48 : Math.max(66, 26 + maxLabelLines * 13);
+    const height = (chart.type === 'line' ? 320 : 340) + Math.max(0, padBottom - 66) + (unitInfo.caption ? 10 : 0);
+    const pad = {top: padTop, right: padRight, bottom: padBottom, left: padLeft};
     const innerW = width - pad.left - pad.right;
     const innerH = height - pad.top - pad.bottom;
 
@@ -1345,6 +1419,19 @@ details .inner p:last-child { margin-bottom: 0; }
     g.setAttribute('transform', 'translate('+pad.left+','+pad.top+')');
     svg.appendChild(g);
 
+    if (unitInfo.caption){
+      const cap = document.createElementNS(svgNS, 'text');
+      cap.setAttribute('x', 0);
+      cap.setAttribute('y', -14);
+      cap.setAttribute('text-anchor', 'start');
+      cap.setAttribute('fill', palette.muted);
+      cap.setAttribute('font-family', 'Inter, sans-serif');
+      cap.setAttribute('font-size', '10.5');
+      cap.setAttribute('font-weight', '600');
+      cap.textContent = unitInfo.caption;
+      g.appendChild(cap);
+    }
+
     const showTip = (e, html) => {
       tooltip.textContent = html;
       tooltip.classList.add('show');
@@ -1356,22 +1443,9 @@ details .inner p:last-child { margin-bottom: 0; }
     };
     const hideTip = () => tooltip.classList.remove('show');
 
-    // Compute Y range
-    let allVals = [];
-    if (chart.type === 'stacked_bar'){
-      const sums = labels.map((_, i) => series.reduce((acc, s) => acc + (Number(s.values[i]) || 0), 0));
-      allVals = [0, ...sums];
-    } else {
-      series.forEach(s => (s.values || []).forEach(v => allVals.push(Number(v) || 0)));
-    }
-    const rawMin = Math.min(...allVals);
-    const rawMax = Math.max(...allVals, 1);
-    const yMin = chart.type === 'line' && rawMin > 60 ? Math.floor(rawMin * 0.9 / 10) * 10 : Math.min(0, rawMin);
-    const yMax = Math.ceil((rawMax * 1.12) / (rawMax > 20 ? 5 : 1)) * (rawMax > 20 ? 5 : 1);
     const yScale = y => innerH - ((y - yMin) / Math.max(1e-6, yMax - yMin)) * innerH;
 
     // Horizontal gridlines & Y ticks
-    const tickCount = 5;
     for (let i = 0; i <= tickCount; i++){
       const t = yMin + (yMax - yMin) * (i / tickCount);
       const y = yScale(t);
@@ -1389,7 +1463,7 @@ details .inner p:last-child { margin-bottom: 0; }
       txt.setAttribute('fill', palette.muted);
       txt.setAttribute('font-family', 'IBM Plex Mono, monospace');
       txt.setAttribute('font-size', '10.5');
-      txt.textContent = fmtVal(Math.round(t * 10) / 10, unit);
+      txt.textContent = fmtCompact(Math.round(t * 10) / 10, unitInfo.short);
       g.appendChild(txt);
     }
 
@@ -1398,8 +1472,10 @@ details .inner p:last-child { margin-bottom: 0; }
     if (chart.type === 'line'){
       const xStep = labels.length > 1 ? innerW / (labels.length - 1) : innerW;
       const xScale = i => i * xStep;
+      const stride = xStep < 46 ? Math.ceil(46 / Math.max(1, xStep)) : 1;
 
       labels.forEach((lab, i) => {
+        if (stride > 1 && i !== 0 && i !== labels.length - 1 && i % stride !== 0) return;
         const tx = xScale(i);
         const txt = document.createElementNS(svgNS, 'text');
         txt.setAttribute('x', tx); txt.setAttribute('y', innerH + 22);
@@ -1463,7 +1539,7 @@ details .inner p:last-child { margin-bottom: 0; }
           const rect = document.createElementNS(svgNS, 'rect');
           rect.setAttribute('x', x); rect.setAttribute('y', yTop);
           rect.setAttribute('width', bw); rect.setAttribute('height', h);
-          rect.setAttribute('fill', color);
+          rect.setAttribute('fill', (s.barColors && s.barColors[i]) || color);
           rect.setAttribute('rx', '1');
           rect.style.cursor = 'pointer';
           rect.addEventListener('mouseenter', e => {
@@ -1477,44 +1553,47 @@ details .inner p:last-child { margin-bottom: 0; }
         });
       });
 
+      const mc = Math.max(8, Math.floor((slotW - 6) / 6.3));
       labels.forEach((lab, i) => {
         const cx = i * slotW + slotW / 2;
         const tot = document.createElementNS(svgNS, 'text');
-        tot.setAttribute('x', cx); tot.setAttribute('y', yScale(bottoms[i]) - 7);
+        tot.setAttribute('x', cx); tot.setAttribute('y', Math.max(10, yScale(bottoms[i]) - 6));
         tot.setAttribute('text-anchor', 'middle');
         tot.setAttribute('fill', palette.ink);
         tot.setAttribute('font-family', 'IBM Plex Mono, monospace');
-        tot.setAttribute('font-size', '11');
+        tot.setAttribute('font-size', '10.5');
         tot.setAttribute('font-weight', '600');
-        tot.textContent = fmtVal(Math.round(bottoms[i] * 10) / 10, unit);
+        tot.textContent = fmtCompact(Math.round(bottoms[i] * 10) / 10, unitInfo.short);
         g.appendChild(tot);
 
-        wrapLabel(lab, 16).forEach((ln, li) => {
+        wrapLabel(lab, mc).forEach((ln, li) => {
           const t = document.createElementNS(svgNS, 'text');
           t.setAttribute('x', cx); t.setAttribute('y', innerH + 18 + li * 13);
           t.setAttribute('text-anchor', 'middle');
           t.setAttribute('fill', palette.muted);
           t.setAttribute('font-family', 'Inter, sans-serif');
-          t.setAttribute('font-size', '10.5');
+          t.setAttribute('font-size', '10.2');
           t.textContent = ln;
           g.appendChild(t);
         });
       });
     } else if (chart.type === 'bar'){
       const slotW = innerW / Math.max(1, labels.length);
-      const groupW = Math.min(82, slotW * 0.68);
+      const groupW = Math.min(82, slotW * 0.72);
       const bw = groupW / Math.max(1, series.length);
+      const placed = [];
 
       series.forEach((s, si) => {
         const color = s.color || fallbackColors[si % fallbackColors.length];
         (s.values || []).forEach((v, i) => {
           const val = Number(v) || 0;
           const x = i * slotW + (slotW - groupW) / 2 + si * bw + 1;
+          const barW = Math.max(6, bw - 2);
           const yTop = yScale(val);
           const h = Math.max(0, yScale(0) - yTop);
           const rect = document.createElementNS(svgNS, 'rect');
           rect.setAttribute('x', x); rect.setAttribute('y', yTop);
-          rect.setAttribute('width', Math.max(6, bw - 2)); rect.setAttribute('height', h);
+          rect.setAttribute('width', barW); rect.setAttribute('height', h);
           rect.setAttribute('fill', color);
           rect.setAttribute('rx', '1');
           rect.style.cursor = 'pointer';
@@ -1526,26 +1605,38 @@ details .inner p:last-child { margin-bottom: 0; }
           rect.addEventListener('mouseleave', () => { rect.setAttribute('opacity', '1'); hideTip(); });
           g.appendChild(rect);
 
-          const vl = document.createElementNS(svgNS, 'text');
-          vl.setAttribute('x', x + Math.max(6, bw - 2) / 2); vl.setAttribute('y', yTop - 5);
-          vl.setAttribute('text-anchor', 'middle');
-          vl.setAttribute('fill', palette.ink);
-          vl.setAttribute('font-family', 'IBM Plex Mono, monospace');
-          vl.setAttribute('font-size', '9.5');
-          vl.textContent = fmtVal(val, unit);
-          g.appendChild(vl);
+          if (bw >= 16) {
+            const labelTxt = fmtCompact(val, unitInfo.short);
+            const cx = x + barW / 2;
+            const lw = labelTxt.length * 5.8 + 4;
+            let ly = Math.max(10, yTop - 5);
+            const hits = (yy) => placed.some(p => Math.abs(cx - p.x) < (lw + p.w) / 2 + 2 && Math.abs(yy - p.y) < 11);
+            if (hits(ly)) ly = Math.max(10, ly - 11);
+            if (!hits(ly)) {
+              placed.push({ x: cx, y: ly, w: lw });
+              const vl = document.createElementNS(svgNS, 'text');
+              vl.setAttribute('x', cx); vl.setAttribute('y', ly);
+              vl.setAttribute('text-anchor', 'middle');
+              vl.setAttribute('fill', palette.ink);
+              vl.setAttribute('font-family', 'IBM Plex Mono, monospace');
+              vl.setAttribute('font-size', bw < 24 ? '8.5' : '9.5');
+              vl.textContent = labelTxt;
+              g.appendChild(vl);
+            }
+          }
         });
       });
 
+      const mc = Math.max(8, Math.floor((slotW - 6) / 6.3));
       labels.forEach((lab, i) => {
         const cx = i * slotW + slotW / 2;
-        wrapLabel(lab, 17).forEach((ln, li) => {
+        wrapLabel(lab, mc).forEach((ln, li) => {
           const t = document.createElementNS(svgNS, 'text');
           t.setAttribute('x', cx); t.setAttribute('y', innerH + 18 + li * 13);
           t.setAttribute('text-anchor', 'middle');
           t.setAttribute('fill', palette.muted);
           t.setAttribute('font-family', 'Inter, sans-serif');
-          t.setAttribute('font-size', '10.2');
+          t.setAttribute('font-size', '10');
           t.textContent = ln;
           g.appendChild(t);
         });
@@ -1593,6 +1684,7 @@ details .inner p:last-child { margin-bottom: 0; }
     resizeTimer = setTimeout(renderAllCharts, 180);
   });
 })();
+
 </script>
 </body>
 </html>

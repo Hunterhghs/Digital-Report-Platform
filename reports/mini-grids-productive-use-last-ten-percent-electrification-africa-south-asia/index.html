@@ -1208,16 +1208,19 @@ details .inner p:last-child { margin-bottom: 0; }
 <script id="charts-data" type="application/json">{"global_electricity_access_shift": {"type": "bar", "title": "South Asia cut its electricity gap by 93%, leaving 85% of the global deficit in Sub-Saharan Africa", "subtitle": "Empirical population without electricity access (millions) across global and regional benchmarks (World Bank / IEA / SEforALL Tracking SDG 7, 2025–2026).", "source": "Compiled from World Bank / SEforALL Tracking SDG 7 (June 2025 & July 2026): Global unconnected 655M (2024; 666M in 2023); Sub-Saharan Africa 565M (85% of global) & Rural SSA 451M (2023); Central & Southern Asia fell from 414M (2010) to 27M (2023).", "yLabel": "People Without Electricity (Millions)", "yUnit": "M", "labels": ["Global Total (2024)", "Sub-Saharan Africa (2023)", "Rural SSA (2023)", "C. & S. Asia (2010)", "C. & S. Asia (2023)"], "series": [{"name": "Unconnected Population (Millions)", "color": "#0F766E", "values": [655.0, 565.0, 451.0, 414.0, 27.0]}]}, "renewable_capacity_per_capita_gap": {"type": "bar", "title": "Sub-Saharan Africa holds 43 Watts of renewable capacity per person—29x behind developed nations", "subtitle": "Installed renewable electricity generation capacity per capita (Watts/person) across global income tiers (SEforALL Tracking SDG 7, July 2026).", "source": "Compiled from SEforALL Tracking SDG 7: The Energy Progress Report 2026 (July 2026): Developed countries 1,249 Watts/capita; Developing countries average 405 Watts/capita; Sub-Saharan Africa 43 Watts/capita.", "yLabel": "Renewable Capacity (Watts / Capita)", "yUnit": "W", "labels": ["Developed Countries", "Developing Countries Avg", "Sub-Saharan Africa"], "series": [{"name": "Renewable Capacity per Capita (Watts)", "color": "#1E3A8A", "values": [1249.0, 405.0, 43.0]}]}, "minigrid_viability_pue_curves": {"type": "line", "title": "Productive-use daytime loads compress mini-grid unit costs below diesel and household-only tariffs", "subtitle": "Illustrative Mini-Grid Effective Cost of Service ($/kWh, Years 1–10) comparing Household Lighting-Only systems against PUE-Anchored Solar Mini-Grids. Modeled H Heuristics scenario.", "source": "Illustrative H Heuristics scenario model informed by World Bank ESMAP (Mini Grids for Half a Billion People: <12-month payback on 30+ PUE machines; solar-hybrid scale economies) and AMDA meshgrid utilization dynamics. Not official forecasts.", "yLabel": "Effective Cost ($/kWh)", "yUnit": "$", "labels": ["Yr 1", "Yr 2", "Yr 4", "Yr 6", "Yr 8", "Yr 10"], "series": [{"name": "Household Lighting-Only Mini-Grid (12%–15% Load Factor)", "color": "#881337", "values": [0.68, 0.65, 0.62, 0.6, 0.59, 0.58], "dashed": true}, {"name": "Solar Mini-Grid + Partial Commercial Demand", "color": "#B45309", "values": [0.52, 0.45, 0.39, 0.35, 0.32, 0.3]}, {"name": "PUE-Anchored Meshgrid (Mills + Cold Storage + Telecom Anchor)", "color": "#0F766E", "values": [0.4, 0.32, 0.26, 0.22, 0.19, 0.17]}], "scenarios": {"lighting_only": {"label": "Lighting-Only Trap", "series": [{"name": "Household Lighting-Only Mini-Grid (12%–15% Load Factor)", "color": "#881337", "values": [0.68, 0.65, 0.62, 0.6, 0.59, 0.58], "dashed": true}]}, "pue_anchored": {"label": "PUE-Anchored Meshgrid", "series": [{"name": "PUE-Anchored Meshgrid (Mills + Cold Storage + Telecom Anchor)", "color": "#0F766E", "values": [0.4, 0.32, 0.26, 0.22, 0.19, 0.17]}]}}}, "rural_income_electrification_paths": {"type": "line", "title": "Wiring households alone leaves rural income flat; bundling PUE appliances drives compounding gains", "subtitle": "Illustrative Rural Enterprise & Household Income Index (Pre-Electrification = 100, Years 0–8) across three last-mile electrification models. Modeled H Heuristics scenario.", "source": "Illustrative H Heuristics scenario model informed by Lee, Miguel & Wolfram (JPE 2020: low household WTP & flat income from connection-only wiring) and World Bank ESMAP (<12-month PUE appliance payback across 30+ income-generating machines). Not official forecasts.", "yLabel": "Rural Income Index (Yr 0 = 100)", "yUnit": "", "labels": ["Yr 0", "Yr 1", "Yr 2", "Yr 4", "Yr 6", "Yr 8"], "series": [{"name": "Connection-Only Household Wiring (No Appliances or Credit)", "color": "#881337", "values": [100, 102, 103, 104, 105, 106], "dashed": true}, {"name": "Mini-Grid + Unfinanced Commercial Connections", "color": "#B45309", "values": [100, 106, 113, 122, 130, 137]}, {"name": "Mini-Grid + PAYG PUE Appliances + Cold-Chain Market Access", "color": "#0F766E", "values": [100, 115, 134, 162, 188, 214]}], "scenarios": {"connection_only": {"label": "Connection Only", "series": [{"name": "Connection-Only Household Wiring (No Appliances or Credit)", "color": "#881337", "values": [100, 102, 103, 104, 105, 106], "dashed": true}]}, "pue_bundle": {"label": "Mini-Grid + PUE Bundle", "series": [{"name": "Mini-Grid + PAYG PUE Appliances + Cold-Chain Market Access", "color": "#0F766E", "values": [100, 115, 134, 162, 188, 214]}]}}}}</script>
 
 <script>
+
 (function(){
   const root = document.documentElement;
   const toggle = document.getElementById('modeToggle');
   const saved = localStorage.getItem('hh:mode');
-  if (saved === 'dark') root.classList.add('dark-mode');
+  if (saved === 'dark') { root.classList.add('dark-mode'); document.body.classList.add('dark-mode'); }
 
-  toggle.addEventListener('click', function(){
-    root.classList.toggle('dark-mode');
-    localStorage.setItem('hh:mode', root.classList.contains('dark-mode') ? 'dark' : 'paper');
-  });
+  if (toggle) {
+    toggle.addEventListener('click', function(){
+      root.classList.toggle('dark-mode'); document.body.classList.toggle('dark-mode');
+      localStorage.setItem('hh:mode', root.classList.contains('dark-mode') ? 'dark' : 'paper');
+    });
+  }
 
   // Progress bar
   function updateProgress(){
@@ -1286,20 +1289,53 @@ details .inner p:last-child { margin-bottom: 0; }
     };
   }
 
+  function parseUnit(raw){
+    const u = String(raw || '').trim();
+    if (!u) return { short: '', caption: '' };
+    if (u === '%' || /^percent(?:age)?$/i.test(u)) return { short: '%', caption: '' };
+    if (u === '
+</body>
+</html> || u === '€' || u === '£') return { short: u, caption: '' };
+    if (u.length <= 3) return { short: u, caption: '' };
+    const isPct = /^(?:%|percent)/i.test(u) && !/point/i.test(u);
+    return { short: isPct ? '%' : '', caption: u };
+  }
+
+  function fmtCompact(n, shortUnit){
+    const abs = Math.abs(n);
+    let str;
+    if (abs >= 1e6) str = (n / 1e6).toFixed(abs >= 1e7 ? 0 : 1).replace(/\.0$/, '') + 'M';
+    else if (abs >= 1e4) str = (n / 1e3).toFixed(abs >= 1e5 ? 0 : 1).replace(/\.0$/, '') + 'k';
+    else {
+      const d = Number.isInteger(n) ? 0 : (abs < 10 ? 1 : 0);
+      str = n.toLocaleString(undefined, {minimumFractionDigits: d, maximumFractionDigits: Math.max(d, 1)});
+    }
+    if (shortUnit === '%') return str + '%';
+    if (shortUnit === '
+</body>
+</html> || shortUnit === '€' || shortUnit === '£') return shortUnit + str;
+    return shortUnit ? str + ' ' + shortUnit : str;
+  }
+
   function fmtVal(n, unit){
     const d = Number.isInteger(n) ? 0 : (Math.abs(n) < 10 ? 1 : 0);
     const str = n.toLocaleString(undefined, {minimumFractionDigits: d, maximumFractionDigits: Math.max(d, 1)});
     if (unit === '%') return str + '%';
-    if (unit === '$') return '$' + str;
+    if (unit === '
+</body>
+</html>) return '
+</body>
+</html> + str;
     return unit ? str + ' ' + unit : str;
   }
 
   function wrapLabel(text, maxChars){
+    const lim = Math.max(6, maxChars);
     const words = String(text).split(/\s+/);
     const lines = [];
     let cur = '';
     words.forEach(w => {
-      if ((cur + ' ' + w).trim().length > maxChars && cur){
+      if ((cur + ' ' + w).trim().length > lim && cur){
         lines.push(cur);
         cur = w;
       } else {
@@ -1327,11 +1363,49 @@ details .inner p:last-child { margin-bottom: 0; }
       : (chart.series || []);
     const labels = chart.labels || chart.categories || [];
     const unit = chart.yUnit || '';
+    const unitInfo = parseUnit(unit);
+
+    // Compute Y range first so left padding fits ticks cleanly
+    let allVals = [];
+    if (chart.type === 'stacked_bar'){
+      const sums = labels.map((_, i) => series.reduce((acc, s) => acc + (Number(s.values[i]) || 0), 0));
+      allVals = [0, ...sums];
+    } else {
+      series.forEach(s => (s.values || []).forEach(v => allVals.push(Number(v) || 0)));
+    }
+    const rawMin = allVals.length ? Math.min(...allVals) : 0;
+    const rawMax = Math.max(...allVals, 1);
+    const yMin = chart.type === 'line' && rawMin > 60 ? Math.floor(rawMin * 0.9 / 10) * 10 : Math.min(0, rawMin);
+    const step = rawMax > 20 ? 5 : 1;
+    const yMax = Math.ceil((rawMax * 1.16) / step) * step;
+
+    const tickCount = 5;
+    let maxTickChars = 4;
+    for (let i = 0; i <= tickCount; i++){
+      const t = yMin + (yMax - yMin) * (i / tickCount);
+      const s = fmtCompact(Math.round(t * 10) / 10, unitInfo.short);
+      if (s.length > maxTickChars) maxTickChars = s.length;
+    }
 
     const containerW = Math.max(320, mount.getBoundingClientRect().width || 680);
     const width = Math.min(760, Math.max(460, containerW));
-    const height = chart.type === 'line' ? 320 : 356;
-    const pad = {top: 22, right: chart.type === 'line' ? 36 : 24, bottom: chart.type === 'line' ? 48 : 74, left: 54};
+    const padLeft = Math.min(92, Math.max(52, Math.ceil(maxTickChars * 7.2 + 16)));
+    const padRight = chart.type === 'line' ? 34 : 20;
+    const padTop = unitInfo.caption ? 34 : 24;
+
+    const estInnerW = width - padLeft - padRight;
+    let maxLabelLines = 1;
+    if (chart.type !== 'line' && labels.length){
+      const estSlotW = estInnerW / labels.length;
+      const mc = Math.max(8, Math.floor((estSlotW - 6) / 6.3));
+      labels.forEach(lab => {
+        const lines = wrapLabel(lab, mc);
+        if (lines.length > maxLabelLines) maxLabelLines = lines.length;
+      });
+    }
+    const padBottom = chart.type === 'line' ? 48 : Math.max(66, 26 + maxLabelLines * 13);
+    const height = (chart.type === 'line' ? 320 : 340) + Math.max(0, padBottom - 66) + (unitInfo.caption ? 10 : 0);
+    const pad = {top: padTop, right: padRight, bottom: padBottom, left: padLeft};
     const innerW = width - pad.left - pad.right;
     const innerH = height - pad.top - pad.bottom;
 
@@ -1348,6 +1422,19 @@ details .inner p:last-child { margin-bottom: 0; }
     g.setAttribute('transform', 'translate('+pad.left+','+pad.top+')');
     svg.appendChild(g);
 
+    if (unitInfo.caption){
+      const cap = document.createElementNS(svgNS, 'text');
+      cap.setAttribute('x', 0);
+      cap.setAttribute('y', -14);
+      cap.setAttribute('text-anchor', 'start');
+      cap.setAttribute('fill', palette.muted);
+      cap.setAttribute('font-family', 'Inter, sans-serif');
+      cap.setAttribute('font-size', '10.5');
+      cap.setAttribute('font-weight', '600');
+      cap.textContent = unitInfo.caption;
+      g.appendChild(cap);
+    }
+
     const showTip = (e, html) => {
       tooltip.textContent = html;
       tooltip.classList.add('show');
@@ -1359,22 +1446,9 @@ details .inner p:last-child { margin-bottom: 0; }
     };
     const hideTip = () => tooltip.classList.remove('show');
 
-    // Compute Y range
-    let allVals = [];
-    if (chart.type === 'stacked_bar'){
-      const sums = labels.map((_, i) => series.reduce((acc, s) => acc + (Number(s.values[i]) || 0), 0));
-      allVals = [0, ...sums];
-    } else {
-      series.forEach(s => (s.values || []).forEach(v => allVals.push(Number(v) || 0)));
-    }
-    const rawMin = Math.min(...allVals);
-    const rawMax = Math.max(...allVals, 1);
-    const yMin = chart.type === 'line' && rawMin > 60 ? Math.floor(rawMin * 0.9 / 10) * 10 : Math.min(0, rawMin);
-    const yMax = Math.ceil((rawMax * 1.12) / (rawMax > 20 ? 5 : 1)) * (rawMax > 20 ? 5 : 1);
     const yScale = y => innerH - ((y - yMin) / Math.max(1e-6, yMax - yMin)) * innerH;
 
     // Horizontal gridlines & Y ticks
-    const tickCount = 5;
     for (let i = 0; i <= tickCount; i++){
       const t = yMin + (yMax - yMin) * (i / tickCount);
       const y = yScale(t);
@@ -1392,7 +1466,7 @@ details .inner p:last-child { margin-bottom: 0; }
       txt.setAttribute('fill', palette.muted);
       txt.setAttribute('font-family', 'IBM Plex Mono, monospace');
       txt.setAttribute('font-size', '10.5');
-      txt.textContent = fmtVal(Math.round(t * 10) / 10, unit);
+      txt.textContent = fmtCompact(Math.round(t * 10) / 10, unitInfo.short);
       g.appendChild(txt);
     }
 
@@ -1401,8 +1475,10 @@ details .inner p:last-child { margin-bottom: 0; }
     if (chart.type === 'line'){
       const xStep = labels.length > 1 ? innerW / (labels.length - 1) : innerW;
       const xScale = i => i * xStep;
+      const stride = xStep < 46 ? Math.ceil(46 / Math.max(1, xStep)) : 1;
 
       labels.forEach((lab, i) => {
+        if (stride > 1 && i !== 0 && i !== labels.length - 1 && i % stride !== 0) return;
         const tx = xScale(i);
         const txt = document.createElementNS(svgNS, 'text');
         txt.setAttribute('x', tx); txt.setAttribute('y', innerH + 22);
@@ -1466,7 +1542,7 @@ details .inner p:last-child { margin-bottom: 0; }
           const rect = document.createElementNS(svgNS, 'rect');
           rect.setAttribute('x', x); rect.setAttribute('y', yTop);
           rect.setAttribute('width', bw); rect.setAttribute('height', h);
-          rect.setAttribute('fill', color);
+          rect.setAttribute('fill', (s.barColors && s.barColors[i]) || color);
           rect.setAttribute('rx', '1');
           rect.style.cursor = 'pointer';
           rect.addEventListener('mouseenter', e => {
@@ -1480,44 +1556,47 @@ details .inner p:last-child { margin-bottom: 0; }
         });
       });
 
+      const mc = Math.max(8, Math.floor((slotW - 6) / 6.3));
       labels.forEach((lab, i) => {
         const cx = i * slotW + slotW / 2;
         const tot = document.createElementNS(svgNS, 'text');
-        tot.setAttribute('x', cx); tot.setAttribute('y', yScale(bottoms[i]) - 7);
+        tot.setAttribute('x', cx); tot.setAttribute('y', Math.max(10, yScale(bottoms[i]) - 6));
         tot.setAttribute('text-anchor', 'middle');
         tot.setAttribute('fill', palette.ink);
         tot.setAttribute('font-family', 'IBM Plex Mono, monospace');
-        tot.setAttribute('font-size', '11');
+        tot.setAttribute('font-size', '10.5');
         tot.setAttribute('font-weight', '600');
-        tot.textContent = fmtVal(Math.round(bottoms[i] * 10) / 10, unit);
+        tot.textContent = fmtCompact(Math.round(bottoms[i] * 10) / 10, unitInfo.short);
         g.appendChild(tot);
 
-        wrapLabel(lab, 16).forEach((ln, li) => {
+        wrapLabel(lab, mc).forEach((ln, li) => {
           const t = document.createElementNS(svgNS, 'text');
           t.setAttribute('x', cx); t.setAttribute('y', innerH + 18 + li * 13);
           t.setAttribute('text-anchor', 'middle');
           t.setAttribute('fill', palette.muted);
           t.setAttribute('font-family', 'Inter, sans-serif');
-          t.setAttribute('font-size', '10.5');
+          t.setAttribute('font-size', '10.2');
           t.textContent = ln;
           g.appendChild(t);
         });
       });
     } else if (chart.type === 'bar'){
       const slotW = innerW / Math.max(1, labels.length);
-      const groupW = Math.min(82, slotW * 0.68);
+      const groupW = Math.min(82, slotW * 0.72);
       const bw = groupW / Math.max(1, series.length);
+      const placed = [];
 
       series.forEach((s, si) => {
         const color = s.color || fallbackColors[si % fallbackColors.length];
         (s.values || []).forEach((v, i) => {
           const val = Number(v) || 0;
           const x = i * slotW + (slotW - groupW) / 2 + si * bw + 1;
+          const barW = Math.max(6, bw - 2);
           const yTop = yScale(val);
           const h = Math.max(0, yScale(0) - yTop);
           const rect = document.createElementNS(svgNS, 'rect');
           rect.setAttribute('x', x); rect.setAttribute('y', yTop);
-          rect.setAttribute('width', Math.max(6, bw - 2)); rect.setAttribute('height', h);
+          rect.setAttribute('width', barW); rect.setAttribute('height', h);
           rect.setAttribute('fill', color);
           rect.setAttribute('rx', '1');
           rect.style.cursor = 'pointer';
@@ -1529,26 +1608,38 @@ details .inner p:last-child { margin-bottom: 0; }
           rect.addEventListener('mouseleave', () => { rect.setAttribute('opacity', '1'); hideTip(); });
           g.appendChild(rect);
 
-          const vl = document.createElementNS(svgNS, 'text');
-          vl.setAttribute('x', x + Math.max(6, bw - 2) / 2); vl.setAttribute('y', yTop - 5);
-          vl.setAttribute('text-anchor', 'middle');
-          vl.setAttribute('fill', palette.ink);
-          vl.setAttribute('font-family', 'IBM Plex Mono, monospace');
-          vl.setAttribute('font-size', '9.5');
-          vl.textContent = fmtVal(val, unit);
-          g.appendChild(vl);
+          if (bw >= 16) {
+            const labelTxt = fmtCompact(val, unitInfo.short);
+            const cx = x + barW / 2;
+            const lw = labelTxt.length * 5.8 + 4;
+            let ly = Math.max(10, yTop - 5);
+            const hits = (yy) => placed.some(p => Math.abs(cx - p.x) < (lw + p.w) / 2 + 2 && Math.abs(yy - p.y) < 11);
+            if (hits(ly)) ly = Math.max(10, ly - 11);
+            if (!hits(ly)) {
+              placed.push({ x: cx, y: ly, w: lw });
+              const vl = document.createElementNS(svgNS, 'text');
+              vl.setAttribute('x', cx); vl.setAttribute('y', ly);
+              vl.setAttribute('text-anchor', 'middle');
+              vl.setAttribute('fill', palette.ink);
+              vl.setAttribute('font-family', 'IBM Plex Mono, monospace');
+              vl.setAttribute('font-size', bw < 24 ? '8.5' : '9.5');
+              vl.textContent = labelTxt;
+              g.appendChild(vl);
+            }
+          }
         });
       });
 
+      const mc = Math.max(8, Math.floor((slotW - 6) / 6.3));
       labels.forEach((lab, i) => {
         const cx = i * slotW + slotW / 2;
-        wrapLabel(lab, 17).forEach((ln, li) => {
+        wrapLabel(lab, mc).forEach((ln, li) => {
           const t = document.createElementNS(svgNS, 'text');
           t.setAttribute('x', cx); t.setAttribute('y', innerH + 18 + li * 13);
           t.setAttribute('text-anchor', 'middle');
           t.setAttribute('fill', palette.muted);
           t.setAttribute('font-family', 'Inter, sans-serif');
-          t.setAttribute('font-size', '10.2');
+          t.setAttribute('font-size', '10');
           t.textContent = ln;
           g.appendChild(t);
         });
@@ -1596,6 +1687,7 @@ details .inner p:last-child { margin-bottom: 0; }
     resizeTimer = setTimeout(renderAllCharts, 180);
   });
 })();
+
 </script>
 </body>
 </html>
