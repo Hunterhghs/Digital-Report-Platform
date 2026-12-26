@@ -1,0 +1,80 @@
+{
+  "title": "Water Productivity and Industrial Development",
+  "subtitle": "Closed-loop manufacturing, dry cooling for power and data centers, eco-industrial parks, and GDP per cubic meter",
+  "dek": "Raising industrial water productivity is emerging as a central mechanism for decoupling manufacturing, semiconductor, mining, and data-center growth from freshwater scarcity. This report synthesizes cross-sector water-intensity benchmarks, closed-loop recycling evidence, and eco-industrial park evaluations to show how GDP per cubic meter can rise even as output expands. It concludes that technology adoption, regulatory pricing, and shared reclamation infrastructure jointly determine whether industrialization intensifies or alleviates water stress.",
+  "abstract": [
+    "Industrial water withdrawals account for roughly 19 percent of global freshwater withdrawals and exceed 40 percent in many high-income economies, making manufacturing, mining, power generation, and data centers pivotal to water-security outcomes.",
+    "GDP per cubic meter varies by an order of magnitude across countries, from roughly $5 to $15 per cubic meter in low-efficiency basins to more than $100 per cubic meter in Singapore, Israel, and Germany, reflecting technology mix, water pricing, and recycling intensity.",
+    "Semiconductor fabs in Taiwan achieve ultrapure-water recovery rates above 85 percent through closed-loop systems, while dry and hybrid cooling can cut thermal power and AI data-center water consumption by 70 to 90 percent relative to once-through cooling.",
+    "Zero-liquid-discharge and shared reclamation in eco-industrial parks reduce freshwater intake by 40 to 60 percent and convert effluent into reusable process water, though energy and capital costs remain significant barriers to diffusion.",
+    "Policy simulations suggest that pairing volumetric water pricing with accelerated capital allowances for water-efficient equipment could raise industrial GDP per cubic meter by 30 to 50 percent over a decade without reducing output growth.",
+    "The central insight is that water productivity is not merely an engineering variable but an economic development lever: higher value per cubic meter allows industrial expansion to proceed within fixed freshwater allocations."
+  ],
+  "jel": [
+    {
+      "code": "Q25",
+      "label": "Water"
+    },
+    {
+      "code": "O14",
+      "label": "Industrialization; Manufacturing and Service Industries; Choice of Technology"
+    },
+    {
+      "code": "L60",
+      "label": "Industry Studies: Manufacturing: General"
+    }
+  ],
+  "method": "Cross-sector industrial water-intensity synthesis combining World Bank GDP-per-m3 benchmarks, UNIDO eco-industrial park evaluations, and industrial closed-loop recycling case data.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-26",
+  "updated": "2026-12-26",
+  "readingTime": 19,
+  "charts": true,
+  "topics": [
+    "Water Security Economics",
+    "Industrial Development",
+    "Clean Transition Economics",
+    "Productivity Growth"
+  ],
+  "keywords": [
+    "water productivity",
+    "industrial development",
+    "closed-loop cooling",
+    "zero liquid discharge",
+    "eco-industrial parks",
+    "data centers"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "benchmarks",
+      "label": "Global Benchmarks and Water Intensity"
+    },
+    {
+      "id": "semiconductors",
+      "label": "Semiconductors and Closed-Loop Ultrapure Water"
+    },
+    {
+      "id": "cooling",
+      "label": "Dry Cooling, Power Generation, and AI Data Centers"
+    },
+    {
+      "id": "zld-parks",
+      "label": "Zero Liquid Discharge and Eco-Industrial Parks"
+    },
+    {
+      "id": "policy",
+      "label": "Policy, Pricing, and the Path to Higher GDP per Cubic Meter"
+    },
+    {
+      "id": "conclusion",
+      "label": "Conclusion"
+    }
+  ],
+  "number": "2026-645",
+  "themeColor": "#2B3A42"
+}

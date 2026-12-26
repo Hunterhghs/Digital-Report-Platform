@@ -1,0 +1,95 @@
+{
+  "title": "Global Water Security and Economic Development Through 2100",
+  "subtitle": "Hydrological reliability, basin-level scarcity economics, solar desalination, and century-scale growth",
+  "dek": "This monograph projects global water-security constraints through 2100 and evaluates the economic returns of modernizing storage, reuse, desalination, and basin governance. Drawing on World Bank High and Dry models, Global Commission benchmarks, and WRI Aqueduct projections, it quantifies the macroeconomic stakes of hydrological reliability and the policy levers that can decouple growth from scarcity.",
+  "abstract": [
+    "Business-as-usual water scarcity could shave up to 6 percent off regional GDP by 2050 in the most water-stressed basins, with cumulative losses compounding through 2100 if storage, reuse, and governance are not modernized.",
+    "Groundwater overdraft in South Asia, the Middle East and North Africa, and the North China Plain is already depressing agricultural yields and raising the risk of abrupt production shocks that reverberate through global food markets.",
+    "Solar-powered desalination and closed-loop industrial reuse can decouple water security from local rainfall, but only if levelized costs fall below $0.50 per cubic meter and brine-management externalities are internalized.",
+    "Transboundary basin compacts and volumetric pricing with lifeline blocks are the two governance instruments most strongly associated with sustained per-capita growth in water-scarce economies.",
+    "Century-scale climate uncertainty argues for adaptive portfolios rather than single-technology lock-in, with modular storage, demand management, and ecosystem service valuation as core resilience pillars."
+  ],
+  "jel": [
+    {
+      "code": "Q25",
+      "label": "Water"
+    },
+    {
+      "code": "O13",
+      "label": "Agriculture; Natural Resources; Energy; Environment; Other Primary Products"
+    },
+    {
+      "code": "Q54",
+      "label": "Climate; Natural Disasters and Their Management; Global Warming"
+    }
+  ],
+  "method": "Long-horizon water-security synthesis combining World Bank High and Dry GDP-impact models, Global Commission on the Economics of Water benchmarks, and WRI Aqueduct projections.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-26",
+  "updated": "2026-12-26",
+  "readingTime": 12,
+  "charts": true,
+  "topics": [
+    "Water Security Economics",
+    "Economic Development",
+    "Climate Adaptation Economics",
+    "Long-Term Outlook"
+  ],
+  "keywords": [
+    "water security",
+    "hydrological reliability",
+    "water scarcity",
+    "basin governance",
+    "desalination",
+    "2100 outlook"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "scarcity-economics",
+      "label": "The Economics of Basin-Level Scarcity"
+    },
+    {
+      "id": "groundwater-depletion",
+      "label": "Groundwater Depletion and Agricultural Risk"
+    },
+    {
+      "id": "desalination-reuse",
+      "label": "Solar Desalination and Closed-Loop Reuse"
+    },
+    {
+      "id": "basin-governance",
+      "label": "Transboundary Compacts and Volumetric Pricing"
+    },
+    {
+      "id": "century-outlook",
+      "label": "Century-Scale Outlook to 2100"
+    }
+  ],
+  "highlights": [
+    {
+      "kicker": "GDP at risk by 2050",
+      "value": "6",
+      "unit": "percent",
+      "label": "Regional GDP loss under business-as-usual water scarcity"
+    },
+    {
+      "kicker": "Desalination cost threshold",
+      "value": "0.50",
+      "unit": "USD per m3",
+      "label": "Levelized cost target for solar desalination at scale"
+    },
+    {
+      "kicker": "Groundwater overdraft",
+      "value": "30",
+      "unit": "percent",
+      "label": "Share of global irrigation dependent on non-renewable abstraction"
+    }
+  ],
+  "number": "2026-640",
+  "themeColor": "#0F4C5C"
+}

@@ -1,0 +1,100 @@
+{
+  "title": "Global Sanitation Infrastructure and Human Capital Development",
+  "subtitle": "Enteric disease elimination, childhood stunting reduction, school attendance, and urban sanitation economics",
+  "dek": "Safely managed sanitation protects childhood cognitive development by interrupting fecal-oral transmission of enteric pathogens, reducing healthcare costs by billions annually, and unlocking high-multiplier human-capital returns across schooling, nutrition, and adult labor productivity.",
+  "abstract": [
+    "Approximately 3.5 billion people worldwide lack safely managed sanitation, exposing children to chronic fecal contamination that drives environmental enteric dysfunction and stunting.",
+    "Spears-Coffey evidence links open-defecation elimination to measurable gains in childhood height-for-age and cognitive test scores, with India's Swachh Bharat campaign demonstrating population-level stunting reductions.",
+    "School WASH infrastructure increases adolescent girls' secondary-school attendance by reducing menstruation-related absenteeism and improving overall health outcomes.",
+    "Global benefit-cost ratios for sanitation investments exceed 5:1, while Citywide Inclusive Sanitation models combine sewerage, container-based systems, and fecal-sludge treatment for fiscally sustainable urban service delivery."
+  ],
+  "jel": [
+    {
+      "code": "I15",
+      "label": "Health and Economic Development"
+    },
+    {
+      "code": "H54",
+      "label": "Infrastructures; Other Public Investment and Capital Stock"
+    },
+    {
+      "code": "J24",
+      "label": "Human Capital; Skills; Occupational Choice; Labor Productivity"
+    }
+  ],
+  "method": "Human-capital sanitation synthesis combining WHO/UNICEF JMP safely-managed sanitation data, Spears-Coffey stunting elasticities, and citywide inclusive sanitation (CWIS) cost benchmarks.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-26",
+  "updated": "2026-12-26",
+  "readingTime": 10,
+  "charts": true,
+  "topics": [
+    "Water Security Economics",
+    "Biological & Cognitive Capital Economics",
+    "Essential Access Economics",
+    "Human Development"
+  ],
+  "keywords": [
+    "sanitation infrastructure",
+    "human capital",
+    "enteric dysfunction",
+    "childhood stunting",
+    "CWIS",
+    "WASH economics"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "enteric-disease-and-stunting",
+      "label": "Enteric Disease and Childhood Stunting"
+    },
+    {
+      "id": "school-attendance-girls",
+      "label": "School Attendance and Adolescent Girls"
+    },
+    {
+      "id": "benefit-cost-ratios",
+      "label": "Benefit-Cost Ratios and Municipal Finance"
+    },
+    {
+      "id": "citywide-inclusive-sanitation",
+      "label": "Citywide Inclusive Sanitation"
+    },
+    {
+      "id": "policy-implications",
+      "label": "Policy Implications and Future Directions"
+    }
+  ],
+  "highlights": [
+    {
+      "kicker": "People lacking safely managed sanitation",
+      "value": "3.5 billion",
+      "unit": "people",
+      "label": "Global sanitation access gap"
+    },
+    {
+      "kicker": "Global benefit-cost ratio for sanitation",
+      "value": "5:1",
+      "unit": "ratio",
+      "label": "Economic return on investment"
+    },
+    {
+      "kicker": "Stunting reduction from open-defecation elimination",
+      "value": "0.2-0.4",
+      "unit": "height-for-age z-score",
+      "label": "Cognitive development impact"
+    },
+    {
+      "kicker": "Girls' secondary-school attendance gain",
+      "value": "11-15",
+      "unit": "percentage points",
+      "label": "School WASH infrastructure impact"
+    }
+  ],
+  "number": "2026-646",
+  "themeColor": "#3B1E38"
+}

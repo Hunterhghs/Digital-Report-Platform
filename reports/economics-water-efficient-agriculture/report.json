@@ -1,0 +1,95 @@
+{
+  "title": "The Economics of Water-Efficient Agriculture",
+  "subtitle": "Precision scheduling, drought-tolerant genetics, water-rights pricing, and resolving the irrigation-efficiency paradox",
+  "dek": "Agriculture consumes roughly 70 percent of global freshwater withdrawals, yet crop-water productivity remains highly uneven across regions. This report analyzes how precision scheduling, drought-tolerant genetics, and water-rights pricing can raise agricultural water productivity while warning that subsidizing irrigation efficiency without basin-level withdrawal caps can trigger rebound effects that expand planted area and increase net evapotranspiration.",
+  "abstract": [
+    "Irrigation accounts for approximately 70 percent of global freshwater withdrawals and roughly 40 percent of global crop production, yet average crop-water productivity remains below technical potential in most basins.",
+    "The irrigation-efficiency paradox demonstrates that subsidizing drip and sprinkler systems without enforceable basin-level withdrawal caps often expands irrigated area and raises net evapotranspiration, worsening basin depletion even as per-hectare applications fall.",
+    "Satellite-based evapotranspiration accounting through OpenET and WaPOR enables transparent, basin-scale monitoring that can support enforceable water budgets and tradable water-rights markets.",
+    "Alternate wetting and drying in rice cultivation can reduce irrigation water use by 25 to 30 percent and cut methane emissions by roughly 45 percent, illustrating the joint water-climate dividends of water-efficient agronomy.",
+    "Reforming perverse agricultural electricity subsidies that encourage unrestricted groundwater pumping is essential to align private incentives with sustainable aquifer management."
+  ],
+  "jel": [
+    {
+      "code": "Q25",
+      "label": "Water"
+    },
+    {
+      "code": "Q15",
+      "label": "Land Ownership and Tenure; Land Reform; Land Use; Irrigation; Agriculture and Environment"
+    },
+    {
+      "code": "Q16",
+      "label": "R&D; Agricultural Technology; Biofuels; Agricultural Extension Services"
+    }
+  ],
+  "method": "Agricultural water-economics synthesis combining FAO/IWMI crop-water productivity benchmarks, Grafton-et-al. irrigation-paradox analysis, and water-market case studies.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-26",
+  "updated": "2026-12-26",
+  "readingTime": 13,
+  "charts": true,
+  "topics": [
+    "Water Security Economics",
+    "Agricultural Economics",
+    "Climate Adaptation Economics",
+    "Resource Economics"
+  ],
+  "keywords": [
+    "water-efficient agriculture",
+    "irrigation efficiency paradox",
+    "crop per drop",
+    "water markets",
+    "soil moisture sensors",
+    "deficit irrigation"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "efficiency-paradox",
+      "label": "The Irrigation Efficiency Paradox"
+    },
+    {
+      "id": "precision-genetics",
+      "label": "Precision Scheduling and Drought-Tolerant Genetics"
+    },
+    {
+      "id": "water-rights",
+      "label": "Water Rights, Pricing, and Markets"
+    },
+    {
+      "id": "policy-reform",
+      "label": "Policy Reform and Subsidy Realignment"
+    },
+    {
+      "id": "conclusion",
+      "label": "Conclusion"
+    }
+  ],
+  "highlights": [
+    {
+      "kicker": "Global freshwater use",
+      "value": "70%",
+      "unit": "of withdrawals",
+      "label": "Agriculture's share of global freshwater withdrawals"
+    },
+    {
+      "kicker": "Rice water savings",
+      "value": "25-30%",
+      "unit": "reduction",
+      "label": "Irrigation water saved through alternate wetting and drying"
+    },
+    {
+      "kicker": "Methane reduction",
+      "value": "~45%",
+      "unit": "reduction",
+      "label": "Methane emissions cut under alternate wetting and drying regimes"
+    }
+  ],
+  "number": "2026-647",
+  "themeColor": "#2D4A3E"
+}

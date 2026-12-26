@@ -1,0 +1,108 @@
+{
+  "title": "Technological Innovation in Global Water Management",
+  "subtitle": "Smart acoustic leak detection, digital twins, satellite hydrology, atmospheric water harvesting, and next-gen membranes",
+  "dek": "This report evaluates how digital telemetry, AI-driven network optimization, satellite sensing, and advanced membrane materials reduce non-revenue water losses and modernize utility operations worldwide. Drawing on International Water Association datasets, smart-metering return-on-investment benchmarks, and NASA GRACE and SWOT satellite hydrology applications, it quantifies the economic and operational returns available to water utilities that adopt integrated technology stacks.",
+  "abstract": [
+    "Global non-revenue water losses exceed 126 billion cubic meters annually, representing roughly $39 billion in forgone revenue and operational cost for utilities worldwide.",
+    "IoT-enabled acoustic leak detection combined with dynamic pressure management typically achieves payback within two to four years while reducing leakage volumes by 20 to 40 percent in monitored districts.",
+    "AI-powered digital twins of distribution networks cut pumping energy consumption by 10 to 20 percent and improve pressure regulation, extending asset life and lowering carbon intensity.",
+    "Satellite hydrology platforms including GRACE, SWOT, and OpenET provide basin-scale groundwater and surface-water monitoring that supports allocation decisions, drought early warning, and infrastructure planning.",
+    "Next-generation anti-fouling and biomimetic membranes, including graphene-based materials, reduce desalination and water-reuse energy intensity while extending membrane service life.",
+    "Solar-driven atmospheric water harvesting using metal-organic frameworks and hydrogels offers decentralized drinking-water supply for arid off-grid communities, though levelized water costs remain above centralized network supply."
+  ],
+  "jel": [
+    {
+      "code": "Q25",
+      "label": "Water"
+    },
+    {
+      "code": "O33",
+      "label": "Technological Change: Choices and Consequences; Diffusion Processes"
+    },
+    {
+      "code": "L95",
+      "label": "Gas Utilities; Pipelines; Water Utilities"
+    }
+  ],
+  "method": "Water-technology diffusion synthesis combining IWA non-revenue-water datasets, smart-metering ROI benchmarks, and NASA GRACE/SWOT satellite hydrology applications.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-26",
+  "updated": "2026-12-26",
+  "readingTime": 11,
+  "charts": true,
+  "topics": [
+    "Water Security Economics",
+    "Technology Diffusion Economics",
+    "Digital Infrastructure Economics",
+    "Innovation Economics"
+  ],
+  "keywords": [
+    "water management technology",
+    "smart water",
+    "leak detection",
+    "digital twins",
+    "satellite hydrology",
+    "graphene membranes"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "leak-detection-and-pressure-management",
+      "label": "Smart Leak Detection and Pressure Management"
+    },
+    {
+      "id": "digital-twins-and-ai-network-optimization",
+      "label": "Digital Twins and AI Network Optimization"
+    },
+    {
+      "id": "satellite-hydrology-and-basin-scale-monitoring",
+      "label": "Satellite Hydrology and Basin-Scale Monitoring"
+    },
+    {
+      "id": "advanced-membranes-and-atmospheric-water-harvesting",
+      "label": "Advanced Membranes and Atmospheric Water Harvesting"
+    },
+    {
+      "id": "utility-procurement-and-diffusion-pathways",
+      "label": "Utility Procurement and Technology Diffusion Pathways"
+    }
+  ],
+  "highlights": [
+    {
+      "kicker": "Annual NRW loss",
+      "value": "126 billion m3",
+      "unit": "cubic meters per year",
+      "label": "Global non-revenue water losses from leaks, theft, and metering inaccuracies"
+    },
+    {
+      "kicker": "Economic value of NRW",
+      "value": "$39 billion",
+      "unit": "USD per year",
+      "label": "Estimated global financial loss from non-revenue water"
+    },
+    {
+      "kicker": "Leak detection payback",
+      "value": "2-4",
+      "unit": "years",
+      "label": "Typical payback period for IoT acoustic leak detection and pressure management"
+    },
+    {
+      "kicker": "Pumping energy reduction",
+      "value": "10-20",
+      "unit": "percent",
+      "label": "Energy savings from AI digital twin network optimization"
+    },
+    {
+      "kicker": "Membrane energy reduction",
+      "value": "15-30",
+      "unit": "percent",
+      "label": "Potential energy intensity reduction from next-generation anti-fouling membranes"
+    }
+  ],
+  "number": "2026-649",
+  "themeColor": "#0F4C5C"
+}
