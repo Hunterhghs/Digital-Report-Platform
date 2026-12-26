@@ -1,0 +1,99 @@
+{
+  "title": "The Development Economics of Digital Infrastructure",
+  "subtitle": "Subsea cables, IXPs, regional cloud data centers, and digital public infrastructure economics",
+  "dek": "Digital infrastructure functions as a general-purpose technology that compresses transaction costs, expands market access, and enables fiscal efficiency across developing economies. Drawing on ITU broadband elasticity estimates, TeleGeography latency data, and World Bank digital adoption studies, this report quantifies how subsea fiber, internet exchange points, regional data centers, and digital public infrastructure jointly generate broadband GDP multipliers and clean economic convergence.",
+  "abstract": [
+    "Ten-percent increases in mobile broadband penetration raise developing-economy GDP per capita by approximately 1.2 to 1.5 percent, establishing digital infrastructure as a high-return public investment.",
+    "Local internet exchange points reduce international transit costs by more than 60 percent and collapse latency from above 200 milliseconds to below 10 milliseconds, directly improving digital-services competitiveness.",
+    "Open-access fiber sharing, spectrum auction reform, and clean-powered regional data centers are identified as the policy levers required to convert connectivity into inclusive, low-carbon development outcomes."
+  ],
+  "jel": [
+    {
+      "code": "H54",
+      "label": "Infrastructures; Other Public Investment and Capital Stock"
+    },
+    {
+      "code": "L96",
+      "label": "Telecommunications"
+    },
+    {
+      "code": "O18",
+      "label": "Urban, Rural, Regional, and Transportation Analysis; Infrastructure"
+    }
+  ],
+  "method": "This report synthesizes peer-reviewed broadband GDP-elasticity studies from the ITU and World Bank, subsea cable and internet exchange point latency datasets from TeleGeography, OECD Digital Infrastructure Reviews, and H Heuristics' Digital Infrastructure Economics framework. The empirical approach combines cross-country panel estimates of connectivity returns with granular case-study evidence on infrastructure deployment, fiscal efficiency, and services-sector spillovers.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-25",
+  "updated": "2026-12-25",
+  "readingTime": 13,
+  "charts": true,
+  "topics": [
+    "Digital Infrastructure",
+    "Development Economics",
+    "Broadband & Cloud",
+    "Clean Economic Convergence"
+  ],
+  "keywords": [
+    "digital infrastructure economics",
+    "subsea fiber cables",
+    "internet exchange points",
+    "regional data centers",
+    "digital public infrastructure",
+    "broadband GDP multiplier"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "infrastructure-layers",
+      "label": "The Four-Layer Digital Stack: Subsea/Terrestrial Fiber, Last-Mile 4G/LEO, IXPs & Clean Compute"
+    },
+    {
+      "id": "economic-returns",
+      "label": "Broadband Multipliers, Latency Reduction & Public-Sector Fiscal Efficiency"
+    },
+    {
+      "id": "case-studies",
+      "label": "Country Evidence: India BharatNet-DPI, Kenya Subsea-IXP, Brazil Fiber, Estonia & Indonesia Palapa Ring"
+    },
+    {
+      "id": "spillovers",
+      "label": "Multi-Order Digital-Services-Export, Financial-Inclusion, Telemedicine & EdTech Spillovers"
+    },
+    {
+      "id": "policy",
+      "label": "Open-Access Fiber Sharing, Spectrum Auctions, Clean-Powered Data Centers & Universal Service Funds"
+    }
+  ],
+  "highlights": [
+    {
+      "kicker": "GDP per capita impact",
+      "value": "1.2-1.5%",
+      "unit": "percent",
+      "label": "GDP per capita increase per 10% rise in mobile broadband penetration in developing economies"
+    },
+    {
+      "kicker": "IXP transit cost reduction",
+      "value": ">60%",
+      "unit": "percent",
+      "label": "Reduction in international transit costs achieved by local internet exchange points such as Kenya KIXP"
+    },
+    {
+      "kicker": "Latency improvement",
+      "value": ">200ms to <10ms",
+      "unit": "milliseconds",
+      "label": "Latency collapse when traffic is routed through local IXPs rather than distant international hubs"
+    },
+    {
+      "kicker": "Data-center capacity gap",
+      "value": "<2%",
+      "unit": "percent",
+      "label": "Share of global data-center capacity held by Africa despite representing approximately 18% of world population"
+    }
+  ],
+  "number": "2026-529",
+  "themeColor": "#0F4C5C"
+}

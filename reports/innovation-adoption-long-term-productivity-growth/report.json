@@ -1,0 +1,100 @@
+{
+  "title": "Innovation Adoption and Long-Term Productivity Growth",
+  "subtitle": "Closing firm-level productivity dispersion through organizational capital, digital tools, and clean machinery",
+  "dek": "This report examines why innovation adoption alone rarely lifts long-term total factor productivity unless firms pair new technologies with complementary organizational capital, management upgrades, and competitive market reallocation. Drawing on OECD Multiprod firm-dispersion data, Hsieh-Klenow misallocation benchmarks, Brynjolfsson Productivity J-Curve evidence, and historical electrification case studies, it shows that frontier firms compound adoption gains while laggards stall, widening within-sector productivity gaps. Policy must therefore target complementary investments, skills, and pro-competition reform rather than technology subsidies alone.",
+  "abstract": [
+    "Innovation adoption generates sustained total factor productivity growth only when paired with complementary organizational capital, worker upskilling, and workflow redesign.",
+    "Within-sector firm productivity dispersion remains wide, with frontier adopters pulling away from laggards and misallocation depressing aggregate TFP by 30 to 60 percent in developing economies.",
+    "The Productivity J-Curve implies an initial dip in measured output as intangible investments precede visible gains, requiring patient capital and management continuity.",
+    "Pro-competition reforms, management advisory programs, and SME capital-upgrading incentives are essential to diffuse innovations and close long-term productivity gaps."
+  ],
+  "jel": [
+    {
+      "code": "D24",
+      "label": "Production; Cost; Capital; Capital, Total Factor, and Multifactor Productivity"
+    },
+    {
+      "code": "O33",
+      "label": "Technological Change: Choices and Consequences; Diffusion Processes"
+    },
+    {
+      "code": "L25",
+      "label": "Firm Performance: Size, Diversification, and Scope"
+    }
+  ],
+  "method": "This report synthesizes empirical evidence from OECD Multiprod firm-level productivity dispersion datasets, Syverson and Hsieh-Klenow studies of capital and labor misallocation, Brynjolfsson and colleagues’ analyses of the Productivity J-Curve and intangible complementary capital, Paul David’s historical factory-electrification lag, and World Bank firm-productivity surveys across emerging markets.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-25",
+  "updated": "2026-12-25",
+  "readingTime": 13,
+  "charts": true,
+  "topics": [
+    "Innovation Adoption",
+    "Productivity Growth",
+    "Firm Dynamics",
+    "Macroeconomics"
+  ],
+  "keywords": [
+    "innovation adoption",
+    "long-term productivity growth",
+    "Productivity J-Curve",
+    "organizational capital",
+    "within-sector productivity dispersion",
+    "frontier vs laggard firms"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "j-curve-and-dispersion",
+      "label": "The Productivity J-Curve & Within-Sector Firm Dispersion: Why Adoption Takes Complementary Capital"
+    },
+    {
+      "id": "organizational-upgrading",
+      "label": "Pairing New Tools with Management Practices, Worker Upskilling & Workflow Redesign"
+    },
+    {
+      "id": "case-studies",
+      "label": "Empirical Evidence: US/German Factory Electrification, Singapore Productivity Grants, South Korea, India & Chile"
+    },
+    {
+      "id": "spillovers",
+      "label": "Multi-Order Wage-Growth, Market-Reallocation & Long-Run Compounding-TFP Spillovers"
+    },
+    {
+      "id": "policy",
+      "label": "Pro-Competition Reform, Management Advisory Programs & SME Capital-Upgrading Incentives"
+    }
+  ],
+  "highlights": [
+    {
+      "kicker": "Frontier-Laggard TFP Gap",
+      "value": "90/10",
+      "unit": "ratio",
+      "label": "OECD Multiprod within-sector productivity dispersion between top and bottom decile firms"
+    },
+    {
+      "kicker": "Misallocation TFP Loss",
+      "value": "30-60",
+      "unit": "percent",
+      "label": "Potential manufacturing TFP gain from reallocating inputs toward productive adopting firms in China and India"
+    },
+    {
+      "kicker": "Complementary Capital Ratio",
+      "value": "5-10",
+      "unit": "x",
+      "label": "Multiple of direct software spend required in intangible organizational and training investment to realize AI and cloud gains"
+    },
+    {
+      "kicker": "Electrification Lag",
+      "value": "30",
+      "unit": "years",
+      "label": "Historical delay between factory electrification and measurable aggregate TFP gains, illustrating the Productivity J-Curve"
+    }
+  ],
+  "number": "2026-530",
+  "themeColor": "#3730A3"
+}

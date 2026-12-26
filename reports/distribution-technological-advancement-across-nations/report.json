@@ -1,0 +1,100 @@
+{
+  "title": "The Distribution of Technological Advancement Across Nations",
+  "subtitle": "Mapping R&D concentration, compute inequality, patent geography, and pathways to broad global parity",
+  "dek": "This report maps how technological capacity is concentrated across a small cluster of high-income economies, examines emerging signs of diffusion in open-source software and clean technology, and outlines institutional pathways for broadening global technological parity.",
+  "abstract": [
+    "The top ten economies account for roughly 80 percent of global R&D expenditure, leaving Sub-Saharan Africa below one percent of worldwide research investment.",
+    "Patent geography remains highly concentrated, with the top five jurisdictions filing more than 80 percent of international PCT applications, while AI compute is even more skewed, with under five percent of global GPU capacity located in Africa and Latin America combined.",
+    "Open-source software communities and open-weights AI models are growing fastest in India, Brazil, Nigeria, and Indonesia, suggesting that digital diffusion can outpace physical capital concentration.",
+    "Regional compute commons, research mobility agreements, and clean-tech co-production offer practical routes to narrow the global technology gap without requiring each nation to replicate frontier infrastructure."
+  ],
+  "jel": [
+    {
+      "code": "O30",
+      "label": "Innovation; Research and Development; Technological Change: General"
+    },
+    {
+      "code": "O57",
+      "label": "Comparative Studies of Countries"
+    },
+    {
+      "code": "F43",
+      "label": "Economic Growth of Open Economies"
+    }
+  ],
+  "method": "This report synthesizes cross-national evidence from the UNESCO Science Report on R&D expenditure and researcher density, WIPO statistics on PCT patent filings by country of origin, Stanford HAI and OECD measurements of AI compute infrastructure geography, and the UNCTAD Frontier Technology Readiness Index. The empirical approach combines descriptive concentration ratios with trend analysis across frontier and emerging economies, treating technological advancement as a multidimensional distribution rather than a single national score.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-25",
+  "updated": "2026-12-25",
+  "readingTime": 13,
+  "charts": true,
+  "topics": [
+    "Global Technology Distribution",
+    "R&D Concentration",
+    "Compute Equity",
+    "Technological Convergence"
+  ],
+  "keywords": [
+    "distribution of technological advancement",
+    "global R&D concentration",
+    "AI compute inequality",
+    "frontier technology readiness",
+    "patent geography",
+    "technological convergence"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "extreme-concentration",
+      "label": "Measuring Global Technological Concentration: R&D Spend, Patents, Compute & STEM Researchers"
+    },
+    {
+      "id": "broadening-poles",
+      "label": "Is Technology Concentrating or Spreading? Comparing AI Compute vs. Open-Source Software & Clean Tech"
+    },
+    {
+      "id": "case-studies",
+      "label": "National Capability Profiles: US/China Frontier, India, Brazil, Vietnam, South Africa & Kenya"
+    },
+    {
+      "id": "spillovers",
+      "label": "Multi-Order Global-Inequality, Scientific-Discovery & Geopolitical-Balance Spillovers"
+    },
+    {
+      "id": "policy",
+      "label": "Regional Compute Commons, Open-Weights Models, Research Mobility & Clean-Tech Co-Production"
+    }
+  ],
+  "highlights": [
+    {
+      "kicker": "Global R&D Share",
+      "value": "80",
+      "unit": "%",
+      "label": "of worldwide R&D spending concentrated in the top ten economies"
+    },
+    {
+      "kicker": "PCT Patent Concentration",
+      "value": "80",
+      "unit": "%",
+      "label": "of international patent filings originate from the top five jurisdictions"
+    },
+    {
+      "kicker": "AI Compute in Africa & Latin America",
+      "value": "5",
+      "unit": "%",
+      "label": "of global GPU compute capacity located across both regions combined"
+    },
+    {
+      "kicker": "Open-Source Developer Growth",
+      "value": "Fastest",
+      "unit": "rank",
+      "label": "in India, Brazil, Nigeria, and Indonesia relative to high-income baselines"
+    }
+  ],
+  "number": "2026-533",
+  "themeColor": "#1E293B"
+}
