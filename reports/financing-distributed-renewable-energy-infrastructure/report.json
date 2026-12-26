@@ -1,0 +1,99 @@
+{
+  "title": "Financing Distributed Renewable Energy Infrastructure",
+  "subtitle": "Aggregation platforms, PAYGO receivables securitization, results-based grants, and local-currency debt",
+  "dek": "Distributed renewable energy infrastructure requires new financial architectures that overcome small-ticket inefficiencies, currency mismatch, and limited balance-sheet capacity. This report evaluates aggregation platforms, pay-as-you-go receivables securitization, results-based financing grants, and local-currency debt as mechanisms for unlocking scalable capital. Empirical benchmarks from SEforALL, GOGLA, Odyssey Energy, and World Bank vehicles demonstrate how standardized contracts and digital measurement can reduce risk premiums and mobilize institutional investment.",
+  "abstract": [
+    "Distributed renewable energy deployment faces a structural financing gap driven by high transaction costs on small-ticket projects and currency mismatch between local revenue and foreign-denominated debt.",
+    "Aggregation platforms and PAYGO receivables securitization have demonstrated viable pathways to institutional capital, with Sun King's local-currency Kenyan shilling securitization providing a replicable benchmark.",
+    "Results-based financing and digital measurement, reporting, and verification reduce performance risk and lower the cost of capital for mini-grids and off-grid solar providers in frontier markets."
+  ],
+  "jel": [
+    {
+      "code": "G23",
+      "label": "Non-bank Financial Institutions; Financial Instruments"
+    },
+    {
+      "code": "Q42",
+      "label": "Alternative Energy Sources"
+    },
+    {
+      "code": "O16",
+      "label": "Financial Markets; Saving and Capital Investment"
+    }
+  ],
+  "method": "This report synthesizes empirical evidence from SEforALL Energizing Finance, the GOGLA Off-Grid Solar Investment Database, Odyssey Energy aggregation benchmarks, and World Bank and African Development Bank distributed renewable energy financing vehicles. The analysis combines project-level transaction data, securitization structures, and results-based grant disbursements to evaluate financing mechanisms across mini-grids, commercial and industrial solar, and pay-as-you-go solar appliance segments.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-25",
+  "updated": "2026-12-25",
+  "readingTime": 13,
+  "charts": true,
+  "topics": [
+    "Distributed Energy Finance",
+    "Clean Development Finance",
+    "PAYGO Securitization",
+    "Microgrids"
+  ],
+  "keywords": [
+    "financing distributed renewables",
+    "mini-grid finance",
+    "PAYGO securitization",
+    "results-based financing",
+    "DRE aggregation platforms",
+    "local currency energy debt"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "small-ticket-barrier",
+      "label": "The Small-Ticket Financing Paradox: High Transaction Costs & FX Mismatch in DRE"
+    },
+    {
+      "id": "innovative-vehicles",
+      "label": "Aggregation Platforms, PAYGO Receivables Securitization, RBF Grants & Carbon-Credit Telemetry"
+    },
+    {
+      "id": "case-studies",
+      "label": "Vehicle Benchmarks: Sun King Securitization, Husk Power, Nigeria DARES, CrossBoundary Energy & FEI-OGEF"
+    },
+    {
+      "id": "spillovers",
+      "label": "Multi-Order Local-Bank-Learning, Domestic-Developer-Scale & Consumer-Affordability Spillovers"
+    },
+    {
+      "id": "policy",
+      "label": "Standardized Mini-Grid Contracts, Local-Currency Liquidity Windows & Digital MRV"
+    }
+  ],
+  "highlights": [
+    {
+      "kicker": "Annual Off-Grid Solar Investment",
+      "value": "450-750",
+      "unit": "million USD",
+      "label": "GOGLA estimated annual capital raised versus approximately 23 billion USD needed for universal off-grid access by 2030"
+    },
+    {
+      "kicker": "Sun King Local-Currency Securitization",
+      "value": "130+",
+      "unit": "million KES",
+      "label": "Kenyan shilling-denominated receivables-backed note demonstrating local-currency debt viability for PAYGO solar providers"
+    },
+    {
+      "kicker": "Husk Power Mini-Grid Deployment",
+      "value": "200+",
+      "unit": "mini-grids",
+      "label": "Operational mini-grid portfolio across India and Nigeria illustrating developer scale and replication potential"
+    },
+    {
+      "kicker": "Universal Energy Facility RBF Grants",
+      "value": "300+",
+      "unit": "million USD",
+      "label": "Results-based financing commitments mobilized for mini-grid connections and clean cooking through World Bank-managed facilities"
+    }
+  ],
+  "number": "2026-517",
+  "themeColor": "#0F4C5C"
+}
