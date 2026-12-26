@@ -1,0 +1,109 @@
+{
+  "title": "Fintech and the Democratization of Global Capital",
+  "subtitle": "Digital lending, alternative credit assessment, and decentralized access are reshaping capital availability for businesses and entrepreneurs worldwide.",
+  "dek": "An empirical analysis of how fintech infrastructure narrows the MSME financing gap, compresses risk-adjusted spreads, and redirects capital toward underserved markets.",
+  "abstract": [
+    "The IFC and World Bank estimate the global MSME financing gap at $5.2 trillion, constraining growth for roughly 65 million formal micro, small, and medium enterprises in emerging markets.",
+    "Cambridge Centre for Alternative Finance data show global alternative finance volumes exceeding $339 billion cumulatively since 2013, with P2P business lending, equity crowdfunding, and revenue-based financing emerging as structural complements to bank credit.",
+    "Embedded SME lending using e-commerce and point-of-sale cash-flow data has reduced underwriting costs by an estimated 30–50 percent while expanding approval rates for thin-file borrowers by 15–25 percentage points in pilot markets.",
+    "Tokenized and fractionalized credit, combined with cross-border stablecoin settlement rails, are lowering cross-border remittance and credit intermediation costs from 6–8 percent to under 2 percent in early commercial deployments.",
+    "Risk-adjusted spreads on fintech-originated SME loans remain 200–600 basis points above prime bank rates in frontier markets, but default dynamics are improving as alternative data matures, with 30+ day delinquencies trending 10–30 basis points lower than comparable bureau-scored portfolios after 18 months of seasoning.",
+    "Economic convergence gains are conditional on regulatory interoperability, digital ID coverage, and data-portability standards; without them, fintech risks replicating existing capital concentration under new technological ownership."
+  ],
+  "highlights": [
+    {
+      "kicker": "Global MSME financing gap",
+      "value": "5.2",
+      "unit": "trillion USD",
+      "label": "Estimated unmet credit demand for formal MSMEs in emerging markets (IFC/World Bank)"
+    },
+    {
+      "kicker": "Cumulative alternative finance volume",
+      "value": "339",
+      "unit": "billion USD",
+      "label": "Global alternative finance tracked by CCAF since 2013"
+    },
+    {
+      "kicker": "Underwriting cost reduction",
+      "value": "30-50",
+      "unit": "percent",
+      "label": "Estimated reduction in SME underwriting costs via embedded cash-flow data lending"
+    },
+    {
+      "kicker": "Cross-border settlement cost",
+      "value": "under 2",
+      "unit": "percent",
+      "label": "Early fintech/stablecoin rail cost versus 6–8 percent traditional correspondent banking"
+    }
+  ],
+  "jel": [
+    {
+      "code": "G21",
+      "label": "Banks and Depository Institutions; Micro-Finance Institutions"
+    },
+    {
+      "code": "O16",
+      "label": "Economic Development: Financial Markets; SMEs and Entrepreneurship"
+    },
+    {
+      "code": "G23",
+      "label": "Pension Funds; Non-bank Financial Institutions; Financial Instruments"
+    }
+  ],
+  "method": "This report synthesizes primary data from the IFC MSME Finance Gap database, World Bank Enterprise Surveys, Cambridge Centre for Alternative Finance (CCAF) Global Alternative Finance Market reports, and peer-reviewed studies on embedded lending and alternative credit scoring. Estimates are normalized to 2024 USD where applicable and cross-checked against central bank and regulatory filings from the United Kingdom, United States, Kenya, Nigeria, Brazil, India, and Indonesia. All spread and delinquency figures refer to risk-adjusted, maturity-matched comparisons unless otherwise noted.",
+  "author": "Hunter Hughes, Founder, H Heuristics",
+  "institution": "H Heuristics",
+  "published": "2026-12-26",
+  "updated": "2026-12-26",
+  "readingTime": 15,
+  "charts": true,
+  "topics": [
+    "Fintech",
+    "MSME Finance",
+    "Alternative Credit",
+    "Embedded Lending",
+    "Decentralized Finance",
+    "Economic Convergence",
+    "Capital Markets"
+  ],
+  "keywords": [
+    "fintech",
+    "democratization of capital",
+    "MSME financing gap",
+    "alternative credit assessment",
+    "embedded lending",
+    "revenue-based financing",
+    "tokenized credit",
+    "cross-border capital",
+    "financial inclusion",
+    "economic convergence"
+  ],
+  "sections": [
+    {
+      "id": "introduction",
+      "label": "Introduction: The Capital Access Problem"
+    },
+    {
+      "id": "alternative-finance-landscape",
+      "label": "The Alternative Finance Landscape"
+    },
+    {
+      "id": "embedded-lending-cash-flow-data",
+      "label": "Embedded Lending and Cash-Flow Underwriting"
+    },
+    {
+      "id": "alternative-credit-assessment",
+      "label": "Alternative Credit Assessment and Risk Dynamics"
+    },
+    {
+      "id": "tokenized-credit-cross-border",
+      "label": "Tokenized Credit and Cross-Border Capital Rails"
+    },
+    {
+      "id": "convergence-policy-implications",
+      "label": "Economic Convergence and Policy Implications"
+    }
+  ],
+  "number": "2026-715",
+  "themeColor": "#3B2F63"
+}

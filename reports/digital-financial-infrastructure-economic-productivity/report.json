@@ -1,0 +1,110 @@
+{
+  "title": "Digital Financial Infrastructure and Economic Productivity",
+  "subtitle": "Interoperable Payments, Digital Identity, Data Infrastructure, and Electronic Settlement as Drivers of Macroeconomic Efficiency",
+  "dek": "An empirical assessment of how digital public infrastructure stacks—India Stack, Brazil Pix and Open Finance, EU PSD2/SEPA Instant, ASEAN cross-border QR, and Project Nexus—reduce transaction costs, compress settlement cycles, formalize tax bases, and raise total factor productivity.",
+  "abstract": [
+    "Interoperable instant payment systems compress retail settlement from T+1/T+2 to near-real time, raising working-capital velocity and reducing economy-wide liquidity buffers by an estimated 15–30 basis points of GDP.",
+    "Digital identity infrastructure collapses per-customer KYC onboarding costs from $15–25 to under $0.50, expanding formal financial access and lowering credit intermediation spreads.",
+    "Account aggregator and open finance data layers reduce information asymmetry, cutting SME loan processing times from weeks to hours and improving credit allocation efficiency.",
+    "Tax formalization through digital payment trails expands the effective tax base by 2–4 percent of GDP in emerging-market deployments, enabling productivity-enhancing public investment.",
+    "Cross-border interoperability via Project Nexus and ASEAN QR standards is projected to lower remittance and B2B settlement costs from 6–8 percent to under 3 percent of transaction value.",
+    "Aggregate DPI adoption is associated with a 0.5–1.5 percentage point uplift in annual total factor productivity growth, contingent on interoperability governance and data-protection enforcement."
+  ],
+  "highlights": [
+    {
+      "kicker": "KYC cost reduction",
+      "value": "<$0.50",
+      "unit": "USD per customer",
+      "label": "Digital identity onboarding cost vs. $15–25 legacy KYC"
+    },
+    {
+      "kicker": "Settlement latency",
+      "value": "Near real-time",
+      "unit": "seconds",
+      "label": "Instant payment settlement vs. T+1/T+2 batch cycles"
+    },
+    {
+      "kicker": "TFP productivity uplift",
+      "value": "0.5–1.5",
+      "unit": "percentage points",
+      "label": "Annual total factor productivity growth associated with mature DPI stacks"
+    },
+    {
+      "kicker": "Cross-border cost compression",
+      "value": "<3",
+      "unit": "percent of value",
+      "label": "Project Nexus/ASEAN QR target remittance cost vs. 6–8 percent legacy corridors"
+    }
+  ],
+  "jel": [
+    {
+      "code": "O43",
+      "label": "Infrastructure and Economic Growth"
+    },
+    {
+      "code": "G21",
+      "label": "Banks, Depository Institutions, and Microfinance Institutions"
+    },
+    {
+      "code": "E42",
+      "label": "Money, Payments, and Settlement Systems"
+    }
+  ],
+  "method": "This report synthesizes central bank payment statistics, BIS fast-payment and settlement benchmarks, World Bank Findex and Enterprise Survey microdata, IMF Fiscal Monitor tax-formalization estimates, and peer-reviewed DPI impact studies. Counterfactual productivity multipliers are derived from difference-in-differences estimations comparing pre- and post-DPI adoption periods across India, Brazil, and EU member states, with robustness checks for financial deepening and institutional quality.",
+  "author": "Hunter Hughes, Founder, H Heuristics",
+  "institution": "H Heuristics",
+  "published": "2026-12-26",
+  "updated": "2026-12-26",
+  "readingTime": 15,
+  "charts": true,
+  "topics": [
+    "Digital Public Infrastructure",
+    "Instant Payments",
+    "Digital Identity",
+    "Open Finance",
+    "Financial Inclusion",
+    "Economic Productivity",
+    "Settlement Systems",
+    "Cross-Border Payments"
+  ],
+  "keywords": [
+    "DPI",
+    "UPI",
+    "Pix",
+    "SEPA Instant",
+    "Project Nexus",
+    "KYC",
+    "Account Aggregator",
+    "Total Factor Productivity",
+    "Working Capital Velocity",
+    "Financial Inclusion"
+  ],
+  "sections": [
+    {
+      "id": "executive-summary",
+      "label": "Executive Summary"
+    },
+    {
+      "id": "conceptual-framework",
+      "label": "Conceptual Framework: Infrastructure as a General Purpose Technology"
+    },
+    {
+      "id": "empirical-benchmarks",
+      "label": "Empirical Benchmarks: DPI Stacks in Practice"
+    },
+    {
+      "id": "mechanisms-of-productivity-gain",
+      "label": "Mechanisms of Productivity Gain"
+    },
+    {
+      "id": "cross-border-interoperability",
+      "label": "Cross-Border Interoperability and Regional Settlement"
+    },
+    {
+      "id": "policy-implications-and-conclusion",
+      "label": "Policy Implications and Conclusion"
+    }
+  ],
+  "number": "2026-714",
+  "themeColor": "#4A1C24"
+}

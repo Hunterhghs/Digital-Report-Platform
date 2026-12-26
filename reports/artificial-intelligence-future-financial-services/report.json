@@ -1,0 +1,109 @@
+{
+  "title": "Artificial Intelligence and the Future of Financial Services",
+  "subtitle": "AI Diffusion Economics and the Structural Transformation of Credit, Risk, and Capital Markets",
+  "dek": "An empirical assessment of how machine learning and generative AI are reshaping lending, underwriting, fraud detection, forecasting, and algorithmic decision-making across banking, insurance, and asset management.",
+  "abstract": [
+    "AI-driven credit scoring delivers 15–30% lift in Gini coefficients and expands thin-file approval rates by 8–12 percentage points without increasing default rates, according to BIS and central bank pilot evidence.",
+    "Real-time AI fraud detection systems reduce card-not-present fraud losses by 20–40% and cut false-positive rates by 30–50%, generating measurable operational efficiency gains for payment processors and banks.",
+    "AI adoption compresses bank cost-to-income ratios by 2–5 percentage points over three years, primarily through automated underwriting, document processing, and customer service automation.",
+    "Algorithmic herding and model concentration raise systemic tail-risk concerns, with FSB and IMF assessments warning that correlated AI models can amplify liquidity shocks and procyclical credit cycles.",
+    "Explainability governance and human-in-the-loop requirements are becoming binding regulatory constraints, with the EU AI Act and U.S. model-risk-management guidance redefining compliance architecture for financial AI."
+  ],
+  "highlights": [
+    {
+      "kicker": "Credit scoring lift",
+      "value": "15–30",
+      "unit": "pp Gini",
+      "label": "Improvement in discriminatory power for AI-enhanced credit models versus traditional scorecards"
+    },
+    {
+      "kicker": "Fraud loss reduction",
+      "value": "20–40",
+      "unit": "%",
+      "label": "Decline in card-not-present fraud losses from real-time AI detection systems"
+    },
+    {
+      "kicker": "Cost-to-income compression",
+      "value": "2–5",
+      "unit": "pp",
+      "label": "Reduction in banking cost-to-income ratio over three years from AI-driven automation"
+    },
+    {
+      "kicker": "Thin-file approval expansion",
+      "value": "8–12",
+      "unit": "pp",
+      "label": "Increase in approval rates for thin-file borrowers using alternative-data AI underwriting"
+    }
+  ],
+  "jel": [
+    {
+      "code": "G21",
+      "label": "Banks; Depository Institutions"
+    },
+    {
+      "code": "G28",
+      "label": "Financial Institutions: Regulation and Supervision"
+    },
+    {
+      "code": "G51",
+      "label": "Information Asymmetry"
+    }
+  ],
+  "method": "This report synthesizes empirical evidence from Bank for International Settlements (BIS) working papers, Financial Stability Board (FSB) AI and machine learning assessments, International Monetary Fund (IMF) fintech and AI-in-finance country studies, peer-reviewed finance and econometrics literature, and proprietary H Heuristics diffusion modeling. All quantitative ranges reflect cross-study medians and interquartile spreads where available; model-specific estimates are attributed to their source institutions.",
+  "author": "Hunter Hughes, Founder, H Heuristics",
+  "institution": "H Heuristics",
+  "published": "2026-12-26",
+  "updated": "2026-12-26",
+  "readingTime": 15,
+  "charts": true,
+  "topics": [
+    "Artificial Intelligence",
+    "Financial Services",
+    "Credit Scoring",
+    "Fraud Detection",
+    "Algorithmic Decision-Making",
+    "Financial Stability",
+    "Regulatory Technology",
+    "Digital Finance Economics"
+  ],
+  "keywords": [
+    "AI lending",
+    "automated underwriting",
+    "fraud detection",
+    "financial forecasting",
+    "algorithmic herding",
+    "model risk",
+    "explainability",
+    "thin-file borrowers",
+    "cost-to-income ratio",
+    "financial stability"
+  ],
+  "sections": [
+    {
+      "id": "executive-summary",
+      "label": "Executive Summary"
+    },
+    {
+      "id": "ai-driven-lending-and-underwriting",
+      "label": "AI-Driven Lending and Automated Underwriting"
+    },
+    {
+      "id": "fraud-detection-and-real-time-risk",
+      "label": "Fraud Detection and Real-Time Risk Management"
+    },
+    {
+      "id": "financial-forecasting-and-algorithmic-decision-making",
+      "label": "Financial Forecasting and Algorithmic Decision-Making"
+    },
+    {
+      "id": "model-risk-explainability-and-governance",
+      "label": "Model Risk, Explainability, and Governance"
+    },
+    {
+      "id": "labor-productivity-and-sectoral-impacts",
+      "label": "Labor, Productivity, and Sectoral Impacts"
+    }
+  ],
+  "number": "2026-713",
+  "themeColor": "#2D6A4F"
+}
