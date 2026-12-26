@@ -1208,7 +1208,6 @@ details .inner p:last-child { margin-bottom: 0; }
 </footer>
 
 <script id="charts-data" type="application/json">{"wacc_solar_lcoe_penalty": {"type": "bar", "title": "Tripling the cost of capital from 4% to 12% raises identical solar power costs by 80%", "subtitle": "Levelized Cost of Electricity (US¢/kWh) for an Identical Solar Plant ($1,000/kW, 25-Yr Life, 22% CF) Across WACC Regimes.", "source": "Communications Sustainability (Nov 2026) & IRENA 2024 cost-of-capital benchmarks: 4% WACC (typical Europe) = 4.1¢/kWh (30% financing share); 8% WACC = 5.6¢/kWh (+38%, 49% financing share); 12% WACC (parts of Africa) = 7.4¢/kWh (+80%, 61% financing share).", "yLabel": "Solar LCOE (US¢ / kWh)", "yUnit": "¢", "labels": ["4% WACC (Europe — 30% Finance Share)", "8% WACC (Mid-Tier — 49% Finance Share)", "12% WACC (Africa — 61% Finance Share)"], "series": [{"name": "Levelized Electricity Cost (US¢/kWh)", "color": "#047857", "values": [4.1, 5.6, 7.4]}]}, "paygo_monthly_affordability_ladder": {"type": "line", "title": "Local-currency receivables finance and RBF subsidies halve monthly PAYGo solar payments", "subtitle": "Illustrative Monthly Household Outlay (USD/Month) Over 36 Months for Lighting & Basic Appliances (Kerosene vs. PAYGo Financing).", "source": "Illustrative H Heuristics household energy-finance model informed by GOGLA 2025–2026 PAYGo data (blended unit price ~$106, 47.2% local-currency funding, d.light $50M receivables bond, Uganda UECCC RBF 460k connections) and IRENA WACC spreads. Not official forecasts.", "yLabel": "Monthly Household Outlay (USD)", "yUnit": "", "labels": ["Mo 1 (Downpay)", "Mo 6", "Mo 12", "Mo 18", "Mo 24", "Mo 36 (Owned)"], "series": [{"name": "Kerosene & Phone-Charging Fees (Perpetual Expense; Never Owned)", "color": "#9F1239", "values": [11.0, 11.2, 11.5, 11.8, 12.0, 12.5], "dashed": true}, {"name": "High-WACC USD-Funded PAYGo (FX Risk + Retail Credit Spread)", "color": "#B45309", "values": [16.0, 9.8, 9.8, 9.8, 9.8, 0.0]}, {"name": "Local-Currency PAYGo + Receivables Securitization + RBF Grant", "color": "#047857", "values": [8.0, 5.4, 5.4, 5.4, 0.0, 0.0]}]}}</script>
-
 <script>
 
 (function(){
@@ -1295,9 +1294,7 @@ details .inner p:last-child { margin-bottom: 0; }
     const u = String(raw || '').trim();
     if (!u) return { short: '', caption: '' };
     if (u === '%' || /^percent(?:age)?$/i.test(u)) return { short: '%', caption: '' };
-    if (u === '
-</body>
-</html> || u === '€' || u === '£') return { short: u, caption: '' };
+    if (u === '$' || u === '€' || u === '£') return { short: u, caption: '' };
     if (u.length <= 3) return { short: u, caption: '' };
     const isPct = /^(?:%|percent)/i.test(u) && !/point/i.test(u);
     return { short: isPct ? '%' : '', caption: u };
@@ -1313,9 +1310,7 @@ details .inner p:last-child { margin-bottom: 0; }
       str = n.toLocaleString(undefined, {minimumFractionDigits: d, maximumFractionDigits: Math.max(d, 1)});
     }
     if (shortUnit === '%') return str + '%';
-    if (shortUnit === '
-</body>
-</html> || shortUnit === '€' || shortUnit === '£') return shortUnit + str;
+    if (shortUnit === '$' || shortUnit === '€' || shortUnit === '£') return shortUnit + str;
     return shortUnit ? str + ' ' + shortUnit : str;
   }
 
@@ -1323,11 +1318,7 @@ details .inner p:last-child { margin-bottom: 0; }
     const d = Number.isInteger(n) ? 0 : (Math.abs(n) < 10 ? 1 : 0);
     const str = n.toLocaleString(undefined, {minimumFractionDigits: d, maximumFractionDigits: Math.max(d, 1)});
     if (unit === '%') return str + '%';
-    if (unit === '
-</body>
-</html>) return '
-</body>
-</html> + str;
+    if (unit === '$') return '$' + str;
     return unit ? str + ' ' + unit : str;
   }
 
@@ -1349,7 +1340,14 @@ details .inner p:last-child { margin-bottom: 0; }
   }
 
   function renderChartCard(chart, activeScenario){
-    const mount = document.querySelector('.chart-mount[data-chart-id="'+chart.id+'"]');
+    let mount = document.querySelector('.chart-mount[data-chart-id="'+chart.id+'"]');
+    if (!mount) {
+      const cardEl = document.querySelector('.chart-card[data-chart-id="'+chart.id+'"], .chart-card[id="chart-'+chart.id+'"], .chart-card[id="'+chart.id+'"]');
+      if (cardEl) {
+        mount = cardEl.querySelector('.chart-mount, .chart-canvas');
+        if (mount) { mount.classList.add('chart-mount'); mount.setAttribute('data-chart-id', chart.id); }
+      }
+    }
     if (!mount) return;
     const palette = getPalette();
     const svgNS = 'http://www.w3.org/2000/svg';
@@ -1650,7 +1648,12 @@ details .inner p:last-child { margin-bottom: 0; }
 
     // Legend below SVG inside mount
     const card = mount.closest('.chart-card');
-    const legendEl = card ? card.querySelector('.chart-legend') : null;
+    let legendEl = card ? card.querySelector('.chart-legend') : null;
+    if (card && !legendEl && series.length > 1) {
+      legendEl = document.createElement('div');
+      legendEl.className = 'chart-legend';
+      mount.insertAdjacentElement('afterend', legendEl);
+    }
     if (legendEl){
       legendEl.innerHTML = series.map((s, si) => {
         const c = s.color || fallbackColors[si % fallbackColors.length];

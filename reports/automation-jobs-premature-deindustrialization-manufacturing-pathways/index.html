@@ -1222,7 +1222,6 @@ details .inner p:last-child { margin-bottom: 0; }
 </footer>
 
 <script id="charts-data" type="application/json">[{"id": "fig-robot-concentration", "type": "bar", "title": "Industrial robot deployments hit 603,000 in 2025, led overwhelmingly by China and East Asia", "subtitle": "Annual Industrial Robot Installations by Leading Economy (Thousands of Units, 2025; IFR World Robotics 2026).", "source": "Source: International Federation of Robotics (IFR), Best-of World Robotics 2026 (global total 603,000 units, +11% YoY; China 354,000 [59% share], US ~38,500, Japan 36,219, South Korea 30,000, India ~10,500 [+27% CAGR 2020–2025], Mexico <5,200, Brazil ~4,300 [+38% YoY], Canada ~4,000).", "yUnit": "k", "labels": ["China", "United States", "Japan", "South Korea", "India", "Mexico", "Brazil", "Canada"], "series": [{"name": "2025 Installations (Thousands)", "color": "#8B1E2D", "values": [354.0, 38.5, 36.2, 30.0, 10.5, 5.2, 4.3, 4.0], "barColors": ["#8B1E2D", "#1E3A8A", "#155E75", "#0F766E", "#9A3412", "#64748B", "#3F6212", "#475569"]}]}, {"id": "fig-industrial-asymmetry", "type": "bar", "title": "Industrialized economies capture over half of global manufacturing output with just 17.9% of workers", "subtitle": "Industrialized Economies' Share of World Aggregates vs. Africa's MVA Share (%; UNIDO 2025–2026).", "source": "Source: UNIDO Country Classification Report 2026 (industrialized economies' share of world GDP 61.7%, MHT manufacturing exports 61.8%, total manufacturing exports 59.3%, global MVA 51.5%, global manufacturing employment 17.9%); UNIDO International Yearbook of Industrial Statistics 2025: Factsheet Africa (Africa's share of world MVA 2.2%).", "yUnit": "%", "labels": ["Global GDP (Ind.)", "MHT Exports (Ind.)", "Manuf. Exports (Ind.)", "Global MVA (Ind.)", "Manuf. Jobs (Ind.)", "Africa World MVA"], "series": [{"name": "Share of World Total (%)", "color": "#0F4C5C", "values": [61.7, 61.8, 59.3, 51.5, 17.9, 2.2], "barColors": ["#1E3A8A", "#0F4C5C", "#0F766E", "#8B1E2D", "#9A3412", "#64748B"]}]}]</script>
-
 <script>
 
 (function(){
@@ -1309,9 +1308,7 @@ details .inner p:last-child { margin-bottom: 0; }
     const u = String(raw || '').trim();
     if (!u) return { short: '', caption: '' };
     if (u === '%' || /^percent(?:age)?$/i.test(u)) return { short: '%', caption: '' };
-    if (u === '
-</body>
-</html> || u === '€' || u === '£') return { short: u, caption: '' };
+    if (u === '$' || u === '€' || u === '£') return { short: u, caption: '' };
     if (u.length <= 3) return { short: u, caption: '' };
     const isPct = /^(?:%|percent)/i.test(u) && !/point/i.test(u);
     return { short: isPct ? '%' : '', caption: u };
@@ -1327,9 +1324,7 @@ details .inner p:last-child { margin-bottom: 0; }
       str = n.toLocaleString(undefined, {minimumFractionDigits: d, maximumFractionDigits: Math.max(d, 1)});
     }
     if (shortUnit === '%') return str + '%';
-    if (shortUnit === '
-</body>
-</html> || shortUnit === '€' || shortUnit === '£') return shortUnit + str;
+    if (shortUnit === '$' || shortUnit === '€' || shortUnit === '£') return shortUnit + str;
     return shortUnit ? str + ' ' + shortUnit : str;
   }
 
@@ -1337,11 +1332,7 @@ details .inner p:last-child { margin-bottom: 0; }
     const d = Number.isInteger(n) ? 0 : (Math.abs(n) < 10 ? 1 : 0);
     const str = n.toLocaleString(undefined, {minimumFractionDigits: d, maximumFractionDigits: Math.max(d, 1)});
     if (unit === '%') return str + '%';
-    if (unit === '
-</body>
-</html>) return '
-</body>
-</html> + str;
+    if (unit === '$') return '$' + str;
     return unit ? str + ' ' + unit : str;
   }
 
@@ -1363,7 +1354,14 @@ details .inner p:last-child { margin-bottom: 0; }
   }
 
   function renderChartCard(chart, activeScenario){
-    const mount = document.querySelector('.chart-mount[data-chart-id="'+chart.id+'"]');
+    let mount = document.querySelector('.chart-mount[data-chart-id="'+chart.id+'"]');
+    if (!mount) {
+      const cardEl = document.querySelector('.chart-card[data-chart-id="'+chart.id+'"], .chart-card[id="chart-'+chart.id+'"], .chart-card[id="'+chart.id+'"]');
+      if (cardEl) {
+        mount = cardEl.querySelector('.chart-mount, .chart-canvas');
+        if (mount) { mount.classList.add('chart-mount'); mount.setAttribute('data-chart-id', chart.id); }
+      }
+    }
     if (!mount) return;
     const palette = getPalette();
     const svgNS = 'http://www.w3.org/2000/svg';
@@ -1664,7 +1662,12 @@ details .inner p:last-child { margin-bottom: 0; }
 
     // Legend below SVG inside mount
     const card = mount.closest('.chart-card');
-    const legendEl = card ? card.querySelector('.chart-legend') : null;
+    let legendEl = card ? card.querySelector('.chart-legend') : null;
+    if (card && !legendEl && series.length > 1) {
+      legendEl = document.createElement('div');
+      legendEl.className = 'chart-legend';
+      mount.insertAdjacentElement('afterend', legendEl);
+    }
     if (legendEl){
       legendEl.innerHTML = series.map((s, si) => {
         const c = s.color || fallbackColors[si % fallbackColors.length];

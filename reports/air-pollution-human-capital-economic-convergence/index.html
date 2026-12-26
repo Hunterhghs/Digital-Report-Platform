@@ -1257,7 +1257,6 @@ details .inner p:last-child { margin-bottom: 0; }
 </footer>
 
 <script id="charts-data" type="application/json">{"pm25_convergence_drag": {"type": "line", "title": "Air pollution drag slows human-capital convergence", "subtitle": "Effective human-capital-adjusted GDP per worker index (2025 = 100), illustrative H Heuristics scenario model", "source": "Illustrative H Heuristics scenario model; concepts informed by WHO air-quality guidelines, World Bank human-capital metrics, HEI/State of Global Air exposure estimates, and IEA energy-transition pathways. Not official statistics.", "yLabel": "Index", "yUnit": "", "labels": ["2025", "2030", "2035", "2040", "2045", "2050"], "series": [{"name": "High-Exposure Trajectory", "color": "#8B1E2D", "values": [100, 98, 95, 91, 86, 80], "dashed": false}, {"name": "Moderate Mitigation", "color": "#0F4C5C", "values": [100, 101, 103, 106, 109, 113], "dashed": false}, {"name": "Clean-Air Convergence", "color": "#B57B2B", "values": [100, 103, 108, 115, 124, 135], "dashed": false}], "scenarios": {"baseline": {"label": "High-Exposure Trajectory", "series": [{"name": "High-Exposure Trajectory", "color": "#8B1E2D", "values": [100, 98, 95, 91, 86, 80], "dashed": false}]}, "clean": {"label": "Clean-Air Convergence", "series": [{"name": "Clean-Air Convergence", "color": "#B57B2B", "values": [100, 103, 108, 115, 124, 135], "dashed": false}]}}}, "household_exposure_stack": {"type": "stacked_bar", "title": "Clean cooking collapses household PM2.5 exposure", "subtitle": "Illustrative average daily indoor/ambient PM2.5 exposure index (µg/m³ equivalent), H Heuristics scenario model", "source": "Illustrative H Heuristics scenario model; exposure concepts informed by WHO household-air-pollution guidance, HEI/State of Global Air, World Bank energy-access data, and IEA clean-cooking scenarios. Not official statistics.", "yLabel": "Exposure index", "yUnit": "µg/m³ equiv.", "labels": ["Solid Biomass Open Fire", "Improved Wood Stove", "Imported LPG Only", "Solar e-Cooking + Clean Grid"], "series": [{"name": "Cooking Smoke", "color": "#8B1E2D", "values": [120, 70, 10, 2]}, {"name": "Heating/Lighting Fuel", "color": "#0F4C5C", "values": [40, 25, 15, 3]}, {"name": "Ambient Infiltration", "color": "#B57B2B", "values": [35, 30, 25, 20]}]}, "airshed_co_benefits": {"type": "bar", "title": "Airshed interventions unlock local economic dividends", "subtitle": "Illustrative local economic dividend index (2025 baseline = 1.0), H Heuristics scenario model", "source": "Illustrative H Heuristics scenario model; benefit concepts informed by WHO health-cost frameworks, World Bank productivity estimates, HEI/State of Global Air burden data, and IEA co-benefits analysis. Not official statistics.", "yLabel": "Dividend index", "yUnit": "", "labels": ["Diesel Genset Phase-Out", "Electric Two-Wheelers", "Clean Cooking Transition", "Industrial Scrubbers + Solar"], "series": [{"name": "Health Cost Savings Index", "color": "#0F4C5C", "values": [1.15, 1.08, 1.22, 1.18]}, {"name": "Productivity Recovery Index", "color": "#B57B2B", "values": [1.1, 1.12, 1.15, 1.25]}]}, "preventive_bcr_pathways": {"type": "line", "title": "Preventive clean-air stack compounds social returns", "subtitle": "Cumulative net social return index (2025 = 100), illustrative H Heuristics scenario model", "source": "Illustrative H Heuristics scenario model; benefit-cost concepts informed by WHO, World Bank, HEI/State of Global Air, and IEA frameworks. Not official statistics.", "yLabel": "Index", "yUnit": "", "labels": ["2025", "2030", "2035", "2040", "2045", "2050"], "series": [{"name": "Reactive Healthcare Spending", "color": "#64748B", "values": [100, 102, 105, 109, 114, 120], "dashed": true}, {"name": "Incremental Controls", "color": "#0F4C5C", "values": [100, 105, 112, 121, 132, 145], "dashed": false}, {"name": "Preventive Clean-Air Stack", "color": "#B57B2B", "values": [100, 108, 120, 138, 162, 195], "dashed": false}], "scenarios": {"baseline": {"label": "Reactive Healthcare Spending", "series": [{"name": "Reactive Healthcare Spending", "color": "#64748B", "values": [100, 102, 105, 109, 114, 120], "dashed": true}]}, "clean": {"label": "Preventive Clean-Air Stack", "series": [{"name": "Preventive Clean-Air Stack", "color": "#B57B2B", "values": [100, 108, 120, 138, 162, 195], "dashed": false}]}}}}</script>
-
 <script>
 
 (function(){
@@ -1344,9 +1343,7 @@ details .inner p:last-child { margin-bottom: 0; }
     const u = String(raw || '').trim();
     if (!u) return { short: '', caption: '' };
     if (u === '%' || /^percent(?:age)?$/i.test(u)) return { short: '%', caption: '' };
-    if (u === '
-</body>
-</html> || u === '€' || u === '£') return { short: u, caption: '' };
+    if (u === '$' || u === '€' || u === '£') return { short: u, caption: '' };
     if (u.length <= 3) return { short: u, caption: '' };
     const isPct = /^(?:%|percent)/i.test(u) && !/point/i.test(u);
     return { short: isPct ? '%' : '', caption: u };
@@ -1362,9 +1359,7 @@ details .inner p:last-child { margin-bottom: 0; }
       str = n.toLocaleString(undefined, {minimumFractionDigits: d, maximumFractionDigits: Math.max(d, 1)});
     }
     if (shortUnit === '%') return str + '%';
-    if (shortUnit === '
-</body>
-</html> || shortUnit === '€' || shortUnit === '£') return shortUnit + str;
+    if (shortUnit === '$' || shortUnit === '€' || shortUnit === '£') return shortUnit + str;
     return shortUnit ? str + ' ' + shortUnit : str;
   }
 
@@ -1372,11 +1367,7 @@ details .inner p:last-child { margin-bottom: 0; }
     const d = Number.isInteger(n) ? 0 : (Math.abs(n) < 10 ? 1 : 0);
     const str = n.toLocaleString(undefined, {minimumFractionDigits: d, maximumFractionDigits: Math.max(d, 1)});
     if (unit === '%') return str + '%';
-    if (unit === '
-</body>
-</html>) return '
-</body>
-</html> + str;
+    if (unit === '$') return '$' + str;
     return unit ? str + ' ' + unit : str;
   }
 
@@ -1398,7 +1389,14 @@ details .inner p:last-child { margin-bottom: 0; }
   }
 
   function renderChartCard(chart, activeScenario){
-    const mount = document.querySelector('.chart-mount[data-chart-id="'+chart.id+'"]');
+    let mount = document.querySelector('.chart-mount[data-chart-id="'+chart.id+'"]');
+    if (!mount) {
+      const cardEl = document.querySelector('.chart-card[data-chart-id="'+chart.id+'"], .chart-card[id="chart-'+chart.id+'"], .chart-card[id="'+chart.id+'"]');
+      if (cardEl) {
+        mount = cardEl.querySelector('.chart-mount, .chart-canvas');
+        if (mount) { mount.classList.add('chart-mount'); mount.setAttribute('data-chart-id', chart.id); }
+      }
+    }
     if (!mount) return;
     const palette = getPalette();
     const svgNS = 'http://www.w3.org/2000/svg';
@@ -1699,7 +1697,12 @@ details .inner p:last-child { margin-bottom: 0; }
 
     // Legend below SVG inside mount
     const card = mount.closest('.chart-card');
-    const legendEl = card ? card.querySelector('.chart-legend') : null;
+    let legendEl = card ? card.querySelector('.chart-legend') : null;
+    if (card && !legendEl && series.length > 1) {
+      legendEl = document.createElement('div');
+      legendEl.className = 'chart-legend';
+      mount.insertAdjacentElement('afterend', legendEl);
+    }
     if (legendEl){
       legendEl.innerHTML = series.map((s, si) => {
         const c = s.color || fallbackColors[si % fallbackColors.length];

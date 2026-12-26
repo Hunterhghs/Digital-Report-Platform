@@ -1207,7 +1207,6 @@ details .inner p:last-child { margin-bottom: 0; }
 </footer>
 
 <script id="charts-data" type="application/json">{"subsea_cable_shock_persistence": {"type": "line", "title": "Subsea cable breaks inflict persistent 15-month economic scars across African economies", "subtitle": "Empirical Night-Time Light Radiance Deviation (% vs. Unaffected Control Group) following ACE Submarine Cable Breaks across 17 African Countries.", "source": "HAL Working Paper (Nov 2026), 'The Macroeconomic Costs of Submarine Cable Breaks' (ACE cable 2016–2019 panel). Intermediate months interpolated smoothly between reported empirical anchor points (-17% capital at mo 2, -5% capital at mo 15, -12% national 15-mo cumulative).", "yLabel": "Radiance Deviation (% vs. Control)", "yUnit": "%", "labels": ["Pre-Break", "Mo 2", "Mo 6", "Mo 10", "Mo 15"], "series": [{"name": "Economic Capitals (Sharp Initial Shock, -5% at Mo 15)", "color": "#8B1E2D", "values": [0.0, -17.0, -12.5, -8.5, -5.0]}, {"name": "National Average Trajectory (-12% Over 15 Months)", "color": "#3730A3", "values": [0.0, -14.0, -12.8, -11.2, -9.5]}, {"name": "Unaffected Control Group Baseline", "color": "#64748B", "values": [0.0, 0.0, 0.0, 0.0, 0.0], "dashed": true}]}, "hyperscaler_cloud_concentration": {"type": "bar", "title": "Three US hyperscalers capture 61% of a $167.7B quarterly global cloud market", "subtitle": "Worldwide Cloud Infrastructure Services Market Share (%, IaaS, PaaS & Hosted Private Cloud) — Q3 2025 vs. Q3 2026.", "source": "Synergy Research Group quarterly cloud infrastructure market releases (Q3 2025: $106.9B market; Q3 2026: $167.7B market, +55% YoY). Rest of World / All Other Providers = 38% (Q3 2025) and 39% (Q3 2026).", "yLabel": "Global Market Share (%)", "yUnit": "%", "labels": ["AWS", "Microsoft Azure", "Google Cloud", "Big 3 Combined", "All Other Providers"], "series": [{"name": "Q3 2025 ($106.9B Quarter)", "color": "#94A3B8", "values": [29, 20, 13, 62, 38]}, {"name": "Q3 2026 ($167.7B Quarter)", "color": "#3730A3", "values": [26, 19, 16, 61, 39]}]}, "cyber_risk_landscape_2026": {"type": "bar", "title": "AI-driven vulnerabilities and geopolitical infrastructure threats dominate 2026 cyber risk", "subtitle": "Share of Global Organizations Reporting Key Cyber Risk Exposures and Preparedness Indicators (%, 2026).", "source": "World Economic Forum, Global Cybersecurity Outlook 2026 (January 2026). Public-sector insufficient cyber resilience reflects public-sector respondent subgroup (23%).", "yLabel": "Share of Respondents (%)", "yUnit": "%", "labels": ["AI Vulnerabilities Fastest-Growing", "Affected by Cyber-Enabled Fraud", "Factor Geopolitical CNI Attacks", "Assess AI Tool Security (2026)", "Assessed AI Security (2025)", "Public Sector Insufficient Resilience"], "series": [{"name": "WEF Global Cybersecurity Outlook 2026 (%)", "color": "#8B1E2D", "values": [87, 73, 64, 64, 37, 23]}]}, "digital_resilience_architecture_scenarios": {"type": "line", "title": "Multi-route fiber, regional IXPs, and offline-capable DPI cut digital outage GDP losses by over 70%", "subtitle": "Illustrative National Digital Service Continuity Index (Normal Operations = 100) Across 14 Days Following a Major Subsea Cable Cut or Cloud/Cyber Disruption.", "source": "Illustrative H Heuristics polycrisis stress-test model informed by March 2024 West Africa outage dynamics (Carnegie Endowment / Recorded Future) and regional IXP failover architectures. Not official forecasts.", "yLabel": "Service Continuity Index (Baseline = 100)", "yUnit": "", "labels": ["Day 0", "Day 1", "Day 3", "Day 7", "Day 14"], "series": [{"name": "Resilient Stack (Multi-Route + Regional IXP + LEO + Offline DPI)", "color": "#047857", "values": [100, 88, 94, 98, 100]}, {"name": "Partial Redundancy (Secondary Fiber Only, Offshore Cloud)", "color": "#B45309", "values": [100, 62, 70, 78, 86]}, {"name": "Concentrated Baseline (Single Corridor + Single Offshore Cloud)", "color": "#8B1E2D", "values": [100, 34, 42, 52, 68], "dashed": true}]}}</script>
-
 <script>
 
 (function(){
@@ -1294,9 +1293,7 @@ details .inner p:last-child { margin-bottom: 0; }
     const u = String(raw || '').trim();
     if (!u) return { short: '', caption: '' };
     if (u === '%' || /^percent(?:age)?$/i.test(u)) return { short: '%', caption: '' };
-    if (u === '
-</body>
-</html> || u === '€' || u === '£') return { short: u, caption: '' };
+    if (u === '$' || u === '€' || u === '£') return { short: u, caption: '' };
     if (u.length <= 3) return { short: u, caption: '' };
     const isPct = /^(?:%|percent)/i.test(u) && !/point/i.test(u);
     return { short: isPct ? '%' : '', caption: u };
@@ -1312,9 +1309,7 @@ details .inner p:last-child { margin-bottom: 0; }
       str = n.toLocaleString(undefined, {minimumFractionDigits: d, maximumFractionDigits: Math.max(d, 1)});
     }
     if (shortUnit === '%') return str + '%';
-    if (shortUnit === '
-</body>
-</html> || shortUnit === '€' || shortUnit === '£') return shortUnit + str;
+    if (shortUnit === '$' || shortUnit === '€' || shortUnit === '£') return shortUnit + str;
     return shortUnit ? str + ' ' + shortUnit : str;
   }
 
@@ -1322,11 +1317,7 @@ details .inner p:last-child { margin-bottom: 0; }
     const d = Number.isInteger(n) ? 0 : (Math.abs(n) < 10 ? 1 : 0);
     const str = n.toLocaleString(undefined, {minimumFractionDigits: d, maximumFractionDigits: Math.max(d, 1)});
     if (unit === '%') return str + '%';
-    if (unit === '
-</body>
-</html>) return '
-</body>
-</html> + str;
+    if (unit === '$') return '$' + str;
     return unit ? str + ' ' + unit : str;
   }
 
@@ -1348,7 +1339,14 @@ details .inner p:last-child { margin-bottom: 0; }
   }
 
   function renderChartCard(chart, activeScenario){
-    const mount = document.querySelector('.chart-mount[data-chart-id="'+chart.id+'"]');
+    let mount = document.querySelector('.chart-mount[data-chart-id="'+chart.id+'"]');
+    if (!mount) {
+      const cardEl = document.querySelector('.chart-card[data-chart-id="'+chart.id+'"], .chart-card[id="chart-'+chart.id+'"], .chart-card[id="'+chart.id+'"]');
+      if (cardEl) {
+        mount = cardEl.querySelector('.chart-mount, .chart-canvas');
+        if (mount) { mount.classList.add('chart-mount'); mount.setAttribute('data-chart-id', chart.id); }
+      }
+    }
     if (!mount) return;
     const palette = getPalette();
     const svgNS = 'http://www.w3.org/2000/svg';
@@ -1649,7 +1647,12 @@ details .inner p:last-child { margin-bottom: 0; }
 
     // Legend below SVG inside mount
     const card = mount.closest('.chart-card');
-    const legendEl = card ? card.querySelector('.chart-legend') : null;
+    let legendEl = card ? card.querySelector('.chart-legend') : null;
+    if (card && !legendEl && series.length > 1) {
+      legendEl = document.createElement('div');
+      legendEl.className = 'chart-legend';
+      mount.insertAdjacentElement('afterend', legendEl);
+    }
     if (legendEl){
       legendEl.innerHTML = series.map((s, si) => {
         const c = s.color || fallbackColors[si % fallbackColors.length];

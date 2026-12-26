@@ -1205,7 +1205,6 @@ details .inner p:last-child { margin-bottom: 0; }
 </footer>
 
 <script id="charts-data" type="application/json">{"rwanda_drone_delivery_impact": {"type": "bar", "title": "Autonomous drones cut emergency blood delivery times by 79–98 minutes in Rwanda", "subtitle": "Delivery Turnaround Time (Minutes) Across 20 District and Provincial Hospitals in Rwanda (12,733 Blood Orders, 2017–2019).", "source": "Nisingizwe et al. (2022), The Lancet Global Health 10(4):e564–e569 (PubMed 35303465). Mean drone delivery (including prep/packaging) was 49.6 min vs. 128.6 min estimated road (-79 min) and 147.6 min Google Maps (-98 min); median flight 41 min vs. 139 min road.", "yLabel": "Delivery Time (Minutes)", "yUnit": " min", "labels": ["Drone Flight (Median, Excl. Prep)", "Drone Total (Mean, Incl. Prep)", "Estimated Road Delivery (Mean)", "Google Maps Road Estimate (Mean)"], "series": [{"name": "Turnaround Time (Minutes)", "color": "#115E59", "values": [41.0, 49.6, 128.6, 147.6]}]}, "open_buildings_coverage_growth": {"type": "bar", "title": "Open AI building-footprint coverage across the Global South nearly tripled in two years", "subtitle": "Inference Area Covered by Google Research Open Buildings Releases (Million km², 50 cm Satellite Imagery, CC-BY-4.0).", "source": "Google Research Open Buildings Documentation (v1 April 2021: Africa; v2 August 2022: Africa + South/SE Asia; v3 May 2023: Africa + South/SE Asia + Latin America & Caribbean, totaling 1.8B building footprints).", "yLabel": "Mapped Area (Million km²)", "yUnit": "M km²", "labels": ["v1 (Apr 2021)", "v2 (Aug 2022)", "v3 (May 2023)"], "series": [{"name": "Global South Area Mapped (Million km²)", "color": "#0369A1", "values": [19.4, 39.1, 58.0]}]}, "geospatial_response_compression": {"type": "bar", "title": "Geospatial diffusion compresses disaster assessment, mapping, and medical response timelines", "subtitle": "Illustrative Time Required (Hours, Log-Indexed Benchmark Comparison) — Legacy Analog Workflows vs. Drone/SAR/AI Stack.", "source": "Illustrative H Heuristics operational benchmark synthesized from Copernicus EMS / Sentinel-1C GFM automated flood mapping, HOTOSM AI-assisted validation (2x throughput), and Rwanda Lancet Global Health drone logistics.", "yLabel": "Operational Hours Required", "yUnit": " hrs", "labels": ["Flood Extent Mapping (1,000 km²)", "Damage Footprint Triage (50k Bldgs)", "Emergency Rural Blood Resupply"], "series": [{"name": "Legacy Ground / Manned Survey Workflow (Hours)", "color": "#8B1E2D", "values": [120.0, 96.0, 2.5]}, {"name": "SAR + AI Footprints + Drone Stack (Hours)", "color": "#115E59", "values": [6.0, 24.0, 0.8]}]}, "municipal_geospatial_roi_scenarios": {"type": "line", "title": "Pairing drone cadastres with open satellite feeds slashes 5-year municipal planning costs", "subtitle": "Illustrative Cumulative 5-Year Spatial Mapping & Disaster-Monitoring Cost Index (Year 1 Manned-Survey Baseline = 100) for a Secondary Developing City.", "source": "Illustrative H Heuristics municipal TCO model informed by Zanzibar Mapping Initiative (10x mapping cost reduction), free Copernicus Sentinel-1C/CEMS access, and open cloud-native GIS tooling. Not official forecasts.", "yLabel": "Cumulative Cost Index (Yr 1 Legacy = 100)", "yUnit": "", "labels": ["Yr 1", "Yr 2", "Yr 3", "Yr 4", "Yr 5"], "series": [{"name": "Legacy Manned Aerial Surveys + Proprietary GIS Licenses", "color": "#8B1E2D", "values": [100, 145, 195, 250, 310], "dashed": true}, {"name": "Commercial High-Res Satellite Tasking Only", "color": "#B45309", "values": [65, 105, 145, 185, 225]}, {"name": "Local Fixed-Wing Drones + Free Sentinel/Open Buildings + Open GIS", "color": "#115E59", "values": [24, 34, 43, 52, 60]}]}}</script>
-
 <script>
 
 (function(){
@@ -1292,9 +1291,7 @@ details .inner p:last-child { margin-bottom: 0; }
     const u = String(raw || '').trim();
     if (!u) return { short: '', caption: '' };
     if (u === '%' || /^percent(?:age)?$/i.test(u)) return { short: '%', caption: '' };
-    if (u === '
-</body>
-</html> || u === '€' || u === '£') return { short: u, caption: '' };
+    if (u === '$' || u === '€' || u === '£') return { short: u, caption: '' };
     if (u.length <= 3) return { short: u, caption: '' };
     const isPct = /^(?:%|percent)/i.test(u) && !/point/i.test(u);
     return { short: isPct ? '%' : '', caption: u };
@@ -1310,9 +1307,7 @@ details .inner p:last-child { margin-bottom: 0; }
       str = n.toLocaleString(undefined, {minimumFractionDigits: d, maximumFractionDigits: Math.max(d, 1)});
     }
     if (shortUnit === '%') return str + '%';
-    if (shortUnit === '
-</body>
-</html> || shortUnit === '€' || shortUnit === '£') return shortUnit + str;
+    if (shortUnit === '$' || shortUnit === '€' || shortUnit === '£') return shortUnit + str;
     return shortUnit ? str + ' ' + shortUnit : str;
   }
 
@@ -1320,11 +1315,7 @@ details .inner p:last-child { margin-bottom: 0; }
     const d = Number.isInteger(n) ? 0 : (Math.abs(n) < 10 ? 1 : 0);
     const str = n.toLocaleString(undefined, {minimumFractionDigits: d, maximumFractionDigits: Math.max(d, 1)});
     if (unit === '%') return str + '%';
-    if (unit === '
-</body>
-</html>) return '
-</body>
-</html> + str;
+    if (unit === '$') return '$' + str;
     return unit ? str + ' ' + unit : str;
   }
 
@@ -1346,7 +1337,14 @@ details .inner p:last-child { margin-bottom: 0; }
   }
 
   function renderChartCard(chart, activeScenario){
-    const mount = document.querySelector('.chart-mount[data-chart-id="'+chart.id+'"]');
+    let mount = document.querySelector('.chart-mount[data-chart-id="'+chart.id+'"]');
+    if (!mount) {
+      const cardEl = document.querySelector('.chart-card[data-chart-id="'+chart.id+'"], .chart-card[id="chart-'+chart.id+'"], .chart-card[id="'+chart.id+'"]');
+      if (cardEl) {
+        mount = cardEl.querySelector('.chart-mount, .chart-canvas');
+        if (mount) { mount.classList.add('chart-mount'); mount.setAttribute('data-chart-id', chart.id); }
+      }
+    }
     if (!mount) return;
     const palette = getPalette();
     const svgNS = 'http://www.w3.org/2000/svg';
@@ -1647,7 +1645,12 @@ details .inner p:last-child { margin-bottom: 0; }
 
     // Legend below SVG inside mount
     const card = mount.closest('.chart-card');
-    const legendEl = card ? card.querySelector('.chart-legend') : null;
+    let legendEl = card ? card.querySelector('.chart-legend') : null;
+    if (card && !legendEl && series.length > 1) {
+      legendEl = document.createElement('div');
+      legendEl.className = 'chart-legend';
+      mount.insertAdjacentElement('afterend', legendEl);
+    }
     if (legendEl){
       legendEl.innerHTML = series.map((s, si) => {
         const c = s.color || fallbackColors[si % fallbackColors.length];

@@ -1202,7 +1202,6 @@ details .inner p:last-child { margin-bottom: 0; }
 </footer>
 
 <script id="charts-data" type="application/json">{"digital_trade_facilitation_2025": {"type": "bar", "title": "Global paperless trade and SME facilitation still trail APEC digital leaders by 11–27 points", "subtitle": "Implementation Rate (%) Across Core, Paperless, and SME/Sustainable Trade Facilitation Dimensions (2025).", "source": "UN Global Survey on Digital and Sustainable Trade Facilitation 2025 (UN ESCAP / UNCTAD, 170+ economies) and APEC, The Digital Transformation of Trade Facilitation in APEC (2025).", "yLabel": "Implementation Rate (%)", "yUnit": "%", "labels": ["Core Trade Facilitation (31 Measures)", "Paperless Trade & Digitalization", "SME & Sustainable Trade Facilitation"], "series": [{"name": "Global Average (2025, %)", "color": "#64748B", "values": [70.4, 62.0, 57.0]}, {"name": "APEC Regional Benchmark (2025, %)", "color": "#0F4C81", "values": [87.0, 89.0, 68.0]}]}, "factory_shock_absorption_scenarios": {"type": "line", "title": "Combining multi-corridor diversification with digital trade tools halves peak shock lead-time spikes", "subtitle": "Illustrative Export Order-to-Cash Lead Time (Days) for an Emerging-Economy Factory During a Major Maritime Chokepoint Shock.", "source": "Illustrative H Heuristics factory-resilience model informed by UNCTAD Review of Maritime Transport (2024–2025), UN ESCAP 2025 digital trade-cost savings (11% global avg, up to 24% in Pacific Islands), and paperless customs clearance benchmarks. Not official forecasts.", "yLabel": "Order-to-Cash Lead Time (Days)", "yUnit": " days", "labels": ["Pre-Shock Baseline", "Shock Month 1", "Shock Month 3", "Shock Month 6", "Post-Shock Normal"], "series": [{"name": "Paper Customs + Single-Corridor Buyer (No Digital Visibility)", "color": "#8B1E2D", "values": [32, 64, 58, 52, 36], "dashed": true}, {"name": "Diversified Buyers Only (Manual Paper Docs & Trade Finance)", "color": "#B45309", "values": [30, 52, 46, 40, 31]}, {"name": "Digital Trade Stack (eBL + Single Window + Cloud ERP)", "color": "#0F4C81", "values": [22, 33, 27, 24, 21]}]}}</script>
-
 <script>
 
 (function(){
@@ -1289,9 +1288,7 @@ details .inner p:last-child { margin-bottom: 0; }
     const u = String(raw || '').trim();
     if (!u) return { short: '', caption: '' };
     if (u === '%' || /^percent(?:age)?$/i.test(u)) return { short: '%', caption: '' };
-    if (u === '
-</body>
-</html> || u === '€' || u === '£') return { short: u, caption: '' };
+    if (u === '$' || u === '€' || u === '£') return { short: u, caption: '' };
     if (u.length <= 3) return { short: u, caption: '' };
     const isPct = /^(?:%|percent)/i.test(u) && !/point/i.test(u);
     return { short: isPct ? '%' : '', caption: u };
@@ -1307,9 +1304,7 @@ details .inner p:last-child { margin-bottom: 0; }
       str = n.toLocaleString(undefined, {minimumFractionDigits: d, maximumFractionDigits: Math.max(d, 1)});
     }
     if (shortUnit === '%') return str + '%';
-    if (shortUnit === '
-</body>
-</html> || shortUnit === '€' || shortUnit === '£') return shortUnit + str;
+    if (shortUnit === '$' || shortUnit === '€' || shortUnit === '£') return shortUnit + str;
     return shortUnit ? str + ' ' + shortUnit : str;
   }
 
@@ -1317,11 +1312,7 @@ details .inner p:last-child { margin-bottom: 0; }
     const d = Number.isInteger(n) ? 0 : (Math.abs(n) < 10 ? 1 : 0);
     const str = n.toLocaleString(undefined, {minimumFractionDigits: d, maximumFractionDigits: Math.max(d, 1)});
     if (unit === '%') return str + '%';
-    if (unit === '
-</body>
-</html>) return '
-</body>
-</html> + str;
+    if (unit === '$') return '$' + str;
     return unit ? str + ' ' + unit : str;
   }
 
@@ -1343,7 +1334,14 @@ details .inner p:last-child { margin-bottom: 0; }
   }
 
   function renderChartCard(chart, activeScenario){
-    const mount = document.querySelector('.chart-mount[data-chart-id="'+chart.id+'"]');
+    let mount = document.querySelector('.chart-mount[data-chart-id="'+chart.id+'"]');
+    if (!mount) {
+      const cardEl = document.querySelector('.chart-card[data-chart-id="'+chart.id+'"], .chart-card[id="chart-'+chart.id+'"], .chart-card[id="'+chart.id+'"]');
+      if (cardEl) {
+        mount = cardEl.querySelector('.chart-mount, .chart-canvas');
+        if (mount) { mount.classList.add('chart-mount'); mount.setAttribute('data-chart-id', chart.id); }
+      }
+    }
     if (!mount) return;
     const palette = getPalette();
     const svgNS = 'http://www.w3.org/2000/svg';
@@ -1644,7 +1642,12 @@ details .inner p:last-child { margin-bottom: 0; }
 
     // Legend below SVG inside mount
     const card = mount.closest('.chart-card');
-    const legendEl = card ? card.querySelector('.chart-legend') : null;
+    let legendEl = card ? card.querySelector('.chart-legend') : null;
+    if (card && !legendEl && series.length > 1) {
+      legendEl = document.createElement('div');
+      legendEl.className = 'chart-legend';
+      mount.insertAdjacentElement('afterend', legendEl);
+    }
     if (legendEl){
       legendEl.innerHTML = series.map((s, si) => {
         const c = s.color || fallbackColors[si % fallbackColors.length];

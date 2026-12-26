@@ -1209,7 +1209,6 @@ details .inner p:last-child { margin-bottom: 0; }
 </footer>
 
 <script id="charts-data" type="application/json">{"adaptation_returns_by_sector": {"type": "bar", "title": "Triple-dividend adaptation returns average 20%–27% annually, led by health and early warning", "subtitle": "Average Annualized Economic Return on Climate Adaptation Investments by Sector (%; WRI Evaluation of 320 Projects Across 12 Countries, 2025).", "source": "Source: World Resources Institute (WRI), Strengthening the Investment Case for Climate Adaptation: A Triple Dividend Approach (May–June 2025; 320 investments across 12 countries; overall $1 → >$10.50 over 10 years, 20%–27% avg. annual return; health >78%, disaster risk management ~36%, resilient infrastructure ~30%, sustainable agriculture & forestry >29%).", "yLabel": "Average Annual Return (%)", "yUnit": "%", "labels": ["Health Adaptation", "Disaster Risk Mgmt.", "Resilient Infrastructure", "Sust. Ag. & Forestry", "All Sectors (Upper Avg.)", "All Sectors (Lower Avg.)"], "series": [{"name": "Average Annual Return (%)", "color": "#0F766E", "values": [78, 36, 30, 29, 27, 20], "barColors": ["#0F766E", "#155E75", "#047857", "#3F6212", "#B45309", "#64748B"]}]}, "resilience_finance_scaling_gap": {"type": "line", "title": "Tripling international public grants covers under 30% of needs; multi-channel blending closes the gap", "subtitle": "Illustrative Developing-Country Annual Adaptation Finance Mobilization vs. $305B/Yr Need (USD Billions/Year, 2024–2035).", "source": "Illustrative H Heuristics resilience-finance scaling model anchored to UNEP Adaptation Gap Report 2026 ($305B/yr developing-country need by 2035; $28.2B–$31.7B international public flows in 2024; tripling covers 20%–29%) and CPI Global Landscape of Climate Finance 2026 ($64B total global adaptation vs. $2.06T climate finance). Not official forecasts.", "yLabel": "Annual Finance (USD Billions)", "yUnit": "B", "labels": ["2024", "2026", "2028", "2030", "2032", "2035"], "series": [{"name": "Developing-Country Public Adaptation Need (UNEP 2026 Central Benchmark)", "color": "#9F1239", "values": [305, 305, 305, 305, 305, 305], "dashed": true}, {"name": "Multi-Channel Scale-Up (Tripled Public + Domestic Budgets + Blended Private/Insurance)", "color": "#0F766E", "values": [48, 72, 115, 168, 225, 290]}, {"name": "International Public Adaptation Finance Only (Even If Tripled by 2035 = ~29% Coverage)", "color": "#B45309", "values": [30, 36, 46, 60, 74, 88]}]}}</script>
-
 <script>
 
 (function(){
@@ -1296,9 +1295,7 @@ details .inner p:last-child { margin-bottom: 0; }
     const u = String(raw || '').trim();
     if (!u) return { short: '', caption: '' };
     if (u === '%' || /^percent(?:age)?$/i.test(u)) return { short: '%', caption: '' };
-    if (u === '
-</body>
-</html> || u === '€' || u === '£') return { short: u, caption: '' };
+    if (u === '$' || u === '€' || u === '£') return { short: u, caption: '' };
     if (u.length <= 3) return { short: u, caption: '' };
     const isPct = /^(?:%|percent)/i.test(u) && !/point/i.test(u);
     return { short: isPct ? '%' : '', caption: u };
@@ -1314,9 +1311,7 @@ details .inner p:last-child { margin-bottom: 0; }
       str = n.toLocaleString(undefined, {minimumFractionDigits: d, maximumFractionDigits: Math.max(d, 1)});
     }
     if (shortUnit === '%') return str + '%';
-    if (shortUnit === '
-</body>
-</html> || shortUnit === '€' || shortUnit === '£') return shortUnit + str;
+    if (shortUnit === '$' || shortUnit === '€' || shortUnit === '£') return shortUnit + str;
     return shortUnit ? str + ' ' + shortUnit : str;
   }
 
@@ -1324,11 +1319,7 @@ details .inner p:last-child { margin-bottom: 0; }
     const d = Number.isInteger(n) ? 0 : (Math.abs(n) < 10 ? 1 : 0);
     const str = n.toLocaleString(undefined, {minimumFractionDigits: d, maximumFractionDigits: Math.max(d, 1)});
     if (unit === '%') return str + '%';
-    if (unit === '
-</body>
-</html>) return '
-</body>
-</html> + str;
+    if (unit === '$') return '$' + str;
     return unit ? str + ' ' + unit : str;
   }
 
@@ -1350,7 +1341,14 @@ details .inner p:last-child { margin-bottom: 0; }
   }
 
   function renderChartCard(chart, activeScenario){
-    const mount = document.querySelector('.chart-mount[data-chart-id="'+chart.id+'"]');
+    let mount = document.querySelector('.chart-mount[data-chart-id="'+chart.id+'"]');
+    if (!mount) {
+      const cardEl = document.querySelector('.chart-card[data-chart-id="'+chart.id+'"], .chart-card[id="chart-'+chart.id+'"], .chart-card[id="'+chart.id+'"]');
+      if (cardEl) {
+        mount = cardEl.querySelector('.chart-mount, .chart-canvas');
+        if (mount) { mount.classList.add('chart-mount'); mount.setAttribute('data-chart-id', chart.id); }
+      }
+    }
     if (!mount) return;
     const palette = getPalette();
     const svgNS = 'http://www.w3.org/2000/svg';
@@ -1651,7 +1649,12 @@ details .inner p:last-child { margin-bottom: 0; }
 
     // Legend below SVG inside mount
     const card = mount.closest('.chart-card');
-    const legendEl = card ? card.querySelector('.chart-legend') : null;
+    let legendEl = card ? card.querySelector('.chart-legend') : null;
+    if (card && !legendEl && series.length > 1) {
+      legendEl = document.createElement('div');
+      legendEl.className = 'chart-legend';
+      mount.insertAdjacentElement('afterend', legendEl);
+    }
     if (legendEl){
       legendEl.innerHTML = series.map((s, si) => {
         const c = s.color || fallbackColors[si % fallbackColors.length];

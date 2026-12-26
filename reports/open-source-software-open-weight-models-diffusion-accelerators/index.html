@@ -1196,7 +1196,6 @@ details .inner p:last-child { margin-bottom: 0; }
 </footer>
 
 <script id="charts-data" type="application/json">{"global_ai_diffusion_divide_2026": {"type": "bar", "title": "Open-weight models hit 75% of OpenRouter token volume, yet the North–South AI divide widened to 12.6pp", "subtitle": "Empirical working-age AI diffusion rates, Global South learning-intent premiums, and open-weight developer usage (Microsoft AI Economy Institute, Q2 2026, %).", "source": "Compiled from Microsoft AI Economy Institute Global AI Diffusion Report (Q2 2026, Sept 2026): Open-weight OpenRouter share 75.0%; Global South academic (+32.3%) & skill-dev (+29.2%) intent premiums; Global North 28.8% (Q2 '26) vs 22.9% (H1 '25); World 18.8%; Global South 16.2% (Q2 '26) vs 13.1% (H1 '25).", "yLabel": "Share / Adoption Rate (%)", "yUnit": "%", "labels": ["Open-Wt Token Share", "GS Academic Intent+", "GS Skill Intent+", "Global North Q2 '26", "Global North H1 '25", "World AI Q2 '26", "Global South Q2 '26", "Global South H1 '25"], "series": [{"name": "Empirical Rate / Share (%)", "color": "#0369A1", "values": [75.0, 32.3, 29.2, 28.8, 22.9, 18.8, 16.2, 13.1]}]}, "emerging_oss_developer_bases_2025": {"type": "bar", "title": "India overtook the US in open-source contributors as Brazil, Indonesia, and Africa surge", "subtitle": "Empirical GitHub developer account scale and 2025 annual additions across leading emerging ecosystems (millions, GitHub Octoverse 2025).", "source": "Compiled from GitHub Octoverse 2025 (Sept 2026 update): US 28.0M total, India 21.9M total (#1 OSS contributors; +5.2M added in 2025), Brazil 6.89M (#3 OSS contributors), Indonesia 4.37M, Africa & MENA +3.4M added in 2025.", "yLabel": "Developer Accounts (Millions)", "yUnit": "M", "labels": ["United States (Total)", "India (Total / #1 OSS)", "Brazil (Total / #3 OSS)", "India (Added in '25)", "Indonesia (Total)", "Africa & MENA (+'25)"], "series": [{"name": "GitHub Developer Accounts (M)", "color": "#0F4C5C", "values": [28.0, 21.9, 6.89, 5.2, 4.37, 3.4]}]}, "open_vs_closed_cost_adoption_curves": {"type": "line", "title": "Open-source software and quantized open-weight AI slash 5-year total deployment costs by over 65%", "subtitle": "Illustrative Cumulative 5-Year Software & AI Total Cost of Ownership Index (Year 1 Proprietary Baseline = 100) for a scaling emerging-market firm or agency.", "source": "Illustrative H Heuristics TCO model informed by HBS/Linux Foundation (3.5x software cost without OSS), Stanford AI Index (280x inference cost drop), and regional cloud hosting economics. Not official forecasts.", "yLabel": "Annual Stack Cost Index (Yr 1 Prop. = 100)", "yUnit": "", "labels": ["Yr 1", "Yr 2", "Yr 3", "Yr 4", "Yr 5"], "series": [{"name": "Proprietary SaaS + Closed Frontier API Stack (Per-Seat / FX Scaling)", "color": "#8B1E2D", "values": [100, 128, 162, 198, 240], "dashed": true}, {"name": "Hybrid Stack (OSS Core + Commercial API)", "color": "#C2410C", "values": [72, 82, 92, 102, 114]}, {"name": "Open-Source + Quantized Open-Weight Stack (Regional Cloud / Edge)", "color": "#0369A1", "values": [64, 58, 55, 54, 56]}]}, "absorptive_capacity_oss_diffusion": {"type": "line", "title": "Free weights only deliver convergence when paired with regional compute, local data, and skills", "subtitle": "Illustrative Productive AI & Software Adoption Index (Year 1 = 100) across emerging-market SMEs and public agencies by complementary investment.", "source": "Illustrative H Heuristics absorptive-capacity scenario informed by Microsoft Q2 2026 AI Diffusion Report and World Bank FAT findings. Not official forecasts.", "yLabel": "Productive Adoption Index (Yr 1 = 100)", "yUnit": "", "labels": ["Yr 1", "Yr 2", "Yr 3", "Yr 4", "Yr 5"], "series": [{"name": "Open Stack + Shared Regional Compute + Vernacular Fine-Tuning & Skills", "color": "#047857", "values": [100, 122, 152, 186, 224]}, {"name": "Open-Weight Tools Alone (No Local Compute / DevOps Support)", "color": "#B45309", "values": [100, 108, 115, 121, 127]}, {"name": "Proprietary License-Constrained Baseline", "color": "#64748B", "values": [100, 104, 108, 112, 116], "dashed": true}]}}</script>
-
 <script>
 
 (function(){
@@ -1283,9 +1282,7 @@ details .inner p:last-child { margin-bottom: 0; }
     const u = String(raw || '').trim();
     if (!u) return { short: '', caption: '' };
     if (u === '%' || /^percent(?:age)?$/i.test(u)) return { short: '%', caption: '' };
-    if (u === '
-</body>
-</html> || u === '€' || u === '£') return { short: u, caption: '' };
+    if (u === '$' || u === '€' || u === '£') return { short: u, caption: '' };
     if (u.length <= 3) return { short: u, caption: '' };
     const isPct = /^(?:%|percent)/i.test(u) && !/point/i.test(u);
     return { short: isPct ? '%' : '', caption: u };
@@ -1301,9 +1298,7 @@ details .inner p:last-child { margin-bottom: 0; }
       str = n.toLocaleString(undefined, {minimumFractionDigits: d, maximumFractionDigits: Math.max(d, 1)});
     }
     if (shortUnit === '%') return str + '%';
-    if (shortUnit === '
-</body>
-</html> || shortUnit === '€' || shortUnit === '£') return shortUnit + str;
+    if (shortUnit === '$' || shortUnit === '€' || shortUnit === '£') return shortUnit + str;
     return shortUnit ? str + ' ' + shortUnit : str;
   }
 
@@ -1311,11 +1306,7 @@ details .inner p:last-child { margin-bottom: 0; }
     const d = Number.isInteger(n) ? 0 : (Math.abs(n) < 10 ? 1 : 0);
     const str = n.toLocaleString(undefined, {minimumFractionDigits: d, maximumFractionDigits: Math.max(d, 1)});
     if (unit === '%') return str + '%';
-    if (unit === '
-</body>
-</html>) return '
-</body>
-</html> + str;
+    if (unit === '$') return '$' + str;
     return unit ? str + ' ' + unit : str;
   }
 
@@ -1337,7 +1328,14 @@ details .inner p:last-child { margin-bottom: 0; }
   }
 
   function renderChartCard(chart, activeScenario){
-    const mount = document.querySelector('.chart-mount[data-chart-id="'+chart.id+'"]');
+    let mount = document.querySelector('.chart-mount[data-chart-id="'+chart.id+'"]');
+    if (!mount) {
+      const cardEl = document.querySelector('.chart-card[data-chart-id="'+chart.id+'"], .chart-card[id="chart-'+chart.id+'"], .chart-card[id="'+chart.id+'"]');
+      if (cardEl) {
+        mount = cardEl.querySelector('.chart-mount, .chart-canvas');
+        if (mount) { mount.classList.add('chart-mount'); mount.setAttribute('data-chart-id', chart.id); }
+      }
+    }
     if (!mount) return;
     const palette = getPalette();
     const svgNS = 'http://www.w3.org/2000/svg';
@@ -1638,7 +1636,12 @@ details .inner p:last-child { margin-bottom: 0; }
 
     // Legend below SVG inside mount
     const card = mount.closest('.chart-card');
-    const legendEl = card ? card.querySelector('.chart-legend') : null;
+    let legendEl = card ? card.querySelector('.chart-legend') : null;
+    if (card && !legendEl && series.length > 1) {
+      legendEl = document.createElement('div');
+      legendEl.className = 'chart-legend';
+      mount.insertAdjacentElement('afterend', legendEl);
+    }
     if (legendEl){
       legendEl.innerHTML = series.map((s, si) => {
         const c = s.color || fallbackColors[si % fallbackColors.length];

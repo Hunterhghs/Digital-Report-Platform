@@ -1217,7 +1217,6 @@ details .inner p:last-child { margin-bottom: 0; }
 </footer>
 
 <script id="charts-data" type="application/json">{"firm_size_digital_divide": {"type": "bar", "title": "Large emerging firms hold 20x more computers than small firms—and Industry 4.0 remains rare", "subtitle": "Empirical firm-level digital & hardware adoption benchmarks in Kenya (World Bank FAT Survey): social media & cloud adoption (%) vs. Industry 4.0 manufacturing (%), plus computer endowments.", "source": "Compiled from World Bank Firm-Level Adoption of Technology (FAT) Survey — Kenya (Cirera, Comin & Cruz): Social media presence 89% (large), 81% (medium), 63.4% (small); Cloud computing 47.3%; 3D printing 11.4%; Other advanced manufacturing 3.9%. Average computers: 40 (large), 7 (medium), 2 (small).", "yLabel": "Adoption share (%)", "yUnit": "%", "labels": ["Large Social Media", "Medium Social Media", "Small Social Media", "Cloud Computing (All)", "3D Printing (Mfg)", "Advanced Mfg (I4.0)"], "series": [{"name": "Kenya Firm Adoption Share (%)", "color": "#B45309", "values": [89.0, 81.0, 63.4, 47.3, 11.4, 3.9]}]}, "msme_adoption_barriers_benchmarks": {"type": "bar", "title": "Management upgrades lift productivity 17%–35%, while skills & equipment penalties divide outcomes", "subtitle": "Key empirical benchmarks (%) on management productivity returns, digital-skills mastery, rural connectivity gaps, and developing-country equipment cost premiums.", "source": "Compiled from Bloom et al. (2013; 2018 India RCT: +17% Yr-1 TFP, +35.3% long-run imputed labor productivity) and ITC / Global SME Ministerial White Paper (June 5, 2025: ~50% expert digital users in strong-skill vs. 20% in weak-skill countries; +37% midpoint of 35%–39% SSA equipment cost premium vs. US; 81% urban vs. 50% rural online presence).", "yLabel": "Share or Percentage Impact (%)", "yUnit": "%", "labels": ["Expert Users (High-Skill)", "Expert Users (Low-Skill)", "SSA Equip. Cost Penalty", "Long-Run Mgmt TFP Lift", "Year-1 Mgmt TFP Lift"], "series": [{"name": "Empirical Benchmark (%)", "color": "#0F4C5C", "values": [50.0, 20.0, 37.0, 35.3, 17.0]}]}, "complementary_inputs_productivity_paths": {"type": "line", "title": "Hardware alone yields flat productivity; bundling credit, skills, and management drives compounding gains", "subtitle": "Illustrative Emerging-Firm Total Factor Productivity (TFP) Index (2025 = 100) across three technology-diffusion bundles over a 15-year horizon. Modeled H Heuristics scenario.", "source": "Illustrative H Heuristics scenario model informed by World Bank FAT elasticity (0.74–0.77 GBF index to value added/worker), Bloom et al. (+17% Yr-1 / +35.3% long-run management lift), and ITC (2025) digital-skills multiplier. Not official forecasts.", "yLabel": "Firm TFP Index (2025 = 100)", "yUnit": "", "labels": ["2025", "2028", "2031", "2034", "2037", "2040"], "series": [{"name": "Hardware-Only Drop-In (No Credit or Coaching)", "color": "#8B1E2D", "values": [100, 104, 105, 105, 106, 106], "dashed": true}, {"name": "Hardware + Working-Capital Credit Only", "color": "#B45309", "values": [100, 109, 117, 124, 130, 135]}, {"name": "Full Complementarity Stack (Hardware + Credit + Mgmt + Skills)", "color": "#0F4C5C", "values": [100, 118, 136, 155, 174, 192]}], "scenarios": {"hardware_only": {"label": "Hardware Only", "series": [{"name": "Hardware-Only Drop-In (No Credit or Coaching)", "color": "#8B1E2D", "values": [100, 104, 105, 105, 106, 106], "dashed": true}]}, "full_stack": {"label": "Full Complementarity Stack", "series": [{"name": "Full Complementarity Stack (Hardware + Credit + Mgmt + Skills)", "color": "#0F4C5C", "values": [100, 118, 136, 155, 174, 192]}]}}}, "credit_and_management_roi_curve": {"type": "line", "title": "Institutionalizing management and cross-training prevents post-adoption decay after turnover", "subtitle": "Illustrative Intensive-Margin Technology Utilization Index (2025 = 100; higher = deeper daily operational use) under unbundled pilots vs. institutionalized capability programs. Modeled H Heuristics scenario.", "source": "Illustrative H Heuristics scenario model informed by Bloom et al. (2018: manager turnover drove 9.9 of 16.7 percentage points of dropped practices over 9 years) and World Bank FAT intensive-margin gap findings. Not official forecasts.", "yLabel": "Intensive-margin utilization index", "yUnit": "", "labels": ["Yr 0", "Yr 1", "Yr 2", "Yr 4", "Yr 6", "Yr 9"], "series": [{"name": "Unbundled Hardware Grant + Single-Manager Training (High Decay)", "color": "#8B1E2D", "values": [100, 128, 116, 107, 103, 101], "dashed": true}, {"name": "Bundled Credit + Peer Coaching Only", "color": "#B45309", "values": [100, 132, 136, 141, 145, 149]}, {"name": "Institutionalized SOPs + Multi-Staff Cross-Training + Credit", "color": "#0F4C5C", "values": [100, 138, 152, 168, 181, 194]}], "scenarios": {"decay": {"label": "Unbundled Decay", "series": [{"name": "Unbundled Hardware Grant + Single-Manager Training (High Decay)", "color": "#8B1E2D", "values": [100, 128, 116, 107, 103, 101], "dashed": true}]}, "institutionalized": {"label": "Institutionalized Stack", "series": [{"name": "Institutionalized SOPs + Multi-Staff Cross-Training + Credit", "color": "#0F4C5C", "values": [100, 138, 152, 168, 181, 194]}]}}}}</script>
-
 <script>
 
 (function(){
@@ -1304,9 +1303,7 @@ details .inner p:last-child { margin-bottom: 0; }
     const u = String(raw || '').trim();
     if (!u) return { short: '', caption: '' };
     if (u === '%' || /^percent(?:age)?$/i.test(u)) return { short: '%', caption: '' };
-    if (u === '
-</body>
-</html> || u === '€' || u === '£') return { short: u, caption: '' };
+    if (u === '$' || u === '€' || u === '£') return { short: u, caption: '' };
     if (u.length <= 3) return { short: u, caption: '' };
     const isPct = /^(?:%|percent)/i.test(u) && !/point/i.test(u);
     return { short: isPct ? '%' : '', caption: u };
@@ -1322,9 +1319,7 @@ details .inner p:last-child { margin-bottom: 0; }
       str = n.toLocaleString(undefined, {minimumFractionDigits: d, maximumFractionDigits: Math.max(d, 1)});
     }
     if (shortUnit === '%') return str + '%';
-    if (shortUnit === '
-</body>
-</html> || shortUnit === '€' || shortUnit === '£') return shortUnit + str;
+    if (shortUnit === '$' || shortUnit === '€' || shortUnit === '£') return shortUnit + str;
     return shortUnit ? str + ' ' + shortUnit : str;
   }
 
@@ -1332,11 +1327,7 @@ details .inner p:last-child { margin-bottom: 0; }
     const d = Number.isInteger(n) ? 0 : (Math.abs(n) < 10 ? 1 : 0);
     const str = n.toLocaleString(undefined, {minimumFractionDigits: d, maximumFractionDigits: Math.max(d, 1)});
     if (unit === '%') return str + '%';
-    if (unit === '
-</body>
-</html>) return '
-</body>
-</html> + str;
+    if (unit === '$') return '$' + str;
     return unit ? str + ' ' + unit : str;
   }
 
@@ -1358,7 +1349,14 @@ details .inner p:last-child { margin-bottom: 0; }
   }
 
   function renderChartCard(chart, activeScenario){
-    const mount = document.querySelector('.chart-mount[data-chart-id="'+chart.id+'"]');
+    let mount = document.querySelector('.chart-mount[data-chart-id="'+chart.id+'"]');
+    if (!mount) {
+      const cardEl = document.querySelector('.chart-card[data-chart-id="'+chart.id+'"], .chart-card[id="chart-'+chart.id+'"], .chart-card[id="'+chart.id+'"]');
+      if (cardEl) {
+        mount = cardEl.querySelector('.chart-mount, .chart-canvas');
+        if (mount) { mount.classList.add('chart-mount'); mount.setAttribute('data-chart-id', chart.id); }
+      }
+    }
     if (!mount) return;
     const palette = getPalette();
     const svgNS = 'http://www.w3.org/2000/svg';
@@ -1659,7 +1657,12 @@ details .inner p:last-child { margin-bottom: 0; }
 
     // Legend below SVG inside mount
     const card = mount.closest('.chart-card');
-    const legendEl = card ? card.querySelector('.chart-legend') : null;
+    let legendEl = card ? card.querySelector('.chart-legend') : null;
+    if (card && !legendEl && series.length > 1) {
+      legendEl = document.createElement('div');
+      legendEl.className = 'chart-legend';
+      mount.insertAdjacentElement('afterend', legendEl);
+    }
     if (legendEl){
       legendEl.innerHTML = series.map((s, si) => {
         const c = s.color || fallbackColors[si % fallbackColors.length];

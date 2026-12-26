@@ -1223,7 +1223,6 @@ details .inner p:last-child { margin-bottom: 0; }
 </footer>
 
 <script id="charts-data" type="application/json">[{"id": "fig-esanjeevani-scale", "type": "bar", "title": "India's eSanjeevani hub-and-spoke network scaled to 246,228 providers and 143,780 rural spokes", "subtitle": "National Telemedicine Infrastructure Footprint in India (Thousands of Active Units, 2026; MoHFW eSanjeevani).", "source": "Source: Ministry of Health & Family Welfare (India), eSanjeevani National Telemedicine Portal (246,228 onboarded providers, 143,780 operational spokes, 19,910 specialist hubs across 103 specialties; crossed 500 million / 50 crore cumulative consultations in October 2026).", "yUnit": "k", "labels": ["Providers Onboarded", "Rural Spokes Active", "Specialist Hubs"], "series": [{"name": "Active Network Units (Thousands)", "color": "#0F4C5C", "values": [246.2, 143.8, 19.9], "barColors": ["#0F4C5C", "#0F766E", "#881337"]}]}, {"id": "fig-gsma-connectivity-gap", "type": "bar", "title": "Broadband covers 92% of Africa, but a 64% usage gap constrains patient-facing digital health", "subtitle": "Mobile Internet Adoption, Usage Gap, and Coverage Gap: Global (2015 vs. 2025) and Africa (2025/2026) (%; GSMA SOMIC 2026).", "source": "Source: GSMA State of Mobile Internet Connectivity 2026 (Global 2015: 33% connected, 49% usage gap, 19% coverage gap; Global 2025: 59% connected, 38% usage gap, 3% coverage gap) & GSMA Africa Press Release (Nov 18, 2026: 92% coverage, 28% connected on own devices, 64% usage gap, 8% coverage gap).", "yUnit": "%", "labels": ["Connected (%)", "Usage Gap (%)", "Coverage Gap (%)"], "series": [{"name": "Global 2015", "color": "#64748B", "values": [33, 49, 19]}, {"name": "Global 2025", "color": "#0F766E", "values": [59, 38, 3]}, {"name": "Africa 2025/26", "color": "#881337", "values": [28, 64, 8]}]}]</script>
-
 <script>
 
 (function(){
@@ -1310,9 +1309,7 @@ details .inner p:last-child { margin-bottom: 0; }
     const u = String(raw || '').trim();
     if (!u) return { short: '', caption: '' };
     if (u === '%' || /^percent(?:age)?$/i.test(u)) return { short: '%', caption: '' };
-    if (u === '
-</body>
-</html> || u === '€' || u === '£') return { short: u, caption: '' };
+    if (u === '$' || u === '€' || u === '£') return { short: u, caption: '' };
     if (u.length <= 3) return { short: u, caption: '' };
     const isPct = /^(?:%|percent)/i.test(u) && !/point/i.test(u);
     return { short: isPct ? '%' : '', caption: u };
@@ -1328,9 +1325,7 @@ details .inner p:last-child { margin-bottom: 0; }
       str = n.toLocaleString(undefined, {minimumFractionDigits: d, maximumFractionDigits: Math.max(d, 1)});
     }
     if (shortUnit === '%') return str + '%';
-    if (shortUnit === '
-</body>
-</html> || shortUnit === '€' || shortUnit === '£') return shortUnit + str;
+    if (shortUnit === '$' || shortUnit === '€' || shortUnit === '£') return shortUnit + str;
     return shortUnit ? str + ' ' + shortUnit : str;
   }
 
@@ -1338,11 +1333,7 @@ details .inner p:last-child { margin-bottom: 0; }
     const d = Number.isInteger(n) ? 0 : (Math.abs(n) < 10 ? 1 : 0);
     const str = n.toLocaleString(undefined, {minimumFractionDigits: d, maximumFractionDigits: Math.max(d, 1)});
     if (unit === '%') return str + '%';
-    if (unit === '
-</body>
-</html>) return '
-</body>
-</html> + str;
+    if (unit === '$') return '$' + str;
     return unit ? str + ' ' + unit : str;
   }
 
@@ -1364,7 +1355,14 @@ details .inner p:last-child { margin-bottom: 0; }
   }
 
   function renderChartCard(chart, activeScenario){
-    const mount = document.querySelector('.chart-mount[data-chart-id="'+chart.id+'"]');
+    let mount = document.querySelector('.chart-mount[data-chart-id="'+chart.id+'"]');
+    if (!mount) {
+      const cardEl = document.querySelector('.chart-card[data-chart-id="'+chart.id+'"], .chart-card[id="chart-'+chart.id+'"], .chart-card[id="'+chart.id+'"]');
+      if (cardEl) {
+        mount = cardEl.querySelector('.chart-mount, .chart-canvas');
+        if (mount) { mount.classList.add('chart-mount'); mount.setAttribute('data-chart-id', chart.id); }
+      }
+    }
     if (!mount) return;
     const palette = getPalette();
     const svgNS = 'http://www.w3.org/2000/svg';
@@ -1665,7 +1663,12 @@ details .inner p:last-child { margin-bottom: 0; }
 
     // Legend below SVG inside mount
     const card = mount.closest('.chart-card');
-    const legendEl = card ? card.querySelector('.chart-legend') : null;
+    let legendEl = card ? card.querySelector('.chart-legend') : null;
+    if (card && !legendEl && series.length > 1) {
+      legendEl = document.createElement('div');
+      legendEl.className = 'chart-legend';
+      mount.insertAdjacentElement('afterend', legendEl);
+    }
     if (legendEl){
       legendEl.innerHTML = series.map((s, si) => {
         const c = s.color || fallbackColors[si % fallbackColors.length];

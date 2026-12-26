@@ -1212,7 +1212,6 @@ details .inner p:last-child { margin-bottom: 0; }
 </footer>
 
 <script id="charts-data" type="application/json">{"global_aquifer_trends_nature": {"type": "bar", "title": "Depletion accelerated in 30% of monitored aquifers—yet 49% slowed, reversed, or rose", "subtitle": "Long-Term Groundwater-Level Trajectory Breakdown Across 542 Global Aquifer Systems Comparing 1980–2000 vs. Early 21st Century (%).", "source": "Jasechko et al. (January 2024), Nature 625:715–721 ('Rapid groundwater decline and some cases of recovery in aquifers globally'). Remaining ~21% showed steady/unchanged decline rates within ±0.1 m/yr.", "yLabel": "Share of Monitored Aquifers (%)", "yUnit": "%", "labels": ["Accelerating Decline", "Steady / Unchanged Trend", "Decelerating Decline", "Decline Reversed to Rise", "Continued Rising Levels"], "series": [{"name": "Share of 542 Long-Term Monitored Aquifers (%)", "color": "#166534", "values": [30, 21, 20, 16, 13]}]}, "pm_kusum_deployment_split": {"type": "bar", "title": "India's PM-KUSUM topped 2.91 million solarised pumps by September 2026", "subtitle": "Cumulative Installed Solar Irrigation Pumps in India Under PM-KUSUM Components B and C (Millions of Pumps, as of September 30, 2026).", "source": "India Ministry of New and Renewable Energy (MNRE) backgrounder summarized via FarmIOC (December 5, 2026): 11.91 lakh (1.19M) standalone off-grid pumps + 17.18 lakh (1.72M) feeder-level solarised pumps.", "yLabel": "Installed Pumps (Millions)", "yUnit": "M", "labels": ["Feeder-Level Solarised (Comp. C)", "Standalone Off-Grid (Comp. B)", "Total Solarised Pumps"], "series": [{"name": "Cumulative Installations (Millions, Sept 2026)", "color": "#0F4C5C", "values": [1.72, 1.19, 2.91]}]}, "feeder_segregation_voltage_impact": {"type": "bar", "title": "Segregating solar agricultural feeders cuts rural voltage complaints from 80% to 6%", "subtitle": "Empirical Service-Quality and Energy-Utilization Benchmarks Across Rural Solar Irrigation Architectures (%).", "source": "PM-KUSUM / Ideas for India (June 2026) reporting Gujarat & Rajasthan feeder segregation (voltage complaints down from 80% to 6%) and IWMI-Tata / Tushaar Shah (March 2025) documenting 67% unused energy waste in off-grid pumps.", "yLabel": "Share (%)", "yUnit": "%", "labels": ["Pre-Segregation Voltage Complaints", "Post-Segregation Voltage Complaints", "Off-Grid Solar Energy Wasted", "Off-Grid Solar Energy Used"], "series": [{"name": "Empirical Benchmark (%)", "color": "#B45309", "values": [80, 6, 67, 33]}]}, "aquifer_productivity_tradeoff_scenarios": {"type": "line", "title": "Unmanaged solar pumps boost short-term farm income before aquifer depletion erodes resilience", "subtitle": "Illustrative 10-Year Net Smallholder Farm Income & Resilience Index (Year 1 Diesel Baseline = 100) in a Water-Stressed Basin by Governance Regime.", "source": "Illustrative H Heuristics water-energy nexus scenario informed by IWMI-Tata Gujarat SKY evidence, Punjab groundwater extraction (>150% recharge), and drip-irrigation efficiency benchmarks. Not official forecasts.", "yLabel": "Net Farm Resilience & Income Index (Yr 1 = 100)", "yUnit": "", "labels": ["Yr 1", "Yr 3", "Yr 5", "Yr 7", "Yr 10"], "series": [{"name": "Grid-Connected Solar Buyback (SKY) + Drip + Recharge", "color": "#166534", "values": [100, 128, 148, 165, 185]}, {"name": "Unmanaged Standalone Off-Grid Solar (Stressed Basin)", "color": "#8B1E2D", "values": [100, 134, 126, 102, 74], "dashed": true}, {"name": "Legacy Diesel Pump Baseline (Fuel-Price Constrained)", "color": "#64748B", "values": [100, 102, 103, 101, 98]}]}}</script>
-
 <script>
 
 (function(){
@@ -1299,9 +1298,7 @@ details .inner p:last-child { margin-bottom: 0; }
     const u = String(raw || '').trim();
     if (!u) return { short: '', caption: '' };
     if (u === '%' || /^percent(?:age)?$/i.test(u)) return { short: '%', caption: '' };
-    if (u === '
-</body>
-</html> || u === '€' || u === '£') return { short: u, caption: '' };
+    if (u === '$' || u === '€' || u === '£') return { short: u, caption: '' };
     if (u.length <= 3) return { short: u, caption: '' };
     const isPct = /^(?:%|percent)/i.test(u) && !/point/i.test(u);
     return { short: isPct ? '%' : '', caption: u };
@@ -1317,9 +1314,7 @@ details .inner p:last-child { margin-bottom: 0; }
       str = n.toLocaleString(undefined, {minimumFractionDigits: d, maximumFractionDigits: Math.max(d, 1)});
     }
     if (shortUnit === '%') return str + '%';
-    if (shortUnit === '
-</body>
-</html> || shortUnit === '€' || shortUnit === '£') return shortUnit + str;
+    if (shortUnit === '$' || shortUnit === '€' || shortUnit === '£') return shortUnit + str;
     return shortUnit ? str + ' ' + shortUnit : str;
   }
 
@@ -1327,11 +1322,7 @@ details .inner p:last-child { margin-bottom: 0; }
     const d = Number.isInteger(n) ? 0 : (Math.abs(n) < 10 ? 1 : 0);
     const str = n.toLocaleString(undefined, {minimumFractionDigits: d, maximumFractionDigits: Math.max(d, 1)});
     if (unit === '%') return str + '%';
-    if (unit === '
-</body>
-</html>) return '
-</body>
-</html> + str;
+    if (unit === '$') return '$' + str;
     return unit ? str + ' ' + unit : str;
   }
 
@@ -1353,7 +1344,14 @@ details .inner p:last-child { margin-bottom: 0; }
   }
 
   function renderChartCard(chart, activeScenario){
-    const mount = document.querySelector('.chart-mount[data-chart-id="'+chart.id+'"]');
+    let mount = document.querySelector('.chart-mount[data-chart-id="'+chart.id+'"]');
+    if (!mount) {
+      const cardEl = document.querySelector('.chart-card[data-chart-id="'+chart.id+'"], .chart-card[id="chart-'+chart.id+'"], .chart-card[id="'+chart.id+'"]');
+      if (cardEl) {
+        mount = cardEl.querySelector('.chart-mount, .chart-canvas');
+        if (mount) { mount.classList.add('chart-mount'); mount.setAttribute('data-chart-id', chart.id); }
+      }
+    }
     if (!mount) return;
     const palette = getPalette();
     const svgNS = 'http://www.w3.org/2000/svg';
@@ -1654,7 +1652,12 @@ details .inner p:last-child { margin-bottom: 0; }
 
     // Legend below SVG inside mount
     const card = mount.closest('.chart-card');
-    const legendEl = card ? card.querySelector('.chart-legend') : null;
+    let legendEl = card ? card.querySelector('.chart-legend') : null;
+    if (card && !legendEl && series.length > 1) {
+      legendEl = document.createElement('div');
+      legendEl.className = 'chart-legend';
+      mount.insertAdjacentElement('afterend', legendEl);
+    }
     if (legendEl){
       legendEl.innerHTML = series.map((s, si) => {
         const c = s.color || fallbackColors[si % fallbackColors.length];

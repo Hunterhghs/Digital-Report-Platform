@@ -1210,7 +1210,6 @@ details .inner p:last-child { margin-bottom: 0; }
 </footer>
 
 <script id="charts-data" type="application/json">{"interest_vs_social_spending_per_capita": {"type": "bar", "title": "Across Africa and Latin America, per-capita interest bills already exceed health and education", "subtitle": "Public expenditure per capita ($ USD, 2023) on net public-debt interest versus public health and public education across developing regions.", "source": "Compiled from UN Trade and Development (UNCTAD), A World of Debt 2026 (based on World Bank WDI, IMF WEO April 2026 & UNCTADstat): Africa ($66 interest / $42 health / $61 education); Developing Asia & Oceania excl. China ($105 / $94 / $121); Latin America & Caribbean ($441 / $417 / $409).", "yLabel": "Spending per capita ($ USD)", "yUnit": "$", "labels": ["Africa", "Dev. Asia & Oceania (excl. China)", "Latin America & Caribbean"], "series": [{"name": "Net Interest ($/capita)", "color": "#881337", "values": [66.0, 105.0, 441.0]}, {"name": "Public Health ($/capita)", "color": "#0F4C5C", "values": [42.0, 94.0, 417.0]}, {"name": "Public Education ($/capita)", "color": "#B45309", "values": [61.0, 121.0, 409.0]}]}, "developing_debt_squeeze_benchmarks": {"type": "bar", "title": "Developing-country interest payments nearly tripled to $995B—creating a $500B rate penalty", "subtitle": "Key empirical debt-service benchmarks ($ billion) across developing economies (UNCTAD 2026; World Bank International Debt Report).", "source": "Compiled from UNCTAD A World of Debt 2026 ($995B developing-country net interest in 2025 vs. $363B in 2010; ~$500B/yr saved if 94 developing countries borrowed at developed-country rates) and World Bank International Debt Report 2025 ($415B external interest payments alone).", "yLabel": "Amount ($ billion)", "yUnit": "B", "labels": ["Dev. Net Interest (2025)", "Annual Rate Penalty (94 LDCs)", "External Interest Alone", "Dev. Net Interest (2010)"], "series": [{"name": "Empirical Debt Burden ($ Billion)", "color": "#881337", "values": [995.0, 500.0, 415.0, 363.0]}]}, "debt_to_gdp_vs_growth_hysteresis": {"type": "line", "title": "Cutting human capital and adaptation depresses growth—keeping debt-to-GDP stubbornly high", "subtitle": "Illustrative Sovereign Debt-to-GDP Trajectory (% of GDP, 2025–2035) comparing Pro-Cyclical Austerity against Growth-Preserving Fiscal Protection. Modeled H Heuristics scenario.", "source": "Illustrative H Heuristics scenario model informed by IMF LIC-DSF debt vulnerability dynamics (53% LICs in/near distress), UNCTAD (2026) interest-crowding evidence, and high-BCR growth multipliers. Not official forecasts.", "yLabel": "Public Debt (% of GDP)", "yUnit": "%", "labels": ["2025", "2027", "2029", "2031", "2033", "2035"], "series": [{"name": "Pro-Cyclical Austerity (Cuts Health, Schools & Adaptation)", "color": "#881337", "values": [72, 74, 75, 76, 75, 74], "dashed": true}, {"name": "Partial Tax Reform Without Expenditure Ring-Fencing", "color": "#B45309", "values": [72, 71, 69, 67, 65, 63]}, {"name": "Fiscal Protection Compact (Subsidy Reform + DPI + CRDCs)", "color": "#065F46", "values": [72, 69, 64, 59, 54, 50]}], "scenarios": {"austerity": {"label": "Pro-Cyclical Austerity", "series": [{"name": "Pro-Cyclical Austerity (Cuts Health, Schools & Adaptation)", "color": "#881337", "values": [72, 74, 75, 76, 75, 74], "dashed": true}]}, "compact": {"label": "Fiscal Protection Compact", "series": [{"name": "Fiscal Protection Compact (Subsidy Reform + DPI + CRDCs)", "color": "#065F46", "values": [72, 69, 64, 59, 54, 50]}]}}}, "fiscal_space_protection_paths": {"type": "line", "title": "Subsidy reform, digital tax rails, and CRDCs expand real human-capital and adaptation spending", "subtitle": "Illustrative Real Per-Capita Human Capital & Adaptation Spending Index (2025 = 100) over a decade of high global rates. Modeled H Heuristics scenario.", "source": "Illustrative H Heuristics scenario model informed by IMF Fossil Fuel Subsidies Data ($7T total / ~18% explicit), UNCTAD ($500B interest penalty), and digital tax/e-procurement mobilization benchmarks. Not official forecasts.", "yLabel": "Protected Spending Index (2025 = 100)", "yUnit": "", "labels": ["2025", "2027", "2029", "2031", "2033", "2035"], "series": [{"name": "Unreformed Budget Under Interest Squeeze (Crowded Out)", "color": "#881337", "values": [100, 93, 86, 80, 75, 71], "dashed": true}, {"name": "Domestic Digital Tax + E-Procurement Only", "color": "#B45309", "values": [100, 104, 109, 114, 119, 124]}, {"name": "Full Stack (Subsidy Reform + Digital Tax + Ring-Fencing + CRDCs)", "color": "#065F46", "values": [100, 112, 126, 141, 156, 172]}], "scenarios": {"crowded_out": {"label": "Interest Crowding-Out", "series": [{"name": "Unreformed Budget Under Interest Squeeze (Crowded Out)", "color": "#881337", "values": [100, 93, 86, 80, 75, 71], "dashed": true}]}, "full_stack": {"label": "Full Protection Stack", "series": [{"name": "Full Stack (Subsidy Reform + Digital Tax + Ring-Fencing + CRDCs)", "color": "#065F46", "values": [100, 112, 126, 141, 156, 172]}]}}}}</script>
-
 <script>
 
 (function(){
@@ -1297,9 +1296,7 @@ details .inner p:last-child { margin-bottom: 0; }
     const u = String(raw || '').trim();
     if (!u) return { short: '', caption: '' };
     if (u === '%' || /^percent(?:age)?$/i.test(u)) return { short: '%', caption: '' };
-    if (u === '
-</body>
-</html> || u === '€' || u === '£') return { short: u, caption: '' };
+    if (u === '$' || u === '€' || u === '£') return { short: u, caption: '' };
     if (u.length <= 3) return { short: u, caption: '' };
     const isPct = /^(?:%|percent)/i.test(u) && !/point/i.test(u);
     return { short: isPct ? '%' : '', caption: u };
@@ -1315,9 +1312,7 @@ details .inner p:last-child { margin-bottom: 0; }
       str = n.toLocaleString(undefined, {minimumFractionDigits: d, maximumFractionDigits: Math.max(d, 1)});
     }
     if (shortUnit === '%') return str + '%';
-    if (shortUnit === '
-</body>
-</html> || shortUnit === '€' || shortUnit === '£') return shortUnit + str;
+    if (shortUnit === '$' || shortUnit === '€' || shortUnit === '£') return shortUnit + str;
     return shortUnit ? str + ' ' + shortUnit : str;
   }
 
@@ -1325,11 +1320,7 @@ details .inner p:last-child { margin-bottom: 0; }
     const d = Number.isInteger(n) ? 0 : (Math.abs(n) < 10 ? 1 : 0);
     const str = n.toLocaleString(undefined, {minimumFractionDigits: d, maximumFractionDigits: Math.max(d, 1)});
     if (unit === '%') return str + '%';
-    if (unit === '
-</body>
-</html>) return '
-</body>
-</html> + str;
+    if (unit === '$') return '$' + str;
     return unit ? str + ' ' + unit : str;
   }
 
@@ -1351,7 +1342,14 @@ details .inner p:last-child { margin-bottom: 0; }
   }
 
   function renderChartCard(chart, activeScenario){
-    const mount = document.querySelector('.chart-mount[data-chart-id="'+chart.id+'"]');
+    let mount = document.querySelector('.chart-mount[data-chart-id="'+chart.id+'"]');
+    if (!mount) {
+      const cardEl = document.querySelector('.chart-card[data-chart-id="'+chart.id+'"], .chart-card[id="chart-'+chart.id+'"], .chart-card[id="'+chart.id+'"]');
+      if (cardEl) {
+        mount = cardEl.querySelector('.chart-mount, .chart-canvas');
+        if (mount) { mount.classList.add('chart-mount'); mount.setAttribute('data-chart-id', chart.id); }
+      }
+    }
     if (!mount) return;
     const palette = getPalette();
     const svgNS = 'http://www.w3.org/2000/svg';
@@ -1652,7 +1650,12 @@ details .inner p:last-child { margin-bottom: 0; }
 
     // Legend below SVG inside mount
     const card = mount.closest('.chart-card');
-    const legendEl = card ? card.querySelector('.chart-legend') : null;
+    let legendEl = card ? card.querySelector('.chart-legend') : null;
+    if (card && !legendEl && series.length > 1) {
+      legendEl = document.createElement('div');
+      legendEl.className = 'chart-legend';
+      mount.insertAdjacentElement('afterend', legendEl);
+    }
     if (legendEl){
       legendEl.innerHTML = series.map((s, si) => {
         const c = s.color || fallbackColors[si % fallbackColors.length];

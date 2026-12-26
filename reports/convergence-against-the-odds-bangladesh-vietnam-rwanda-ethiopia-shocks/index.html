@@ -1203,7 +1203,6 @@ details .inner p:last-child { margin-bottom: 0; }
 </footer>
 
 <script id="charts-data" type="application/json">{"four_country_recent_growth_benchmarks": {"type": "bar", "title": "Vietnam, Ethiopia, and Rwanda sustained 7.6%–9.2% growth while Bangladesh hit a 4.0% shock slowdown", "subtitle": "Verified World Bank real GDP growth benchmarks (%) across the four case-study economies, contrasting recent 2023–2026 performance against Bangladesh's 2010–2022 trend.", "source": "Compiled from World Bank Country Overviews, Macro Poverty Outlooks & Economic Updates (2024–2026): Ethiopia FY2024/25 (9.2%), Vietnam 9M 2026 (9.0%), Rwanda 2023 (8.2%) & 2024–25 avg (7.6%), Bangladesh 2010–22 avg (6.6%) vs. FY2024–25 slowdown (4.0%).", "yLabel": "Real GDP Growth (%)", "yUnit": "%", "labels": ["Ethiopia (FY24/25)", "Vietnam (9M 2026)", "Rwanda (2023)", "Rwanda (2024–25)", "Bangladesh (2010–22)", "Bangladesh (FY24/25)"], "series": [{"name": "Real GDP Growth Rate (%)", "color": "#4338CA", "values": [9.2, 9.0, 8.2, 7.6, 6.6, 4.0]}]}, "poverty_reduction_and_reversal_benchmarks": {"type": "bar", "title": "All four economies slashed poverty during growth booms—yet conflict and shocks reversed Ethiopia's gains", "subtitle": "Empirical poverty rate comparisons (% of population) across start-of-period baselines versus peak progress or latest post-shock readings (World Bank).", "source": "Compiled from World Bank (2025–2026): Bangladesh National Poverty (37.1% in 2010 → 18.7% in 2022) & Multidimensional Poverty (46.8% → 21.3%); Vietnam Extreme Poverty <$4.20/day (14.0% in 2010 → 4.0% in 2025); Ethiopia Poverty (39.0% in 2004 → 24.0% in 2016, before rebounding to 32.0% by 2021).", "yLabel": "Poverty Headcount (%)", "yUnit": "%", "labels": ["Bangladesh Multidim.", "Ethiopia (2004→2016)", "Bangladesh National", "Vietnam (<$4.20/day)"], "series": [{"name": "Baseline Poverty Rate (%)", "color": "#881337", "values": [46.8, 39.0, 37.1, 14.0]}, {"name": "Post-Growth Poverty Rate (%)", "color": "#065F46", "values": [21.3, 24.0, 18.7, 4.0]}]}, "convergence_trajectory_archetypes": {"type": "line", "title": "Export-diversified convergers compound steadily while debt-and-FX-rigid models face sharp resets", "subtitle": "Illustrative Real GDP Per Capita Convergence Index (2000 = 100; 2000–2035) across three comparative institutional archetypes derived from the four case studies. Modeled H Heuristics scenario.", "source": "Illustrative H Heuristics comparative archetype model informed by World Bank WDI/Country Overview trajectories for Vietnam ($200 → $5,066), Bangladesh (6.6% → 4.0%), Rwanda (4.5% pc growth; 73%–78% debt), and Ethiopia (2004–16 boom → 2023 default → 2024 FX reset). Not official forecasts.", "yLabel": "Real GDP/Capita Index (2000 = 100)", "yUnit": "", "labels": ["2000", "2005", "2010", "2015", "2020", "2025", "2030", "2035"], "series": [{"name": "Open Diversified Export-FDI Model (Vietnam Archetype)", "color": "#4338CA", "values": [100, 138, 186, 248, 326, 445, 595, 765]}, {"name": "Adaptation + Institutional Rebuild (Rwanda / Bangladesh Archetype)", "color": "#065F46", "values": [100, 124, 158, 206, 258, 312, 385, 470]}, {"name": "State-Led Fixed-FX Boom → Conflict/Debt Reset (Ethiopia Archetype)", "color": "#881337", "values": [100, 128, 178, 242, 274, 268, 320, 392], "dashed": true}], "scenarios": {"open_fdi": {"label": "Open Export-FDI", "series": [{"name": "Open Diversified Export-FDI Model (Vietnam Archetype)", "color": "#4338CA", "values": [100, 138, 186, 248, 326, 445, 595, 765]}]}, "state_reset": {"label": "State-Led + Reset", "series": [{"name": "State-Led Fixed-FX Boom → Conflict/Debt Reset (Ethiopia Archetype)", "color": "#881337", "values": [100, 128, 178, 242, 274, 268, 320, 392], "dashed": true}]}}}, "shock_absorption_institutional_scorecard": {"type": "line", "title": "Flexible FX, export diversity, and monetary credibility prevent permanent post-shock hysteresis", "subtitle": "Illustrative Post-Shock Output Trajectory (Pre-Shock Trend = 100; Years 0–6) following a compound climate and commodity shock. Modeled H Heuristics scenario.", "source": "Illustrative H Heuristics scenario model informed by Rwanda's post-2022 disinflation (22.7% → 4.9%) and Vietnam's 2025–26 rebound versus Ethiopia's pre-2024 parallel FX distortion (>100% spread) and debt default. Not official forecasts.", "yLabel": "Output vs. Pre-Shock Trend (100)", "yUnit": "", "labels": ["Yr 0 (Shock)", "Yr 1", "Yr 2", "Yr 3", "Yr 4", "Yr 5", "Yr 6"], "series": [{"name": "Fixed FX + Concentrated Exports + Weak Fiscal Buffers (Hysteresis)", "color": "#881337", "values": [100, 91, 88, 89, 90, 91, 92], "dashed": true}, {"name": "Single-Sector Export + Strong Local Adaptation", "color": "#B45309", "values": [100, 94, 95, 97, 98, 99, 100]}, {"name": "Diversified Exports + Flexible FX + Credible Monetary Anchor", "color": "#4338CA", "values": [100, 96, 99, 102, 104, 106, 108]}], "scenarios": {"hysteresis": {"label": "Rigid-FX Hysteresis", "series": [{"name": "Fixed FX + Concentrated Exports + Weak Fiscal Buffers (Hysteresis)", "color": "#881337", "values": [100, 91, 88, 89, 90, 91, 92], "dashed": true}]}, "rebound": {"label": "Resilient Rebound", "series": [{"name": "Diversified Exports + Flexible FX + Credible Monetary Anchor", "color": "#4338CA", "values": [100, 96, 99, 102, 104, 106, 108]}]}}}}</script>
-
 <script>
 
 (function(){
@@ -1290,9 +1289,7 @@ details .inner p:last-child { margin-bottom: 0; }
     const u = String(raw || '').trim();
     if (!u) return { short: '', caption: '' };
     if (u === '%' || /^percent(?:age)?$/i.test(u)) return { short: '%', caption: '' };
-    if (u === '
-</body>
-</html> || u === '€' || u === '£') return { short: u, caption: '' };
+    if (u === '$' || u === '€' || u === '£') return { short: u, caption: '' };
     if (u.length <= 3) return { short: u, caption: '' };
     const isPct = /^(?:%|percent)/i.test(u) && !/point/i.test(u);
     return { short: isPct ? '%' : '', caption: u };
@@ -1308,9 +1305,7 @@ details .inner p:last-child { margin-bottom: 0; }
       str = n.toLocaleString(undefined, {minimumFractionDigits: d, maximumFractionDigits: Math.max(d, 1)});
     }
     if (shortUnit === '%') return str + '%';
-    if (shortUnit === '
-</body>
-</html> || shortUnit === '€' || shortUnit === '£') return shortUnit + str;
+    if (shortUnit === '$' || shortUnit === '€' || shortUnit === '£') return shortUnit + str;
     return shortUnit ? str + ' ' + shortUnit : str;
   }
 
@@ -1318,11 +1313,7 @@ details .inner p:last-child { margin-bottom: 0; }
     const d = Number.isInteger(n) ? 0 : (Math.abs(n) < 10 ? 1 : 0);
     const str = n.toLocaleString(undefined, {minimumFractionDigits: d, maximumFractionDigits: Math.max(d, 1)});
     if (unit === '%') return str + '%';
-    if (unit === '
-</body>
-</html>) return '
-</body>
-</html> + str;
+    if (unit === '$') return '$' + str;
     return unit ? str + ' ' + unit : str;
   }
 
@@ -1344,7 +1335,14 @@ details .inner p:last-child { margin-bottom: 0; }
   }
 
   function renderChartCard(chart, activeScenario){
-    const mount = document.querySelector('.chart-mount[data-chart-id="'+chart.id+'"]');
+    let mount = document.querySelector('.chart-mount[data-chart-id="'+chart.id+'"]');
+    if (!mount) {
+      const cardEl = document.querySelector('.chart-card[data-chart-id="'+chart.id+'"], .chart-card[id="chart-'+chart.id+'"], .chart-card[id="'+chart.id+'"]');
+      if (cardEl) {
+        mount = cardEl.querySelector('.chart-mount, .chart-canvas');
+        if (mount) { mount.classList.add('chart-mount'); mount.setAttribute('data-chart-id', chart.id); }
+      }
+    }
     if (!mount) return;
     const palette = getPalette();
     const svgNS = 'http://www.w3.org/2000/svg';
@@ -1645,7 +1643,12 @@ details .inner p:last-child { margin-bottom: 0; }
 
     // Legend below SVG inside mount
     const card = mount.closest('.chart-card');
-    const legendEl = card ? card.querySelector('.chart-legend') : null;
+    let legendEl = card ? card.querySelector('.chart-legend') : null;
+    if (card && !legendEl && series.length > 1) {
+      legendEl = document.createElement('div');
+      legendEl.className = 'chart-legend';
+      mount.insertAdjacentElement('afterend', legendEl);
+    }
     if (legendEl){
       legendEl.innerHTML = series.map((s, si) => {
         const c = s.color || fallbackColors[si % fallbackColors.length];

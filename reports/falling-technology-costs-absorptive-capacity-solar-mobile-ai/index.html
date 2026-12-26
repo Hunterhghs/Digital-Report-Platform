@@ -1275,7 +1275,6 @@ details .inner p:last-child { margin-bottom: 0; }
 </footer>
 
 <script id="charts-data" type="application/json">{"d_coefficient_convergence": {"type": "line", "title": "Absorptive capacity, not hardware prices, determines whether cheap technology converges", "subtitle": "Realized TFP multiplier index from cheap global technology (2025 = 100). Illustrative H Heuristics scenario model.", "source": "Illustrative H Heuristics scenario model. Conceptual basis: Cohen & Levinthal (1990) absorptive capacity; technology cost trends from IRENA, GSMA, World Bank, and IMF/OECD convergence frameworks. Not official statistics.", "yLabel": "Realized TFP multiplier index", "yUnit": "index (2025 = 100)", "labels": ["2025", "2030", "2035", "2040", "2045", "2050"], "series": [{"name": "Low-D Absorption (D = 0.25)", "color": "#8B1E2D", "values": [100, 108, 115, 121, 126, 130], "dashed": true}, {"name": "Moderate-D (D = 0.55)", "color": "#0F4C5C", "values": [100, 118, 138, 160, 184, 210]}, {"name": "High-D Convergence (D = 0.85)", "color": "#B57B2B", "values": [100, 128, 162, 204, 256, 320]}], "scenarios": {"low_d": {"label": "Low-D Absorption (D = 0.25)", "series": [{"name": "Low-D Absorption (D = 0.25)", "color": "#8B1E2D", "values": [100, 108, 115, 121, 126, 130], "dashed": true}]}, "high_d": {"label": "High-D Convergence (D = 0.85)", "series": [{"name": "High-D Convergence (D = 0.85)", "color": "#B57B2B", "values": [100, 128, 162, 204, 256, 320]}]}}}, "adoption_vs_absorption": {"type": "bar", "title": "Widespread adoption does not imply productive absorption", "subtitle": "Illustrative gap between Extensive Adoption Index and Intensive Productive Absorption Index (0–100). Illustrative H Heuristics scenario model.", "source": "Illustrative H Heuristics scenario model. Conceptual basis: Cohen & Levinthal (1990); adoption cost and diffusion data from IRENA, GSMA, World Bank, and IMF/OECD. Not official statistics.", "yLabel": "Index score", "yUnit": "0–100 index", "labels": ["Solar PV Modules", "Smartphones & SIMs", "Mobile Money & DPI", "Enterprise Cloud / AI"], "series": [{"name": "Extensive Adoption Index", "color": "#0F4C5C", "values": [82, 91, 78, 88]}, {"name": "Intensive Productive Absorption Index", "color": "#B57B2B", "values": [41, 68, 72, 39]}]}, "d_coefficient_stack": {"type": "stacked_bar", "title": "The D-coefficient is built from institutions, skills, and grid—not just cheap imports", "subtitle": "Illustrative weighted contribution to effective D-coefficient score (0–100 scale). Illustrative H Heuristics scenario model.", "source": "Illustrative H Heuristics scenario model. Conceptual basis: Cohen & Levinthal (1990); infrastructure and financing context from IRENA, GSMA, World Bank, and IMF/OECD. Not official statistics.", "yLabel": "D-coefficient contribution", "yUnit": "points (0–100)", "labels": ["Low-Readiness Economy", "Grid-Constrained Emerging", "DPI-Enabled Emerging", "High-Absorptive Frontier"], "series": [{"name": "Physical Infrastructure (Grid/Power)", "color": "#8B1E2D", "values": [10, 25, 30, 20]}, {"name": "Financing & WACC Access", "color": "#0F4C5C", "values": [8, 15, 20, 25]}, {"name": "Human Capital & Tacit Skills", "color": "#B57B2B", "values": [12, 20, 25, 30]}, {"name": "Interoperable Institutions / DPI", "color": "#64748B", "values": [5, 10, 25, 25]}]}, "divergence_vs_convergence": {"type": "line", "title": "Cheap technology alone can deepen divergence; high-D reform enables convergence", "subtitle": "Relative GDP per capita (% of OECD frontier). Illustrative H Heuristics scenario model.", "source": "Illustrative H Heuristics scenario model. Conceptual basis: Cohen & Levinthal (1990) absorptive capacity; convergence frameworks from IMF/OECD; technology cost trends from IRENA, GSMA, and World Bank. Not official statistics.", "yLabel": "Relative GDP per capita", "yUnit": "% of OECD frontier", "labels": ["2025", "2030", "2035", "2040", "2045", "2050"], "series": [{"name": "Cheap Tech Only (Low-D Divergence Trap)", "color": "#8B1E2D", "values": [45, 43, 41, 39, 37, 35], "dashed": true}, {"name": "Gradual Reform", "color": "#0F4C5C", "values": [45, 47, 50, 54, 59, 65]}, {"name": "High-D Clean Economic Convergence", "color": "#B57B2B", "values": [45, 52, 61, 72, 85, 100]}], "scenarios": {"low_d": {"label": "Cheap Tech Only (Low-D Divergence Trap)", "series": [{"name": "Cheap Tech Only (Low-D Divergence Trap)", "color": "#8B1E2D", "values": [45, 43, 41, 39, 37, 35], "dashed": true}]}, "high_d": {"label": "High-D Clean Economic Convergence", "series": [{"name": "High-D Clean Economic Convergence", "color": "#B57B2B", "values": [45, 52, 61, 72, 85, 100]}]}}}}</script>
-
 <script>
 
 (function(){
@@ -1362,9 +1361,7 @@ details .inner p:last-child { margin-bottom: 0; }
     const u = String(raw || '').trim();
     if (!u) return { short: '', caption: '' };
     if (u === '%' || /^percent(?:age)?$/i.test(u)) return { short: '%', caption: '' };
-    if (u === '
-</body>
-</html> || u === '€' || u === '£') return { short: u, caption: '' };
+    if (u === '$' || u === '€' || u === '£') return { short: u, caption: '' };
     if (u.length <= 3) return { short: u, caption: '' };
     const isPct = /^(?:%|percent)/i.test(u) && !/point/i.test(u);
     return { short: isPct ? '%' : '', caption: u };
@@ -1380,9 +1377,7 @@ details .inner p:last-child { margin-bottom: 0; }
       str = n.toLocaleString(undefined, {minimumFractionDigits: d, maximumFractionDigits: Math.max(d, 1)});
     }
     if (shortUnit === '%') return str + '%';
-    if (shortUnit === '
-</body>
-</html> || shortUnit === '€' || shortUnit === '£') return shortUnit + str;
+    if (shortUnit === '$' || shortUnit === '€' || shortUnit === '£') return shortUnit + str;
     return shortUnit ? str + ' ' + shortUnit : str;
   }
 
@@ -1390,11 +1385,7 @@ details .inner p:last-child { margin-bottom: 0; }
     const d = Number.isInteger(n) ? 0 : (Math.abs(n) < 10 ? 1 : 0);
     const str = n.toLocaleString(undefined, {minimumFractionDigits: d, maximumFractionDigits: Math.max(d, 1)});
     if (unit === '%') return str + '%';
-    if (unit === '
-</body>
-</html>) return '
-</body>
-</html> + str;
+    if (unit === '$') return '$' + str;
     return unit ? str + ' ' + unit : str;
   }
 
@@ -1416,7 +1407,14 @@ details .inner p:last-child { margin-bottom: 0; }
   }
 
   function renderChartCard(chart, activeScenario){
-    const mount = document.querySelector('.chart-mount[data-chart-id="'+chart.id+'"]');
+    let mount = document.querySelector('.chart-mount[data-chart-id="'+chart.id+'"]');
+    if (!mount) {
+      const cardEl = document.querySelector('.chart-card[data-chart-id="'+chart.id+'"], .chart-card[id="chart-'+chart.id+'"], .chart-card[id="'+chart.id+'"]');
+      if (cardEl) {
+        mount = cardEl.querySelector('.chart-mount, .chart-canvas');
+        if (mount) { mount.classList.add('chart-mount'); mount.setAttribute('data-chart-id', chart.id); }
+      }
+    }
     if (!mount) return;
     const palette = getPalette();
     const svgNS = 'http://www.w3.org/2000/svg';
@@ -1717,7 +1715,12 @@ details .inner p:last-child { margin-bottom: 0; }
 
     // Legend below SVG inside mount
     const card = mount.closest('.chart-card');
-    const legendEl = card ? card.querySelector('.chart-legend') : null;
+    let legendEl = card ? card.querySelector('.chart-legend') : null;
+    if (card && !legendEl && series.length > 1) {
+      legendEl = document.createElement('div');
+      legendEl.className = 'chart-legend';
+      mount.insertAdjacentElement('afterend', legendEl);
+    }
     if (legendEl){
       legendEl.innerHTML = series.map((s, si) => {
         const c = s.color || fallbackColors[si % fallbackColors.length];

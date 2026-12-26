@@ -1268,7 +1268,6 @@ details .inner p:last-child { margin-bottom: 0; }
 </footer>
 
 <script id="charts-data" type="application/json">{"heat_labor_dividend": {"type": "line", "title": "Passive design and integrated cooling preserve labor productivity under rising heat", "subtitle": "Retained effective labor productivity index, 2025 = 100. Illustrative H Heuristics scenario model; not official statistics.", "source": "Illustrative H Heuristics scenario model informed by ILO heat-stress labor productivity concepts, IEA cooling outlook, and SEforALL cooling access frameworks.", "yLabel": "Index", "yUnit": "", "labels": ["2025", "2030", "2035", "2040", "2045", "2050"], "series": [{"name": "Unmitigated Heat Stress", "color": "#8B1E2D", "values": [100, 94, 87, 79, 71, 63], "dashed": true}, {"name": "Passive Design + Shading", "color": "#0F4C5C", "values": [100, 97, 94, 91, 88, 85]}, {"name": "Integrated Cooling Access", "color": "#B57B2B", "values": [100, 99, 98, 97, 96, 95]}], "scenarios": {"baseline": {"label": "Unmitigated Heat Stress", "series": [{"name": "Unmitigated Heat Stress", "color": "#8B1E2D", "values": [100, 94, 87, 79, 71, 63], "dashed": true}]}, "integrated": {"label": "Integrated Cooling Access", "series": [{"name": "Passive Design + Shading", "color": "#0F4C5C", "values": [100, 97, 94, 91, 88, 85]}, {"name": "Integrated Cooling Access", "color": "#B57B2B", "values": [100, 99, 98, 97, 96, 95]}]}}}, "cooling_cost_stack": {"type": "stacked_bar", "title": "Full passive design with cooling-as-a-service cuts annualized household cooling cost", "subtitle": "Illustrative annualized cooling cost per urban household, USD/yr equivalent. Illustrative H Heuristics scenario model; not official statistics.", "source": "Illustrative H Heuristics scenario model informed by IEA appliance efficiency and SEforALL cooling cost concepts.", "yLabel": "Cost", "yUnit": "$", "labels": ["Baseline AC Only", "Cool Roof + Fan", "High-Eff. Inverter", "Full Passive + CaaS"], "series": [{"name": "Equipment Capex", "color": "#8B1E2D", "values": [180, 90, 140, 60]}, {"name": "Peak Electricity Cost", "color": "#0F4C5C", "values": [220, 110, 130, 70]}, {"name": "Maintenance / Grid Fee", "color": "#B57B2B", "values": [60, 40, 50, 30]}]}, "cold_chain_returns": {"type": "bar", "title": "Solar PCM cold-chain hubs deliver the highest retained perishable value and farmer margin", "subtitle": "Illustrative index, post-harvest perishable value baseline = 100. Illustrative H Heuristics scenario model; not official statistics.", "source": "Illustrative H Heuristics scenario model informed by FAO post-harvest loss and cold-chain economics concepts.", "yLabel": "Index", "yUnit": "", "labels": ["No Cold Chain", "Passive Evaporation", "Grid-Tied Cold Room", "Solar PCM Hub (CaaS)"], "series": [{"name": "Produce Shelf-Life Index", "color": "#0F4C5C", "values": [100, 135, 170, 210]}, {"name": "Farmer Net Margin Index", "color": "#B57B2B", "values": [100, 120, 155, 190]}]}, "cooling_demand_pathways": {"type": "line", "title": "Passive-first cooling with thermal storage flattens peak electricity demand growth", "subtitle": "Peak cooling electricity demand index, 2025 = 100. Illustrative H Heuristics scenario model; not official statistics.", "source": "Illustrative H Heuristics scenario model informed by IEA cooling demand, Kigali Amendment efficiency, and SEforALL pathways concepts.", "yLabel": "Index", "yUnit": "", "labels": ["2025", "2030", "2035", "2040", "2045", "2050"], "series": [{"name": "Business-as-Usual AC Growth", "color": "#8B1E2D", "values": [100, 135, 180, 240, 320, 420], "dashed": true}, {"name": "MEPS + Kigali Efficiency", "color": "#0F4C5C", "values": [100, 120, 145, 170, 195, 220]}, {"name": "Passive-First + Thermal Storage", "color": "#B57B2B", "values": [100, 105, 108, 110, 112, 115]}], "scenarios": {"baseline": {"label": "Business-as-Usual AC Growth", "series": [{"name": "Business-as-Usual AC Growth", "color": "#8B1E2D", "values": [100, 135, 180, 240, 320, 420], "dashed": true}]}, "integrated": {"label": "Passive-First + Thermal Storage", "series": [{"name": "MEPS + Kigali Efficiency", "color": "#0F4C5C", "values": [100, 120, 145, 170, 195, 220]}, {"name": "Passive-First + Thermal Storage", "color": "#B57B2B", "values": [100, 105, 108, 110, 112, 115]}]}}}}</script>
-
 <script>
 
 (function(){
@@ -1355,9 +1354,7 @@ details .inner p:last-child { margin-bottom: 0; }
     const u = String(raw || '').trim();
     if (!u) return { short: '', caption: '' };
     if (u === '%' || /^percent(?:age)?$/i.test(u)) return { short: '%', caption: '' };
-    if (u === '
-</body>
-</html> || u === '€' || u === '£') return { short: u, caption: '' };
+    if (u === '$' || u === '€' || u === '£') return { short: u, caption: '' };
     if (u.length <= 3) return { short: u, caption: '' };
     const isPct = /^(?:%|percent)/i.test(u) && !/point/i.test(u);
     return { short: isPct ? '%' : '', caption: u };
@@ -1373,9 +1370,7 @@ details .inner p:last-child { margin-bottom: 0; }
       str = n.toLocaleString(undefined, {minimumFractionDigits: d, maximumFractionDigits: Math.max(d, 1)});
     }
     if (shortUnit === '%') return str + '%';
-    if (shortUnit === '
-</body>
-</html> || shortUnit === '€' || shortUnit === '£') return shortUnit + str;
+    if (shortUnit === '$' || shortUnit === '€' || shortUnit === '£') return shortUnit + str;
     return shortUnit ? str + ' ' + shortUnit : str;
   }
 
@@ -1383,11 +1378,7 @@ details .inner p:last-child { margin-bottom: 0; }
     const d = Number.isInteger(n) ? 0 : (Math.abs(n) < 10 ? 1 : 0);
     const str = n.toLocaleString(undefined, {minimumFractionDigits: d, maximumFractionDigits: Math.max(d, 1)});
     if (unit === '%') return str + '%';
-    if (unit === '
-</body>
-</html>) return '
-</body>
-</html> + str;
+    if (unit === '$') return '$' + str;
     return unit ? str + ' ' + unit : str;
   }
 
@@ -1409,7 +1400,14 @@ details .inner p:last-child { margin-bottom: 0; }
   }
 
   function renderChartCard(chart, activeScenario){
-    const mount = document.querySelector('.chart-mount[data-chart-id="'+chart.id+'"]');
+    let mount = document.querySelector('.chart-mount[data-chart-id="'+chart.id+'"]');
+    if (!mount) {
+      const cardEl = document.querySelector('.chart-card[data-chart-id="'+chart.id+'"], .chart-card[id="chart-'+chart.id+'"], .chart-card[id="'+chart.id+'"]');
+      if (cardEl) {
+        mount = cardEl.querySelector('.chart-mount, .chart-canvas');
+        if (mount) { mount.classList.add('chart-mount'); mount.setAttribute('data-chart-id', chart.id); }
+      }
+    }
     if (!mount) return;
     const palette = getPalette();
     const svgNS = 'http://www.w3.org/2000/svg';
@@ -1710,7 +1708,12 @@ details .inner p:last-child { margin-bottom: 0; }
 
     // Legend below SVG inside mount
     const card = mount.closest('.chart-card');
-    const legendEl = card ? card.querySelector('.chart-legend') : null;
+    let legendEl = card ? card.querySelector('.chart-legend') : null;
+    if (card && !legendEl && series.length > 1) {
+      legendEl = document.createElement('div');
+      legendEl.className = 'chart-legend';
+      mount.insertAdjacentElement('afterend', legendEl);
+    }
     if (legendEl){
       legendEl.innerHTML = series.map((s, si) => {
         const c = s.color || fallbackColors[si % fallbackColors.length];

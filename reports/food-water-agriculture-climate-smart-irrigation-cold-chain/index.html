@@ -1241,7 +1241,6 @@ details .inner p:last-child { margin-bottom: 0; }
 </footer>
 
 <script id="charts-data" type="application/json">{"smallholder_yield_pathways": {"type": "line", "title": "Integrated climate-smart packages lift smallholder output well beyond rainfed baselines", "subtitle": "Realized smallholder value-output index per hectare (2025 = 100), illustrative H Heuristics scenario model", "source": "Illustrative H Heuristics scenario model informed by FAO, World Bank, CGIAR, and SEforALL concepts; not official statistics", "yLabel": "Index", "yUnit": "", "labels": ["2025", "2030", "2035", "2040", "2045", "2050"], "series": [{"name": "Business-as-Usual Rainfed", "color": "#64748B", "values": [100, 102, 104, 106, 108, 110], "dashed": true}, {"name": "CSA Agronomy Only", "color": "#B57B2B", "values": [100, 112, 124, 136, 148, 160], "dashed": false}, {"name": "Integrated CSA + Irrigation + Cold Chain", "color": "#8B1E2D", "values": [100, 120, 148, 182, 224, 275], "dashed": false}], "scenarios": {"baseline": {"label": "Business-as-Usual Rainfed", "series": [{"name": "Business-as-Usual Rainfed", "color": "#64748B", "values": [100, 102, 104, 106, 108, 110], "dashed": true}]}, "integrated": {"label": "Integrated CSA + Irrigation + Cold Chain", "series": [{"name": "Integrated CSA + Irrigation + Cold Chain", "color": "#8B1E2D", "values": [100, 120, 148, 182, 224, 275], "dashed": false}]}}}, "water_cost_stack": {"type": "stacked_bar", "title": "Solar drip with phase-change storage sharply cuts irrigated water and energy cost per ton", "subtitle": "Illustrative water & energy cost index per ton of irrigated produce; H Heuristics scenario model", "source": "Illustrative H Heuristics scenario model informed by FAO, World Bank, CGIAR, and SEforALL concepts; not official statistics", "yLabel": "Cost index", "yUnit": "", "labels": ["Unlined Flood + Diesel", "Lined Canal + Diesel", "Grid Electric Pump", "Solar Drip + PCM Storage"], "series": [{"name": "Fuel / Energy Cost", "color": "#8B1E2D", "values": [100, 90, 60, 15]}, {"name": "Conveyance & Evaporation Loss", "color": "#0F4C5C", "values": [80, 45, 25, 10]}, {"name": "Annualized Equipment Capex", "color": "#B57B2B", "values": [20, 35, 50, 40]}]}, "postharvest_value_retention": {"type": "bar", "title": "Solar cold-chain-as-a-service hubs preserve the largest share of perishable crop value", "subtitle": "Illustrative share / index of perishable crop value reaching market (baseline = 100); H Heuristics scenario model", "source": "Illustrative H Heuristics scenario model informed by FAO, World Bank, CGIAR, and SEforALL concepts; not official statistics", "yLabel": "Index", "yUnit": "", "labels": ["Ambient Open-Air", "Shaded Collection Point", "Grid-Tied Cold Room", "Solar CaaS Hub + Reefer"], "series": [{"name": "Marketable Volume Index", "color": "#0F4C5C", "values": [100, 125, 160, 190]}, {"name": "Farmgate Net Margin Index", "color": "#B57B2B", "values": [100, 115, 145, 175]}]}, "rural_diffusion_scurve": {"type": "line", "title": "Solar cold-chain diffusion follows the steepest S-curve among rural climate technologies", "subtitle": "Rural technology adoption share (%), illustrative H Heuristics scenario model", "source": "Illustrative H Heuristics scenario model informed by FAO, World Bank, CGIAR, and SEforALL concepts; not official statistics", "yLabel": "Adoption share", "yUnit": "%", "labels": ["2025", "2030", "2035", "2040", "2045", "2050"], "series": [{"name": "Solar Precision Irrigation", "color": "#0F4C5C", "values": [5, 15, 35, 60, 80, 90], "dashed": false}, {"name": "Climate-Smart Seeds & Soil", "color": "#B57B2B", "values": [10, 25, 45, 65, 80, 90], "dashed": false}, {"name": "CaaS Solar Cold Chains", "color": "#8B1E2D", "values": [2, 8, 25, 55, 80, 92], "dashed": false}, {"name": "Upfront-Purchase Baseline", "color": "#64748B", "values": [3, 6, 10, 15, 20, 25], "dashed": true}], "scenarios": {"baseline": {"label": "Upfront-Purchase Baseline", "series": [{"name": "Upfront-Purchase Baseline", "color": "#64748B", "values": [3, 6, 10, 15, 20, 25], "dashed": true}]}, "integrated": {"label": "CaaS Solar Cold Chains", "series": [{"name": "CaaS Solar Cold Chains", "color": "#8B1E2D", "values": [2, 8, 25, 55, 80, 92], "dashed": false}]}}}}</script>
-
 <script>
 
 (function(){
@@ -1328,9 +1327,7 @@ details .inner p:last-child { margin-bottom: 0; }
     const u = String(raw || '').trim();
     if (!u) return { short: '', caption: '' };
     if (u === '%' || /^percent(?:age)?$/i.test(u)) return { short: '%', caption: '' };
-    if (u === '
-</body>
-</html> || u === '€' || u === '£') return { short: u, caption: '' };
+    if (u === '$' || u === '€' || u === '£') return { short: u, caption: '' };
     if (u.length <= 3) return { short: u, caption: '' };
     const isPct = /^(?:%|percent)/i.test(u) && !/point/i.test(u);
     return { short: isPct ? '%' : '', caption: u };
@@ -1346,9 +1343,7 @@ details .inner p:last-child { margin-bottom: 0; }
       str = n.toLocaleString(undefined, {minimumFractionDigits: d, maximumFractionDigits: Math.max(d, 1)});
     }
     if (shortUnit === '%') return str + '%';
-    if (shortUnit === '
-</body>
-</html> || shortUnit === '€' || shortUnit === '£') return shortUnit + str;
+    if (shortUnit === '$' || shortUnit === '€' || shortUnit === '£') return shortUnit + str;
     return shortUnit ? str + ' ' + shortUnit : str;
   }
 
@@ -1356,11 +1351,7 @@ details .inner p:last-child { margin-bottom: 0; }
     const d = Number.isInteger(n) ? 0 : (Math.abs(n) < 10 ? 1 : 0);
     const str = n.toLocaleString(undefined, {minimumFractionDigits: d, maximumFractionDigits: Math.max(d, 1)});
     if (unit === '%') return str + '%';
-    if (unit === '
-</body>
-</html>) return '
-</body>
-</html> + str;
+    if (unit === '$') return '$' + str;
     return unit ? str + ' ' + unit : str;
   }
 
@@ -1382,7 +1373,14 @@ details .inner p:last-child { margin-bottom: 0; }
   }
 
   function renderChartCard(chart, activeScenario){
-    const mount = document.querySelector('.chart-mount[data-chart-id="'+chart.id+'"]');
+    let mount = document.querySelector('.chart-mount[data-chart-id="'+chart.id+'"]');
+    if (!mount) {
+      const cardEl = document.querySelector('.chart-card[data-chart-id="'+chart.id+'"], .chart-card[id="chart-'+chart.id+'"], .chart-card[id="'+chart.id+'"]');
+      if (cardEl) {
+        mount = cardEl.querySelector('.chart-mount, .chart-canvas');
+        if (mount) { mount.classList.add('chart-mount'); mount.setAttribute('data-chart-id', chart.id); }
+      }
+    }
     if (!mount) return;
     const palette = getPalette();
     const svgNS = 'http://www.w3.org/2000/svg';
@@ -1683,7 +1681,12 @@ details .inner p:last-child { margin-bottom: 0; }
 
     // Legend below SVG inside mount
     const card = mount.closest('.chart-card');
-    const legendEl = card ? card.querySelector('.chart-legend') : null;
+    let legendEl = card ? card.querySelector('.chart-legend') : null;
+    if (card && !legendEl && series.length > 1) {
+      legendEl = document.createElement('div');
+      legendEl.className = 'chart-legend';
+      mount.insertAdjacentElement('afterend', legendEl);
+    }
     if (legendEl){
       legendEl.innerHTML = series.map((s, si) => {
         const c = s.color || fallbackColors[si % fallbackColors.length];

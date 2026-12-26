@@ -1285,7 +1285,6 @@ details .inner p:last-child { margin-bottom: 0; }
 </footer>
 
 <script id="charts-data" type="application/json">{"nexus_cascade_amplification": {"type": "bar", "title": "Cross-sector shock amplification under siloed planning", "subtitle": "Illustrative shock-cost multiplier index; direct single-sector hit = 1.0. Modeled H Heuristics scenario model.", "source": "Illustrative H Heuristics scenario model informed by FAO, IEA, World Bank, and IRENA concepts. Not official statistics.", "yLabel": "Shock-cost multiplier index", "yUnit": "", "labels": ["Severe Drought", "Imported Fuel/FX Spike", "Extreme Heatwave", "Combined Shock Year"], "series": [{"name": "Siloed Planning (Total Hit)", "color": "#8B1E2D", "values": [1.8, 2.1, 1.9, 3.4]}, {"name": "Integrated WEF Nexus Buffer", "color": "#0F4C5C", "values": [1.2, 1.3, 1.1, 1.6]}]}, "wef_water_intensity_stack": {"type": "stacked_bar", "title": "Water-intensity stack by illustrative energy-food pathway", "subtitle": "Illustrative system resource-stress index per unit of delivered GDP. Modeled H Heuristics scenario model.", "source": "Illustrative H Heuristics scenario model informed by FAO, IEA, World Bank, and IRENA concepts. Not official statistics.", "yLabel": "Resource-stress index", "yUnit": "", "labels": ["Coal + Flood Irrigation", "Gas + Diesel Pumping", "Hydro-Heavy + Unlined", "Solar PV + Drip + CaaS"], "series": [{"name": "Power Cooling / Water Stress", "color": "#8B1E2D", "values": [4.2, 2.8, 3.5, 0.6]}, {"name": "Agricultural Withdrawal Intensity", "color": "#0F4C5C", "values": [5.1, 4.0, 3.2, 1.4]}, {"name": "Imported Fuel Exposure", "color": "#B57B2B", "values": [3.3, 4.5, 1.1, 0.3]}]}, "nexus_efficiency_pathways": {"type": "line", "title": "Integrated nexus planning widens the resilience gap", "subtitle": "Delivered Water-Energy-Food resilience index (2025 = 100). Modeled H Heuristics scenario model.", "source": "Illustrative H Heuristics scenario model informed by FAO, IEA, World Bank, and IRENA concepts. Not official statistics.", "yLabel": "Resilience index", "yUnit": "", "labels": ["2025", "2030", "2035", "2040", "2045", "2050"], "series": [{"name": "Siloed Business-as-Usual", "color": "#8B1E2D", "values": [100, 96, 91, 85, 78, 70], "dashed": true}, {"name": "Partial Subsidy Reform", "color": "#B57B2B", "values": [100, 102, 105, 108, 110, 112]}, {"name": "Integrated Nexus Planning", "color": "#0F4C5C", "values": [100, 108, 118, 130, 145, 162]}], "scenarios": {"siloed": {"label": "Siloed Business-as-Usual", "series": [{"name": "Siloed Business-as-Usual", "color": "#8B1E2D", "values": [100, 96, 91, 85, 78, 70], "dashed": true}]}, "integrated": {"label": "Integrated Nexus Planning", "series": [{"name": "Integrated Nexus Planning", "color": "#0F4C5C", "values": [100, 108, 118, 130, 145, 162]}]}}}, "nexus_resilience_returns": {"type": "line", "title": "Blended WEF Nexus Stack compounds fiscal and social returns", "subtitle": "Cumulative net fiscal & social return index (2025 = 100). Modeled H Heuristics scenario model.", "source": "Illustrative H Heuristics scenario model informed by FAO, IEA, World Bank, and IRENA concepts. Not official statistics.", "yLabel": "Cumulative return index", "yUnit": "", "labels": ["2025", "2030", "2035", "2040", "2045", "2050"], "series": [{"name": "Reactive Emergency Subsidies", "color": "#8B1E2D", "values": [100, 98, 95, 90, 84, 76], "dashed": true}, {"name": "Single-Sector Projects", "color": "#B57B2B", "values": [100, 103, 107, 112, 118, 125]}, {"name": "Blended WEF Nexus Stack", "color": "#0F4C5C", "values": [100, 109, 122, 140, 165, 198]}], "scenarios": {"siloed": {"label": "Reactive Emergency Subsidies", "series": [{"name": "Reactive Emergency Subsidies", "color": "#8B1E2D", "values": [100, 98, 95, 90, 84, 76], "dashed": true}]}, "integrated": {"label": "Blended WEF Nexus Stack", "series": [{"name": "Blended WEF Nexus Stack", "color": "#0F4C5C", "values": [100, 109, 122, 140, 165, 198]}]}}}}</script>
-
 <script>
 
 (function(){
@@ -1372,9 +1371,7 @@ details .inner p:last-child { margin-bottom: 0; }
     const u = String(raw || '').trim();
     if (!u) return { short: '', caption: '' };
     if (u === '%' || /^percent(?:age)?$/i.test(u)) return { short: '%', caption: '' };
-    if (u === '
-</body>
-</html> || u === '€' || u === '£') return { short: u, caption: '' };
+    if (u === '$' || u === '€' || u === '£') return { short: u, caption: '' };
     if (u.length <= 3) return { short: u, caption: '' };
     const isPct = /^(?:%|percent)/i.test(u) && !/point/i.test(u);
     return { short: isPct ? '%' : '', caption: u };
@@ -1390,9 +1387,7 @@ details .inner p:last-child { margin-bottom: 0; }
       str = n.toLocaleString(undefined, {minimumFractionDigits: d, maximumFractionDigits: Math.max(d, 1)});
     }
     if (shortUnit === '%') return str + '%';
-    if (shortUnit === '
-</body>
-</html> || shortUnit === '€' || shortUnit === '£') return shortUnit + str;
+    if (shortUnit === '$' || shortUnit === '€' || shortUnit === '£') return shortUnit + str;
     return shortUnit ? str + ' ' + shortUnit : str;
   }
 
@@ -1400,11 +1395,7 @@ details .inner p:last-child { margin-bottom: 0; }
     const d = Number.isInteger(n) ? 0 : (Math.abs(n) < 10 ? 1 : 0);
     const str = n.toLocaleString(undefined, {minimumFractionDigits: d, maximumFractionDigits: Math.max(d, 1)});
     if (unit === '%') return str + '%';
-    if (unit === '
-</body>
-</html>) return '
-</body>
-</html> + str;
+    if (unit === '$') return '$' + str;
     return unit ? str + ' ' + unit : str;
   }
 
@@ -1426,7 +1417,14 @@ details .inner p:last-child { margin-bottom: 0; }
   }
 
   function renderChartCard(chart, activeScenario){
-    const mount = document.querySelector('.chart-mount[data-chart-id="'+chart.id+'"]');
+    let mount = document.querySelector('.chart-mount[data-chart-id="'+chart.id+'"]');
+    if (!mount) {
+      const cardEl = document.querySelector('.chart-card[data-chart-id="'+chart.id+'"], .chart-card[id="chart-'+chart.id+'"], .chart-card[id="'+chart.id+'"]');
+      if (cardEl) {
+        mount = cardEl.querySelector('.chart-mount, .chart-canvas');
+        if (mount) { mount.classList.add('chart-mount'); mount.setAttribute('data-chart-id', chart.id); }
+      }
+    }
     if (!mount) return;
     const palette = getPalette();
     const svgNS = 'http://www.w3.org/2000/svg';
@@ -1727,7 +1725,12 @@ details .inner p:last-child { margin-bottom: 0; }
 
     // Legend below SVG inside mount
     const card = mount.closest('.chart-card');
-    const legendEl = card ? card.querySelector('.chart-legend') : null;
+    let legendEl = card ? card.querySelector('.chart-legend') : null;
+    if (card && !legendEl && series.length > 1) {
+      legendEl = document.createElement('div');
+      legendEl.className = 'chart-legend';
+      mount.insertAdjacentElement('afterend', legendEl);
+    }
     if (legendEl){
       legendEl.innerHTML = series.map((s, si) => {
         const c = s.color || fallbackColors[si % fallbackColors.length];

@@ -1244,7 +1244,6 @@ details .inner p:last-child { margin-bottom: 0; }
 </footer>
 
 <script id="charts-data" type="application/json">{"small_firm_outage_solar_savings": {"type": "bar", "title": "Outage sales losses and backup-power costs punish small firms without solar", "subtitle": "Illustrative effective electricity cost ($/kWh) & annual outage sales loss (% of revenue) across power regimes in outage-prone EMDEs.", "source": "Calibrated to World Bank Enterprise Surveys (Nov 2026: 5.2% SSA annual sales loss; 0.2% OECD), IRENA (2025–2026: $0.043–$0.044/kWh utility solar, -93% battery costs to $192/kWh), and C&I diesel backup benchmarks. Illustrative comparison.", "yLabel": "Annual sales loss (%)", "yUnit": "%", "labels": ["Grid Only (No Backup)", "Grid + Diesel Generator", "Grid + PAYGO Solar-Battery", "High-Reliability OECD Grid"], "series": [{"name": "Direct Outage Sales Loss (%)", "color": "#8B1E2D", "values": [6.8, 2.4, 0.5, 0.2]}, {"name": "Excess Backup Energy Drag (% Sales)", "color": "#B57B2B", "values": [0.0, 3.6, 1.1, 0.0]}]}, "triad_productivity_stack": {"type": "stacked_bar", "title": "Bundling cheap solar, mobile money, and cloud SaaS multiplies small-firm output", "subtitle": "Illustrative 3-year cumulative labor-productivity uplift (%) for a 3–10 worker informal/semi-formal MSE by adoption bundle. Modeled H Heuristics synthesis.", "source": "Illustrative H Heuristics synthesis model informed by World Bank Enterprise Surveys (Ghana +10% outage-elimination benchmark), GSMA SOTIR 2026 ($155B merchant payments), and World Bank FAT Survey ('MOST' adoption). Not official statistics.", "yLabel": "3-year output/worker gain (%)", "yUnit": "%", "labels": ["Mobile Money Only", "PAYGO Solar Only", "Solar + Mobile Money", "Full Triad (Solar + Mobile + Cloud)"], "series": [{"name": "Uptime & Energy Cost Savings", "color": "#0F4C5C", "values": [0.5, 10.0, 11.0, 12.5]}, {"name": "Payment Speed & Working-Capital Access", "color": "#B57B2B", "values": [5.5, 1.0, 8.5, 11.5]}, {"name": "Cloud Inventory, Pricing & Synergy", "color": "#8B1E2D", "values": [0.5, 0.5, 2.0, 10.0]}]}, "small_firm_shock_survival": {"type": "line", "title": "Triad-enabled small firms retain 88%+ survival 12 months after a compound shock", "subtitle": "Illustrative small-firm operational survival rate (%) over 12 months following a combined heatwave, grid-outage, and fuel-price spike. Modeled H Heuristics scenario.", "source": "Illustrative H Heuristics resilience model informed by World Bank Enterprise Surveys survival analysis, IRENA solar-storage autonomy, and GSMA mobile-money liquidity studies. Not official forecasts.", "yLabel": "Active firms surviving (%)", "yUnit": "%", "labels": ["Month 0", "Month 2", "Month 4", "Month 6", "Month 9", "Month 12"], "series": [{"name": "Cash-Only / Grid-Only Informal MSEs", "color": "#8B1E2D", "values": [100, 86, 75, 68, 63, 59], "dashed": true}, {"name": "Single-Tool Adopters (Diesel or Mobile Only)", "color": "#B57B2B", "values": [100, 92, 86, 81, 77, 74]}, {"name": "Full Triad (Solar + Mobile Money + Cloud)", "color": "#0F4C5C", "values": [100, 97, 94, 92, 90, 88]}], "scenarios": {"unbundled": {"label": "Cash / Grid Only", "series": [{"name": "Cash-Only / Grid-Only Informal MSEs", "color": "#8B1E2D", "values": [100, 86, 75, 68, 63, 59], "dashed": true}]}, "triad": {"label": "Full Triad Stack", "series": [{"name": "Full Triad (Solar + Mobile Money + Cloud)", "color": "#0F4C5C", "values": [100, 97, 94, 92, 90, 88]}]}}}, "informal_economy_convergence_paths": {"type": "line", "title": "Scaling small-firm triad adoption lifts aggregate informal-sector output per worker", "subtitle": "Illustrative real output per worker index in informal/MSE sectors (2025 = 100) across 15 years. Modeled H Heuristics scenario.", "source": "Illustrative H Heuristics scenario model combining ILO (2026) informality baseline, IRENA cost curves, GSMA merchant-payment growth, and World Bank FAT adoption elasticities. Not official forecasts.", "yLabel": "MSE output/worker index", "yUnit": "", "labels": ["2025", "2028", "2031", "2034", "2037", "2040"], "series": [{"name": "Status Quo (Diesel Trap + Digital Taxes)", "color": "#8B1E2D", "values": [100, 103, 106, 108, 110, 112], "dashed": true}, {"name": "Organic Uncoordinated Diffusion", "color": "#B57B2B", "values": [100, 108, 117, 127, 138, 149]}, {"name": "Policy-Backed Bundled Triad Scale-Up", "color": "#0F4C5C", "values": [100, 115, 134, 156, 181, 210]}], "scenarios": {"status_quo": {"label": "Status Quo Trap", "series": [{"name": "Status Quo (Diesel Trap + Digital Taxes)", "color": "#8B1E2D", "values": [100, 103, 106, 108, 110, 112], "dashed": true}]}, "scaleup": {"label": "Bundled Triad Scale-Up", "series": [{"name": "Policy-Backed Bundled Triad Scale-Up", "color": "#0F4C5C", "values": [100, 115, 134, 156, 181, 210]}]}}}}</script>
-
 <script>
 
 (function(){
@@ -1331,9 +1330,7 @@ details .inner p:last-child { margin-bottom: 0; }
     const u = String(raw || '').trim();
     if (!u) return { short: '', caption: '' };
     if (u === '%' || /^percent(?:age)?$/i.test(u)) return { short: '%', caption: '' };
-    if (u === '
-</body>
-</html> || u === '€' || u === '£') return { short: u, caption: '' };
+    if (u === '$' || u === '€' || u === '£') return { short: u, caption: '' };
     if (u.length <= 3) return { short: u, caption: '' };
     const isPct = /^(?:%|percent)/i.test(u) && !/point/i.test(u);
     return { short: isPct ? '%' : '', caption: u };
@@ -1349,9 +1346,7 @@ details .inner p:last-child { margin-bottom: 0; }
       str = n.toLocaleString(undefined, {minimumFractionDigits: d, maximumFractionDigits: Math.max(d, 1)});
     }
     if (shortUnit === '%') return str + '%';
-    if (shortUnit === '
-</body>
-</html> || shortUnit === '€' || shortUnit === '£') return shortUnit + str;
+    if (shortUnit === '$' || shortUnit === '€' || shortUnit === '£') return shortUnit + str;
     return shortUnit ? str + ' ' + shortUnit : str;
   }
 
@@ -1359,11 +1354,7 @@ details .inner p:last-child { margin-bottom: 0; }
     const d = Number.isInteger(n) ? 0 : (Math.abs(n) < 10 ? 1 : 0);
     const str = n.toLocaleString(undefined, {minimumFractionDigits: d, maximumFractionDigits: Math.max(d, 1)});
     if (unit === '%') return str + '%';
-    if (unit === '
-</body>
-</html>) return '
-</body>
-</html> + str;
+    if (unit === '$') return '$' + str;
     return unit ? str + ' ' + unit : str;
   }
 
@@ -1385,7 +1376,14 @@ details .inner p:last-child { margin-bottom: 0; }
   }
 
   function renderChartCard(chart, activeScenario){
-    const mount = document.querySelector('.chart-mount[data-chart-id="'+chart.id+'"]');
+    let mount = document.querySelector('.chart-mount[data-chart-id="'+chart.id+'"]');
+    if (!mount) {
+      const cardEl = document.querySelector('.chart-card[data-chart-id="'+chart.id+'"], .chart-card[id="chart-'+chart.id+'"], .chart-card[id="'+chart.id+'"]');
+      if (cardEl) {
+        mount = cardEl.querySelector('.chart-mount, .chart-canvas');
+        if (mount) { mount.classList.add('chart-mount'); mount.setAttribute('data-chart-id', chart.id); }
+      }
+    }
     if (!mount) return;
     const palette = getPalette();
     const svgNS = 'http://www.w3.org/2000/svg';
@@ -1686,7 +1684,12 @@ details .inner p:last-child { margin-bottom: 0; }
 
     // Legend below SVG inside mount
     const card = mount.closest('.chart-card');
-    const legendEl = card ? card.querySelector('.chart-legend') : null;
+    let legendEl = card ? card.querySelector('.chart-legend') : null;
+    if (card && !legendEl && series.length > 1) {
+      legendEl = document.createElement('div');
+      legendEl.className = 'chart-legend';
+      mount.insertAdjacentElement('afterend', legendEl);
+    }
     if (legendEl){
       legendEl.innerHTML = series.map((s, si) => {
         const c = s.color || fallbackColors[si % fallbackColors.length];

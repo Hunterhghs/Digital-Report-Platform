@@ -1231,7 +1231,6 @@ details .inner p:last-child { margin-bottom: 0; }
 </footer>
 
 <script id="charts-data" type="application/json">{"vfd_motor_power_curve": {"type": "bar", "title": "Affinity laws make Variable Speed Drives a 6-to-18-month factory efficiency windfall", "subtitle": "Relative electrical power draw (%) of a centrifugal pump or fan as motor speed is modulated via a Variable Speed Drive (VFD).", "source": "Compiled from ABB Industrial Drives & iFactory AI / IEA motor-efficiency benchmarks (2025–2026): 100% speed = 100% power; 90% speed = 73% power; 80% speed = 51% power; 70% speed = 34% power.", "yLabel": "Relative electrical power draw (%)", "yUnit": "%", "labels": ["100% Speed (Fixed)", "90% Speed (VFD)", "80% Speed (VFD)", "70% Speed (VFD)"], "series": [{"name": "Power Consumption (% of Full Load)", "color": "#3F6212", "values": [100.0, 73.0, 51.0, 34.0]}]}, "global_robot_deployments_2024": {"type": "bar", "title": "Asia captured 74% of global industrial robot installations in 2024", "subtitle": "Share of global annual industrial robot deployments (542,076 total units in 2024) by major region and China's standalone share (%).", "source": "Compiled from International Federation of Robotics (IFR), World Robotics 2025 – Industrial Robots (Sept 2025): Asia total 74% (401,665 units), China standalone 54% (295,000 units), Europe 16% (85,000 units), Americas 9%.", "yLabel": "Share of 2024 global deployments (%)", "yUnit": "%", "labels": ["Asia (Total Region)", "China (Standalone)", "Europe", "Americas"], "series": [{"name": "Share of Global Robot Installations (%)", "color": "#0F4C5C", "values": [74.0, 54.0, 16.0, 9.0]}]}, "factory_emissions_decoupling_paths": {"type": "line", "title": "Clean upgrading decouples light-manufacturing output growth from factory CO2 emissions", "subtitle": "Illustrative Emerging-Economy Light Manufacturing Output & CO2 Emissions Indices (2025 = 100) under legacy vs. upgraded technology pathways. Modeled H Heuristics scenario.", "source": "Illustrative H Heuristics scenario model informed by UNIDO 2025 (-19.1% mfg CO2 intensity 2015–22), IEA 2025 (motor/heat-pump potential), and CPD/IEEFA rooftop solar benchmarks. Not official forecasts.", "yLabel": "Index (2025 = 100)", "yUnit": "", "labels": ["2025", "2028", "2031", "2034", "2037", "2040"], "series": [{"name": "Real Manufacturing Output (Upgraded Growth Path)", "color": "#0F4C5C", "values": [100, 118, 139, 164, 193, 226]}, {"name": "CO2 Emissions — Legacy Fossil-Boiler & IE1/Diesel Path", "color": "#8B1E2D", "values": [100, 114, 130, 148, 168, 190], "dashed": true}, {"name": "CO2 Emissions — Upgraded Stack (IE4/VFD + Heat Pumps + Solar + AI)", "color": "#3F6212", "values": [100, 96, 91, 86, 81, 76]}], "scenarios": {"legacy": {"label": "Legacy Carbon Path", "series": [{"name": "Real Manufacturing Output (Upgraded Growth Path)", "color": "#0F4C5C", "values": [100, 118, 139, 164, 193, 226]}, {"name": "CO2 Emissions — Legacy Fossil-Boiler & IE1/Diesel Path", "color": "#8B1E2D", "values": [100, 114, 130, 148, 168, 190], "dashed": true}]}, "decoupled": {"label": "Clean Upgraded Path", "series": [{"name": "Real Manufacturing Output (Upgraded Growth Path)", "color": "#0F4C5C", "values": [100, 118, 139, 164, 193, 226]}, {"name": "CO2 Emissions — Upgraded Stack (IE4/VFD + Heat Pumps + Solar + AI)", "color": "#3F6212", "values": [100, 96, 91, 86, 81, 76]}]}}}, "export_unit_cost_resilience": {"type": "line", "title": "Upgraded factories cut energy and carbon-compliance costs per unit of export output", "subtitle": "Illustrative Factory Energy, Downtime & Carbon-Compliance Cost Index per Export Unit (2025 = 100; lower = more competitive). Modeled H Heuristics scenario.", "source": "Illustrative H Heuristics scenario model synthesizing Bangladesh 2026 fuel-shock disruptions (90% factories affected), $0.05/kWh rooftop solar LCOE, VFD/motor paybacks, and 2030 buyer Scope 3 mandates. Not official forecasts.", "yLabel": "Unit energy & compliance cost index", "yUnit": "", "labels": ["2025", "2028", "2031", "2034", "2037", "2040"], "series": [{"name": "Unupgraded Grid/Diesel Factory (Exposed to Shocks & Carbon Fees)", "color": "#8B1E2D", "values": [100, 112, 126, 138, 150, 162], "dashed": true}, {"name": "Motor & Audit Upgrades Only (No Captive Solar / Heat Pumps)", "color": "#B57B2B", "values": [100, 94, 96, 99, 102, 105]}, {"name": "Full Clean-Upgraded Factory (IE4/VFD + Solar + Heat Pump + Automation)", "color": "#3F6212", "values": [100, 86, 75, 68, 63, 59]}], "scenarios": {"unupgraded": {"label": "Unupgraded Factory", "series": [{"name": "Unupgraded Grid/Diesel Factory (Exposed to Shocks & Carbon Fees)", "color": "#8B1E2D", "values": [100, 112, 126, 138, 150, 162], "dashed": true}]}, "upgraded": {"label": "Full Clean-Upgraded", "series": [{"name": "Full Clean-Upgraded Factory (IE4/VFD + Solar + Heat Pump + Automation)", "color": "#3F6212", "values": [100, 86, 75, 68, 63, 59]}]}}}}</script>
-
 <script>
 
 (function(){
@@ -1318,9 +1317,7 @@ details .inner p:last-child { margin-bottom: 0; }
     const u = String(raw || '').trim();
     if (!u) return { short: '', caption: '' };
     if (u === '%' || /^percent(?:age)?$/i.test(u)) return { short: '%', caption: '' };
-    if (u === '
-</body>
-</html> || u === '€' || u === '£') return { short: u, caption: '' };
+    if (u === '$' || u === '€' || u === '£') return { short: u, caption: '' };
     if (u.length <= 3) return { short: u, caption: '' };
     const isPct = /^(?:%|percent)/i.test(u) && !/point/i.test(u);
     return { short: isPct ? '%' : '', caption: u };
@@ -1336,9 +1333,7 @@ details .inner p:last-child { margin-bottom: 0; }
       str = n.toLocaleString(undefined, {minimumFractionDigits: d, maximumFractionDigits: Math.max(d, 1)});
     }
     if (shortUnit === '%') return str + '%';
-    if (shortUnit === '
-</body>
-</html> || shortUnit === '€' || shortUnit === '£') return shortUnit + str;
+    if (shortUnit === '$' || shortUnit === '€' || shortUnit === '£') return shortUnit + str;
     return shortUnit ? str + ' ' + shortUnit : str;
   }
 
@@ -1346,11 +1341,7 @@ details .inner p:last-child { margin-bottom: 0; }
     const d = Number.isInteger(n) ? 0 : (Math.abs(n) < 10 ? 1 : 0);
     const str = n.toLocaleString(undefined, {minimumFractionDigits: d, maximumFractionDigits: Math.max(d, 1)});
     if (unit === '%') return str + '%';
-    if (unit === '
-</body>
-</html>) return '
-</body>
-</html> + str;
+    if (unit === '$') return '$' + str;
     return unit ? str + ' ' + unit : str;
   }
 
@@ -1372,7 +1363,14 @@ details .inner p:last-child { margin-bottom: 0; }
   }
 
   function renderChartCard(chart, activeScenario){
-    const mount = document.querySelector('.chart-mount[data-chart-id="'+chart.id+'"]');
+    let mount = document.querySelector('.chart-mount[data-chart-id="'+chart.id+'"]');
+    if (!mount) {
+      const cardEl = document.querySelector('.chart-card[data-chart-id="'+chart.id+'"], .chart-card[id="chart-'+chart.id+'"], .chart-card[id="'+chart.id+'"]');
+      if (cardEl) {
+        mount = cardEl.querySelector('.chart-mount, .chart-canvas');
+        if (mount) { mount.classList.add('chart-mount'); mount.setAttribute('data-chart-id', chart.id); }
+      }
+    }
     if (!mount) return;
     const palette = getPalette();
     const svgNS = 'http://www.w3.org/2000/svg';
@@ -1673,7 +1671,12 @@ details .inner p:last-child { margin-bottom: 0; }
 
     // Legend below SVG inside mount
     const card = mount.closest('.chart-card');
-    const legendEl = card ? card.querySelector('.chart-legend') : null;
+    let legendEl = card ? card.querySelector('.chart-legend') : null;
+    if (card && !legendEl && series.length > 1) {
+      legendEl = document.createElement('div');
+      legendEl.className = 'chart-legend';
+      mount.insertAdjacentElement('afterend', legendEl);
+    }
     if (legendEl){
       legendEl.innerHTML = series.map((s, si) => {
         const c = s.color || fallbackColors[si % fallbackColors.length];

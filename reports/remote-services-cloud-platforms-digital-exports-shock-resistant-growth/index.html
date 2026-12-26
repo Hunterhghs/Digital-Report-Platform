@@ -1205,7 +1205,6 @@ details .inner p:last-child { margin-bottom: 0; }
 </footer>
 
 <script id="charts-data" type="application/json">{"services_vs_goods_trade_growth": {"type": "bar", "title": "Digital and commercial services trade outpace physical goods as merchandise growth slows to 1.9%", "subtitle": "Empirical annual trade and GDP growth benchmarks comparing digitally delivered services against global merchandise trade (%).", "source": "Compiled from NITI Aayog Trade Watch (Sept 2026: India DDS +15% in 2025), UNCTAD Global Trade Update (Sept 2026: world services +8.3% in 2025, 6.7% 10-yr avg), and WTO Global Trade Outlook (March 2026: goods +4.6% in 2025, +1.9% forecast 2026; world GDP +2.9% in 2025).", "yLabel": "Annual Growth Rate (%)", "yUnit": "%", "labels": ["India DDS ('25)", "World Services ('25)", "Services 10-Yr Avg", "World Goods ('25)", "World GDP ('25)", "World Goods ('26f)"], "series": [{"name": "Annual Growth Rate (%)", "color": "#9F1239", "values": [15.0, 8.3, 6.7, 4.6, 2.9, 1.9]}]}, "digital_connectivity_income_chasm": {"type": "bar", "title": "A 71-point internet divide leaves low-income countries at 23% online and LDCs at 16% DDS share", "subtitle": "Empirical internet penetration by income group (ITU 2025–2026) alongside digitally delivered services share of services exports (UNCTAD Sept 2026, %).", "source": "Compiled from ITU Facts and Figures 2025–2026 (High-income 94%, Upper-mid 89%, Global 74%, Lower-mid 63%, Africa 36%, Low-income 23%) and UNCTAD (Sept 2026: Developed DDS share 61% vs. LDC DDS share 16%).", "yLabel": "Penetration / Share (%)", "yUnit": "%", "labels": ["High-Inc Online", "Upper-Mid Online", "Global Online", "Lower-Mid Online", "Dev DDS Share", "Africa Online", "Low-Inc Online", "LDC DDS Share"], "series": [{"name": "Empirical Rate / Share (%)", "color": "#0F4C5C", "values": [94, 89, 74, 63, 61, 36, 23, 16]}]}, "export_shock_resilience_curves": {"type": "line", "title": "Cloud-delivered services decouple export earnings from port disruptions, droughts, and goods tariffs", "subtitle": "Illustrative Real Export Earnings Index (Year 0 = 100) across a shipping/climate shock (Yr 2) and a merchandise tariff/FDI shock (Yr 5).", "source": "Illustrative H Heuristics export-resilience model informed by WTO (March 2026: goods slowing to 1.9%, GVC FDI -25%), UNCTAD (Sept 2026: services +8.3%), and India DDS (+15%) dynamics. Not official forecasts.", "yLabel": "Real Export Earnings Index (Yr 0 = 100)", "yUnit": "", "labels": ["Yr 0", "Yr 1", "Yr 2 (Climate/Port)", "Yr 3", "Yr 4", "Yr 5 (Tariffs)", "Yr 6", "Yr 8"], "series": [{"name": "Diversified Digital Services Exporter (IT / Cloud / GCCs)", "color": "#047857", "values": [100, 108, 114, 123, 133, 141, 152, 174]}, {"name": "Tariff-Exposed Physical Goods GVC Exporter", "color": "#C2410C", "values": [100, 105, 96, 104, 109, 98, 101, 108]}, {"name": "Primary Commodity Exporter (Weather & Price Exposed)", "color": "#8B1E2D", "values": [100, 103, 84, 92, 97, 88, 91, 95], "dashed": true}]}, "digital_export_ladder_value": {"type": "line", "title": "Upgrading from scripted BPO into AI-augmented engineering and cloud GCCs protects export margins", "subtitle": "Illustrative Export Value-Added per Worker Index (Year 1 = 100) over a 10-year AI-adoption horizon.", "source": "Illustrative H Heuristics upgrading scenario contrasting AI-augmented KPO/GCC hubs against unadapted routine voice/data-entry BPO segments. Not official forecasts.", "yLabel": "Value-Added per Worker (Yr 1 = 100)", "yUnit": "", "labels": ["Yr 1", "Yr 2", "Yr 4", "Yr 6", "Yr 8", "Yr 10"], "series": [{"name": "AI-Augmented Engineering, Cloud Architecture & Knowledge GCCs", "color": "#9F1239", "values": [100, 110, 132, 158, 186, 218]}, {"name": "Hybrid Mid-Tier Digital Services (FinOps, Design, Analytics)", "color": "#0F4C5C", "values": [100, 105, 116, 128, 140, 152]}, {"name": "Unadapted Routine Voice / Data-Entry BPO (Automation Exposed)", "color": "#64748B", "values": [100, 98, 90, 80, 72, 65], "dashed": true}]}}</script>
-
 <script>
 
 (function(){
@@ -1292,9 +1291,7 @@ details .inner p:last-child { margin-bottom: 0; }
     const u = String(raw || '').trim();
     if (!u) return { short: '', caption: '' };
     if (u === '%' || /^percent(?:age)?$/i.test(u)) return { short: '%', caption: '' };
-    if (u === '
-</body>
-</html> || u === '€' || u === '£') return { short: u, caption: '' };
+    if (u === '$' || u === '€' || u === '£') return { short: u, caption: '' };
     if (u.length <= 3) return { short: u, caption: '' };
     const isPct = /^(?:%|percent)/i.test(u) && !/point/i.test(u);
     return { short: isPct ? '%' : '', caption: u };
@@ -1310,9 +1307,7 @@ details .inner p:last-child { margin-bottom: 0; }
       str = n.toLocaleString(undefined, {minimumFractionDigits: d, maximumFractionDigits: Math.max(d, 1)});
     }
     if (shortUnit === '%') return str + '%';
-    if (shortUnit === '
-</body>
-</html> || shortUnit === '€' || shortUnit === '£') return shortUnit + str;
+    if (shortUnit === '$' || shortUnit === '€' || shortUnit === '£') return shortUnit + str;
     return shortUnit ? str + ' ' + shortUnit : str;
   }
 
@@ -1320,11 +1315,7 @@ details .inner p:last-child { margin-bottom: 0; }
     const d = Number.isInteger(n) ? 0 : (Math.abs(n) < 10 ? 1 : 0);
     const str = n.toLocaleString(undefined, {minimumFractionDigits: d, maximumFractionDigits: Math.max(d, 1)});
     if (unit === '%') return str + '%';
-    if (unit === '
-</body>
-</html>) return '
-</body>
-</html> + str;
+    if (unit === '$') return '$' + str;
     return unit ? str + ' ' + unit : str;
   }
 
@@ -1346,7 +1337,14 @@ details .inner p:last-child { margin-bottom: 0; }
   }
 
   function renderChartCard(chart, activeScenario){
-    const mount = document.querySelector('.chart-mount[data-chart-id="'+chart.id+'"]');
+    let mount = document.querySelector('.chart-mount[data-chart-id="'+chart.id+'"]');
+    if (!mount) {
+      const cardEl = document.querySelector('.chart-card[data-chart-id="'+chart.id+'"], .chart-card[id="chart-'+chart.id+'"], .chart-card[id="'+chart.id+'"]');
+      if (cardEl) {
+        mount = cardEl.querySelector('.chart-mount, .chart-canvas');
+        if (mount) { mount.classList.add('chart-mount'); mount.setAttribute('data-chart-id', chart.id); }
+      }
+    }
     if (!mount) return;
     const palette = getPalette();
     const svgNS = 'http://www.w3.org/2000/svg';
@@ -1647,7 +1645,12 @@ details .inner p:last-child { margin-bottom: 0; }
 
     // Legend below SVG inside mount
     const card = mount.closest('.chart-card');
-    const legendEl = card ? card.querySelector('.chart-legend') : null;
+    let legendEl = card ? card.querySelector('.chart-legend') : null;
+    if (card && !legendEl && series.length > 1) {
+      legendEl = document.createElement('div');
+      legendEl.className = 'chart-legend';
+      mount.insertAdjacentElement('afterend', legendEl);
+    }
     if (legendEl){
       legendEl.innerHTML = series.map((s, si) => {
         const c = s.color || fallbackColors[si % fallbackColors.length];

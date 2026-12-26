@@ -1233,7 +1233,6 @@ details .inner p:last-child { margin-bottom: 0; }
 </footer>
 
 <script id="charts-data" type="application/json">{"ai_clinical_error_reduction": {"type": "bar", "title": "Real-world AI tools cut primary-care errors and radiology reading times in LMICs", "subtitle": "Documented percentage improvement (%) across live clinical copilot and AI-assisted diagnostic studies (2025–2026).", "source": "Compiled from Penda Health / OpenAI Nairobi study (July 2025, 39,849 visits: 16% fewer diagnostic errors, 13% fewer treatment errors) and BJRO review (March 2026: 31% faster CXR reading time, +26% thoracic abnormality detection).", "yLabel": "Documented improvement (%)", "yUnit": "%", "labels": ["CXR Reading Time Cut", "Abnormality Sensitivity Lift", "Diagnostic Error Reduction", "Treatment Error Reduction"], "series": [{"name": "Documented Empirical Gain (%)", "color": "#0F4C5C", "values": [31.0, 26.0, 16.0, 13.0]}]}, "cad_tb_diagnostic_benchmark": {"type": "bar", "title": "WHO-validated AI chest X-ray screening matches or exceeds radiologist benchmarks", "subtitle": "Pooled diagnostic sensitivity and specificity (%) for pulmonary tuberculosis screening in Indian NTEP / LMIC program data.", "source": "Compiled from Frontiers in Digital Health (2025) pooled HTA appraisal (qXR n=29,309: 90.2% sens / 68.2% spec; Genki n=1,332: 90.4% sens / 66.4% spec; radiologist comparator n=2,064: 88.7% sens / 49.6% spec).", "yLabel": "Diagnostic accuracy (%)", "yUnit": "%", "labels": ["qXR (AI CAD)", "Genki (Offline Edge AI)", "Human Radiologist Comparator"], "series": [{"name": "Pooled Sensitivity (%)", "color": "#0F4C5C", "values": [90.2, 90.4, 88.7]}, {"name": "Pooled Specificity (%)", "color": "#B57B2B", "values": [68.2, 66.4, 49.6]}]}, "heat_disease_surge_triage": {"type": "line", "title": "AI surveillance and clinical copilots prevent clinic collapse during heat-disease surges", "subtitle": "Illustrative District Clinic Overload & Unmet-Triage Index during compound heatwave + dengue surges (2025 = 100; lower is safer). Modeled H Heuristics scenario.", "source": "Illustrative H Heuristics scenario model informed by Lancet Countdown 2025 (+23% heat deaths, +49% dengue potential), WHO 11M workforce shortfall, and Penda Health / CAD throughput benchmarks. Not official forecasts.", "yLabel": "Clinic overload index (lower = safer)", "yUnit": "", "labels": ["2025", "2028", "2031", "2034", "2037", "2040"], "series": [{"name": "Unaugmented Legacy Clinics (Paper Surveillance)", "color": "#8B1E2D", "values": [100, 114, 128, 143, 158, 174], "dashed": true}, {"name": "Diagnostic AI Only (No Climate Early Warning)", "color": "#B57B2B", "values": [100, 104, 109, 114, 118, 122]}, {"name": "Full Stack (Climate AI Surveillance + Edge CAD + Copilot)", "color": "#0F4C5C", "values": [100, 91, 82, 74, 67, 61]}], "scenarios": {"legacy": {"label": "Legacy Clinics", "series": [{"name": "Unaugmented Legacy Clinics (Paper Surveillance)", "color": "#8B1E2D", "values": [100, 114, 128, 143, 158, 174], "dashed": true}]}, "ai_stack": {"label": "Full AI Health Stack", "series": [{"name": "Full Stack (Climate AI Surveillance + Edge CAD + Copilot)", "color": "#0F4C5C", "values": [100, 91, 82, 74, 67, 61]}]}}}, "health_capacity_expansion_paths": {"type": "line", "title": "Active AI deployment expands effective primary-care capacity despite workforce shortages", "subtitle": "Illustrative Effective Quality-Adjusted Health Capacity Index per 10,000 Population (2025 = 100) across 15 years. Modeled H Heuristics scenario.", "source": "Illustrative H Heuristics scenario model synthesizing WHO 11M 2030 workforce gap, Penda Health active-deployment error reductions, and WHO-validated edge CAD throughput. Not official forecasts.", "yLabel": "Effective health capacity index", "yUnit": "", "labels": ["2025", "2028", "2031", "2034", "2037", "2040"], "series": [{"name": "Workforce-Shortage Baseline (No AI)", "color": "#8B1E2D", "values": [100, 97, 94, 91, 88, 86], "dashed": true}, {"name": "Passive Software Rollout (Low Clinician Uptake)", "color": "#B57B2B", "values": [100, 105, 111, 116, 121, 126]}, {"name": "Active AI Deployment + Solar Edge Clinics + Coaching", "color": "#0F4C5C", "values": [100, 118, 140, 165, 192, 222]}], "scenarios": {"baseline": {"label": "Shortage Baseline", "series": [{"name": "Workforce-Shortage Baseline (No AI)", "color": "#8B1E2D", "values": [100, 97, 94, 91, 88, 86], "dashed": true}]}, "active_ai": {"label": "Active AI Capacity", "series": [{"name": "Active AI Deployment + Solar Edge Clinics + Coaching", "color": "#0F4C5C", "values": [100, 118, 140, 165, 192, 222]}]}}}}</script>
-
 <script>
 
 (function(){
@@ -1320,9 +1319,7 @@ details .inner p:last-child { margin-bottom: 0; }
     const u = String(raw || '').trim();
     if (!u) return { short: '', caption: '' };
     if (u === '%' || /^percent(?:age)?$/i.test(u)) return { short: '%', caption: '' };
-    if (u === '
-</body>
-</html> || u === '€' || u === '£') return { short: u, caption: '' };
+    if (u === '$' || u === '€' || u === '£') return { short: u, caption: '' };
     if (u.length <= 3) return { short: u, caption: '' };
     const isPct = /^(?:%|percent)/i.test(u) && !/point/i.test(u);
     return { short: isPct ? '%' : '', caption: u };
@@ -1338,9 +1335,7 @@ details .inner p:last-child { margin-bottom: 0; }
       str = n.toLocaleString(undefined, {minimumFractionDigits: d, maximumFractionDigits: Math.max(d, 1)});
     }
     if (shortUnit === '%') return str + '%';
-    if (shortUnit === '
-</body>
-</html> || shortUnit === '€' || shortUnit === '£') return shortUnit + str;
+    if (shortUnit === '$' || shortUnit === '€' || shortUnit === '£') return shortUnit + str;
     return shortUnit ? str + ' ' + shortUnit : str;
   }
 
@@ -1348,11 +1343,7 @@ details .inner p:last-child { margin-bottom: 0; }
     const d = Number.isInteger(n) ? 0 : (Math.abs(n) < 10 ? 1 : 0);
     const str = n.toLocaleString(undefined, {minimumFractionDigits: d, maximumFractionDigits: Math.max(d, 1)});
     if (unit === '%') return str + '%';
-    if (unit === '
-</body>
-</html>) return '
-</body>
-</html> + str;
+    if (unit === '$') return '$' + str;
     return unit ? str + ' ' + unit : str;
   }
 
@@ -1374,7 +1365,14 @@ details .inner p:last-child { margin-bottom: 0; }
   }
 
   function renderChartCard(chart, activeScenario){
-    const mount = document.querySelector('.chart-mount[data-chart-id="'+chart.id+'"]');
+    let mount = document.querySelector('.chart-mount[data-chart-id="'+chart.id+'"]');
+    if (!mount) {
+      const cardEl = document.querySelector('.chart-card[data-chart-id="'+chart.id+'"], .chart-card[id="chart-'+chart.id+'"], .chart-card[id="'+chart.id+'"]');
+      if (cardEl) {
+        mount = cardEl.querySelector('.chart-mount, .chart-canvas');
+        if (mount) { mount.classList.add('chart-mount'); mount.setAttribute('data-chart-id', chart.id); }
+      }
+    }
     if (!mount) return;
     const palette = getPalette();
     const svgNS = 'http://www.w3.org/2000/svg';
@@ -1675,7 +1673,12 @@ details .inner p:last-child { margin-bottom: 0; }
 
     // Legend below SVG inside mount
     const card = mount.closest('.chart-card');
-    const legendEl = card ? card.querySelector('.chart-legend') : null;
+    let legendEl = card ? card.querySelector('.chart-legend') : null;
+    if (card && !legendEl && series.length > 1) {
+      legendEl = document.createElement('div');
+      legendEl.className = 'chart-legend';
+      mount.insertAdjacentElement('afterend', legendEl);
+    }
     if (legendEl){
       legendEl.innerHTML = series.map((s, si) => {
         const c = s.color || fallbackColors[si % fallbackColors.length];

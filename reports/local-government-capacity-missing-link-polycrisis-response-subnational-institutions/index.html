@@ -1199,7 +1199,6 @@ details .inner p:last-child { margin-bottom: 0; }
 </footer>
 
 <script id="charts-data" type="application/json">{"subnational_finance_mismatch_2025": {"type": "bar", "title": "Subnational governments deliver ~90% of local climate action—yet receive under 10% of climate finance", "subtitle": "Key Subnational Finance, Creditworthiness, and External-Funding Benchmarks (% Share, Developing Economies vs. OECD).", "source": "World Bank Unlocking Subnational Finance (2025) & City Creditworthiness Initiative (4% intl / 20% local creditworthy among 500 largest EMDE cities); AuctusESG / CDP 2024 synthesis (<10% intl climate finance reaching subnational vs. ~90% delivery; 40% EMDE cities fully externally funded vs. 25% AE); OECD Subnational Finance (55% of public investment).", "yLabel": "Share (%)", "yUnit": "%", "labels": ["Local Share of Climate Delivery", "Intl Climate Finance to Local", "OECD Local Share of Public Capex", "EMDE Cities Creditworthy (Local)", "EMDE Cities Creditworthy (Intl)"], "series": [{"name": "Documented Share (%)", "color": "#1D4ED8", "values": [90, 9, 55, 20, 4]}]}, "local_capacity_delivery_dividend": {"type": "line", "title": "Performance-based local grants reach households far faster than slow, centralized vertical programs", "subtitle": "Illustrative Cumulative Share (%) of Approved Climate-Resilience Budget Converted Into Completed Household-Level Assets Over 24 Months.", "source": "Illustrative H Heuristics implementation-velocity model informed by UNCDF LoCAL performance-based grant results (320+ local governments, 1,686 interventions, $843M catalyzed) and World Bank subnational project-preparation findings. Not official forecasts.", "yLabel": "Budget Delivered to Households (%)", "yUnit": "%", "labels": ["Mo 0 (Approved)", "Mo 3", "Mo 6", "Mo 12", "Mo 18", "Mo 24"], "series": [{"name": "Centralized Top-Down Program (No Municipal Capacity Prep)", "color": "#9F1239", "values": [0, 6, 14, 30, 46, 62], "dashed": true}, {"name": "Performance-Based Local Grants + Pooled PPF (LoCAL Model)", "color": "#1D4ED8", "values": [0, 18, 38, 66, 84, 94]}]}}</script>
-
 <script>
 
 (function(){
@@ -1286,9 +1285,7 @@ details .inner p:last-child { margin-bottom: 0; }
     const u = String(raw || '').trim();
     if (!u) return { short: '', caption: '' };
     if (u === '%' || /^percent(?:age)?$/i.test(u)) return { short: '%', caption: '' };
-    if (u === '
-</body>
-</html> || u === '€' || u === '£') return { short: u, caption: '' };
+    if (u === '$' || u === '€' || u === '£') return { short: u, caption: '' };
     if (u.length <= 3) return { short: u, caption: '' };
     const isPct = /^(?:%|percent)/i.test(u) && !/point/i.test(u);
     return { short: isPct ? '%' : '', caption: u };
@@ -1304,9 +1301,7 @@ details .inner p:last-child { margin-bottom: 0; }
       str = n.toLocaleString(undefined, {minimumFractionDigits: d, maximumFractionDigits: Math.max(d, 1)});
     }
     if (shortUnit === '%') return str + '%';
-    if (shortUnit === '
-</body>
-</html> || shortUnit === '€' || shortUnit === '£') return shortUnit + str;
+    if (shortUnit === '$' || shortUnit === '€' || shortUnit === '£') return shortUnit + str;
     return shortUnit ? str + ' ' + shortUnit : str;
   }
 
@@ -1314,11 +1309,7 @@ details .inner p:last-child { margin-bottom: 0; }
     const d = Number.isInteger(n) ? 0 : (Math.abs(n) < 10 ? 1 : 0);
     const str = n.toLocaleString(undefined, {minimumFractionDigits: d, maximumFractionDigits: Math.max(d, 1)});
     if (unit === '%') return str + '%';
-    if (unit === '
-</body>
-</html>) return '
-</body>
-</html> + str;
+    if (unit === '$') return '$' + str;
     return unit ? str + ' ' + unit : str;
   }
 
@@ -1340,7 +1331,14 @@ details .inner p:last-child { margin-bottom: 0; }
   }
 
   function renderChartCard(chart, activeScenario){
-    const mount = document.querySelector('.chart-mount[data-chart-id="'+chart.id+'"]');
+    let mount = document.querySelector('.chart-mount[data-chart-id="'+chart.id+'"]');
+    if (!mount) {
+      const cardEl = document.querySelector('.chart-card[data-chart-id="'+chart.id+'"], .chart-card[id="chart-'+chart.id+'"], .chart-card[id="'+chart.id+'"]');
+      if (cardEl) {
+        mount = cardEl.querySelector('.chart-mount, .chart-canvas');
+        if (mount) { mount.classList.add('chart-mount'); mount.setAttribute('data-chart-id', chart.id); }
+      }
+    }
     if (!mount) return;
     const palette = getPalette();
     const svgNS = 'http://www.w3.org/2000/svg';
@@ -1641,7 +1639,12 @@ details .inner p:last-child { margin-bottom: 0; }
 
     // Legend below SVG inside mount
     const card = mount.closest('.chart-card');
-    const legendEl = card ? card.querySelector('.chart-legend') : null;
+    let legendEl = card ? card.querySelector('.chart-legend') : null;
+    if (card && !legendEl && series.length > 1) {
+      legendEl = document.createElement('div');
+      legendEl.className = 'chart-legend';
+      mount.insertAdjacentElement('afterend', legendEl);
+    }
     if (legendEl){
       legendEl.innerHTML = series.map((s, si) => {
         const c = s.color || fallbackColors[si % fallbackColors.length];

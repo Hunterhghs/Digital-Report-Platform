@@ -1202,7 +1202,6 @@ details .inner p:last-child { margin-bottom: 0; }
 </footer>
 
 <script id="charts-data" type="application/json">{"asp_scale_constraints_2025": {"type": "bar", "title": "Limited fiscal space (65%) and weak delivery systems (55%) top barriers to scaling cash transfers", "subtitle": "Share of Policymakers and Practitioners Citing Core Constraints to Scaling Social Assistance Programs (%, Multiple Responses Allowed).", "source": "World Bank (2025), Financing, Political Economy, and Delivery in Social Assistance (global survey of policymakers and practitioners: 65.0% limited fiscal space, 55.0% inadequate delivery capabilities, 35.2% political incentives, 34.0% skepticism toward cash transfers, 27.9% competing priorities with other sectors).", "yLabel": "Share Citing Constraint (%)", "yUnit": "%", "labels": ["Limited Fiscal Space", "Inadequate Delivery Capabilities", "Political Incentives", "Skepticism Toward Cash", "Competing Sector Priorities"], "series": [{"name": "Policymakers Citing Constraint (%)", "color": "#0F766E", "values": [65.0, 55.0, 35.2, 34.0, 27.9]}]}, "anticipatory_vs_late_relief_assets": {"type": "line", "title": "Anticipatory cash before shock peak preserves productive assets and avoids multi-year poverty traps", "subtitle": "Illustrative Vulnerable Household Productive Asset & Nutrition Index (Pre-Shock Baseline = 100) Across a 24-Month Shock Cycle.", "source": "Illustrative H Heuristics household-resilience model informed by WFP Anticipatory Action meta-analysis (2015–2024; 36% fewer full-day fasts in Bangladesh, 9/10 positive FCS, 9/12 lower rCSI), Kenya HSNP evaluations, and World Bank State of Social Protection 2025. Not official forecasts.", "yLabel": "Asset & Nutrition Index (Base = 100)", "yUnit": "", "labels": ["T-1 Mo (Forecast)", "T0 (Shock Peak)", "T+3 Mo", "T+6 Mo", "T+12 Mo", "T+24 Mo"], "series": [{"name": "No Safety Net / Late Humanitarian Relief (Distress Asset Sales)", "color": "#9F1239", "values": [100, 74, 62, 66, 72, 78], "dashed": true}, {"name": "Post-Shock Reactive Cash (Arrives 2–3 Months After Peak)", "color": "#B45309", "values": [100, 76, 80, 86, 91, 95]}, {"name": "Anticipatory + Shock-Responsive ASP (Triggered Pre-Peak)", "color": "#0F766E", "values": [100, 92, 95, 98, 102, 106]}]}}</script>
-
 <script>
 
 (function(){
@@ -1289,9 +1288,7 @@ details .inner p:last-child { margin-bottom: 0; }
     const u = String(raw || '').trim();
     if (!u) return { short: '', caption: '' };
     if (u === '%' || /^percent(?:age)?$/i.test(u)) return { short: '%', caption: '' };
-    if (u === '
-</body>
-</html> || u === '€' || u === '£') return { short: u, caption: '' };
+    if (u === '$' || u === '€' || u === '£') return { short: u, caption: '' };
     if (u.length <= 3) return { short: u, caption: '' };
     const isPct = /^(?:%|percent)/i.test(u) && !/point/i.test(u);
     return { short: isPct ? '%' : '', caption: u };
@@ -1307,9 +1304,7 @@ details .inner p:last-child { margin-bottom: 0; }
       str = n.toLocaleString(undefined, {minimumFractionDigits: d, maximumFractionDigits: Math.max(d, 1)});
     }
     if (shortUnit === '%') return str + '%';
-    if (shortUnit === '
-</body>
-</html> || shortUnit === '€' || shortUnit === '£') return shortUnit + str;
+    if (shortUnit === '$' || shortUnit === '€' || shortUnit === '£') return shortUnit + str;
     return shortUnit ? str + ' ' + shortUnit : str;
   }
 
@@ -1317,11 +1312,7 @@ details .inner p:last-child { margin-bottom: 0; }
     const d = Number.isInteger(n) ? 0 : (Math.abs(n) < 10 ? 1 : 0);
     const str = n.toLocaleString(undefined, {minimumFractionDigits: d, maximumFractionDigits: Math.max(d, 1)});
     if (unit === '%') return str + '%';
-    if (unit === '
-</body>
-</html>) return '
-</body>
-</html> + str;
+    if (unit === '$') return '$' + str;
     return unit ? str + ' ' + unit : str;
   }
 
@@ -1343,7 +1334,14 @@ details .inner p:last-child { margin-bottom: 0; }
   }
 
   function renderChartCard(chart, activeScenario){
-    const mount = document.querySelector('.chart-mount[data-chart-id="'+chart.id+'"]');
+    let mount = document.querySelector('.chart-mount[data-chart-id="'+chart.id+'"]');
+    if (!mount) {
+      const cardEl = document.querySelector('.chart-card[data-chart-id="'+chart.id+'"], .chart-card[id="chart-'+chart.id+'"], .chart-card[id="'+chart.id+'"]');
+      if (cardEl) {
+        mount = cardEl.querySelector('.chart-mount, .chart-canvas');
+        if (mount) { mount.classList.add('chart-mount'); mount.setAttribute('data-chart-id', chart.id); }
+      }
+    }
     if (!mount) return;
     const palette = getPalette();
     const svgNS = 'http://www.w3.org/2000/svg';
@@ -1644,7 +1642,12 @@ details .inner p:last-child { margin-bottom: 0; }
 
     // Legend below SVG inside mount
     const card = mount.closest('.chart-card');
-    const legendEl = card ? card.querySelector('.chart-legend') : null;
+    let legendEl = card ? card.querySelector('.chart-legend') : null;
+    if (card && !legendEl && series.length > 1) {
+      legendEl = document.createElement('div');
+      legendEl.className = 'chart-legend';
+      mount.insertAdjacentElement('afterend', legendEl);
+    }
     if (legendEl){
       legendEl.innerHTML = series.map((s, si) => {
         const c = s.color || fallbackColors[si % fallbackColors.length];

@@ -1230,7 +1230,6 @@ details .inner p:last-child { margin-bottom: 0; }
 </footer>
 
 <script id="charts-data" type="application/json">{"risk_layering_speed_cost": {"type": "bar", "title": "Speed of sovereign liquidity mobilization after a major shock", "subtitle": "Illustrative median days from disaster onset to treasury cash availability. Modeled H Heuristics benchmark.", "source": "CCRIF SPC (≤14-day parametric payout track record), World Bank Cat DDO & CRDC operational benchmarks, and illustrative H Heuristics ex-post relief timelines.", "yLabel": "Days to treasury cash", "yUnit": "d", "labels": ["Parametric Pool (CCRIF)", "World Bank Cat DDO", "CRDC Debt Pause", "Emergency Eurobond / Loan", "Bilateral Donor Appeal"], "series": [{"name": "Median Mobilization Latency (Days)", "color": "#0F4C5C", "values": [12, 18, 25, 65, 160]}]}, "post_shock_financing_cost_stack": {"type": "stacked_bar", "title": "Effective fiscal cost per $100 of post-disaster liquidity mobilized", "subtitle": "Illustrative all-in fiscal cost & capex-disruption penalty ($ per $100 mobilized). Modeled H Heuristics scenario.", "source": "Illustrative H Heuristics scenario model informed by UNCTAD World of Debt (2026), World Bank DRFI, and CCRIF risk-layering analyses. Not official statistics.", "yLabel": "All-in fiscal cost ($)", "yUnit": "$", "labels": ["Ex-Post Capex Raid", "Crisis Commercial Debt", "CRDC + Cat DDO Only", "Full 3-Tier Risk Layering"], "series": [{"name": "Direct Interest / Premium Cost", "color": "#0F4C5C", "values": [4, 34, 15, 11]}, {"name": "Macro / FX & Rollover Penalty", "color": "#B57B2B", "values": [12, 24, 10, 4]}, {"name": "Halted Development Capex Loss", "color": "#8B1E2D", "values": [42, 14, 7, 3]}]}, "budget_protection_pathways": {"type": "line", "title": "Pre-arranged risk layering preserves multi-year development capex", "subtitle": "Cumulative realized public health, education & clean-infrastructure capex index (2025 = 100). Modeled H Heuristics scenario.", "source": "Illustrative H Heuristics scenario model informed by UNCTAD (2026), World Bank Cat DDO, and CCRIF disaster-risk financing evidence. Not official statistics.", "yLabel": "Realized capex index", "yUnit": "", "labels": ["2025", "2030", "2035", "2040", "2045", "2050"], "series": [{"name": "Ex-Post Budget Raids & Crisis Borrowing", "color": "#8B1E2D", "values": [100, 94, 87, 80, 73, 66], "dashed": true}, {"name": "CRDCs + Contingent Credit Only", "color": "#B57B2B", "values": [100, 103, 106, 109, 111, 113]}, {"name": "Full Risk Layering + Physical Adaptation", "color": "#0F4C5C", "values": [100, 110, 122, 136, 152, 170]}], "scenarios": {"expost": {"label": "Ex-Post Budget Raids", "series": [{"name": "Ex-Post Budget Raids & Crisis Borrowing", "color": "#8B1E2D", "values": [100, 94, 87, 80, 73, 66], "dashed": true}]}, "layered": {"label": "Full Risk Layering", "series": [{"name": "Full Risk Layering + Physical Adaptation", "color": "#0F4C5C", "values": [100, 110, 122, 136, 152, 170]}]}}}, "sovereign_fiscal_space_returns": {"type": "line", "title": "Risk layering + adaptation slows the climate-debt ratchet", "subtitle": "Sovereign net fiscal-space resilience index (2025 = 100) under recurring compound shocks. Modeled H Heuristics scenario.", "source": "Illustrative H Heuristics scenario model informed by UNCTAD World of Debt (2026), IMF–World Bank DSA frameworks, and CCRIF/Cat DDO evidence. Not official statistics.", "yLabel": "Fiscal-space index", "yUnit": "", "labels": ["2025", "2030", "2035", "2040", "2045", "2050"], "series": [{"name": "Uninsured Climate-Debt Ratchet", "color": "#8B1E2D", "values": [100, 93, 85, 76, 68, 60], "dashed": true}, {"name": "Financial Instruments Without Adaptation", "color": "#B57B2B", "values": [100, 102, 103, 102, 100, 98]}, {"name": "Integrated Risk Layering + Adaptation + DPI", "color": "#0F4C5C", "values": [100, 112, 127, 144, 164, 188]}], "scenarios": {"ratchet": {"label": "Climate-Debt Ratchet", "series": [{"name": "Uninsured Climate-Debt Ratchet", "color": "#8B1E2D", "values": [100, 93, 85, 76, 68, 60], "dashed": true}]}, "integrated": {"label": "Layered + Adaptation", "series": [{"name": "Integrated Risk Layering + Adaptation + DPI", "color": "#0F4C5C", "values": [100, 112, 127, 144, 164, 188]}]}}}}</script>
-
 <script>
 
 (function(){
@@ -1317,9 +1316,7 @@ details .inner p:last-child { margin-bottom: 0; }
     const u = String(raw || '').trim();
     if (!u) return { short: '', caption: '' };
     if (u === '%' || /^percent(?:age)?$/i.test(u)) return { short: '%', caption: '' };
-    if (u === '
-</body>
-</html> || u === '€' || u === '£') return { short: u, caption: '' };
+    if (u === '$' || u === '€' || u === '£') return { short: u, caption: '' };
     if (u.length <= 3) return { short: u, caption: '' };
     const isPct = /^(?:%|percent)/i.test(u) && !/point/i.test(u);
     return { short: isPct ? '%' : '', caption: u };
@@ -1335,9 +1332,7 @@ details .inner p:last-child { margin-bottom: 0; }
       str = n.toLocaleString(undefined, {minimumFractionDigits: d, maximumFractionDigits: Math.max(d, 1)});
     }
     if (shortUnit === '%') return str + '%';
-    if (shortUnit === '
-</body>
-</html> || shortUnit === '€' || shortUnit === '£') return shortUnit + str;
+    if (shortUnit === '$' || shortUnit === '€' || shortUnit === '£') return shortUnit + str;
     return shortUnit ? str + ' ' + shortUnit : str;
   }
 
@@ -1345,11 +1340,7 @@ details .inner p:last-child { margin-bottom: 0; }
     const d = Number.isInteger(n) ? 0 : (Math.abs(n) < 10 ? 1 : 0);
     const str = n.toLocaleString(undefined, {minimumFractionDigits: d, maximumFractionDigits: Math.max(d, 1)});
     if (unit === '%') return str + '%';
-    if (unit === '
-</body>
-</html>) return '
-</body>
-</html> + str;
+    if (unit === '$') return '$' + str;
     return unit ? str + ' ' + unit : str;
   }
 
@@ -1371,7 +1362,14 @@ details .inner p:last-child { margin-bottom: 0; }
   }
 
   function renderChartCard(chart, activeScenario){
-    const mount = document.querySelector('.chart-mount[data-chart-id="'+chart.id+'"]');
+    let mount = document.querySelector('.chart-mount[data-chart-id="'+chart.id+'"]');
+    if (!mount) {
+      const cardEl = document.querySelector('.chart-card[data-chart-id="'+chart.id+'"], .chart-card[id="chart-'+chart.id+'"], .chart-card[id="'+chart.id+'"]');
+      if (cardEl) {
+        mount = cardEl.querySelector('.chart-mount, .chart-canvas');
+        if (mount) { mount.classList.add('chart-mount'); mount.setAttribute('data-chart-id', chart.id); }
+      }
+    }
     if (!mount) return;
     const palette = getPalette();
     const svgNS = 'http://www.w3.org/2000/svg';
@@ -1672,7 +1670,12 @@ details .inner p:last-child { margin-bottom: 0; }
 
     // Legend below SVG inside mount
     const card = mount.closest('.chart-card');
-    const legendEl = card ? card.querySelector('.chart-legend') : null;
+    let legendEl = card ? card.querySelector('.chart-legend') : null;
+    if (card && !legendEl && series.length > 1) {
+      legendEl = document.createElement('div');
+      legendEl.className = 'chart-legend';
+      mount.insertAdjacentElement('afterend', legendEl);
+    }
     if (legendEl){
       legendEl.innerHTML = series.map((s, si) => {
         const c = s.color || fallbackColors[si % fallbackColors.length];

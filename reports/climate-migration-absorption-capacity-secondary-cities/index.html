@@ -1209,7 +1209,6 @@ details .inner p:last-child { margin-bottom: 0; }
 </footer>
 
 <script id="charts-data" type="application/json">{"groundswell_regional_climate_migrants": {"type": "bar", "title": "Sub-Saharan Africa, East Asia, and South Asia account for 81% of projected 2050 internal climate migrants", "subtitle": "World Bank Groundswell upper-bound projections of internal climate migrants by 2050 across six developing regions (millions).", "source": "Compiled from World Bank Groundswell 2.0 (216M total across six regions): Sub-Saharan Africa 86M, East Asia & Pacific 49M, South Asia 40M, North Africa 19M, Latin America 17M, Eastern Europe & Central Asia 5M.", "yLabel": "Internal Climate Migrants (Millions)", "yUnit": "M", "labels": ["Sub-Saharan Africa", "East Asia & Pacific", "South Asia", "North Africa", "Latin America", "E. Europe & C. Asia"], "series": [{"name": "Projected 2050 Internal Climate Migrants (M)", "color": "#7C3AED", "values": [86, 49, 40, 19, 17, 5]}]}, "informal_settlement_concentration_2024": {"type": "bar", "title": "Global informal-settlement populations climbed to 1.16 billion in 2024—85% in Asia and Africa", "subtitle": "Empirical urban population living in informal settlements and slum conditions (millions, UN-Habitat World Cities Report 2026).", "source": "Compiled from UN-Habitat World Cities Report 2026 (Chapter 5, May 2026): Global 2000 (895M), Global 2024 (1,160M), Eastern & South-Eastern Asia (370M), Central & Southern Asia (340M), Sub-Saharan Africa (254M), Rest of World (196M).", "yLabel": "Informal Settlement Population (Millions)", "yUnit": "M", "labels": ["Global (2024)", "Global (2000)", "E. & SE Asia", "C. & S. Asia", "Sub-Saharan Africa", "Rest of World"], "series": [{"name": "Population in Informal Settlements (M)", "color": "#0F4C5C", "values": [1160, 895, 370, 340, 254, 196]}]}, "migration_scale_mitigation_paths": {"type": "line", "title": "Concerted emissions cuts and inclusive urban development can slash internal climate migration by up to 80%", "subtitle": "Illustrative cumulative internal climate migration pathways across six developing regions (millions, 2025–2050) anchored to World Bank Groundswell endpoints.", "source": "Anchored to World Bank Groundswell benchmarks (216M pessimistic reference by 2050; up to 80% reduction under climate-friendly + inclusive development). Interim trajectory points are illustrative H Heuristics paths.", "yLabel": "Internal Climate Migrants (Millions)", "yUnit": "M", "labels": ["2025", "2030", "2035", "2040", "2045", "2050"], "series": [{"name": "Pessimistic Reference (High Emissions / Unequal Development → 216M)", "color": "#8B1E2D", "values": [24, 52, 88, 128, 172, 216], "dashed": true}, {"name": "Moderate Action (Partial Adaptation & Urban Upgrades)", "color": "#C2410C", "values": [22, 41, 64, 88, 110, 128]}, {"name": "Climate-Friendly + Inclusive Development (-80% → ~44M)", "color": "#0F766E", "values": [20, 28, 34, 38, 42, 44]}]}, "secondary_city_fiscal_absorption": {"type": "line", "title": "Proactive land servicing and municipal finance turn inflows into rising per-capita urban output", "subtitle": "Illustrative Secondary-City Per-Capita Productivity & Service-Coverage Index (Year 1 = 100) under rapid climate in-migration.", "source": "Illustrative H Heuristics urban-absorption scenario informed by UN-Habitat World Cities Report 2026 and World Bank secondary-city infrastructure economics. Not official forecasts.", "yLabel": "Urban Absorption & Output Index (Yr 1 = 100)", "yUnit": "", "labels": ["Yr 1", "Yr 2", "Yr 4", "Yr 6", "Yr 8", "Yr 10"], "series": [{"name": "Proactive Receiving City (Serviced Land + Portable DPI + Pooled Credit)", "color": "#7C3AED", "values": [100, 105, 117, 130, 144, 158]}, {"name": "Reactive / Eviction-Led City (Unserviced Sprawl & Fiscal Strain)", "color": "#8B1E2D", "values": [100, 97, 92, 89, 88, 87], "dashed": true}]}}</script>
-
 <script>
 
 (function(){
@@ -1296,9 +1295,7 @@ details .inner p:last-child { margin-bottom: 0; }
     const u = String(raw || '').trim();
     if (!u) return { short: '', caption: '' };
     if (u === '%' || /^percent(?:age)?$/i.test(u)) return { short: '%', caption: '' };
-    if (u === '
-</body>
-</html> || u === '€' || u === '£') return { short: u, caption: '' };
+    if (u === '$' || u === '€' || u === '£') return { short: u, caption: '' };
     if (u.length <= 3) return { short: u, caption: '' };
     const isPct = /^(?:%|percent)/i.test(u) && !/point/i.test(u);
     return { short: isPct ? '%' : '', caption: u };
@@ -1314,9 +1311,7 @@ details .inner p:last-child { margin-bottom: 0; }
       str = n.toLocaleString(undefined, {minimumFractionDigits: d, maximumFractionDigits: Math.max(d, 1)});
     }
     if (shortUnit === '%') return str + '%';
-    if (shortUnit === '
-</body>
-</html> || shortUnit === '€' || shortUnit === '£') return shortUnit + str;
+    if (shortUnit === '$' || shortUnit === '€' || shortUnit === '£') return shortUnit + str;
     return shortUnit ? str + ' ' + shortUnit : str;
   }
 
@@ -1324,11 +1319,7 @@ details .inner p:last-child { margin-bottom: 0; }
     const d = Number.isInteger(n) ? 0 : (Math.abs(n) < 10 ? 1 : 0);
     const str = n.toLocaleString(undefined, {minimumFractionDigits: d, maximumFractionDigits: Math.max(d, 1)});
     if (unit === '%') return str + '%';
-    if (unit === '
-</body>
-</html>) return '
-</body>
-</html> + str;
+    if (unit === '$') return '$' + str;
     return unit ? str + ' ' + unit : str;
   }
 
@@ -1350,7 +1341,14 @@ details .inner p:last-child { margin-bottom: 0; }
   }
 
   function renderChartCard(chart, activeScenario){
-    const mount = document.querySelector('.chart-mount[data-chart-id="'+chart.id+'"]');
+    let mount = document.querySelector('.chart-mount[data-chart-id="'+chart.id+'"]');
+    if (!mount) {
+      const cardEl = document.querySelector('.chart-card[data-chart-id="'+chart.id+'"], .chart-card[id="chart-'+chart.id+'"], .chart-card[id="'+chart.id+'"]');
+      if (cardEl) {
+        mount = cardEl.querySelector('.chart-mount, .chart-canvas');
+        if (mount) { mount.classList.add('chart-mount'); mount.setAttribute('data-chart-id', chart.id); }
+      }
+    }
     if (!mount) return;
     const palette = getPalette();
     const svgNS = 'http://www.w3.org/2000/svg';
@@ -1651,7 +1649,12 @@ details .inner p:last-child { margin-bottom: 0; }
 
     // Legend below SVG inside mount
     const card = mount.closest('.chart-card');
-    const legendEl = card ? card.querySelector('.chart-legend') : null;
+    let legendEl = card ? card.querySelector('.chart-legend') : null;
+    if (card && !legendEl && series.length > 1) {
+      legendEl = document.createElement('div');
+      legendEl.className = 'chart-legend';
+      mount.insertAdjacentElement('afterend', legendEl);
+    }
     if (legendEl){
       legendEl.innerHTML = series.map((s, si) => {
         const c = s.color || fallbackColors[si % fallbackColors.length];

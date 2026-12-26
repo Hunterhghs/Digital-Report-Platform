@@ -1222,7 +1222,6 @@ details .inner p:last-child { margin-bottom: 0; }
 </footer>
 
 <script id="charts-data" type="application/json">[{"id": "fig-learning-poverty-trajectory", "type": "bar", "title": "Learning poverty in developing economies jumped to 70% after shocks, peaking at 86% in Africa", "subtitle": "Share of 10-Year-Olds Unable to Read a Simple Text With Comprehension (%; World Bank State of Global Learning Poverty).", "source": "Source: World Bank, UNESCO & UNICEF, The State of Global Learning Poverty (2022/2023 Update): LMIC average 61% (2000), 53% (2015), 57% (2019), 70% (post-COVID simulation); Sub-Saharan Africa 86% pre-pandemic baseline.", "yUnit": "%", "labels": ["LMICs (2000)", "LMICs (2015)", "LMICs (2019)", "LMICs (Post-Shock)", "Sub-Saharan Africa"], "series": [{"name": "Learning Poverty Rate (%)", "color": "#8B1E2D", "values": [61, 53, 57, 70, 86], "barColors": ["#64748B", "#0F766E", "#B45309", "#8B1E2D", "#881337"]}]}, {"id": "fig-edtech-effect-sizes", "type": "bar", "title": "Personalized AI, adaptive software, and $12 phone tutoring all deliver ~0.3σ learning gains", "subtitle": "Experimental Learning Effect Sizes Across Developing-Country EdTech Modalities (Standard Deviations, σ; J-PAL & World Bank RCTs).", "source": "Source: Muralidharan, Singh & Ganimian / J-PAL (Mindspark India 4.5-mo RCT: +0.37σ math, +0.23σ Hindi; grade-level CAL range 0.10–0.20σ [midpoint 0.15σ]; hardware-only ~0.0σ); Angrist et al. / J-PAL (ConnectEd 5-country replication: +0.30–0.35σ [midpoint 0.33σ] at $12/child); De Simone et al. / World Bank (Nigeria Edo State AI Tutor RCT 2025/2026: +0.31σ overall).", "yUnit": "σ", "labels": ["Mindspark Math", "ConnectEd Phone", "Nigeria AI Tutor", "Mindspark Hindi", "Grade-Level CAL", "Hardware Only"], "series": [{"name": "Learning Gain (Standard Deviations, σ)", "color": "#5B21B6", "values": [0.37, 0.33, 0.31, 0.23, 0.15, 0.0], "barColors": ["#0F766E", "#155E75", "#5B21B6", "#047857", "#9A3412", "#64748B"]}]}]</script>
-
 <script>
 
 (function(){
@@ -1309,9 +1308,7 @@ details .inner p:last-child { margin-bottom: 0; }
     const u = String(raw || '').trim();
     if (!u) return { short: '', caption: '' };
     if (u === '%' || /^percent(?:age)?$/i.test(u)) return { short: '%', caption: '' };
-    if (u === '
-</body>
-</html> || u === '€' || u === '£') return { short: u, caption: '' };
+    if (u === '$' || u === '€' || u === '£') return { short: u, caption: '' };
     if (u.length <= 3) return { short: u, caption: '' };
     const isPct = /^(?:%|percent)/i.test(u) && !/point/i.test(u);
     return { short: isPct ? '%' : '', caption: u };
@@ -1327,9 +1324,7 @@ details .inner p:last-child { margin-bottom: 0; }
       str = n.toLocaleString(undefined, {minimumFractionDigits: d, maximumFractionDigits: Math.max(d, 1)});
     }
     if (shortUnit === '%') return str + '%';
-    if (shortUnit === '
-</body>
-</html> || shortUnit === '€' || shortUnit === '£') return shortUnit + str;
+    if (shortUnit === '$' || shortUnit === '€' || shortUnit === '£') return shortUnit + str;
     return shortUnit ? str + ' ' + shortUnit : str;
   }
 
@@ -1337,11 +1332,7 @@ details .inner p:last-child { margin-bottom: 0; }
     const d = Number.isInteger(n) ? 0 : (Math.abs(n) < 10 ? 1 : 0);
     const str = n.toLocaleString(undefined, {minimumFractionDigits: d, maximumFractionDigits: Math.max(d, 1)});
     if (unit === '%') return str + '%';
-    if (unit === '
-</body>
-</html>) return '
-</body>
-</html> + str;
+    if (unit === '$') return '$' + str;
     return unit ? str + ' ' + unit : str;
   }
 
@@ -1363,7 +1354,14 @@ details .inner p:last-child { margin-bottom: 0; }
   }
 
   function renderChartCard(chart, activeScenario){
-    const mount = document.querySelector('.chart-mount[data-chart-id="'+chart.id+'"]');
+    let mount = document.querySelector('.chart-mount[data-chart-id="'+chart.id+'"]');
+    if (!mount) {
+      const cardEl = document.querySelector('.chart-card[data-chart-id="'+chart.id+'"], .chart-card[id="chart-'+chart.id+'"], .chart-card[id="'+chart.id+'"]');
+      if (cardEl) {
+        mount = cardEl.querySelector('.chart-mount, .chart-canvas');
+        if (mount) { mount.classList.add('chart-mount'); mount.setAttribute('data-chart-id', chart.id); }
+      }
+    }
     if (!mount) return;
     const palette = getPalette();
     const svgNS = 'http://www.w3.org/2000/svg';
@@ -1664,7 +1662,12 @@ details .inner p:last-child { margin-bottom: 0; }
 
     // Legend below SVG inside mount
     const card = mount.closest('.chart-card');
-    const legendEl = card ? card.querySelector('.chart-legend') : null;
+    let legendEl = card ? card.querySelector('.chart-legend') : null;
+    if (card && !legendEl && series.length > 1) {
+      legendEl = document.createElement('div');
+      legendEl.className = 'chart-legend';
+      mount.insertAdjacentElement('afterend', legendEl);
+    }
     if (legendEl){
       legendEl.innerHTML = series.map((s, si) => {
         const c = s.color || fallbackColors[si % fallbackColors.length];

@@ -1281,7 +1281,6 @@ details .inner p:last-child { margin-bottom: 0; }
 </footer>
 
 <script id="charts-data" type="application/json">{"convergence_pathways": {"type": "line", "title": "Clean convergence narrows the per-capita gap by 2050", "subtitle": "GDP per capita index (2025 = 100); illustrative H Heuristics scenario model", "source": "Illustrative H Heuristics scenario model; structural concepts aligned with IEA, IRENA, and World Bank benchmarks.", "xLabel": "Year", "yLabel": "GDP per capita index", "yUnit": "", "labels": ["2025", "2028", "2031", "2035", "2040", "2045", "2050"], "series": [{"name": "Baseline fossil trajectory", "color": "#8B1E2D", "values": [100, 108, 117, 128, 142, 157, 173], "dashed": true}, {"name": "Accelerated clean leapfrog", "color": "#0F4C5C", "values": [100, 112, 129, 152, 185, 224, 271]}, {"name": "Frontier convergence ceiling", "color": "#B57B2B", "values": [100, 110, 122, 137, 156, 178, 203], "dashed": true}, {"name": "Stalled transition", "color": "#64748B", "values": [100, 103, 105, 107, 109, 111, 113], "dashed": true}], "scenarios": {"baseline": {"label": "Baseline fossil trajectory", "series": [{"name": "Baseline fossil trajectory", "color": "#8B1E2D", "values": [100, 108, 117, 128, 142, 157, 173], "dashed": true}]}, "accelerated": {"label": "Accelerated clean leapfrog", "series": [{"name": "Accelerated clean leapfrog", "color": "#0F4C5C", "values": [100, 112, 129, 152, 185, 224, 271]}]}}}, "capital_stack": {"type": "stacked_bar", "title": "Blended capital stacks compress the effective cost of capital", "subtitle": "Effective real WACC components (%); illustrative H Heuristics scenario model", "source": "Illustrative H Heuristics scenario model; structural concepts aligned with IEA, IRENA, and World Bank benchmarks.", "xLabel": "Financing structure", "yLabel": "Effective real WACC", "yUnit": "%", "labels": ["Conventional Debt", "MDB Guarantee Only", "Blended First-Loss", "Full Leapfrog Stack"], "series": [{"name": "Base risk-free + country spread", "color": "#0F4C5C", "values": [6.5, 6.2, 5.4, 4.3]}, {"name": "FX & political risk premium", "color": "#B57B2B", "values": [3.5, 2.7, 1.9, 1.1]}, {"name": "Commercial equity / liquidity premium", "color": "#8B1E2D", "values": [2.5, 2.0, 1.5, 1.1]}]}, "energy_tier_impact": {"type": "bar", "title": "Higher energy tiers unlock disproportionate local value", "subtitle": "Indexed local-value-added multiplier and household time-dividend index (baseline = 1.0); illustrative H Heuristics scenario model", "source": "Illustrative H Heuristics scenario model; structural concepts aligned with IEA, IRENA, and World Bank benchmarks.", "xLabel": "Energy access tier", "yLabel": "Index value", "yUnit": "", "labels": ["Tier 1: Basic Lighting", "Tier 2: Charging + Fan", "Tier 3: Productive Appliances", "Tier 4-5: Reliable e-Cooking + Cold Chain"], "series": [{"name": "Local value-added multiplier", "color": "#0F4C5C", "values": [1.0, 1.6, 2.4, 3.8]}, {"name": "Household time-dividend index", "color": "#B57B2B", "values": [1.0, 1.4, 2.1, 3.2]}]}, "diffusion_scurve": {"type": "line", "title": "Clean technology adoption follows an S-curve leapfrog path", "subtitle": "Adoption share of households and firms (%); illustrative H Heuristics scenario model", "source": "Illustrative H Heuristics scenario model; structural concepts aligned with IEA, IRENA, and World Bank benchmarks.", "xLabel": "Year", "yLabel": "Adoption share", "yUnit": "%", "labels": ["2025", "2028", "2031", "2035", "2040", "2045", "2050"], "series": [{"name": "Distributed solar + storage", "color": "#0F4C5C", "values": [8, 18, 34, 52, 71, 84, 91]}, {"name": "Electric cooking appliances", "color": "#B57B2B", "values": [3, 9, 21, 38, 59, 76, 88]}, {"name": "Productive-use equipment", "color": "#8B1E2D", "values": [5, 12, 25, 41, 60, 74, 83], "dashed": true}, {"name": "Grid extension baseline", "color": "#64748B", "values": [12, 19, 26, 33, 41, 48, 55], "dashed": true}], "scenarios": {"baseline": {"label": "Grid extension baseline", "series": [{"name": "Grid extension baseline", "color": "#64748B", "values": [12, 19, 26, 33, 41, 48, 55], "dashed": true}]}, "accelerated": {"label": "Distributed solar + storage", "series": [{"name": "Distributed solar + storage", "color": "#0F4C5C", "values": [8, 18, 34, 52, 71, 84, 91]}]}}}}</script>
-
 <script>
 
 (function(){
@@ -1368,9 +1367,7 @@ details .inner p:last-child { margin-bottom: 0; }
     const u = String(raw || '').trim();
     if (!u) return { short: '', caption: '' };
     if (u === '%' || /^percent(?:age)?$/i.test(u)) return { short: '%', caption: '' };
-    if (u === '
-</body>
-</html> || u === '€' || u === '£') return { short: u, caption: '' };
+    if (u === '$' || u === '€' || u === '£') return { short: u, caption: '' };
     if (u.length <= 3) return { short: u, caption: '' };
     const isPct = /^(?:%|percent)/i.test(u) && !/point/i.test(u);
     return { short: isPct ? '%' : '', caption: u };
@@ -1386,9 +1383,7 @@ details .inner p:last-child { margin-bottom: 0; }
       str = n.toLocaleString(undefined, {minimumFractionDigits: d, maximumFractionDigits: Math.max(d, 1)});
     }
     if (shortUnit === '%') return str + '%';
-    if (shortUnit === '
-</body>
-</html> || shortUnit === '€' || shortUnit === '£') return shortUnit + str;
+    if (shortUnit === '$' || shortUnit === '€' || shortUnit === '£') return shortUnit + str;
     return shortUnit ? str + ' ' + shortUnit : str;
   }
 
@@ -1396,11 +1391,7 @@ details .inner p:last-child { margin-bottom: 0; }
     const d = Number.isInteger(n) ? 0 : (Math.abs(n) < 10 ? 1 : 0);
     const str = n.toLocaleString(undefined, {minimumFractionDigits: d, maximumFractionDigits: Math.max(d, 1)});
     if (unit === '%') return str + '%';
-    if (unit === '
-</body>
-</html>) return '
-</body>
-</html> + str;
+    if (unit === '$') return '$' + str;
     return unit ? str + ' ' + unit : str;
   }
 
@@ -1422,7 +1413,14 @@ details .inner p:last-child { margin-bottom: 0; }
   }
 
   function renderChartCard(chart, activeScenario){
-    const mount = document.querySelector('.chart-mount[data-chart-id="'+chart.id+'"]');
+    let mount = document.querySelector('.chart-mount[data-chart-id="'+chart.id+'"]');
+    if (!mount) {
+      const cardEl = document.querySelector('.chart-card[data-chart-id="'+chart.id+'"], .chart-card[id="chart-'+chart.id+'"], .chart-card[id="'+chart.id+'"]');
+      if (cardEl) {
+        mount = cardEl.querySelector('.chart-mount, .chart-canvas');
+        if (mount) { mount.classList.add('chart-mount'); mount.setAttribute('data-chart-id', chart.id); }
+      }
+    }
     if (!mount) return;
     const palette = getPalette();
     const svgNS = 'http://www.w3.org/2000/svg';
@@ -1723,7 +1721,12 @@ details .inner p:last-child { margin-bottom: 0; }
 
     // Legend below SVG inside mount
     const card = mount.closest('.chart-card');
-    const legendEl = card ? card.querySelector('.chart-legend') : null;
+    let legendEl = card ? card.querySelector('.chart-legend') : null;
+    if (card && !legendEl && series.length > 1) {
+      legendEl = document.createElement('div');
+      legendEl.className = 'chart-legend';
+      mount.insertAdjacentElement('afterend', legendEl);
+    }
     if (legendEl){
       legendEl.innerHTML = series.map((s, si) => {
         const c = s.color || fallbackColors[si % fallbackColors.length];

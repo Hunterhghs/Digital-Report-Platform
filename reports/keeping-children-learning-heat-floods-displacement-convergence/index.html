@@ -1230,7 +1230,6 @@ details .inner p:last-child { margin-bottom: 0; }
 </footer>
 
 <script id="charts-data" type="application/json">{"climate_instruction_days_lost": {"type": "bar", "title": "Annual instructional days lost to climate disruptions by income tier", "subtitle": "Empirical closure benchmarks (World Bank) + illustrative uncooled heat-equivalent days lost. Modeled H Heuristics view.", "source": "World Bank Choosing Our Future (2024) for direct closure days (18 vs. 2.4 days/yr); illustrative H Heuristics model for heat-equivalent cognitive loss informed by Park et al. (AEJ).", "yLabel": "Effective days lost / yr", "yUnit": "d", "labels": ["High-Income Economies", "Upper-Middle-Income", "Lower-Middle-Income", "Low-Income Countries"], "series": [{"name": "Direct Climate Closure Days (World Bank)", "color": "#8B1E2D", "values": [2.4, 7.5, 13.0, 18.0]}, {"name": "Uncooled Heat-Equivalent Learning Loss (Modeled)", "color": "#B57B2B", "values": [1.5, 6.0, 11.5, 16.0]}]}, "school_resilience_cost_stack": {"type": "stacked_bar", "title": "10-year public & lifetime economic cost per student by resilience strategy", "subtitle": "Illustrative present-value cost & earnings-loss index ($ per student). Modeled H Heuristics scenario.", "source": "Illustrative H Heuristics scenario model informed by World Bank, UNICEF, and Park et al. (AEJ) learning-loss literature. Not official statistics.", "yLabel": "Cost & loss index ($)", "yUnit": "$", "labels": ["Unadapted Status Quo", "Post-Disaster Rebuild Only", "Passive Cool + Flood Retrofit", "Full Continuity Stack"], "series": [{"name": "Upfront Adaptation / Stack Capex", "color": "#0F4C5C", "values": [0, 35, 75, 120]}, {"name": "Repeated Repair & Shelter Disruption", "color": "#B57B2B", "values": [260, 185, 55, 25]}, {"name": "Discounted Lifetime Earnings Loss", "color": "#8B1E2D", "values": [640, 460, 170, 55]}]}, "cohort_human_capital_trajectories": {"type": "line", "title": "Education continuity prevents compounding cohort learning divergence", "subtitle": "Effective Learning-Adjusted Years of Schooling index (2025 = 100) under rising hazard frequency. Modeled H Heuristics scenario.", "source": "Illustrative H Heuristics scenario model informed by World Bank Learning Poverty, UNICEF 2025, and J-PAL TaRL catch-up evidence. Not official statistics.", "yLabel": "Human capital index", "yUnit": "", "labels": ["2025", "2030", "2035", "2040", "2045", "2050"], "series": [{"name": "Unadapted Schools (Compounding Closures)", "color": "#8B1E2D", "values": [100, 96, 91, 86, 81, 76], "dashed": true}, {"name": "Ad-Hoc Remote & Post-Shock Repair", "color": "#B57B2B", "values": [100, 101, 102, 103, 104, 105]}, {"name": "Full Continuity Stack (Cool + Catch-Up + DPI)", "color": "#0F4C5C", "values": [100, 108, 118, 129, 141, 154]}], "scenarios": {"unadapted": {"label": "Unadapted Status Quo", "series": [{"name": "Unadapted Schools (Compounding Closures)", "color": "#8B1E2D", "values": [100, 96, 91, 86, 81, 76], "dashed": true}]}, "continuity_stack": {"label": "Full Continuity Stack", "series": [{"name": "Full Continuity Stack (Cool + Catch-Up + DPI)", "color": "#0F4C5C", "values": [100, 108, 118, 129, 141, 154]}]}}}, "education_continuity_gdp_returns": {"type": "line", "title": "Protecting cognitive capital compounds long-run macroeconomic returns", "subtitle": "Cumulative national workforce productivity & fiscal return index (2025 = 100). Modeled H Heuristics scenario.", "source": "Illustrative H Heuristics scenario model informed by World Bank Choosing Our Future (2024), UNHCR, and human-capital growth models. Not official statistics.", "yLabel": "Productivity return index", "yUnit": "", "labels": ["2025", "2030", "2035", "2040", "2045", "2050"], "series": [{"name": "Chronic Learning Erosion (No Adaptation)", "color": "#8B1E2D", "values": [100, 97, 93, 88, 83, 77], "dashed": true}, {"name": "Physical School Hardening Only", "color": "#B57B2B", "values": [100, 103, 107, 112, 117, 123]}, {"name": "Climate-Financed Education Continuity Stack", "color": "#0F4C5C", "values": [100, 111, 126, 145, 169, 198]}], "scenarios": {"erosion": {"label": "No Adaptation", "series": [{"name": "Chronic Learning Erosion (No Adaptation)", "color": "#8B1E2D", "values": [100, 97, 93, 88, 83, 77], "dashed": true}]}, "financed_stack": {"label": "Climate-Financed Stack", "series": [{"name": "Climate-Financed Education Continuity Stack", "color": "#0F4C5C", "values": [100, 111, 126, 145, 169, 198]}]}}}}</script>
-
 <script>
 
 (function(){
@@ -1317,9 +1316,7 @@ details .inner p:last-child { margin-bottom: 0; }
     const u = String(raw || '').trim();
     if (!u) return { short: '', caption: '' };
     if (u === '%' || /^percent(?:age)?$/i.test(u)) return { short: '%', caption: '' };
-    if (u === '
-</body>
-</html> || u === '€' || u === '£') return { short: u, caption: '' };
+    if (u === '$' || u === '€' || u === '£') return { short: u, caption: '' };
     if (u.length <= 3) return { short: u, caption: '' };
     const isPct = /^(?:%|percent)/i.test(u) && !/point/i.test(u);
     return { short: isPct ? '%' : '', caption: u };
@@ -1335,9 +1332,7 @@ details .inner p:last-child { margin-bottom: 0; }
       str = n.toLocaleString(undefined, {minimumFractionDigits: d, maximumFractionDigits: Math.max(d, 1)});
     }
     if (shortUnit === '%') return str + '%';
-    if (shortUnit === '
-</body>
-</html> || shortUnit === '€' || shortUnit === '£') return shortUnit + str;
+    if (shortUnit === '$' || shortUnit === '€' || shortUnit === '£') return shortUnit + str;
     return shortUnit ? str + ' ' + shortUnit : str;
   }
 
@@ -1345,11 +1340,7 @@ details .inner p:last-child { margin-bottom: 0; }
     const d = Number.isInteger(n) ? 0 : (Math.abs(n) < 10 ? 1 : 0);
     const str = n.toLocaleString(undefined, {minimumFractionDigits: d, maximumFractionDigits: Math.max(d, 1)});
     if (unit === '%') return str + '%';
-    if (unit === '
-</body>
-</html>) return '
-</body>
-</html> + str;
+    if (unit === '$') return '$' + str;
     return unit ? str + ' ' + unit : str;
   }
 
@@ -1371,7 +1362,14 @@ details .inner p:last-child { margin-bottom: 0; }
   }
 
   function renderChartCard(chart, activeScenario){
-    const mount = document.querySelector('.chart-mount[data-chart-id="'+chart.id+'"]');
+    let mount = document.querySelector('.chart-mount[data-chart-id="'+chart.id+'"]');
+    if (!mount) {
+      const cardEl = document.querySelector('.chart-card[data-chart-id="'+chart.id+'"], .chart-card[id="chart-'+chart.id+'"], .chart-card[id="'+chart.id+'"]');
+      if (cardEl) {
+        mount = cardEl.querySelector('.chart-mount, .chart-canvas');
+        if (mount) { mount.classList.add('chart-mount'); mount.setAttribute('data-chart-id', chart.id); }
+      }
+    }
     if (!mount) return;
     const palette = getPalette();
     const svgNS = 'http://www.w3.org/2000/svg';
@@ -1672,7 +1670,12 @@ details .inner p:last-child { margin-bottom: 0; }
 
     // Legend below SVG inside mount
     const card = mount.closest('.chart-card');
-    const legendEl = card ? card.querySelector('.chart-legend') : null;
+    let legendEl = card ? card.querySelector('.chart-legend') : null;
+    if (card && !legendEl && series.length > 1) {
+      legendEl = document.createElement('div');
+      legendEl.className = 'chart-legend';
+      mount.insertAdjacentElement('afterend', legendEl);
+    }
     if (legendEl){
       legendEl.innerHTML = series.map((s, si) => {
         const c = s.color || fallbackColors[si % fallbackColors.length];

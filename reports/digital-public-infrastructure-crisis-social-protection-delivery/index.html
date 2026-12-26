@@ -1234,7 +1234,6 @@ details .inner p:last-child { margin-bottom: 0; }
 </footer>
 
 <script id="charts-data" type="application/json">{"dpi_disbursement_speed": {"type": "bar", "title": "Emergency cash transfer latency by infrastructure readiness", "subtitle": "Illustrative median days from shock onset to first household receipt. Modeled H Heuristics scenario.", "source": "Illustrative H Heuristics scenario model informed by World Bank G2Px, Togo Novissi (10-day launch), and ID4D benchmarks. Not official statistics.", "yLabel": "Days to first transfer", "yUnit": "d", "labels": ["Paper Registry + Cash", "Partial Digital Payments", "ID + Mobile Money (USSD)", "Full DPI + Parametric Trigger"], "series": [{"name": "Existing Beneficiaries (Vertical)", "color": "#0F4C5C", "values": [48, 21, 7, 2]}, {"name": "Newly Affected Informal (Horizontal)", "color": "#8B1E2D", "values": [125, 64, 14, 5]}]}, "delivery_cost_leakage_stack": {"type": "stacked_bar", "title": "Fiscal overhead & leakage per $100 of emergency relief disbursed", "subtitle": "Illustrative non-beneficiary cost and leakage share (% of gross emergency spend). Modeled H Heuristics scenario.", "source": "Illustrative H Heuristics scenario model informed by World Bank G2Px, IMF digital G2P, and ID4D analyses. Not official statistics.", "yLabel": "Cost & leakage (%)", "yUnit": "%", "labels": ["Manual Cash Convoy", "Single-Bank Voucher", "ID + Mobile Money Rail", "Full Interoperable DPI"], "series": [{"name": "Logistics & Admin Overhead", "color": "#0F4C5C", "values": [14.0, 8.5, 4.2, 2.1]}, {"name": "Ghost / Duplicate Leakage", "color": "#8B1E2D", "values": [11.5, 6.0, 2.3, 0.9]}, {"name": "Recipient Travel & Time Cost", "color": "#B57B2B", "values": [7.5, 5.0, 1.8, 0.7]}]}, "dpi_crisis_coverage_pathways": {"type": "line", "title": "Effective crisis coverage diverges sharply under inclusive DPI", "subtitle": "Share of shock-affected vulnerable households reached within 14 days (%). Modeled H Heuristics scenario.", "source": "Illustrative H Heuristics scenario model informed by World Bank ID4D 2025, G2Px, and GSMA benchmarks. Not official statistics.", "yLabel": "14-day reach (%)", "yUnit": "%", "labels": ["2025", "2030", "2035", "2040", "2045", "2050"], "series": [{"name": "Paper-Based Legacy Safety Nets", "color": "#8B1E2D", "values": [18, 20, 22, 23, 24, 25], "dashed": true}, {"name": "Digital-Only (No Offline/USSD Fallback)", "color": "#B57B2B", "values": [34, 45, 53, 59, 63, 66]}, {"name": "Inclusive Open-Protocol DPI + Fallbacks", "color": "#0F4C5C", "values": [42, 61, 76, 86, 92, 95]}], "scenarios": {"legacy": {"label": "Legacy Paper Nets", "series": [{"name": "Paper-Based Legacy Safety Nets", "color": "#8B1E2D", "values": [18, 20, 22, 23, 24, 25], "dashed": true}]}, "inclusive_dpi": {"label": "Inclusive Open DPI", "series": [{"name": "Inclusive Open-Protocol DPI + Fallbacks", "color": "#0F4C5C", "values": [42, 61, 76, 86, 92, 95]}]}}}, "dpi_fiscal_return_index": {"type": "line", "title": "Anticipatory DPI compounds sovereign fiscal & welfare returns", "subtitle": "Cumulative net fiscal & household-welfare return index (2025 = 100). Modeled H Heuristics scenario.", "source": "Illustrative H Heuristics scenario model informed by World Bank Digital Progress & Trends, G2Px, and IMF fiscal-resilience concepts. Not official statistics.", "yLabel": "Cumulative return index", "yUnit": "", "labels": ["2025", "2030", "2035", "2040", "2045", "2050"], "series": [{"name": "Ex-Post Emergency Borrowing & Paper Relief", "color": "#8B1E2D", "values": [100, 95, 89, 83, 77, 71], "dashed": true}, {"name": "Proprietary Siloed GovTech", "color": "#B57B2B", "values": [100, 104, 108, 111, 114, 116]}, {"name": "Open-Protocol DPI + Anticipatory Triggers", "color": "#0F4C5C", "values": [100, 116, 138, 165, 196, 232]}], "scenarios": {"expost": {"label": "Ex-Post Relief", "series": [{"name": "Ex-Post Emergency Borrowing & Paper Relief", "color": "#8B1E2D", "values": [100, 95, 89, 83, 77, 71], "dashed": true}]}, "anticipatory": {"label": "Open DPI + Triggers", "series": [{"name": "Open-Protocol DPI + Anticipatory Triggers", "color": "#0F4C5C", "values": [100, 116, 138, 165, 196, 232]}]}}}}</script>
-
 <script>
 
 (function(){
@@ -1321,9 +1320,7 @@ details .inner p:last-child { margin-bottom: 0; }
     const u = String(raw || '').trim();
     if (!u) return { short: '', caption: '' };
     if (u === '%' || /^percent(?:age)?$/i.test(u)) return { short: '%', caption: '' };
-    if (u === '
-</body>
-</html> || u === '€' || u === '£') return { short: u, caption: '' };
+    if (u === '$' || u === '€' || u === '£') return { short: u, caption: '' };
     if (u.length <= 3) return { short: u, caption: '' };
     const isPct = /^(?:%|percent)/i.test(u) && !/point/i.test(u);
     return { short: isPct ? '%' : '', caption: u };
@@ -1339,9 +1336,7 @@ details .inner p:last-child { margin-bottom: 0; }
       str = n.toLocaleString(undefined, {minimumFractionDigits: d, maximumFractionDigits: Math.max(d, 1)});
     }
     if (shortUnit === '%') return str + '%';
-    if (shortUnit === '
-</body>
-</html> || shortUnit === '€' || shortUnit === '£') return shortUnit + str;
+    if (shortUnit === '$' || shortUnit === '€' || shortUnit === '£') return shortUnit + str;
     return shortUnit ? str + ' ' + shortUnit : str;
   }
 
@@ -1349,11 +1344,7 @@ details .inner p:last-child { margin-bottom: 0; }
     const d = Number.isInteger(n) ? 0 : (Math.abs(n) < 10 ? 1 : 0);
     const str = n.toLocaleString(undefined, {minimumFractionDigits: d, maximumFractionDigits: Math.max(d, 1)});
     if (unit === '%') return str + '%';
-    if (unit === '
-</body>
-</html>) return '
-</body>
-</html> + str;
+    if (unit === '$') return '$' + str;
     return unit ? str + ' ' + unit : str;
   }
 
@@ -1375,7 +1366,14 @@ details .inner p:last-child { margin-bottom: 0; }
   }
 
   function renderChartCard(chart, activeScenario){
-    const mount = document.querySelector('.chart-mount[data-chart-id="'+chart.id+'"]');
+    let mount = document.querySelector('.chart-mount[data-chart-id="'+chart.id+'"]');
+    if (!mount) {
+      const cardEl = document.querySelector('.chart-card[data-chart-id="'+chart.id+'"], .chart-card[id="chart-'+chart.id+'"], .chart-card[id="'+chart.id+'"]');
+      if (cardEl) {
+        mount = cardEl.querySelector('.chart-mount, .chart-canvas');
+        if (mount) { mount.classList.add('chart-mount'); mount.setAttribute('data-chart-id', chart.id); }
+      }
+    }
     if (!mount) return;
     const palette = getPalette();
     const svgNS = 'http://www.w3.org/2000/svg';
@@ -1676,7 +1674,12 @@ details .inner p:last-child { margin-bottom: 0; }
 
     // Legend below SVG inside mount
     const card = mount.closest('.chart-card');
-    const legendEl = card ? card.querySelector('.chart-legend') : null;
+    let legendEl = card ? card.querySelector('.chart-legend') : null;
+    if (card && !legendEl && series.length > 1) {
+      legendEl = document.createElement('div');
+      legendEl.className = 'chart-legend';
+      mount.insertAdjacentElement('afterend', legendEl);
+    }
     if (legendEl){
       legendEl.innerHTML = series.map((s, si) => {
         const c = s.color || fallbackColors[si % fallbackColors.length];

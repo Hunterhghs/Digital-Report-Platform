@@ -1194,7 +1194,6 @@ details .inner p:last-child { margin-bottom: 0; }
 </footer>
 
 <script id="charts-data" type="application/json">{"resilience_slack_gaps_2026": {"type": "bar", "title": "Developing economies face steeper outage and food-inflation shocks alongside a 94% offline-payment gap", "subtitle": "Key Infrastructure Vulnerability & Resilience-Deficit Indicators (% Share, 2025–2026 Benchmarks).", "source": "EconPol Forum / IEA (2026) aggregate power outage incidence (76% LIC vs. 24% HIC); World Bank (June 2026) share of countries with food inflation >5% (45% LIC vs. 5% HIC); G+D / OMFIF (Nov 2026) share of economies lacking widely available offline payments (94% EMDE vs. 86% AE; derived from 6% and 14% wide-availability rates).", "yLabel": "Vulnerability / Deficit Share (%)", "yUnit": "%", "labels": ["Aggregate Power Outage Incidence", "Countries w/ Food Inflation >5% (Jun 2026)", "Lack of Wide Offline Payment Availability"], "series": [{"name": "Developing / Low-Income Economies (%)", "color": "#9F1239", "values": [76, 45, 94]}, {"name": "Advanced / High-Income Economies (%)", "color": "#64748B", "values": [24, 5, 86]}]}, "efficiency_vs_redundancy_cost_curve": {"type": "line", "title": "Paying a 5% upfront slack premium avoids catastrophic 50%+ cost spikes across a shock-prone decade", "subtitle": "Illustrative Effective Annual System Cost Index (Baseline = 100) Across Energy, Food, and Payment Systems Under Two Compounding Shocks.", "source": "Illustrative H Heuristics polycrisis-resilience cost model informed by Taleb's redundancy-as-insurance framework, IEA Energy System Resilience (2025), FAO/IFPRI food-shock dynamics, and Riksbank/OMFIF (2026) payment-contingency assessments. Not official forecasts.", "yLabel": "Effective Annual Cost Index (Base = 100)", "yUnit": "", "labels": ["Yr 1 (Calm)", "Yr 3 (Calm)", "Yr 5 (Shock 1)", "Yr 7 (Calm)", "Yr 9 (Shock 2)", "Yr 10 (Recovery)"], "series": [{"name": "Zero-Slack Efficiency (Lean Grid, Spot Imports, Single Payment Rail)", "color": "#9F1239", "values": [96, 96, 154, 108, 168, 118], "dashed": true}, {"name": "Strategic Redundancy (+5% Slack: BESS Reserve, Grain Buffer, Offline Fallback)", "color": "#0F4C5C", "values": [101, 101, 112, 102, 115, 103]}]}}</script>
-
 <script>
 
 (function(){
@@ -1281,9 +1280,7 @@ details .inner p:last-child { margin-bottom: 0; }
     const u = String(raw || '').trim();
     if (!u) return { short: '', caption: '' };
     if (u === '%' || /^percent(?:age)?$/i.test(u)) return { short: '%', caption: '' };
-    if (u === '
-</body>
-</html> || u === '€' || u === '£') return { short: u, caption: '' };
+    if (u === '$' || u === '€' || u === '£') return { short: u, caption: '' };
     if (u.length <= 3) return { short: u, caption: '' };
     const isPct = /^(?:%|percent)/i.test(u) && !/point/i.test(u);
     return { short: isPct ? '%' : '', caption: u };
@@ -1299,9 +1296,7 @@ details .inner p:last-child { margin-bottom: 0; }
       str = n.toLocaleString(undefined, {minimumFractionDigits: d, maximumFractionDigits: Math.max(d, 1)});
     }
     if (shortUnit === '%') return str + '%';
-    if (shortUnit === '
-</body>
-</html> || shortUnit === '€' || shortUnit === '£') return shortUnit + str;
+    if (shortUnit === '$' || shortUnit === '€' || shortUnit === '£') return shortUnit + str;
     return shortUnit ? str + ' ' + shortUnit : str;
   }
 
@@ -1309,11 +1304,7 @@ details .inner p:last-child { margin-bottom: 0; }
     const d = Number.isInteger(n) ? 0 : (Math.abs(n) < 10 ? 1 : 0);
     const str = n.toLocaleString(undefined, {minimumFractionDigits: d, maximumFractionDigits: Math.max(d, 1)});
     if (unit === '%') return str + '%';
-    if (unit === '
-</body>
-</html>) return '
-</body>
-</html> + str;
+    if (unit === '$') return '$' + str;
     return unit ? str + ' ' + unit : str;
   }
 
@@ -1335,7 +1326,14 @@ details .inner p:last-child { margin-bottom: 0; }
   }
 
   function renderChartCard(chart, activeScenario){
-    const mount = document.querySelector('.chart-mount[data-chart-id="'+chart.id+'"]');
+    let mount = document.querySelector('.chart-mount[data-chart-id="'+chart.id+'"]');
+    if (!mount) {
+      const cardEl = document.querySelector('.chart-card[data-chart-id="'+chart.id+'"], .chart-card[id="chart-'+chart.id+'"], .chart-card[id="'+chart.id+'"]');
+      if (cardEl) {
+        mount = cardEl.querySelector('.chart-mount, .chart-canvas');
+        if (mount) { mount.classList.add('chart-mount'); mount.setAttribute('data-chart-id', chart.id); }
+      }
+    }
     if (!mount) return;
     const palette = getPalette();
     const svgNS = 'http://www.w3.org/2000/svg';
@@ -1636,7 +1634,12 @@ details .inner p:last-child { margin-bottom: 0; }
 
     // Legend below SVG inside mount
     const card = mount.closest('.chart-card');
-    const legendEl = card ? card.querySelector('.chart-legend') : null;
+    let legendEl = card ? card.querySelector('.chart-legend') : null;
+    if (card && !legendEl && series.length > 1) {
+      legendEl = document.createElement('div');
+      legendEl.className = 'chart-legend';
+      mount.insertAdjacentElement('afterend', legendEl);
+    }
     if (legendEl){
       legendEl.innerHTML = series.map((s, si) => {
         const c = s.color || fallbackColors[si % fallbackColors.length];

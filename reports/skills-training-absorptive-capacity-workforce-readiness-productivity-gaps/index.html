@@ -1219,7 +1219,6 @@ details .inner p:last-child { margin-bottom: 0; }
 </footer>
 
 <script id="charts-data" type="application/json">{"training_and_ai_compression_returns": {"type": "bar", "title": "Certified training (+40% earnings) and AI augmentation (+34% novice output) deliver massive compression gains", "subtitle": "Empirical percentage gains from rigorous field experiments on vocational/firm training (Uganda) and generative AI workplace augmentation (5,172 customer-support agents).", "source": "Compiled from Alfonsi, Bandiera, Bassi, Burgess & Rasul (Uganda 4-year RCT, n=1,741: +40% VT earnings, +22% FT earnings, +13% firm monthly profits) and Brynjolfsson, Li & Raymond (QJE 2025, n=5,172: +34% novice agent output, +14% average agent output).", "yLabel": "Empirical Gain (%)", "yUnit": "%", "labels": ["Vocational Training Earnings", "Novice Agent GenAI Output", "Firm Training Earnings", "Average Agent GenAI Output", "Firm Monthly Profit Lift"], "series": [{"name": "Verified RCT / Field Impact (%)", "color": "#065F46", "values": [40.0, 34.0, 22.0, 14.0, 13.0]}]}, "ai_exposure_and_skills_disruption": {"type": "bar", "title": "63% of employers cite skill gaps as their #1 barrier—while AI exposure skews heavily toward advanced economies", "subtitle": "Empirical global workforce disruption benchmarks (WEF Future of Jobs 2025) and regional AI labor exposure shares (IMF 2024).", "source": "Compiled from World Economic Forum Future of Jobs Report 2025 (63% employers citing skill gaps as #1 barrier; 59% workforce needing training by 2030; 39% core skills changing by 2030) and IMF (Jan 2024: 60% advanced, 40% emerging, 26% low-income employment exposed to AI).", "yLabel": "Share (%)", "yUnit": "%", "labels": ["Skill Gaps #1 Barrier", "Advanced Econ AI Exposure", "Workforce Needing Training", "Emerging Mkt AI Exposure", "Core Skills Changing (2030)", "Low-Income AI Exposure"], "series": [{"name": "Global / Regional Benchmark (%)", "color": "#0F4C5C", "values": [63.0, 60.0, 59.0, 40.0, 39.0, 26.0]}]}, "absorptive_capacity_convergence_paths": {"type": "line", "title": "Workforce readiness determines whether technology diffusion narrows or widens the frontier productivity gap", "subtitle": "Illustrative Emerging-Economy Firm Productivity Index relative to Global Frontier (Frontier = 100; 2025–2040) under low vs. high workforce absorptive capacity. Modeled H Heuristics scenario.", "source": "Illustrative H Heuristics scenario model informed by World Bank/OECD FDI absorptive-capacity threshold findings, IMF AI exposure gaps (60% vs. 40% vs. 26%), and IFC/World Bank Sub-Saharan Africa digital skills demand projections. Not official forecasts.", "yLabel": "Productivity Index (Frontier = 100)", "yUnit": "", "labels": ["2025", "2028", "2031", "2034", "2037", "2040"], "series": [{"name": "Low Absorptive Capacity (Skill-Biased Divergence)", "color": "#8B1E2D", "values": [32, 31, 30, 28, 27, 26], "dashed": true}, {"name": "Partial Urban Upskilling Only (Enclave Diffusion)", "color": "#B45309", "values": [32, 35, 39, 43, 47, 51]}, {"name": "Broad Readiness Stack (Literacy + Certified TVET + AI Augmentation)", "color": "#065F46", "values": [32, 40, 49, 59, 69, 78]}], "scenarios": {"divergence": {"label": "Skill-Biased Divergence", "series": [{"name": "Low Absorptive Capacity (Skill-Biased Divergence)", "color": "#8B1E2D", "values": [32, 31, 30, 28, 27, 26], "dashed": true}]}, "convergence": {"label": "Broad Readiness Convergence", "series": [{"name": "Broad Readiness Stack (Literacy + Certified TVET + AI Augmentation)", "color": "#065F46", "values": [32, 40, 49, 59, 69, 78]}]}}}, "workforce_readiness_roi_dynamics": {"type": "line", "title": "Combining portable credentials with AI-assisted onboarding compresses novice ramp-up curves", "subtitle": "Illustrative Worker Productivity Trajectory (Unassisted Month-1 Novice = 100) over 36 months across three training and onboarding regimes. Modeled H Heuristics scenario.", "source": "Illustrative H Heuristics scenario model informed by Brynjolfsson, Li & Raymond (2025: 2-month AI-assisted hires matching 6-month veterans; +34% novice output) and Alfonsi et al. (Uganda RCT: +40% VT vs. +22% FT earnings over 4 years). Not official forecasts.", "yLabel": "Worker Productivity Index (Novice = 100)", "yUnit": "", "labels": ["Mo 1", "Mo 3", "Mo 6", "Mo 12", "Mo 24", "Mo 36"], "series": [{"name": "Unassisted Novice (Informal Trial-and-Error)", "color": "#8B1E2D", "values": [100, 108, 118, 127, 134, 138], "dashed": true}, {"name": "Firm-Only Apprenticeship Training", "color": "#B45309", "values": [104, 116, 130, 145, 158, 166]}, {"name": "Certified Portable Training + AI Copilot Onboarding", "color": "#065F46", "values": [118, 138, 156, 174, 190, 204]}], "scenarios": {"unassisted": {"label": "Unassisted Novice", "series": [{"name": "Unassisted Novice (Informal Trial-and-Error)", "color": "#8B1E2D", "values": [100, 108, 118, 127, 134, 138], "dashed": true}]}, "certified_ai": {"label": "Certified + AI Copilot", "series": [{"name": "Certified Portable Training + AI Copilot Onboarding", "color": "#065F46", "values": [118, 138, 156, 174, 190, 204]}]}}}}</script>
-
 <script>
 
 (function(){
@@ -1306,9 +1305,7 @@ details .inner p:last-child { margin-bottom: 0; }
     const u = String(raw || '').trim();
     if (!u) return { short: '', caption: '' };
     if (u === '%' || /^percent(?:age)?$/i.test(u)) return { short: '%', caption: '' };
-    if (u === '
-</body>
-</html> || u === '€' || u === '£') return { short: u, caption: '' };
+    if (u === '$' || u === '€' || u === '£') return { short: u, caption: '' };
     if (u.length <= 3) return { short: u, caption: '' };
     const isPct = /^(?:%|percent)/i.test(u) && !/point/i.test(u);
     return { short: isPct ? '%' : '', caption: u };
@@ -1324,9 +1321,7 @@ details .inner p:last-child { margin-bottom: 0; }
       str = n.toLocaleString(undefined, {minimumFractionDigits: d, maximumFractionDigits: Math.max(d, 1)});
     }
     if (shortUnit === '%') return str + '%';
-    if (shortUnit === '
-</body>
-</html> || shortUnit === '€' || shortUnit === '£') return shortUnit + str;
+    if (shortUnit === '$' || shortUnit === '€' || shortUnit === '£') return shortUnit + str;
     return shortUnit ? str + ' ' + shortUnit : str;
   }
 
@@ -1334,11 +1329,7 @@ details .inner p:last-child { margin-bottom: 0; }
     const d = Number.isInteger(n) ? 0 : (Math.abs(n) < 10 ? 1 : 0);
     const str = n.toLocaleString(undefined, {minimumFractionDigits: d, maximumFractionDigits: Math.max(d, 1)});
     if (unit === '%') return str + '%';
-    if (unit === '
-</body>
-</html>) return '
-</body>
-</html> + str;
+    if (unit === '$') return '$' + str;
     return unit ? str + ' ' + unit : str;
   }
 
@@ -1360,7 +1351,14 @@ details .inner p:last-child { margin-bottom: 0; }
   }
 
   function renderChartCard(chart, activeScenario){
-    const mount = document.querySelector('.chart-mount[data-chart-id="'+chart.id+'"]');
+    let mount = document.querySelector('.chart-mount[data-chart-id="'+chart.id+'"]');
+    if (!mount) {
+      const cardEl = document.querySelector('.chart-card[data-chart-id="'+chart.id+'"], .chart-card[id="chart-'+chart.id+'"], .chart-card[id="'+chart.id+'"]');
+      if (cardEl) {
+        mount = cardEl.querySelector('.chart-mount, .chart-canvas');
+        if (mount) { mount.classList.add('chart-mount'); mount.setAttribute('data-chart-id', chart.id); }
+      }
+    }
     if (!mount) return;
     const palette = getPalette();
     const svgNS = 'http://www.w3.org/2000/svg';
@@ -1661,7 +1659,12 @@ details .inner p:last-child { margin-bottom: 0; }
 
     // Legend below SVG inside mount
     const card = mount.closest('.chart-card');
-    const legendEl = card ? card.querySelector('.chart-legend') : null;
+    let legendEl = card ? card.querySelector('.chart-legend') : null;
+    if (card && !legendEl && series.length > 1) {
+      legendEl = document.createElement('div');
+      legendEl.className = 'chart-legend';
+      mount.insertAdjacentElement('afterend', legendEl);
+    }
     if (legendEl){
       legendEl.innerHTML = series.map((s, si) => {
         const c = s.color || fallbackColors[si % fallbackColors.length];

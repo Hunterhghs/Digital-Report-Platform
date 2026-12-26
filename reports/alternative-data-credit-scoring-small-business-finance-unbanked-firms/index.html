@@ -1202,7 +1202,6 @@ details .inner p:last-child { margin-bottom: 0; }
 </footer>
 
 <script id="charts-data" type="application/json">{"findex_2025_account_momentum": {"type": "bar", "title": "Mobile-led account ownership and formal saving surged across developing regions by 2024", "subtitle": "Financial Account Ownership and Digital/Saving Indicators (% of Adults, 2021 vs. 2024).", "source": "World Bank, The Global Findex Database 2025 (released July 2025): Global account ownership 79% (up from 51% in 2011); SSA 58% (from 49%); MENA 53% (from 45%); LMIC formal saving 40% (from 24%, +16pp); LMIC mobile-phone ownership 84%.", "yLabel": "Share of Adults (%)", "yUnit": "%", "labels": ["LMIC Mobile Ownership", "Global Account Ownership", "LAC Account Ownership", "Sub-Saharan Africa Accounts", "MENA Account Ownership", "LMIC Formal Saving"], "series": [{"name": "2021 Baseline (%)", "color": "#94A3B8", "values": [78, 76, 65, 49, 45, 24]}, {"name": "2024 Global Findex 2025 (%)", "color": "#92400E", "values": [84, 79, 70, 58, 53, 40]}]}, "sme_cost_of_capital_scenarios": {"type": "line", "title": "Open-finance data portability compresses small-business borrowing costs over a 4-year credit ladder", "subtitle": "Illustrative Effective Annual Borrowing Cost (APR %) for a Thin-File Emerging-Market Small Business Graduating Across Lending Channels.", "source": "Illustrative H Heuristics SME credit-ladder model informed by IFC Cracking the Credit Code (2026), CGAP Open Finance (India AA / Brazil Pix) benchmarks, and emerging-market informal/digital credit rate spreads. Not official forecasts.", "yLabel": "Effective Annual Interest Rate (APR %)", "yUnit": "%", "labels": ["Yr 1 (Thin-File)", "Yr 2 (Track Record)", "Yr 3 (Scaling)", "Yr 4 (Bankable)"], "series": [{"name": "Informal Moneylender / Siloed Nano-Loan App (No Data Portability)", "color": "#8B1E2D", "values": [95, 88, 82, 78], "dashed": true}, {"name": "Closed Platform Embedded Credit (Single Aggregator Monopoly)", "color": "#B45309", "values": [48, 42, 38, 35]}, {"name": "Open-Finance Portable Alt-Data + Positive Bureau Graduation", "color": "#047857", "values": [38, 26, 19, 15]}]}}</script>
-
 <script>
 
 (function(){
@@ -1289,9 +1288,7 @@ details .inner p:last-child { margin-bottom: 0; }
     const u = String(raw || '').trim();
     if (!u) return { short: '', caption: '' };
     if (u === '%' || /^percent(?:age)?$/i.test(u)) return { short: '%', caption: '' };
-    if (u === '
-</body>
-</html> || u === '€' || u === '£') return { short: u, caption: '' };
+    if (u === '$' || u === '€' || u === '£') return { short: u, caption: '' };
     if (u.length <= 3) return { short: u, caption: '' };
     const isPct = /^(?:%|percent)/i.test(u) && !/point/i.test(u);
     return { short: isPct ? '%' : '', caption: u };
@@ -1307,9 +1304,7 @@ details .inner p:last-child { margin-bottom: 0; }
       str = n.toLocaleString(undefined, {minimumFractionDigits: d, maximumFractionDigits: Math.max(d, 1)});
     }
     if (shortUnit === '%') return str + '%';
-    if (shortUnit === '
-</body>
-</html> || shortUnit === '€' || shortUnit === '£') return shortUnit + str;
+    if (shortUnit === '$' || shortUnit === '€' || shortUnit === '£') return shortUnit + str;
     return shortUnit ? str + ' ' + shortUnit : str;
   }
 
@@ -1317,11 +1312,7 @@ details .inner p:last-child { margin-bottom: 0; }
     const d = Number.isInteger(n) ? 0 : (Math.abs(n) < 10 ? 1 : 0);
     const str = n.toLocaleString(undefined, {minimumFractionDigits: d, maximumFractionDigits: Math.max(d, 1)});
     if (unit === '%') return str + '%';
-    if (unit === '
-</body>
-</html>) return '
-</body>
-</html> + str;
+    if (unit === '$') return '$' + str;
     return unit ? str + ' ' + unit : str;
   }
 
@@ -1343,7 +1334,14 @@ details .inner p:last-child { margin-bottom: 0; }
   }
 
   function renderChartCard(chart, activeScenario){
-    const mount = document.querySelector('.chart-mount[data-chart-id="'+chart.id+'"]');
+    let mount = document.querySelector('.chart-mount[data-chart-id="'+chart.id+'"]');
+    if (!mount) {
+      const cardEl = document.querySelector('.chart-card[data-chart-id="'+chart.id+'"], .chart-card[id="chart-'+chart.id+'"], .chart-card[id="'+chart.id+'"]');
+      if (cardEl) {
+        mount = cardEl.querySelector('.chart-mount, .chart-canvas');
+        if (mount) { mount.classList.add('chart-mount'); mount.setAttribute('data-chart-id', chart.id); }
+      }
+    }
     if (!mount) return;
     const palette = getPalette();
     const svgNS = 'http://www.w3.org/2000/svg';
@@ -1644,7 +1642,12 @@ details .inner p:last-child { margin-bottom: 0; }
 
     // Legend below SVG inside mount
     const card = mount.closest('.chart-card');
-    const legendEl = card ? card.querySelector('.chart-legend') : null;
+    let legendEl = card ? card.querySelector('.chart-legend') : null;
+    if (card && !legendEl && series.length > 1) {
+      legendEl = document.createElement('div');
+      legendEl.className = 'chart-legend';
+      mount.insertAdjacentElement('afterend', legendEl);
+    }
     if (legendEl){
       legendEl.innerHTML = series.map((s, si) => {
         const c = s.color || fallbackColors[si % fallbackColors.length];
