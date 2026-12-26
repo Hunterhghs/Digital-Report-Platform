@@ -1,0 +1,102 @@
+{
+  "title": "Clean Cooking Fuels and Global Energy Markets",
+  "subtitle": "Comparative economics of LPG, electricity, biogas, bioethanol, and biochar pellets across supply chains",
+  "dek": "This monograph compares supply-chain resilience, foreign-exchange exposure, household affordability, and long-term market competitiveness of modern cooking fuels across developing regions. It contrasts imported LPG and e-cooking with domestic circular bio-fuels such as bioethanol, biogas, and biochar pellets, showing why locally produced fuels paired with electricity offer the most resilient long-term equilibrium.",
+  "abstract": [
+    "LPG achieves rapid urban scale-up through programs such as India PMUY and Indonesia's kerosene-to-LPG conversion, but imported propane exposes households to global FX shocks and refill affordability drop-offs when prices spike.",
+    "Smart PAYGO metered LPG cylinders from PayGo Energy and Circle Gas improve cylinder access and payment flexibility, yet do not eliminate underlying import dependence or wholesale price volatility.",
+    "Domestic circular bio-economy loops—sugarcane molasses bioethanol via KOKO Networks, household biodigesters, and gasifier stoves producing agricultural biochar—reduce FX exposure and keep value within local economies.",
+    "Electricity for cooking combined with locally produced circular bio-fuels forms the most resilient long-term market equilibrium for clean cooking across Sub-Saharan Africa and South Asia.",
+    "Policy should prioritize fuel-neutral subsidies, local feedstock aggregation, and PAYGO appliance financing over locked-in imported LPG infrastructure."
+  ],
+  "jel": [
+    {
+      "code": "Q41",
+      "label": "Demand and Supply; Prices"
+    },
+    {
+      "code": "Q42",
+      "label": "Alternative Energy Sources"
+    },
+    {
+      "code": "F14",
+      "label": "Empirical Studies of Trade"
+    }
+  ],
+  "method": "Comparative fuel-market and supply-chain analysis synthesizing IEA Global Clean Cooking Outlook, WLPGA distribution benchmarks, and East African bioethanol/biogas/pellet market trials.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-26",
+  "updated": "2026-12-26",
+  "readingTime": 10,
+  "charts": true,
+  "topics": [
+    "Clean Cooking Economics",
+    "Energy Markets",
+    "Clean Transition Economics",
+    "Circular Bio-Economy"
+  ],
+  "keywords": [
+    "clean cooking fuels",
+    "LPG supply chains",
+    "bioethanol",
+    "biogas",
+    "biochar pellets",
+    "e-Cooking",
+    "FX vulnerability"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "lpg-supply-chains",
+      "label": "LPG Supply Chains and Import Exposure"
+    },
+    {
+      "id": "biofuels-circular",
+      "label": "Circular Bio-Fuels and Local Loops"
+    },
+    {
+      "id": "e-cooking-affordability",
+      "label": "Electric Cooking and Household Affordability"
+    },
+    {
+      "id": "paygo-finance",
+      "label": "PAYGO Finance and Metered Fuel Access"
+    },
+    {
+      "id": "long-run-equilibrium",
+      "label": "Long-Run Market Equilibrium"
+    }
+  ],
+  "highlights": [
+    {
+      "kicker": "LPG import share",
+      "value": "60",
+      "unit": "percent of Sub-Saharan supply",
+      "label": "Imported LPG exposure"
+    },
+    {
+      "kicker": "Bioethanol cost advantage",
+      "value": "30",
+      "unit": "percent below LPG",
+      "label": "KOKO Networks ethanol vs LPG"
+    },
+    {
+      "kicker": "PAYGO LPG adoption",
+      "value": "200,000",
+      "unit": "metered cylinders in Kenya",
+      "label": "PayGo Energy and Circle Gas scale"
+    },
+    {
+      "kicker": "Biochar pellet yield",
+      "value": "25",
+      "unit": "percent of feedstock mass",
+      "label": "Gasifier stove biochar output"
+    }
+  ],
+  "number": "2026-693",
+  "themeColor": "#2D4A3E"
+}
