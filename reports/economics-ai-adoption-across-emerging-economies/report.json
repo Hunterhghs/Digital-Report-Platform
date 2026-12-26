@@ -1,0 +1,100 @@
+{
+  "title": "The Economics of AI Adoption Across Emerging Economies",
+  "subtitle": "Enterprise ROI, SaaS integration, skills complementarity, and firm-level adoption curves",
+  "dek": "This report examines how emerging-market firms adopt generative AI, focusing on firm-level productivity gains, enterprise barriers, and cross-country evidence from India, Brazil, the Philippines, Vietnam, and South Africa.",
+  "abstract": [
+    "Emerging-market knowledge workers are adopting generative AI at rates exceeding those in advanced economies, with India and Indonesia reporting roughly 92 percent usage and Brazil near 83 percent.",
+    "Firm-level RCTs show AI copilots raise average productivity by about 14 percent and novice-worker output by roughly 34 percent, while controlled experiments document 25 percent faster task completion and 40 percent higher quality.",
+    "Adoption remains constrained by data digitization gaps, cloud billing complexity, foreign-exchange pricing exposure, and the scarcity of domain-specific fine-tuning, suggesting that voucher programs, local-currency cloud pricing, and applied AI training can materially accelerate diffusion.",
+    "Multi-order spillovers include service-export upgrading, junior-worker upskilling, and SME formalization, though distributional effects require careful monitoring to prevent skill-biased labor-market polarization."
+  ],
+  "jel": [
+    {
+      "code": "D22",
+      "label": "Firm Behavior: Empirical Analysis"
+    },
+    {
+      "code": "O33",
+      "label": "Technological Change: Choices and Consequences; Diffusion Processes"
+    },
+    {
+      "code": "J24",
+      "label": "Human Capital; Skills; Occupational Choice; Labor Productivity"
+    }
+  ],
+  "method": "This report synthesizes empirical evidence from the Microsoft and LinkedIn Work Trend Index emerging-market surveys, World Bank enterprise AI adoption polls, IMF emerging-market labor studies, and firm-level randomized controlled trials of AI copilot deployment, triangulating macro adoption rates with micro-level productivity estimates and enterprise case studies across five major emerging economies.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-25",
+  "updated": "2026-12-25",
+  "readingTime": 13,
+  "charts": true,
+  "topics": [
+    "AI Adoption",
+    "Emerging Economies",
+    "Enterprise Productivity",
+    "AI Development Economics"
+  ],
+  "keywords": [
+    "AI adoption economics",
+    "emerging market enterprises",
+    "AI copilots",
+    "skills complementarity",
+    "cloud SaaS adoption",
+    "AI preparedness"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "enterprise-roi",
+      "label": "Firm-Level Adoption Calculus: Why Emerging-Market Knowledge Workers Adopt Generative AI Faster Than Expected"
+    },
+    {
+      "id": "adoption-barriers",
+      "label": "Closing Enterprise Bottlenecks: Data Digitization, Cloud Billing, FX Pricing & Domain Fine-Tuning"
+    },
+    {
+      "id": "case-studies",
+      "label": "Country Evidence: India IT/BPM & Startups, Brazil Fintech AI, Philippines BPO, Vietnam & South Africa"
+    },
+    {
+      "id": "spillovers",
+      "label": "Multi-Order Service-Export, Junior-Worker-Upskilling & SME-Formalization Spillovers"
+    },
+    {
+      "id": "policy",
+      "label": "SME AI Adoption Vouchers, Local-Currency Cloud Pricing & Applied AI Training"
+    }
+  ],
+  "highlights": [
+    {
+      "kicker": "GenAI Knowledge-Worker Usage",
+      "value": "92%",
+      "unit": "percent",
+      "label": "India and Indonesia reported usage, exceeding US and EU averages"
+    },
+    {
+      "kicker": "Average Productivity Gain",
+      "value": "14%",
+      "unit": "percent",
+      "label": "Firm-level RCT estimate for AI copilot deployment across worker types"
+    },
+    {
+      "kicker": "Novice-Worker Productivity Gain",
+      "value": "34%",
+      "unit": "percent",
+      "label": "Disproportionate uplift for entry-level workers using AI copilots"
+    },
+    {
+      "kicker": "Task Speed and Quality Improvement",
+      "value": "25/40",
+      "unit": "percent",
+      "label": "Combined speed and quality gains in controlled AI copilot experiments"
+    }
+  ],
+  "number": "2026-535",
+  "themeColor": "#0F4C5C"
+}

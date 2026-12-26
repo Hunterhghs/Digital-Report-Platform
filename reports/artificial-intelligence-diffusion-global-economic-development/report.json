@@ -1,0 +1,100 @@
+{
+  "title": "Artificial Intelligence Diffusion and Global Economic Development",
+  "subtitle": "Open-weights models, inference cost deflation, multilingual access, and broad global deployment",
+  "dek": "This report synthesizes empirical evidence on how falling inference costs, open-weights models, and multilingual deployment channels are expanding AI access across low- and middle-income economies. Drawing on IMF AI Preparedness Index data, Stanford HAI inference-cost curves, World Bank digital progress reports, and H Heuristics' AI Diffusion Economics framework, it documents four global diffusion rails and their multi-order spillovers for healthcare triage, tutoring, SME productivity, and language inclusion. The findings support a clean economic convergence agenda in which frontier intelligence becomes a broadly available public input rather than a concentrated proprietary asset.",
+  "abstract": [
+    "Inference costs for GPT-3.5-equivalent models fell more than 100x in 24 months, collapsing the unit economics of AI deployment and enabling small open-weights models to run on low-cost edge hardware.",
+    "The IMF AI Preparedness Index shows advanced economies averaging approximately 0.68 versus low-income economies near 0.32, highlighting a structural diffusion gap that open multilingual channels can narrow.",
+    "Benchmarks from India's Bhashini platform, Kenya's agricultural AI pilots, and Rwanda's clinical triage systems demonstrate that local-language voice AI and frugal edge deployment are already raising productivity and inclusion in developing economies.",
+    "Policy priorities include open datasets, regional compute access, telecom affordability, and local-language benchmarks to ensure AI diffusion advances clean economic convergence rather than deepening digital divides."
+  ],
+  "jel": [
+    {
+      "code": "O33",
+      "label": "Technological Change: Choices and Consequences; Diffusion Processes"
+    },
+    {
+      "code": "O11",
+      "label": "Macroeconomic Analyses of Economic Development"
+    },
+    {
+      "code": "L86",
+      "label": "Information and Internet Services; Computer Software"
+    }
+  ],
+  "method": "This report employs an empirical synthesis methodology drawing on the IMF AI Preparedness Index for cross-country readiness benchmarks, Stanford HAI AI Index inference-cost curves for frontier model price deflation, World Bank Digital Progress and Regulation Reports for digital public infrastructure and connectivity metrics, and H Heuristics' proprietary AI Diffusion Economics framework for modeling technology adoption spillovers across healthcare, education, SME productivity, and language-inclusion channels in low- and middle-income economies.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-25",
+  "updated": "2026-12-25",
+  "readingTime": 13,
+  "charts": true,
+  "topics": [
+    "AI Diffusion Economics",
+    "Global Development",
+    "Open-Weights AI",
+    "Clean Economic Convergence"
+  ],
+  "keywords": [
+    "AI diffusion economics",
+    "global economic development",
+    "open-weights AI models",
+    "inference cost deflation",
+    "multilingual voice AI",
+    "frugal edge AI"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "inference-deflation",
+      "label": "The 100x Inference Deflation & Open-Weights Models Democratizing Frontier Intelligence"
+    },
+    {
+      "id": "diffusion-rails",
+      "label": "Four Global Diffusion Channels: Multilingual Voice, Edge Smartphones, Public DPI & Open Science"
+    },
+    {
+      "id": "case-studies",
+      "label": "Diffusion Benchmarks: India Bhashini & Jugalbandi, Kenya Agritech AI, Brazil, Indonesia & Rwanda"
+    },
+    {
+      "id": "spillovers",
+      "label": "Multi-Order Healthcare-Triage, Tutoring, SME-Productivity & Language-Inclusion Spillovers"
+    },
+    {
+      "id": "policy",
+      "label": "Open Datasets, Regional Compute Access, Telecom Affordability & Local-Language Benchmarks"
+    }
+  ],
+  "highlights": [
+    {
+      "kicker": "Inference Cost Deflation",
+      "value": "100x",
+      "unit": "cost reduction",
+      "label": "GPT-3.5-equivalent inference cost fell more than 100x in 24 months per Stanford HAI"
+    },
+    {
+      "kicker": "AI Preparedness Gap",
+      "value": "0.68 vs 0.32",
+      "unit": "index points",
+      "label": "Advanced economies average 0.68 versus low-income economies near 0.32 on the IMF AI Preparedness Index"
+    },
+    {
+      "kicker": "Multilingual Coverage",
+      "value": "22+",
+      "unit": "scheduled languages",
+      "label": "India's Bhashini platform supports voice-enabled AI across 22+ scheduled Indian languages"
+    },
+    {
+      "kicker": "Edge Model Footprint",
+      "value": "3B-8B",
+      "unit": "parameters",
+      "label": "Quantized open-weights models run offline on low-cost edge smartphones and rural hardware"
+    }
+  ],
+  "number": "2026-534",
+  "themeColor": "#8B1E2D"
+}

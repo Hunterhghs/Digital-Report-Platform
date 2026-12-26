@@ -1,0 +1,102 @@
+{
+  "title": "AI Infrastructure and the Future of Global Productivity",
+  "subtitle": "Clean-powered compute clusters, grid-compute co-location, inference efficiency, and global TFP",
+  "dek": "This report examines how clean-powered compute infrastructure is becoming the binding constraint on AI scale and global productivity growth. Drawing on IEA electricity-demand models, compute-scaling datasets, and clean data-center benchmarks, it argues that firm electricity access, grid co-location, and inference efficiency will determine whether AI delivers broad-based total factor productivity gains or remains confined to narrow digital enclaves.",
+  "abstract": [
+    "AI infrastructure demand is shifting global electricity markets, with data-center power consumption projected to more than double by 2030.",
+    "Clean firm electricity from geothermal, hydro, and solar-plus-storage is now the critical input determining where AI clusters can scale.",
+    "Productivity transmission occurs through training clusters, edge inference, scientific R&D acceleration, and industrial automation.",
+    "Policy co-location, flexible tariffs, open interconnects, and efficiency standards can convert compute investment into broad-based TFP gains.",
+    "Clean Economic Convergence requires integrating AI infrastructure planning with grid modernization and clean-energy finance.",
+    "The compute-energy nexus will define the next decade of global productivity divergence between regions with and without firm clean power."
+  ],
+  "jel": [
+    {
+      "code": "O47",
+      "label": "Empirical Studies of Economic Growth; Aggregate Productivity"
+    },
+    {
+      "code": "H54",
+      "label": "Infrastructures; Other Public Investment and Capital Stock"
+    },
+    {
+      "code": "Q42",
+      "label": "Alternative Energy Sources"
+    }
+  ],
+  "method": "This report synthesizes empirical evidence from IEA Energy and AI electricity-demand models projecting data-center power consumption from approximately 460 TWh toward 900–1,000 TWh by 2030; Goldman Sachs, McKinsey, and OECD AI-productivity projections estimating 0.5–1.5 percentage-point annual productivity gains once AI is deployed at scale; SemiAnalysis and Epoch AI compute-scaling datasets tracking GPU cluster deployment and inference efficiency trends; and clean data-center benchmarks from geothermal, hydroelectric, and solar-plus-LFP storage facilities. The empirical approach combines descriptive statistics on infrastructure investment, engineering benchmarks on power usage effectiveness and cooling efficiency, and macroeconomic productivity accounting to assess how clean compute infrastructure translates into aggregate total factor productivity.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-25",
+  "updated": "2026-12-25",
+  "readingTime": 13,
+  "charts": true,
+  "topics": [
+    "AI Infrastructure",
+    "Global Productivity",
+    "Clean Energy",
+    "Compute Economics"
+  ],
+  "keywords": [
+    "AI infrastructure",
+    "clean-powered data centers",
+    "global productivity growth",
+    "compute-energy nexus",
+    "inference efficiency",
+    "sovereign AI clusters"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "compute-power-nexus",
+      "label": "The Compute-Power Nexus: Why Firm Clean Electricity Is Now the Binding Constraint on AI Scale"
+    },
+    {
+      "id": "productivity-transmission",
+      "label": "From GPU Clusters to Aggregate TFP: Training, Edge Inference, Scientific R&D & Industrial Automation"
+    },
+    {
+      "id": "case-studies",
+      "label": "Clean Compute Hubs: Kenya Geothermal Data Centers, Brazil Hydro-AI, Malaysia Johor, India & Nordic Clusters"
+    },
+    {
+      "id": "spillovers",
+      "label": "Multi-Order Grid-Modernization, Liquid-Cooling, Geothermal-Finance & R&D-Acceleration Spillovers"
+    },
+    {
+      "id": "policy",
+      "label": "Clean-Power Co-Location, Flexible Load Tariffs, Open Compute Interconnects & Efficiency Standards"
+    }
+  ],
+  "highlights": [
+    {
+      "kicker": "Data Center Demand",
+      "value": "460",
+      "unit": "TWh",
+      "label": "Current global data-center electricity demand, projected to exceed 900 TWh by 2030"
+    },
+    {
+      "kicker": "Productivity Uplift",
+      "value": "1.0",
+      "unit": "pp",
+      "label": "Estimated annual TFP gain from scaled AI deployment over a decade"
+    },
+    {
+      "kicker": "Johor Investment",
+      "value": "15",
+      "unit": "B",
+      "label": "Data-center investment boom in Malaysia's Johor corridor"
+    },
+    {
+      "kicker": "Kenya Geothermal",
+      "value": "1",
+      "unit": "GW",
+      "label": "Olkaria geothermal green data-center corridor capacity"
+    }
+  ],
+  "number": "2026-536",
+  "themeColor": "#3730A3"
+}

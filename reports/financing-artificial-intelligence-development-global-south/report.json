@@ -1,0 +1,99 @@
+{
+  "title": "Financing Artificial Intelligence Development in the Global South",
+  "subtitle": "Blended compute funds, sovereign-MDB co-investment, venture ecosystems, and public AI goods",
+  "dek": "This report examines how blended compute funds, multilateral development bank guarantees, clean-power purchase agreements, and local venture capital can close the AI financing gap in the Global South. It draws on Stanford HAI investment trackers, OECD venture capital geography, World Bank and IFC digital infrastructure lending, and sovereign AI mission budgets from India, the United Arab Emirates, Brazil, and Kenya.",
+  "abstract": [
+    "Private AI investment remains hyper-concentrated in the United States and China, leaving Africa and Latin America with less than two percent of global flows.",
+    "Blended finance mechanisms such as compute-as-a-public-utility, multilateral development bank guarantees, clean energy power purchase agreements, and local venture capital can mobilize sovereign and private capital for AI infrastructure.",
+    "Case studies including IndiaAI, Brazil's National AI Plan, Kenya's geothermal data center partnership, and UAE-IFC collaboration demonstrate scalable models for public AI goods and domestic startup retention."
+  ],
+  "jel": [
+    {
+      "code": "G24",
+      "label": "Investment Banking; Venture Capital; Brokerage"
+    },
+    {
+      "code": "O16",
+      "label": "Financial Markets; Saving and Capital Investment"
+    },
+    {
+      "code": "O32",
+      "label": "Management of Technological Innovation and R&D"
+    }
+  ],
+  "method": "This report synthesizes empirical evidence from Stanford HAI global AI private investment trackers, OECD AI venture capital geography data, World Bank and IFC digital infrastructure lending portfolios, and sovereign AI mission budgets from IndiaAI, the UAE, Brazil, and Africa. It combines macro-level capital flow analysis with case study evidence on blended finance structures, clean power purchase agreements, and public compute subsidy programs to assess financing gaps and policy solutions for AI development in the Global South.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-25",
+  "updated": "2026-12-25",
+  "readingTime": 13,
+  "charts": true,
+  "topics": [
+    "AI Finance",
+    "Global South",
+    "Blended Finance",
+    "AI Development Economics"
+  ],
+  "keywords": [
+    "financing AI Global South",
+    "blended compute funds",
+    "IndiaAI mission",
+    "IFC digital finance",
+    "public AI goods",
+    "AI venture capital gap"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "ai-capital-gap",
+      "label": "The Global AI Capital Divide: Why >85% of Private AI Investment Concentrates in Two Countries"
+    },
+    {
+      "id": "financing-stack",
+      "label": "Four Capital Mechanisms: Compute-as-a-Public-Utility, MDB Guarantees, Clean-Power PPAs & Local VC"
+    },
+    {
+      "id": "case-studies",
+      "label": "Funding Models: IndiaAI ($1.25B Mission), Brazil AI Plan ($4B), Kenya/Microsoft-G42 ($1B), UAE & IFC"
+    },
+    {
+      "id": "spillovers",
+      "label": "Multi-Order Local-Startup-Retention, Clean-Grid-Anchor-Demand & Domestic-IP Spillovers"
+    },
+    {
+      "id": "policy",
+      "label": "Regional Pooled Compute Facilities, Subsidized GPU Vouchers & Blended AI Development Funds"
+    }
+  ],
+  "highlights": [
+    {
+      "kicker": "Global AI VC Share",
+      "value": ">85",
+      "unit": "percent",
+      "label": "US and China share of global private AI investment"
+    },
+    {
+      "kicker": "Africa and Latin America VC Share",
+      "value": "<2",
+      "unit": "percent",
+      "label": "Combined share of global private AI investment"
+    },
+    {
+      "kicker": "IndiaAI Mission",
+      "value": "1.25",
+      "unit": "billion USD",
+      "label": "Sovereign AI mission budget subsidizing 18,000+ GPUs"
+    },
+    {
+      "kicker": "Brazil National AI Plan",
+      "value": "4",
+      "unit": "billion USD",
+      "label": "Public investment in AI infrastructure and applications"
+    }
+  ],
+  "number": "2026-537",
+  "themeColor": "#1B4332"
+}
