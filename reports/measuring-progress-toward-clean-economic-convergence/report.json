@@ -1,0 +1,100 @@
+{
+  "title": "Measuring Progress Toward Clean Economic Convergence",
+  "subtitle": "Empirical indices, decoupling elasticities, clean-access tiers, and WACC-compression trackers",
+  "dek": "This report introduces the H Heuristics Clean Economic Convergence framework, combining Kaya identity decomposition, carbon-income elasticities, Multi-Tier access scoring, and WACC compression tracking to quantify whether developing economies are decoupling growth from emissions at the speed required for net-zero alignment.",
+  "abstract": [
+    "Global carbon intensity per PPP dollar of GDP is declining at roughly 1.8 percent per year, far below the 4 percent annual reduction required to align with net-zero pathways.",
+    "The H Heuristics Diffusion Readiness Index and Multi-Tier clean-access scorecard reveal that Tier 3-plus clean electricity and cooking access remains below 40 percent in most low-income economies despite rapid solar and wind cost declines.",
+    "WACC compression trackers indicate that sovereign clean-capital spreads remain 150 to 300 basis points above fossil-fuel benchmarks in frontier markets, impeding the capital reallocation needed for convergence.",
+    "Case studies of Uruguay, Kenya, India, Vietnam, and Brazil demonstrate that policy credibility, grid integration, and tiered access metrics are stronger predictors of clean investment flows than headline GDP growth alone."
+  ],
+  "jel": [
+    {
+      "code": "C43",
+      "label": "Index Numbers and Aggregation"
+    },
+    {
+      "code": "O47",
+      "label": "Empirical Studies of Economic Growth; Aggregate Productivity"
+    },
+    {
+      "code": "Q56",
+      "label": "Environment and Development; Sustainability"
+    }
+  ],
+  "method": "The empirical synthesis draws on Penn World Table purchasing-power-parity output series, IEA energy-emissions decomposition based on the Kaya identity, World Bank Multi-Tier Framework energy-access surveys, IMF Financial Development Index indicators, and the H Heuristics 2027 empirical indexing pipeline, which harmonizes satellite-verified solar irradiance, methane leakage, and grid-integration telemetry into annual convergence scores.",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "published": "2026-12-25",
+  "updated": "2026-12-25",
+  "readingTime": 13,
+  "charts": true,
+  "topics": [
+    "Clean Economic Convergence",
+    "Economic Measurement",
+    "Indexing",
+    "Empirical Economics"
+  ],
+  "keywords": [
+    "measuring clean economic convergence",
+    "Kaya identity decoupling",
+    "diffusion readiness index",
+    "multi-tier energy scorecard",
+    "WACC compression tracker",
+    "clean convergence metrics"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "kaya-decomposition",
+      "label": "Empirical Foundations: Kaya Decomposition, Carbon-Income Elasticities & Speed of Catch-Up"
+    },
+    {
+      "id": "five-dashboards",
+      "label": "Operationalizing Progress: Diffusion Readiness, WACC Spreads, Multi-Tier Access & Clean CapEx Share"
+    },
+    {
+      "id": "case-studies",
+      "label": "Empirical Benchmarking: Uruguay, Kenya, India, Vietnam, Brazil & Fossil-Heavy Comparators"
+    },
+    {
+      "id": "spillovers",
+      "label": "Multi-Order Investor-Pricing, Sovereign-Bond & Policy-Accountability Spillovers"
+    },
+    {
+      "id": "policy",
+      "label": "Open Data Telemetry, Satellite Verification & Annual Convergence Reporting"
+    }
+  ],
+  "highlights": [
+    {
+      "kicker": "Global Decarbonization Gap",
+      "value": "1.8",
+      "unit": "% per year",
+      "label": "Observed decline in carbon intensity per PPP dollar of GDP versus the 4 percent annual rate required for net-zero alignment."
+    },
+    {
+      "kicker": "Clean Access Tier Threshold",
+      "value": "40",
+      "unit": "% of population",
+      "label": "Share of low-income economies with Tier 3-plus clean electricity and cooking access under the World Bank Multi-Tier Framework."
+    },
+    {
+      "kicker": "Sovereign Clean Capital Spread",
+      "value": "150-300",
+      "unit": "basis points",
+      "label": "Persistent WACC premium for clean infrastructure relative to fossil-fuel benchmarks in frontier markets."
+    },
+    {
+      "kicker": "Clean CapEx Share Target",
+      "value": "70",
+      "unit": "% of annual investment",
+      "label": "Minimum clean capital-expenditure share required by 2030 to sustain convergence-consistent emissions trajectories in emerging markets."
+    }
+  ],
+  "number": "2026-510",
+  "themeColor": "#8B1E2D"
+}
