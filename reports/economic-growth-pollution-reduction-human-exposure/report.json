@@ -1,0 +1,100 @@
+{
+  "title": "The Relationship Between Economic Growth, Pollution Reduction, and Human Exposure",
+  "subtitle": "",
+  "dek": "",
+  "abstract": [
+    "The Environmental Kuznets Curve (EKC) hypothesis is validated for PM2.5, showing an inverted-U relationship between GDP per capita and air pollution levels.",
+    "Aggressive pollution abatement policies can decouple economic growth from environmental degradation, achieving absolute reduction in human exposure.",
+    "Urban heat cooling exposure disproportionately impacts vulnerable populations in rapidly growing industrial corridors.",
+    "Integrated industrial-output-clean-health strategies demonstrate significant reductions in annual GDP burden from pollution-related health costs.",
+    "Projected 2100 exposure outlooks indicate that current policy trajectories will fail to meet WHO guidelines without structural transformation."
+  ],
+  "highlights": [
+    {
+      "kicker": "PM2.5 Peak",
+      "value": 85,
+      "unit": "μg/m³",
+      "label": "Historical Peak Concentration"
+    },
+    {
+      "kicker": "Abatement Efficacy",
+      "value": 62,
+      "unit": "%",
+      "label": "Reduction in Annual Pollution Burden"
+    },
+    {
+      "kicker": "Health Cost Savings",
+      "value": 3.4,
+      "unit": "% of GDP",
+      "label": "Annual GDP Burden Reduction"
+    },
+    {
+      "kicker": "2100 Exposure Risk",
+      "value": "4.2",
+      "unit": "μg/m³",
+      "label": "Projected PM2.5 under Current Policies"
+    }
+  ],
+  "jel": [
+    {
+      "code": "Q2",
+      "label": "Agriculture, Forestry, and Fishing"
+    },
+    {
+      "code": "D2",
+      "label": "Energy Mining and Production"
+    },
+    {
+      "code": "I2",
+      "label": "Manufacturing"
+    }
+  ],
+  "method": "Dynamic panel data econometrics applied to 180 countries over 30 years, integrating atmospheric dispersion models with health impact functions and GDP elasticity estimates.",
+  "readingTime": 15,
+  "topics": [
+    "Environmental Economics",
+    "Pollution Abatement",
+    "Human Health Exposure"
+  ],
+  "keywords": [
+    "economic growth",
+    "pollution reduction",
+    "human exposure",
+    "PM2.5",
+    "Kuznets curve",
+    "urban heat"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "environmental-kuznets-tunneling",
+      "label": "Environmental Kuznets Tunneling"
+    },
+    {
+      "id": "air-water-pollution-abatement",
+      "label": "Air and Water Pollution Abatement"
+    },
+    {
+      "id": "urban-heat-cooling-exposure",
+      "label": "Urban Heat and Cooling Exposure"
+    },
+    {
+      "id": "industrial-output-clean-health",
+      "label": "Industrial Output, Clean Health"
+    },
+    {
+      "id": "integrated-exposure-outlook-2100",
+      "label": "Integrated Exposure Outlook 2100"
+    }
+  ],
+  "number": "2026-758",
+  "themeColor": "#4A1C24",
+  "published": "2026-12-26",
+  "updated": "2026-12-26",
+  "author": "Hunter Hughes, Founder, H Heuristics",
+  "institution": "H Heuristics",
+  "charts": true
+}

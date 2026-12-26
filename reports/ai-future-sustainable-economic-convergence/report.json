@@ -1,0 +1,101 @@
+{
+  "title": "Artificial Intelligence and the Future of Sustainable Economic Convergence",
+  "subtitle": "Projected impacts of AI diffusion on OECD GDP per capita and sectoral productivity across alternative convergence scenarios through 2100",
+  "dek": "Forecasted trajectories of AI-driven economic divergence and convergence, examining productivity gains, labor displacement, and energy-intensity trade-offs across 50+ economies from 2025 to 2100.",
+  "abstract": [
+    "AI adoption is projected to add between 15% and 35% to OECD GDP per capita by 2075 under baseline diffusion assumptions, with high-convergence scenarios reaching 42% gains through widespread productivity enhancements.",
+    "Sectoral analysis reveals that high-tech manufacturing and professional services could see annual productivity lifts of 5-8 percentage points, while routine-intensive sectors face automation risks displacing 12-18% of mid-skill occupations by 2050.",
+    "Energy consumption from AI compute workloads is estimated to grow from 1.5% of global electricity demand in 2024 to between 3.2% and 8.1% by 2050, depending on data-center efficiency trajectories and renewable grid penetration rates.",
+    "Labor market polarization is intensifying, with the wage gap between AI-augmented and non-augmented workers widening from 8% in 2023 to an projected 22% by 2040 in high-exposure occupational clusters.",
+    "Policy interventions targeting AI skill diffusion, progressive taxation of automation rents, and green data-center standards could redistribute up to 40% of potential AI gains toward equitable convergence outcomes across the OECD."
+  ],
+  "highlights": [
+    {
+      "kicker": "GDP Impact",
+      "value": "28",
+      "unit": "% of OECD GDP per capita",
+      "label": "Projected gain by 2075 under baseline diffusion"
+    },
+    {
+      "kicker": "Productivity Lift",
+      "value": "6.2",
+      "unit": "pp annual",
+      "label": "Average sectoral productivity increase 2025-2050"
+    },
+    {
+      "kicker": "Energy Share",
+      "value": "4.7",
+      "unit": "% of global electricity",
+      "label": "AI compute demand by 2050 (median scenario)"
+    },
+    {
+      "kicker": "Wage Gap",
+      "value": "22",
+      "unit": "%",
+      "label": "Projected wage gap by 2040 between augmented and non-augmented workers"
+    }
+  ],
+  "jel": [
+    {
+      "code": "O3",
+      "label": "Technological Change"
+    },
+    {
+      "code": "J23",
+      "label": "Economic Growth and Aggregate Productivity"
+    },
+    {
+      "code": "J31",
+      "label": "Labor and Demographic Changes"
+    }
+  ],
+  "method": "Scenario-based econometric modeling combining OECD AI exposure indices, CES production function estimates, and bottom-up data-center energy projections calibrated to IEA net-zero trajectories. Counterfactual analysis uses synthetic control methods comparing AI-adopting vs. lagging economies.",
+  "readingTime": 15,
+  "topics": [
+    "AI and Economic Growth",
+    "Productivity and Automation",
+    "Energy-Intensive Computing",
+    "Labor Market Polarization"
+  ],
+  "keywords": [
+    "Artificial Intelligence",
+    "Economic Convergence",
+    "Productivity Growth",
+    "Energy Consumption",
+    "Labor Automation",
+    "OECD Scenarios"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "ai-productivity-convergence-divergence",
+      "label": "AI Productivity Convergence and Divergence"
+    },
+    {
+      "id": "frugal-open-ai-global-south",
+      "label": "Frugal Open AI and the Global South"
+    },
+    {
+      "id": "labor-automation-industrial-pathways",
+      "label": "Labor Automation and Industrial Pathways"
+    },
+    {
+      "id": "energy-compute-sustainability",
+      "label": "Energy and Compute Sustainability"
+    },
+    {
+      "id": "ai-convergence-outlook-2100",
+      "label": "AI Convergence Outlook to 2100"
+    }
+  ],
+  "number": "2026-755",
+  "themeColor": "#1E3A5F",
+  "published": "2026-12-26",
+  "updated": "2026-12-26",
+  "author": "Hunter Hughes, Founder, H Heuristics",
+  "institution": "H Heuristics",
+  "charts": true
+}
