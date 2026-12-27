@@ -1,0 +1,96 @@
+{
+  "title": "Digital Infrastructure Resilience: Risk Assessment and Adaptation Strategies",
+  "subtitle": "Evaluating vulnerability, redundancy, and recovery mechanisms",
+  "dek": "Analysis of digital infrastructure robustness against shocks and systemic risks.",
+  "abstract": [
+    "This paper investigates the resilience of digital infrastructure systems to various exogenous shocks, including natural disasters, cyberattacks, and market disruptions. We develop a comprehensive vulnerability framework that assesses physical, logical, and organizational dimensions of infrastructure robustness. The study evaluates recovery mechanisms, redundancy strategies, and adaptation pathways for maintaining critical digital services under stress conditions.",
+    "Using case studies of infrastructure failures and survival events, we quantify the economic costs of downtime and the value of resilience investments. Our analysis highlights the importance of diversified routing, geographic dispersion, and adaptive capacity in mitigating systemic risk. We provide policy recommendations for strengthening infrastructure governance and enhancing the adaptive capacity of digital ecosystems."
+  ],
+  "highlights": [
+    {
+      "kicker": "Downtime cost",
+      "value": "12",
+      "unit": "Mn",
+      "label": "Average economic loss per hour of critical infrastructure outage"
+    },
+    {
+      "kicker": "Recovery time",
+      "value": "4.2",
+      "unit": "hours",
+      "label": "Mean time to restore service after cyber incident"
+    },
+    {
+      "kicker": "Redundancy gap",
+      "value": "30",
+      "unit": "%",
+      "label": "Percentage of networks lacking adequate failover capacity"
+    },
+    {
+      "kicker": "Resilience investment",
+      "value": "8.5",
+      "unit": "Bn",
+      "label": "Annual global spending on infrastructure hardening"
+    }
+  ],
+  "jel": [
+    "O33",
+    "L11",
+    "L96"
+  ],
+  "method": "Event study analysis of 150+ infrastructure disruption events with counterfactual simulation.",
+  "readingTime": 14,
+  "topics": [
+    "Digital Economics",
+    "Risk Management",
+    "System Safety"
+  ],
+  "keywords": [
+    "infrastructure resilience",
+    "cyber risk",
+    "system reliability",
+    "disaster recovery",
+    "adaptive capacity"
+  ],
+  "sections": [
+    {
+      "id": "executive-summary",
+      "label": "Executive Summary"
+    },
+    {
+      "id": "route-diversity-redundancy",
+      "label": "Subsea Cable Route Diversity and Terrestrial Fiber Redundancy"
+    },
+    {
+      "id": "power-thermal-edge",
+      "label": "Solar-Plus-Battery Backup and Extreme-Heat Cooling Adaptation"
+    },
+    {
+      "id": "cybersecurity-bgp",
+      "label": "Cybersecurity and BGP Routing Resilience"
+    },
+    {
+      "id": "outage-costs-bcr",
+      "label": "Outage Cost Estimation and Benefit-Cost Analysis of Hardening"
+    },
+    {
+      "id": "conclusions-recommendations",
+      "label": "Conclusions and Recommendations"
+    }
+  ],
+  "number": "2026-806",
+  "themeColor": "#2D6A4F",
+  "published": "2026-12-27",
+  "updated": "2026-12-27",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "charts": [
+    {
+      "id": "chart-1",
+      "title": "Outage Cost Distribution"
+    },
+    {
+      "id": "chart-2",
+      "title": "Recovery Trajectory"
+    }
+  ]
+}

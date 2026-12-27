@@ -1,0 +1,100 @@
+{
+  "title": "Global Digital Infrastructure Development Outlook 2024",
+  "subtitle": "Investment Trends and Policy Frameworks",
+  "dek": "Analysis of worldwide digital infrastructure investment patterns and regulatory environments.",
+  "abstract": [
+    "This report examines the rapid expansion of global digital infrastructure investment over the past decade, highlighting the role of public-private partnerships in bridging the digital divide. It analyzes how emerging economies are leveraging technology to accelerate economic growth and social inclusion.",
+    "The study employs econometric modeling to assess the impact of infrastructure development on productivity gains, focusing on broadband penetration, data center capacity, and cross-border connectivity initiatives that shape the modern digital economy."
+  ],
+  "highlights": [
+    {
+      "kicker": "Investment",
+      "value": "1.2",
+      "unit": "Tn USD",
+      "label": "Global digital infrastructure investment from 2020-2024"
+    },
+    {
+      "kicker": "Broadband",
+      "value": "65",
+      "unit": "%",
+      "label": "Global population covered by 4G or 5G mobile networks"
+    },
+    {
+      "kicker": "Data Centers",
+      "value": "1450",
+      "unit": "MW",
+      "label": "Total installed data center power capacity worldwide"
+    },
+    {
+      "kicker": "Policy",
+      "value": "42",
+      "unit": "countries",
+      "label": "Nations with established national broadband strategies"
+    }
+  ],
+  "jel": [
+    "O33",
+    "H54",
+    "O47"
+  ],
+  "method": "Panel data econometric analysis with fixed effects controlling for country-specific heterogeneity.",
+  "readingTime": 10,
+  "topics": [
+    "Digital Economics",
+    "Infrastructure Investment",
+    "Regulatory Policy"
+  ],
+  "keywords": [
+    "digital infrastructure",
+    "investment trends",
+    "broadband",
+    "data centers",
+    "economic growth"
+  ],
+  "sections": [
+    {
+      "id": "executive-summary",
+      "label": "Executive Summary"
+    },
+    {
+      "id": "institutional-foundations-and-sequencing",
+      "label": "Institutional Foundations and Strategic Sequencing"
+    },
+    {
+      "id": "spectrum-and-right-of-way-reform",
+      "label": "Spectrum Management and Right-of-Way Reform"
+    },
+    {
+      "id": "public-private-partnerships-and-financing",
+      "label": "Public-Private Partnerships and Financing Structures"
+    },
+    {
+      "id": "local-cloud-colocation-and-energy-co-planning",
+      "label": "Local Cloud, Colocation, and Energy-Digital Co-Planning"
+    },
+    {
+      "id": "growth-multipliers-and-economic-impact",
+      "label": "Long-Run Growth Multipliers and Economic Impact"
+    },
+    {
+      "id": "implementation-roadmap-and-recommendations",
+      "label": "Implementation Roadmap and Policy Recommendations"
+    }
+  ],
+  "number": "2026-807",
+  "themeColor": "#3B2F63",
+  "published": "2026-12-27",
+  "updated": "2026-12-27",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "charts": [
+    {
+      "id": "chart-1",
+      "title": "Regional Investment Distribution"
+    },
+    {
+      "id": "chart-2",
+      "title": "Broadband Penetration Growth"
+    }
+  ]
+}

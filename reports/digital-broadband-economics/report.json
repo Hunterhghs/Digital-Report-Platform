@@ -1,0 +1,100 @@
+{
+  "title": "Broadband Infrastructure: Economic Returns and Investment Dynamics",
+  "subtitle": "Assessing productivity spillovers, welfare gains, and market structure effects",
+  "dek": "Quantification of broadband's contribution to economic growth, productivity, and digital divide mitigation.",
+  "abstract": [
+    "This study provides a comprehensive economic analysis of broadband infrastructure investment, focusing on productivity spillovers, welfare gains, and the mitigation of the digital divide. We estimate the returns to broadband investment using firm-level data and econometric techniques that address endogeneity concerns. The analysis covers both OECD and emerging market contexts, highlighting the heterogeneous impacts of broadband expansion across sectors and population groups.",
+    "Our findings reveal that broadband penetration has significant positive effects on GDP growth, with elasticities varying by development stage. We also examine the role of broadband in enabling remote work, digital services adoption, and human capital development. The study provides policy recommendations for optimizing infrastructure investment and ensuring equitable access across geographic and socioeconomic dimensions."
+  ],
+  "highlights": [
+    {
+      "kicker": "GDP elasticity",
+      "value": "0.12",
+      "unit": "",
+      "label": "Long-run GDP impact per 10% broadband penetration increase"
+    },
+    {
+      "kicker": "Productivity",
+      "value": "8.5",
+      "unit": "Bn",
+      "label": "Annual productivity gains from broadband expansion in region"
+    },
+    {
+      "kicker": "Adoption gap",
+      "value": "35",
+      "unit": "%",
+      "label": "Urban-rural broadband speed disparity"
+    },
+    {
+      "kicker": "Investment ROI",
+      "value": "3.5",
+      "unit": "x",
+      "label": "Benefit-cost ratio of broadband infrastructure spending"
+    }
+  ],
+  "jel": [
+    "O33",
+    "L91",
+    "L96"
+  ],
+  "method": "System GMM estimation with firm-level panel data controlling for simultaneity bias.",
+  "readingTime": 13,
+  "topics": [
+    "Digital Economics",
+    "Industrial Organization",
+    "Regional Development"
+  ],
+  "keywords": [
+    "broadband",
+    "infrastructure investment",
+    "productivity",
+    "digital divide",
+    "economic returns"
+  ],
+  "sections": [
+    {
+      "id": "executive-summary",
+      "label": "Executive Summary"
+    },
+    {
+      "id": "capital-intensity-and-technology-cost-structures",
+      "label": "Capital Intensity and Technology Cost Structures"
+    },
+    {
+      "id": "arpu-thresholds-and-emerging-market-economics",
+      "label": "ARPU Thresholds and Emerging-Market Economics"
+    },
+    {
+      "id": "wholesale-open-access-pricing-and-competition",
+      "label": "Wholesale Open-Access Pricing and Competition"
+    },
+    {
+      "id": "universal-service-fund-reform-and-subsidy-design",
+      "label": "Universal Service Fund Reform and Subsidy Design"
+    },
+    {
+      "id": "productivity-returns-and-regional-convergence",
+      "label": "Productivity Returns and Regional Convergence"
+    },
+    {
+      "id": "policy-recommendations-and-conclusion",
+      "label": "Policy Recommendations and Conclusion"
+    }
+  ],
+  "number": "2026-805",
+  "themeColor": "#0F4C5C",
+  "published": "2026-12-27",
+  "updated": "2026-12-27",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "charts": [
+    {
+      "id": "chart-1",
+      "title": "GDP Growth Impact"
+    },
+    {
+      "id": "chart-2",
+      "title": "Speed Disparity Over Time"
+    }
+  ]
+}
