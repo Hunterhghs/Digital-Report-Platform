@@ -1,0 +1,101 @@
+{
+  "title": "Industrial Electrification Economics",
+  "subtitle": "",
+  "dek": "",
+  "abstract": [
+    "Industrial electricity demand is projected to grow 1.5% annually through 2050, driven by process electrification.",
+    "Spark spread economics favor gas-to-power transitions in regions with low renewable curtailment.",
+    "Electric motors account for approximately 70% of industrial electricity consumption, presenting significant efficiency gains.",
+    "Retrofit projects for existing brownfield facilities often achieve faster ROI than new greenfield electrification.",
+    "Precision manufacturing processes are increasingly dependent on stable, high-quality electric power supplies."
+  ],
+  "highlights": [
+    {
+      "kicker": "Electricity Demand",
+      "value": "45",
+      "unit": "EJ",
+      "label": "Projected industrial electricity demand growth 2025-2050"
+    },
+    {
+      "kicker": "Spark Spread",
+      "value": "18",
+      "unit": "USD/MWh",
+      "label": "Average breakeven spark spread for gas peaker plants"
+    },
+    {
+      "kicker": "Motor Efficiency",
+      "value": "30",
+      "unit": "%",
+      "label": "Potential energy savings from high-efficiency motor retrofits"
+    },
+    {
+      "kicker": "Capex Intensity",
+      "value": "1.2",
+      "unit": "USD/kW",
+      "label": "Average installed cost for industrial electric motor replacement"
+    }
+  ],
+  "jel": [
+    {
+      "code": "Q2",
+      "label": "Energy Demand and Supply"
+    },
+    {
+      "code": "Q4",
+      "label": "Energy Efficiency"
+    },
+    {
+      "code": "L8",
+      "label": "Industrial Organization and Business Strategy"
+    }
+  ],
+  "method": "Input-output analysis of industrial sector energy flows, technology cost curves, and capital expenditure benchmarks for process retrofits.",
+  "readingTime": 13,
+  "topics": [
+    "Industrial Process Electrification",
+    "Spark Spread Economics",
+    "Motor Efficiency",
+    "Retrofit Finance"
+  ],
+  "keywords": [
+    "industrial electricity",
+    "spark spread",
+    "motor efficiency",
+    "capex retrofit",
+    "process heat",
+    "adoption trajectories"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "spark-spread-tariff-economics",
+      "label": "Spark Spread & Tariff Economics"
+    },
+    {
+      "id": "electric-manufacturing-processes",
+      "label": "Electric Manufacturing Processes"
+    },
+    {
+      "id": "productivity-precision-quality",
+      "label": "Productivity, Precision & Quality"
+    },
+    {
+      "id": "capex-brownfield-retrofit-finance",
+      "label": "Capex, Brownfield & Retrofit Finance"
+    },
+    {
+      "id": "industrial-electrification-2050",
+      "label": "Industrial Electrification 2050"
+    }
+  ],
+  "number": "2026-785",
+  "themeColor": "#3B2F63",
+  "published": "2026-12-27",
+  "updated": "2026-12-27",
+  "author": "Hunter Hughes, Founder, H Heuristics",
+  "institution": "H Heuristics",
+  "charts": true
+}

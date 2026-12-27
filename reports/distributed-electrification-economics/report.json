@@ -1,0 +1,99 @@
+{
+  "title": "Distributed Electrification Economics",
+  "subtitle": "Rooftop Solar, Microgrids, and the Value of Grid Deferral",
+  "dek": "Assessing the financial and operational impact of distributed energy resources on the broader electricity system.",
+  "abstract": [
+    "Rooftop solar photovoltaics (PV) has reached grid parity in most major markets, accelerating self-consumption trends.",
+    "Microgrids provide resilience and localized optimization, particularly in remote or islanded communities.",
+    "Grid deferral mechanisms allow distributed resources to offset the need for expensive transmission upgrades.",
+    "Dynamic tariffs and net metering policies are the primary financial levers driving investment returns.",
+    "The outlook through 2050 points to a significant restructuring of the traditional utility business model."
+  ],
+  "highlights": [
+    {
+      "kicker": "Installed Capacity",
+      "value": "1.2",
+      "unit": "TW",
+      "label": "global distributed solar capacity by 2035"
+    },
+    {
+      "kicker": "Levelized Cost",
+      "value": "$0.04",
+      "unit": "kWh",
+      "label": "LCOE for utility-scale solar in high-insolation regions"
+    },
+    {
+      "kicker": "Grid Savings",
+      "value": "$150",
+      "unit": "bn",
+      "label": "annual system-wide savings from grid deferral"
+    },
+    {
+      "kicker": "Microgrid Penetration",
+      "value": "25",
+      "unit": "%",
+      "label": "of new commercial developments expected to incorporate microgrids by 2050"
+    }
+  ],
+  "jel": [
+    {
+      "code": "L1",
+      "label": "Microeconomics: Market Structure"
+    },
+    {
+      "code": "L2",
+      "label": "Microeconomics: Welfare"
+    },
+    {
+      "code": "O1",
+      "label": "Economic Growth and Aggregate Output"
+    }
+  ],
+  "method": "System cost-benefit analysis incorporating capital expenditure avoidance, locational marginal pricing, and reliability valuation.",
+  "topics": [
+    "Distributed Energy Resources",
+    "Rooftop Solar",
+    "Microgrid Economics"
+  ],
+  "keywords": [
+    "distributed generation",
+    "behind-the-meter",
+    "grid resilience",
+    "net metering",
+    "LCOE",
+    "energy transition"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "rooftop-solar-behind-meter",
+      "label": "Rooftop Solar Behind Meter"
+    },
+    {
+      "id": "microgrids-localized-networks",
+      "label": "Microgrids & Localized Networks"
+    },
+    {
+      "id": "grid-deferral-distribution-value",
+      "label": "Grid Deferral & Distribution Value"
+    },
+    {
+      "id": "tariffs-net-metering-finance",
+      "label": "Tariffs, Net Metering & Finance"
+    },
+    {
+      "id": "distributed-outlook-2050",
+      "label": "Distributed Outlook 2050"
+    }
+  ],
+  "number": "2026-782",
+  "themeColor": "#0F4C5C",
+  "published": "2026-12-27",
+  "updated": "2026-12-27",
+  "author": "Hunter Hughes, Founder, H Heuristics",
+  "institution": "H Heuristics",
+  "charts": true
+}

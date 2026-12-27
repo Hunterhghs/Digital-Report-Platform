@@ -1,0 +1,101 @@
+{
+  "title": "Transportation Electrification Economics",
+  "subtitle": "",
+  "dek": "",
+  "abstract": [
+    "Global EV sales surpassed 10 million units in 2023, representing a 35% year-over-year increase.",
+    "Battery pack prices have declined by approximately 80% since 2010, approaching cost-parity thresholds for mass-market adoption.",
+    "Public charging infrastructure deployment is accelerating, yet utilization rates vary significantly by region and charger type.",
+    "Commercial fleet electrification offers the fastest pathway to emissions reductions due to high utilization and predictable routing.",
+    "Policy incentives, including tax credits and ZEV mandates, remain critical drivers of near-term market growth."
+  ],
+  "highlights": [
+    {
+      "kicker": "Market Size",
+      "value": "14",
+      "unit": "million EVs",
+      "label": "Cumulative global stock by end-2023"
+    },
+    {
+      "kicker": "Cost Parity",
+      "value": "120",
+      "unit": "USD/kWh",
+      "label": "Average battery pack price 2023"
+    },
+    {
+      "kicker": "Charger Density",
+      "value": "3.6",
+      "unit": "kW per 1000 residents",
+      "label": "Average public charging station power capacity"
+    },
+    {
+      "kicker": "Fleet Adoption",
+      "value": "18",
+      "unit": "%",
+      "label": "Projected commercial fleet EV penetration by 2030"
+    }
+  ],
+  "jel": [
+    {
+      "code": "L8",
+      "label": "Industrial Organization and Business Strategy"
+    },
+    {
+      "code": "Q2",
+      "label": "Energy Demand and Supply"
+    },
+    {
+      "code": "Q4",
+      "label": "Energy Efficiency"
+    }
+  ],
+  "method": "Comprehensive analysis of historical sales data, battery cost trajectories, infrastructure investment flows, and fleet turnover models.",
+  "readingTime": 13,
+  "topics": [
+    "Electric Vehicle Adoption",
+    "Battery Technology Costs",
+    "Charging Infrastructure",
+    "Commercial Fleet Electrification"
+  ],
+  "keywords": [
+    "EV sales",
+    "battery cost",
+    "charging infrastructure",
+    "fleet electrification",
+    "policy incentives",
+    "cost parity"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "ev-battery-cost-parity",
+      "label": "EV Battery Cost Parity"
+    },
+    {
+      "id": "charging-infrastructure-economics",
+      "label": "Charging Infrastructure Economics"
+    },
+    {
+      "id": "public-transit-commercial-fleets",
+      "label": "Public Transit & Commercial Fleets"
+    },
+    {
+      "id": "automotive-manufacturing-fiscal-shifts",
+      "label": "Automotive Manufacturing Fiscal Shifts"
+    },
+    {
+      "id": "transport-electrification-outlook",
+      "label": "Transport Electrification Outlook"
+    }
+  ],
+  "number": "2026-784",
+  "themeColor": "#4A1C24",
+  "published": "2026-12-27",
+  "updated": "2026-12-27",
+  "author": "Hunter Hughes, Founder, H Heuristics",
+  "institution": "H Heuristics",
+  "charts": true
+}
