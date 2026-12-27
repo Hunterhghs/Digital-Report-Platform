@@ -1,0 +1,99 @@
+{
+  "title": "Grid Reliability and Productive Electricity Use",
+  "subtitle": "Assessing outage impacts, voltage quality, and storage solutions for industrial productivity",
+  "dek": "Reliability constraints hinder productive electricity use across regions and sectors. This report quantifies economic losses and evaluates policy interventions.",
+  "abstract": [
+    "Regional outages account for 3-7% of annual sales in industrial zones.",
+    "Voltage sags below 90% nominal reduce motor efficiency by 15-20%.",
+    "Hybrid storage firming reduces curtailment by 40% in high-penetration scenarios.",
+    "Distribution losses average 8-12% of gross generation across the grid.",
+    "Policy harmonization is critical for multi-tier voltage standard adoption."
+  ],
+  "highlights": [
+    {
+      "kicker": "Revenue Impact",
+      "value": "4.2",
+      "unit": "% of Annual Sales",
+      "label": "Average across surveyed regions"
+    },
+    {
+      "kicker": "Voltage Efficiency Loss",
+      "value": "17.5",
+      "unit": "%",
+      "label": "At sub-nominal voltage conditions"
+    },
+    {
+      "kicker": "Storage Cost Parity",
+      "value": "2028",
+      "unit": "Year",
+      "label": "Projected lithium-ion cost threshold"
+    },
+    {
+      "kicker": "Loss Reduction Target",
+      "value": "6.5",
+      "unit": "%",
+      "label": "Average distribution loss rate"
+    }
+  ],
+  "jel": [
+    {
+      "code": "L8",
+      "label": "Energy and Resources"
+    },
+    {
+      "code": "O3",
+      "label": "Production and Industry"
+    },
+    {
+      "code": "Q2",
+      "label": "Public Economics"
+    }
+  ],
+  "method": "Combination of utility data analysis, firm-level surveys, and system dynamics modeling of grid operations.",
+  "readingTime": 13,
+  "topics": [
+    "grid reliability",
+    "productive electricity use",
+    "distribution losses"
+  ],
+  "keywords": [
+    "outage cost",
+    "voltage quality",
+    "distribution losses",
+    "storage firming",
+    "policy design"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "outage-costs-firm-productivity",
+      "label": "Outage Costs and Firm Productivity"
+    },
+    {
+      "id": "multi-tier-voltage-quality",
+      "label": "Multi-Tier Voltage Quality"
+    },
+    {
+      "id": "utility-solvency-distribution-losses",
+      "label": "Utility Solvency and Distribution Losses"
+    },
+    {
+      "id": "storage-hybrid-firming",
+      "label": "Storage and Hybrid Firming"
+    },
+    {
+      "id": "reliability-policy-outlook",
+      "label": "Reliability Policy Outlook"
+    }
+  ],
+  "number": "2026-764",
+  "themeColor": "#1E3A5F",
+  "published": "2026-12-27",
+  "updated": "2026-12-27",
+  "author": "Hunter Hughes, Founder, H Heuristics",
+  "institution": "H Heuristics",
+  "charts": true
+}

@@ -1,0 +1,100 @@
+{
+  "title": "Battery Storage Economics for Emerging Economies",
+  "subtitle": "Cost trajectories and deployment pathways for battery energy storage systems",
+  "dek": "Analysis of levelized cost of storage trends and economic feasibility across emerging market contexts",
+  "abstract": [
+    "Lithium-ion battery pack prices have declined 85% since 2010, reaching under $120/kWh in 2023",
+    "Emerging economies face 20-40% higher system costs due to financing premiums and supply chain constraints",
+    "Levelized cost of storage (LCOS) parity with new peaker plants achievable by 2027 in favorable solar-wind hybrid configurations",
+    "Revenue stacking from frequency regulation, peak shaving, and arbitrage can improve storage economics by 30-50%",
+    "Financing costs remain the primary barrier, with weighted average cost of capital (WACC) ranging 8-14% in emerging markets"
+  ],
+  "highlights": [
+    {
+      "kicker": "Cost Trajectory",
+      "value": 85,
+      "unit": "%",
+      "label": "Battery pack price decline since 2010"
+    },
+    {
+      "kicker": "LCOS Parity",
+      "value": 2027,
+      "unit": "year",
+      "label": "Expected year for grid-parity with new peaker plants"
+    },
+    {
+      "kicker": "Revenue Uplift",
+      "value": 40,
+      "unit": "%",
+      "label": "Economic improvement from full revenue stacking"
+    },
+    {
+      "kicker": "WACC Gap",
+      "value": 6,
+      "unit": "percentage points",
+      "label": "Financing cost difference vs developed markets"
+    }
+  ],
+  "jel": [
+    {
+      "code": "O33",
+      "label": "Production and Business Organization"
+    },
+    {
+      "code": "L74",
+      "label": "Energy and Resources"
+    },
+    {
+      "code": "Q23",
+      "label": "Energy: Demand and Supply"
+    }
+  ],
+  "method": "System dynamics modeling of storage deployment combined with bottom-up cost component analysis and scenario-based revenue stacking assessment",
+  "readingTime": 13,
+  "topics": [
+    "Energy Storage",
+    "Emerging Markets",
+    "Grid Modernization"
+  ],
+  "keywords": [
+    "Battery Storage",
+    "Levelized Cost",
+    "Emerging Economies",
+    "Grid Firming",
+    "Financing",
+    "Revenue Stacking"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "lfp-cost-curves-lcos",
+      "label": "LFP Cost Curves & LCOS"
+    },
+    {
+      "id": "grid-firming-peaker-displacement",
+      "label": "Grid Firming & Peaker Displacement"
+    },
+    {
+      "id": "revenue-stacking-tariff-reform",
+      "label": "Revenue Stacking & Tariff Reform"
+    },
+    {
+      "id": "financing-wacc-supply-chains",
+      "label": "Financing, WACC & Supply Chains"
+    },
+    {
+      "id": "storage-deployment-outlook",
+      "label": "Storage Deployment Outlook"
+    }
+  ],
+  "number": "2026-767",
+  "themeColor": "#4A1C24",
+  "published": "2026-12-27",
+  "updated": "2026-12-27",
+  "author": "Hunter Hughes, Founder, H Heuristics",
+  "institution": "H Heuristics",
+  "charts": true
+}
