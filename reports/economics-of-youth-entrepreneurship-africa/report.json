@@ -1,0 +1,97 @@
+{
+  "title": "Youth Entrepreneurship Economics in Africa",
+  "subtitle": "Harnessing Demographic Dividends Through Enterprise Creation",
+  "dek": "Analyzing the determinants and economic impacts of youth-led business formation across African economies.",
+  "abstract": [
+    "This report investigates the dynamics of youth entrepreneurship in Africa, examining policy environments, access to finance, and skill barriers. It analyzes how enterprise creation contributes to job generation and economic transformation. The study finds that targeted interventions reducing entry barriers significantly increase startup survival rates and formal sector participation among young business owners.",
+    "Key findings indicate that youth entrepreneurship contributes approximately 8-12% to total employment growth in surveyed regions. Access to credit and business development services emerges as the primary constraint, with policy reforms in land tenure and regulatory simplification showing the highest returns on investment."
+  ],
+  "highlights": [
+    {
+      "kicker": "Startup rate",
+      "value": "15",
+      "unit": "%",
+      "label": "Annual youth business formation rate"
+    },
+    {
+      "kicker": "Credit access",
+      "value": "23",
+      "unit": "%",
+      "label": "Youth reporting financing as major barrier"
+    },
+    {
+      "kicker": "Survival rate",
+      "value": "45",
+      "unit": "%",
+      "label": "Businesses operational after 3 years"
+    },
+    {
+      "kicker": "Job creation",
+      "value": "2.3",
+      "unit": "jobs",
+      "label": "Average employees per youth-led enterprise"
+    }
+  ],
+  "jel": [
+    "J24",
+    "I38",
+    "O15"
+  ],
+  "method": "Cross-country regression analysis using World Bank Enterprise Surveys and Demographic and Health Surveys, 2015-2023.",
+  "readingTime": 14,
+  "topics": [
+    "Global Development & Emerging Markets",
+    "Human Capital & Public Health"
+  ],
+  "keywords": [
+    "youth entrepreneurship",
+    "Africa",
+    "startup formation",
+    "access to finance",
+    "job creation",
+    "business environment",
+    "demographic dividend"
+  ],
+  "sections": [
+    {
+      "id": "executive-summary",
+      "label": "Executive Summary"
+    },
+    {
+      "id": "necessity-vs-opportunity-entrepreneurship",
+      "label": "Necessity versus Opportunity Entrepreneurship"
+    },
+    {
+      "id": "digital-finance-and-working-capital",
+      "label": "Digital Finance, Working Capital, and Productive Assets"
+    },
+    {
+      "id": "afcfta-and-regional-scaling",
+      "label": "AfCFTA and Regional Market Scaling"
+    },
+    {
+      "id": "ecosystems-and-regulatory-reform",
+      "label": "Startup Ecosystems and Regulatory Simplification"
+    },
+    {
+      "id": "employment-multipliers-and-policy-implications",
+      "label": "Employment-Creation Multipliers and Policy Implications"
+    }
+  ],
+  "number": "2026-834",
+  "themeColor": "#2D6A4F",
+  "published": "2026-12-27",
+  "updated": "2026-12-27",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "charts": [
+    {
+      "id": "chart-1",
+      "title": "Youth Entrepreneurship by Region"
+    },
+    {
+      "id": "chart-2",
+      "title": "Financing Constraints Over Time"
+    }
+  ]
+}

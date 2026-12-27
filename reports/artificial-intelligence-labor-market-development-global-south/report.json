@@ -1,0 +1,96 @@
+{
+  "title": "AI Impact on Labor Markets in the Global South",
+  "subtitle": "Automation Risks and New Opportunities",
+  "dek": "Artificial intelligence presents both displacement risks and productivity enhancement potential for developing economies.",
+  "abstract": [
+    "The automation potential of AI technologies varies significantly across sectors, with routine-intensive jobs most vulnerable to displacement in manufacturing and services. However, AI also enables new service delivery models, agricultural optimization, and formalization of informal work pathways. Skill-biased technological change favors educated workers, potentially widening existing inequality gaps unless accompanied by targeted reskilling initiatives and digital infrastructure investments.",
+    "Policy frameworks must balance innovation promotion with labor protection, ensuring that AI adoption contributes to inclusive development rather than exacerbating existing divides between skilled and unskilled workers in developing contexts."
+  ],
+  "highlights": [
+    {
+      "kicker": "Vulnerability",
+      "value": "28",
+      "unit": "%",
+      "label": "Jobs at risk of automation in developing economies"
+    },
+    {
+      "kicker": "Productivity",
+      "value": "+15",
+      "unit": "%",
+      "label": "AI-induced productivity gains in pilot sectors"
+    },
+    {
+      "kicker": "Adoption",
+      "value": "35",
+      "unit": "firms",
+      "label": "Percentage of SMEs using AI tools"
+    },
+    {
+      "kicker": "Reskilling",
+      "value": "4.2",
+      "unit": "months",
+      "label": "Average training duration for AI-skilled workers"
+    }
+  ],
+  "jel": [
+    "J21",
+    "O15",
+    "O33"
+  ],
+  "method": "Computable general equilibrium modeling with sectoral automation elasticities calibrated to firm-level data.",
+  "readingTime": 15,
+  "topics": [
+    "Global Development & Emerging Markets",
+    "Human Capital & Public Health",
+    "Technology & AI Economics"
+  ],
+  "keywords": [
+    "AI adoption",
+    "labor automation",
+    "developing economies",
+    "productivity",
+    "digital skills"
+  ],
+  "sections": [
+    {
+      "id": "executive-summary",
+      "label": "Executive Summary"
+    },
+    {
+      "id": "ai-exposure-and-complementarity-framework",
+      "label": "AI Exposure and Complementarity Framework"
+    },
+    {
+      "id": "sectoral-case-studies",
+      "label": "Sectoral Case Studies: Healthcare, Agriculture, Education, and BPO"
+    },
+    {
+      "id": "frugal-edge-ai-and-informal-labor",
+      "label": "Frugal Edge-AI and Informal Labor Productivity"
+    },
+    {
+      "id": "reskilling-architectures-and-labor-market-institutions",
+      "label": "Reskilling Architectures and Labor Market Institutions"
+    },
+    {
+      "id": "clean-economic-convergence-and-conclusion",
+      "label": "Clean Economic Convergence and Conclusion"
+    }
+  ],
+  "number": "2026-828",
+  "themeColor": "#0F4C5C",
+  "published": "2026-12-27",
+  "updated": "2026-12-27",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "charts": [
+    {
+      "id": "chart-1",
+      "title": "AI Exposure by Sector"
+    },
+    {
+      "id": "chart-2",
+      "title": "AI Adoption Trajectory"
+    }
+  ]
+}
