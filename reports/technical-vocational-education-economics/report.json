@@ -1,0 +1,95 @@
+{
+  "title": "Technical-Vocational Education Economics and Labor Market Outcomes",
+  "subtitle": "Skills alignment, earnings premiums, and regional development impacts",
+  "dek": "TVE delivers higher immediate earnings returns than general education but requires careful alignment with market demands.",
+  "abstract": [
+    "This report analyzes the economic returns to technical and vocational education (TVE) across developed and developing economies. We estimate average earnings premiums of 15-25% for TVE graduates compared to general secondary education holders, with significant variation by field of study and gender. Using matching techniques, we address selection bias and find that labor market relevance is the primary driver of premium magnitude. The study also examines the role of apprenticeship components in sustaining long-term employment outcomes.",
+    "We further investigate the macroeconomic impact of TVE expansion on productivity and informality. Our simulations suggest that a 10% increase in TVE enrollment can reduce informal employment by 3-5 percentage points in emerging economies, while simultaneously raising sectoral productivity. However, oversupply in certain trades can depress returns, highlighting the need for dynamic skills forecasting in policy design."
+  ],
+  "highlights": [
+    {
+      "kicker": "Earnings Premium",
+      "value": "18",
+      "unit": "%",
+      "label": "Average wage advantage for TVE over general secondary graduates"
+    },
+    {
+      "kicker": "Informality Link",
+      "value": "4.2",
+      "unit": "pp",
+      "label": "Reduction in informal employment per 10% TVE enrollment increase"
+    },
+    {
+      "kicker": "Field Variation",
+      "value": "2.8",
+      "unit": "x",
+      "label": "Ratio of premium between high-demand and oversupplied trade categories"
+    },
+    {
+      "kicker": "Apprenticeship Boost",
+      "value": "35",
+      "unit": "%",
+      "label": "Additional earnings gain from integrated apprenticeship components"
+    }
+  ],
+  "jel": [
+    "J24",
+    "J31",
+    "I21"
+  ],
+  "method": "Propensity score matching with longitudinal labor market data from 45 countries, comparing TVE graduates to general education peers.",
+  "readingTime": 12,
+  "topics": [
+    "Human Capital & Public Health",
+    "Global Development & Emerging Markets"
+  ],
+  "keywords": [
+    "technical vocational education",
+    "earnings premium",
+    "skills mismatch",
+    "labor market",
+    "apprenticeship"
+  ],
+  "sections": [
+    {
+      "id": "executive-summary",
+      "label": "Executive Summary"
+    },
+    {
+      "id": "cost-benefit-framework",
+      "label": "Cost-Benefit Framework for TVET Systems"
+    },
+    {
+      "id": "dual-track-apprenticeships",
+      "label": "Dual-Track Employer Apprenticeships"
+    },
+    {
+      "id": "clean-energy-trades-pipelines",
+      "label": "Clean-Energy and Electrical Trades Pipelines"
+    },
+    {
+      "id": "curriculum-alignment-wage-premiums",
+      "label": "Curriculum Alignment and Wage Premiums"
+    },
+    {
+      "id": "industrial-transformation-multipliers",
+      "label": "Industrial-Transformation Multipliers"
+    }
+  ],
+  "number": "2026-848",
+  "themeColor": "#0F4C5C",
+  "published": "2026-12-27",
+  "updated": "2026-12-27",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "charts": [
+    {
+      "id": "chart-1",
+      "title": "TVE Earnings Premiums by Field"
+    },
+    {
+      "id": "chart-2",
+      "title": "Informality Response to TVE"
+    }
+  ]
+}

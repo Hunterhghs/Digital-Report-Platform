@@ -1,0 +1,96 @@
+{
+  "title": "Sustainable Economic Convergence Through Education Economics",
+  "subtitle": "Analyzing the role of human capital in narrowing development gaps across income groups",
+  "dek": "Investment in education drives long-term productivity gains and reduces income inequality across regions.",
+  "abstract": [
+    "This report examines the causal relationship between education expenditure and economic growth in developing and emerging economies. Using panel data econometrics, we find that secondary education enrollment has a significant positive impact on GDP per capita growth, with diminishing returns at the tertiary level. The analysis controls for institutional quality and demographic factors to isolate the pure human capital effect.",
+    "We decompose the total factor productivity contribution of education, distinguishing between quality-adjusted learning outcomes and mere school attendance. Our findings suggest that improving learning quality is twice as effective for growth as expanding enrollment alone. Policy recommendations focus on targeted spending and teacher training interventions."
+  ],
+  "highlights": [
+    {
+      "kicker": "Growth Impact",
+      "value": "0.32",
+      "unit": "pp",
+      "label": "GDP per capita growth per additional year of secondary schooling"
+    },
+    {
+      "kicker": "Quality Ratio",
+      "value": "2.1",
+      "unit": "x",
+      "label": "Learning quality impact relative to enrollment expansion"
+    },
+    {
+      "kicker": "Convergence Gap",
+      "value": "15",
+      "unit": "pp",
+      "label": "Difference in growth elasticity between low and high income country groups"
+    },
+    {
+      "kicker": "Policy Leverage",
+      "value": "4.7",
+      "unit": "x",
+      "label": "Multiplier effect of quality improvements on productivity"
+    }
+  ],
+  "jel": [
+    "I25",
+    "J24",
+    "O15"
+  ],
+  "method": "System-GMM panel econometric estimation on 72 countries over 20-year panel, controlling for endogeneity of education spending.",
+  "readingTime": 13,
+  "topics": [
+    "Human Capital & Public Health",
+    "Global Development & Emerging Markets",
+    "Clean Economic Convergence"
+  ],
+  "keywords": [
+    "education economics",
+    "human capital",
+    "convergence",
+    "growth elasticity",
+    "panel data"
+  ],
+  "sections": [
+    {
+      "id": "section-1-introduction",
+      "label": "Introduction: Education Economics and Sustainable Economic Convergence"
+    },
+    {
+      "id": "section-2-schooling-quality-versus-years-of-schooling",
+      "label": "Schooling Quality versus Years of Schooling: The LAYS Framework"
+    },
+    {
+      "id": "section-3-mincerian-returns-to-education-across-emerging-economies",
+      "label": "Mincerian Returns to Education across Emerging Economies"
+    },
+    {
+      "id": "section-4-teacher-productivity-and-fiscal-allocation",
+      "label": "Teacher Productivity and Fiscal Allocation"
+    },
+    {
+      "id": "section-5-closing-learning-poverty-and-convergence-scenarios",
+      "label": "Closing Learning Poverty and Convergence Scenarios"
+    },
+    {
+      "id": "section-6-educational-convergence-and-clean-economic-convergence",
+      "label": "Educational Convergence and Clean Economic Convergence"
+    }
+  ],
+  "number": "2026-847",
+  "themeColor": "#1E3A5F",
+  "published": "2026-12-27",
+  "updated": "2026-12-27",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "charts": [
+    {
+      "id": "chart-1",
+      "title": "Growth Elasticity by Income Group"
+    },
+    {
+      "id": "chart-2",
+      "title": "Convergence Trajectory"
+    }
+  ]
+}

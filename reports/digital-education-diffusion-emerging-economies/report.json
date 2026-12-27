@@ -1,0 +1,100 @@
+{
+  "title": "Digital Education Diffusion in Emerging Economies",
+  "subtitle": "Infrastructure, adoption patterns, and developmental impacts",
+  "dek": "Digital learning platforms expand access but risk deepening divides without targeted interventions.",
+  "abstract": [
+    "This report investigates the diffusion of digital education technologies across emerging economies, assessing both reach and developmental outcomes. We find that mobile-based learning has achieved 60-80% penetration in secondary school populations across Sub-Saharan Africa and South Asia, driven by declining device costs and improved connectivity. However, the quality of interaction varies significantly, with offline content access and teacher facilitation remaining critical determinants of learning gains. The analysis employs diffusion theory to model adoption curves and policy simulations.",
+    "We evaluate the impact of digital tools on learning equity, finding that while urban-rural gaps persist, digital platforms can reduce gender gaps in math proficiency by 15-20% when designed with inclusive features. Our cost-benefit analysis indicates that targeted digital interventions yield higher marginal returns than broad infrastructure rollout, suggesting a shift from access-focused to quality-focused implementation strategies in the next decade."
+  ],
+  "highlights": [
+    {
+      "kicker": "Penetration Rate",
+      "value": "72",
+      "unit": "%",
+      "label": "Mobile learning adoption in target secondary populations"
+    },
+    {
+      "kicker": "Gender Gap Reduction",
+      "value": "18",
+      "unit": "pp",
+      "label": "Reduction in math proficiency gender gap with inclusive design"
+    },
+    {
+      "kicker": "Cost-Effectiveness",
+      "value": "3.5",
+      "unit": "x",
+      "label": "Marginal learning gain per dollar versus infrastructure-only approaches"
+    },
+    {
+      "kicker": "Urban-Rural Gap",
+      "value": "35",
+      "unit": "pp",
+      "label": "Difference in connectivity quality between urban and rural schools"
+    }
+  ],
+  "jel": [
+    "O33",
+    "I20",
+    "L86"
+  ],
+  "method": "Diffusion curve modeling using household survey data and mobile network coverage metrics from 28 emerging economies.",
+  "readingTime": 17,
+  "topics": [
+    "Global Development & Emerging Markets",
+    "Human Capital & Public Health",
+    "Technology & AI Economics"
+  ],
+  "keywords": [
+    "digital education",
+    "technology diffusion",
+    "emerging economies",
+    "learning equity",
+    "mobile learning"
+  ],
+  "sections": [
+    {
+      "id": "executive-summary",
+      "label": "Executive Summary"
+    },
+    {
+      "id": "diffusion-mechanics",
+      "label": "Diffusion Mechanics of EdTech in Emerging Economies"
+    },
+    {
+      "id": "unit-cost-economics",
+      "label": "Unit-Cost Economics of Digital Education Delivery"
+    },
+    {
+      "id": "offline-first-hubs-and-adaptive-learning",
+      "label": "Offline-First Solar Hubs and Adaptive Learning Software"
+    },
+    {
+      "id": "oer-mobile-microlearning-teacher-augmentation",
+      "label": "Open Educational Resources, Mobile Micro-Learning, and Teacher-Augmented Pedagogy"
+    },
+    {
+      "id": "implementation-framework-cost-table",
+      "label": "Implementation Framework and Comparative Cost Structure"
+    },
+    {
+      "id": "human-capital-conclusion",
+      "label": "Accelerating Human-Capital Convergence Across the Global South"
+    }
+  ],
+  "number": "2026-849",
+  "themeColor": "#2D6A4F",
+  "published": "2026-12-27",
+  "updated": "2026-12-27",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "charts": [
+    {
+      "id": "chart-1",
+      "title": "Mobile Learning Penetration by Region"
+    },
+    {
+      "id": "chart-2",
+      "title": "Adoption Trajectory 2020-2035"
+    }
+  ]
+}
