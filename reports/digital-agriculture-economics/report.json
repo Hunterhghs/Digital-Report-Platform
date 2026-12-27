@@ -1,0 +1,98 @@
+{
+  "title": "Economics of Digital Agriculture",
+  "subtitle": "Value Creation, Market Efficiency, and Rural Welfare",
+  "dek": "Digital platforms enhance market access and price transparency, but profitability depends on ecosystem integration and data governance.",
+  "abstract": [
+    "Digital agriculture is reshaping the economic landscape of farming by improving market access, enhancing price transparency, and reducing transaction costs. However, the economic returns to digital interventions are highly dependent on the broader ecosystem, including infrastructure quality, financial inclusion, and robust data governance frameworks. This section examines the macroeconomic and microeconomic impacts of digital tools on agricultural productivity and rural welfare.",
+    "Empirical evidence suggests that integrated digital platforms combining weather information, market prices, and financial services generate higher returns than single-function applications. Nevertheless, concerns regarding data ownership, algorithmic bias, and the digital divide persist. Policy frameworks must balance innovation incentives with farmer protection to ensure that digitalization contributes to equitable and sustainable agricultural development."
+  ],
+  "highlights": [
+    {
+      "kicker": "Market Price",
+      "value": "15",
+      "unit": "%",
+      "label": "Reduction in price dispersion for key commodities"
+    },
+    {
+      "kicker": "Transaction Cost",
+      "value": "22",
+      "unit": "%",
+      "label": "Decrease in marketing costs for smallholder sellers"
+    },
+    {
+      "kicker": "Farmer Income",
+      "value": "8",
+      "unit": "%",
+      "label": "Increase in net farm income from digital service adoption"
+    },
+    {
+      "kicker": "Ecosystem Value",
+      "value": "12.5",
+      "unit": "Bn",
+      "label": "Annual economic value of integrated digital agriculture ecosystems"
+    }
+  ],
+  "jel": [
+    "Q16",
+    "Q12",
+    "O13"
+  ],
+  "method": "Computable general equilibrium (CGE) modeling combined with microdata analysis of farmer digital service usage patterns.",
+  "readingTime": 15,
+  "topics": [
+    "Water, Food & Agriculture",
+    "Global Development & Emerging Markets",
+    "Human Capital & Public Health"
+  ],
+  "keywords": [
+    "digital agriculture",
+    "market efficiency",
+    "transaction costs",
+    "data governance",
+    "rural welfare",
+    "platform economics",
+    "value creation"
+  ],
+  "sections": [
+    {
+      "id": "s1-introduction",
+      "label": "Introduction: The Economic Architecture of Digital Agriculture"
+    },
+    {
+      "id": "s2-technological-foundations",
+      "label": "Technological Foundations: Remote Sensing, IoT Telemetry, and Data Infrastructure"
+    },
+    {
+      "id": "s3-ai-advisory-and-marketplaces",
+      "label": "Voice-First AI Advisory and Digital B2B Commodity Marketplaces"
+    },
+    {
+      "id": "s4-traceability-logistics-unit-economics",
+      "label": "Traceable Farm-to-Port Logistics and Platform Unit Economics"
+    },
+    {
+      "id": "s5-income-multipliers-distribution",
+      "label": "Smallholder Income Multipliers and Distributional Outcomes"
+    },
+    {
+      "id": "s6-conclusion",
+      "label": "Conclusion: Toward a Rigorous Digital Agriculture Economics"
+    }
+  ],
+  "number": "2026-859",
+  "themeColor": "#1E3A5F",
+  "published": "2026-12-27",
+  "updated": "2026-12-27",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "charts": [
+    {
+      "id": "chart-1",
+      "title": "Impact on Market Efficiency"
+    },
+    {
+      "id": "chart-2",
+      "title": "Economic Value Growth"
+    }
+  ]
+}

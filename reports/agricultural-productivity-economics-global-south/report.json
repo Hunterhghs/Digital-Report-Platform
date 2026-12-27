@@ -1,0 +1,98 @@
+{
+  "title": "Productivity Paradox in the Global South",
+  "subtitle": "Yield Gaps, Structural Constraints, and Growth Trajectories",
+  "dek": "Smallholder yield gaps persist despite technology adoption, driven by credit constraints, land fragmentation, and climate risk.",
+  "abstract": [
+    "Agricultural productivity growth in the Global South has decelerated over the past decade, diverging from historical trends and high-income counterparts. This slowdown stems from a confluence of structural constraints, including land fragmentation, limited access to finance, and increasing climate volatility. Empirical analysis reveals that yield gaps between potential and actual production remain significant, particularly for staple crops like maize and wheat.",
+    "Policy interventions focusing on input subsidies, infrastructure development, and climate-smart practices are critical to reversing the productivity stagnation. However, the effectiveness of these measures varies substantially across regions and crop types. Integrating smallholders into value chains and improving market access emerge as complementary strategies to enhance overall agricultural efficiency and rural livelihoods."
+  ],
+  "highlights": [
+    {
+      "kicker": "Yield Gap",
+      "value": "52",
+      "unit": "%",
+      "label": "Average yield gap between potential and actual production for key staple crops"
+    },
+    {
+      "kicker": "Credit Access",
+      "value": "35",
+      "unit": "%",
+      "label": "Proportion of smallholder farmers lacking access to formal credit markets"
+    },
+    {
+      "kicker": "Climate Risk",
+      "value": "28",
+      "unit": "million",
+      "label": "People annually affected by climate-related agricultural shocks"
+    },
+    {
+      "kicker": "Productivity Growth",
+      "value": "1.2",
+      "unit": "%",
+      "label": "Average annual total factor productivity growth rate in low-income regions"
+    }
+  ],
+  "jel": [
+    "Q16",
+    "Q12",
+    "O13"
+  ],
+  "method": "Panel data econometric analysis using fixed effects models on household-level agricultural survey data spanning 15 years.",
+  "readingTime": 14,
+  "topics": [
+    "Global Development & Emerging Markets",
+    "Water, Food & Agriculture",
+    "Development Finance & Capital"
+  ],
+  "keywords": [
+    "productivity",
+    "smallholders",
+    "yield gaps",
+    "climate adaptation",
+    "credit constraints",
+    "land reform",
+    "value chains"
+  ],
+  "sections": [
+    {
+      "id": "executive-summary",
+      "label": "Executive Summary"
+    },
+    {
+      "id": "tfp-decomposition",
+      "label": "Agricultural Total Factor Productivity Decomposition"
+    },
+    {
+      "id": "seed-technologies",
+      "label": "Drought- and Heat-Tolerant Seed Technologies"
+    },
+    {
+      "id": "mechanization-irrigation-roads",
+      "label": "Mechanization-as-a-Service, Irrigation, and Rural Feeder Roads"
+    },
+    {
+      "id": "labor-release-convergence",
+      "label": "Labor Release, Structural Transformation, and Clean Economic Convergence"
+    },
+    {
+      "id": "policy-matrix-conclusions",
+      "label": "Comparative Policy Matrix and Conclusions"
+    }
+  ],
+  "number": "2026-857",
+  "themeColor": "#2D6A4F",
+  "published": "2026-12-27",
+  "updated": "2026-12-27",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "charts": [
+    {
+      "id": "chart-1",
+      "title": "Yield Gap by Crop Type"
+    },
+    {
+      "id": "chart-2",
+      "title": "Total Factor Productivity Trend"
+    }
+  ]
+}

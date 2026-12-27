@@ -1,0 +1,98 @@
+{
+  "title": "Technology Diffusion and Adoption Dynamics",
+  "subtitle": "Bridging the Gap Between Innovation and Implementation",
+  "dek": "Digital and mechanical technologies show uneven adoption rates, influenced by infrastructure, training, and policy environments.",
+  "abstract": [
+    "The diffusion of agricultural technologies in emerging economies remains highly heterogeneous, characterized by significant gaps between innovation availability and farmer adoption. While mobile finance and precision tools hold promise, barriers such as digital literacy, energy access, and fragmented land holdings hinder widespread implementation. This report analyzes the factors driving adoption patterns across different technological categories and regional contexts.",
+    "Findings indicate that bundled service models and government-led extension programs significantly improve technology uptake compared to standalone tool distribution. Furthermore, the interaction between gender, age, and education levels plays a crucial role in determining who benefits from technological interventions. Addressing these distributional aspects is essential for ensuring that technology diffusion contributes to inclusive agricultural transformation."
+  ],
+  "highlights": [
+    {
+      "kicker": "Adoption Rate",
+      "value": "45",
+      "unit": "%",
+      "label": "Proportion of smallholders using at least one digital advisory service"
+    },
+    {
+      "kicker": "Mobile Penetration",
+      "value": "82",
+      "unit": "%",
+      "label": "Mobile phone ownership among rural farming households"
+    },
+    {
+      "kicker": "Yield Increase",
+      "value": "18",
+      "unit": "%",
+      "label": "Average yield gain from integrated pest management adoption"
+    },
+    {
+      "kicker": "Training Impact",
+      "value": "3.2",
+      "unit": "x",
+      "label": "Multiplier effect of farmer training on technology effectiveness"
+    }
+  ],
+  "jel": [
+    "Q16",
+    "Q12",
+    "O13"
+  ],
+  "method": "Logistic regression models estimating technology adoption determinants using nationally representative household and farm surveys.",
+  "readingTime": 16,
+  "topics": [
+    "Water, Food & Agriculture",
+    "Global Development & Emerging Markets",
+    "Institutions, Governance & Policy"
+  ],
+  "keywords": [
+    "technology adoption",
+    "digital agriculture",
+    "extension services",
+    "farmer training",
+    "diffusion",
+    "policy barriers",
+    "gender gap"
+  ],
+  "sections": [
+    {
+      "id": "executive-summary",
+      "label": "Executive Summary"
+    },
+    {
+      "id": "information-frictions-social-learning",
+      "label": "Information Frictions and Social-Learning Networks"
+    },
+    {
+      "id": "lead-farmer-demonstration-effects",
+      "label": "Lead-Farmer Demonstration Effects and Peer Influence"
+    },
+    {
+      "id": "risk-aversion-insurance-bundling",
+      "label": "Risk Aversion, Weather-Index Insurance, and Credit Constraints"
+    },
+    {
+      "id": "public-extension-reform",
+      "label": "Public Extension Reform and Institutional Design"
+    },
+    {
+      "id": "conclusion-policy-implications",
+      "label": "Conclusion and Policy Implications"
+    }
+  ],
+  "number": "2026-858",
+  "themeColor": "#0F4C5C",
+  "published": "2026-12-27",
+  "updated": "2026-12-27",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "charts": [
+    {
+      "id": "chart-1",
+      "title": "Technology Adoption by Type"
+    },
+    {
+      "id": "chart-2",
+      "title": "Adoption Trajectory Over Time"
+    }
+  ]
+}
