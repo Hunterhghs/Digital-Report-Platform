@@ -20,11 +20,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
   "themeColor": "#0d9488",
   "topics": [
-    "Sustainable Technological Convergence",
-    "Clean-Tech Markets & Learning Curves",
-    "Innovation Overperformers",
-    "Absolute Decoupling",
-    "21st-Century Economic Outlook"
+    "Clean Economic Convergence",
+    "Technology & AI Economics",
+    "Climate & Environmental Economics"
   ],
   "keywords": [
     "Sustainable Technological Convergence",
@@ -36,22 +34,61 @@
     "absolute decoupling",
     "clean technology leapfrogging",
     "Hunter Hughes",
-    "H Heuristics"
+    "H Heuristics",
+    "Clean-Tech Markets & Learning Curves",
+    "Innovation Overperformers",
+    "21st-Century Economic Outlook"
   ],
   "sections": [
-    { "id": "abstract", "label": "Abstract" },
-    { "id": "concept", "label": "1. Core Concept" },
-    { "id": "pillars", "label": "2. 3i Architecture" },
-    { "id": "markets", "label": "3. Clean-Tech Scale" },
-    { "id": "overperformers", "label": "4. Overperformers" },
-    { "id": "simulator", "label": "5. Simulator" },
-    { "id": "outlook", "label": "6. 21st-Century Outlook" },
-    { "id": "references", "label": "References" }
+    {
+      "id": "abstract",
+      "label": "Abstract"
+    },
+    {
+      "id": "concept",
+      "label": "1. Core Concept"
+    },
+    {
+      "id": "pillars",
+      "label": "2. 3i Architecture"
+    },
+    {
+      "id": "markets",
+      "label": "3. Clean-Tech Scale"
+    },
+    {
+      "id": "overperformers",
+      "label": "4. Overperformers"
+    },
+    {
+      "id": "simulator",
+      "label": "5. Simulator"
+    },
+    {
+      "id": "outlook",
+      "label": "6. 21st-Century Outlook"
+    },
+    {
+      "id": "references",
+      "label": "References"
+    }
   ],
   "highlights": [
-    { "value": "$1.2T → $5T", "label": "Clean-tech markets grew 20%/yr since 2015 to ~$1.2T in 2025, heading to $2T (CPS), $3T (STEPS), or $5T+ (NZE) by 2035 (IEA ETP 2026)" },
-    { "value": "21 Overperformers", "label": "WIPO GII 2026 identifies 21 innovation overperformers led by India & Viet Nam (16 yrs) plus Rwanda (14 yrs) and $7.6T in deep-science startups" },
-    { "value": "−75% Batteries", "label": "Battery prices fell 75% since 2015, lifting EVs to 25% of 2025 car sales while 80% of solar/wind beats coal and gas (IEA 2026)" },
-    { "value": "Breaking the Stall", "label": "Nearly half of developing economies stalled since 2019, making AI + clean energy the decisive 2030s convergence engine (World Bank 2026)" }
+    {
+      "value": "$1.2T → $5T",
+      "label": "Clean-tech markets grew 20%/yr since 2015 to ~$1.2T in 2025, heading to $2T (CPS), $3T (STEPS), or $5T+ (NZE) by 2035 (IEA ETP 2026)"
+    },
+    {
+      "value": "21 Overperformers",
+      "label": "WIPO GII 2026 identifies 21 innovation overperformers led by India & Viet Nam (16 yrs) plus Rwanda (14 yrs) and $7.6T in deep-science startups"
+    },
+    {
+      "value": "−75% Batteries",
+      "label": "Battery prices fell 75% since 2015, lifting EVs to 25% of 2025 car sales while 80% of solar/wind beats coal and gas (IEA 2026)"
+    },
+    {
+      "value": "Breaking the Stall",
+      "label": "Nearly half of developing economies stalled since 2019, making AI + clean energy the decisive 2030s convergence engine (World Bank 2026)"
+    }
   ]
 }

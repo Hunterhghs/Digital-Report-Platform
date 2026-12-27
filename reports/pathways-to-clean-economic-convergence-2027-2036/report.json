@@ -21,10 +21,8 @@
   "themeColor": "#0f766e",
   "topics": [
     "Clean Economic Convergence",
-    "Global Development Outlook",
-    "Blended Finance",
-    "Energy Transition",
-    "Emerging Markets"
+    "Development Finance & Capital",
+    "Global Development & Emerging Markets"
   ],
   "keywords": [
     "Pathways to Clean Economic Convergence",
@@ -36,22 +34,62 @@
     "Clean Cost Crossover",
     "Five-Tier Interaction Stack",
     "Nine-Dimension Clean Convergence Scorecard",
-    "EMDE capital stack"
+    "EMDE capital stack",
+    "Global Development Outlook",
+    "Blended Finance",
+    "Energy Transition",
+    "Emerging Markets"
   ],
   "sections": [
-    { "id": "abstract", "label": "Abstract" },
-    { "id": "paradox", "label": "1. Convergence Paradox" },
-    { "id": "capital-stack", "label": "2. WACC & Capital Stack" },
-    { "id": "architecture", "label": "3. Stack & Regions" },
-    { "id": "benchmarks", "label": "4. 2036 Benchmarks" },
-    { "id": "model", "label": "5. Outlook Simulator" },
-    { "id": "roadmap", "label": "6. Roadmap & Scorecard" },
-    { "id": "references", "label": "References" }
+    {
+      "id": "abstract",
+      "label": "Abstract"
+    },
+    {
+      "id": "paradox",
+      "label": "1. Convergence Paradox"
+    },
+    {
+      "id": "capital-stack",
+      "label": "2. WACC & Capital Stack"
+    },
+    {
+      "id": "architecture",
+      "label": "3. Stack & Regions"
+    },
+    {
+      "id": "benchmarks",
+      "label": "4. 2036 Benchmarks"
+    },
+    {
+      "id": "model",
+      "label": "5. Outlook Simulator"
+    },
+    {
+      "id": "roadmap",
+      "label": "6. Roadmap & Scorecard"
+    },
+    {
+      "id": "references",
+      "label": "References"
+    }
   ],
   "highlights": [
-    { "value": "22.8% → 33.6%", "label": "Accelerated Clean Economic Convergence lifts EMDE relative PPP GDP per capita from 22.8% in 2026 to 33.6% by 2036 (+9.9 pp vs. baseline)" },
-    { "value": "13.8% → 6.4%", "label": "Blended guarantees and local-currency FX hedging compress EMDE WACC by more than half across a $2.4T–$3.0T/yr capital stack" },
-    { "value": "72% Clean Power", "label": "Expands EMDE clean electricity share to 72% by 2036 while halving carbon intensity to 0.24 kg CO2 per dollar of GDP" },
-    { "value": "+$17.9T Dividend", "label": "Ten-year net economic and environmental convergence dividend (3.1x benefit-cost ratio; 2.6x–3.7x cross-sector multipliers)" }
+    {
+      "value": "22.8% → 33.6%",
+      "label": "Accelerated Clean Economic Convergence lifts EMDE relative PPP GDP per capita from 22.8% in 2026 to 33.6% by 2036 (+9.9 pp vs. baseline)"
+    },
+    {
+      "value": "13.8% → 6.4%",
+      "label": "Blended guarantees and local-currency FX hedging compress EMDE WACC by more than half across a $2.4T–$3.0T/yr capital stack"
+    },
+    {
+      "value": "72% Clean Power",
+      "label": "Expands EMDE clean electricity share to 72% by 2036 while halving carbon intensity to 0.24 kg CO2 per dollar of GDP"
+    },
+    {
+      "value": "+$17.9T Dividend",
+      "label": "Ten-year net economic and environmental convergence dividend (3.1x benefit-cost ratio; 2.6x–3.7x cross-sector multipliers)"
+    }
   ]
 }

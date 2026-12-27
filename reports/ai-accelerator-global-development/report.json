@@ -20,25 +20,90 @@
   "charts": true,
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Italiana&family=Lusitana:wght@400;700&family=Quantico:ital,wght@0,400;0,700;1,400&display=swap",
   "themeColor": "#141a33",
-  "topics": ["Technology", "Development", "Digital Economy", "Human Capital"],
-  "keywords": ["artificial intelligence", "AI adoption", "development", "Anthropic Economic Index", "AI preparedness", "digital divide", "education", "health workforce", "productivity", "usage per capita", "scarcity", "dashboard"],
+  "topics": [
+    "Human Capital & Public Health",
+    "Digital Economy & Infrastructure",
+    "Technology & AI Economics"
+  ],
+  "keywords": [
+    "artificial intelligence",
+    "AI adoption",
+    "development",
+    "Anthropic Economic Index",
+    "AI preparedness",
+    "digital divide",
+    "education",
+    "health workforce",
+    "productivity",
+    "usage per capita",
+    "scarcity",
+    "dashboard",
+    "Technology",
+    "Digital Economy",
+    "Human Capital"
+  ],
   "sections": [
-    {"id": "overview", "label": "Overview"},
-    {"id": "who", "label": "1. Who Is Using AI"},
-    {"id": "what", "label": "2. What For"},
-    {"id": "why", "label": "3. What Predicts Use"},
-    {"id": "evidence", "label": "4. The Evidence"},
-    {"id": "need", "label": "5. Need and Readiness"},
-    {"id": "calculator", "label": "6. Calculator"},
-    {"id": "atlas", "label": "7. The Atlas"},
-    {"id": "agenda", "label": "8. Agenda"},
-    {"id": "method", "label": "9. Method"},
-    {"id": "references", "label": "Sources"}
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "who",
+      "label": "1. Who Is Using AI"
+    },
+    {
+      "id": "what",
+      "label": "2. What For"
+    },
+    {
+      "id": "why",
+      "label": "3. What Predicts Use"
+    },
+    {
+      "id": "evidence",
+      "label": "4. The Evidence"
+    },
+    {
+      "id": "need",
+      "label": "5. Need and Readiness"
+    },
+    {
+      "id": "calculator",
+      "label": "6. Calculator"
+    },
+    {
+      "id": "atlas",
+      "label": "7. The Atlas"
+    },
+    {
+      "id": "agenda",
+      "label": "8. Agenda"
+    },
+    {
+      "id": "method",
+      "label": "9. Method"
+    },
+    {
+      "id": "references",
+      "label": "Sources"
+    }
   ],
   "highlights": [
-    {"value": "57% vs 0.2%", "label": "Share of Claude.ai usage from high-income countries against the five published low-income countries"},
-    {"value": "0.94", "label": "Income elasticity of AI usage per capita; income alone explains 80% of the variation"},
-    {"value": "35% vs 13%", "label": "Coursework share of usage in low-income against high-income countries"},
-    {"value": "1.2 bn", "label": "People where physicians are under 1 per 1,000 and the diffusion index is below 60"}
+    {
+      "value": "57% vs 0.2%",
+      "label": "Share of Claude.ai usage from high-income countries against the five published low-income countries"
+    },
+    {
+      "value": "0.94",
+      "label": "Income elasticity of AI usage per capita; income alone explains 80% of the variation"
+    },
+    {
+      "value": "35% vs 13%",
+      "label": "Coursework share of usage in low-income against high-income countries"
+    },
+    {
+      "value": "1.2 bn",
+      "label": "People where physicians are under 1 per 1,000 and the diffusion index is below 60"
+    }
   ]
 }

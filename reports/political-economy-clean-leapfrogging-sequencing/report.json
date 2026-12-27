@@ -20,11 +20,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
   "themeColor": "#b45309",
   "topics": [
-    "Political Economy",
-    "Clean Leapfrogging",
-    "Incumbent Lock-In",
-    "Transition Sequencing",
-    "Energy Ministries Playbook"
+    "Clean Economic Convergence",
+    "Clean Energy & Electrification",
+    "Global Development & Emerging Markets"
   ],
   "keywords": [
     "Political Economy of Clean Leapfrogging",
@@ -37,21 +35,57 @@
     "coalition-building playbook energy ministries",
     "Clean Economic Convergence",
     "Hunter Hughes",
-    "H Heuristics"
+    "H Heuristics",
+    "Political Economy",
+    "Clean Leapfrogging",
+    "Energy Ministries Playbook"
   ],
   "sections": [
-    { "id": "abstract", "label": "Abstract" },
-    { "id": "lockin", "label": "1. Lock-In Mechanics" },
-    { "id": "typology", "label": "2. Friction Typology" },
-    { "id": "case", "label": "3. C&I Breakout" },
-    { "id": "simulator", "label": "4. Sequencing Sim" },
-    { "id": "playbook", "label": "5. Coalition Playbook" },
-    { "id": "references", "label": "References" }
+    {
+      "id": "abstract",
+      "label": "Abstract"
+    },
+    {
+      "id": "lockin",
+      "label": "1. Lock-In Mechanics"
+    },
+    {
+      "id": "typology",
+      "label": "2. Friction Typology"
+    },
+    {
+      "id": "case",
+      "label": "3. C&I Breakout"
+    },
+    {
+      "id": "simulator",
+      "label": "4. Sequencing Sim"
+    },
+    {
+      "id": "playbook",
+      "label": "5. Coalition Playbook"
+    },
+    {
+      "id": "references",
+      "label": "References"
+    }
   ],
   "highlights": [
-    { "value": "$725B / $6.7T", "label": "Global explicit fossil-fuel subsidies reached $725B in 2024 alongside $6.7T in implicit externalities despite G7/G20 phaseout pledges (LSE/IMF 2026)" },
-    { "value": ">2/3 Utilities", "label": "More than two-thirds of electric utilities across 47 developing countries fail to cover operating and debt-service costs from revenues (World Bank)" },
-    { "value": ">12 GW Private C&I", "label": "Lifting South Africa’s embedded-generation cap unlocked >12 GW of registered private renewables by Dec 2026 (5.23 GW in 2025 alone)" },
-    { "value": "4-Stage Playbook", "label": "Sequences C&I wheeling first, ring-fenced SPVs & PPA buyouts second, DPI lifeline rebates third, and residential tariff reform fourth" }
+    {
+      "value": "$725B / $6.7T",
+      "label": "Global explicit fossil-fuel subsidies reached $725B in 2024 alongside $6.7T in implicit externalities despite G7/G20 phaseout pledges (LSE/IMF 2026)"
+    },
+    {
+      "value": ">2/3 Utilities",
+      "label": "More than two-thirds of electric utilities across 47 developing countries fail to cover operating and debt-service costs from revenues (World Bank)"
+    },
+    {
+      "value": ">12 GW Private C&I",
+      "label": "Lifting South Africa’s embedded-generation cap unlocked >12 GW of registered private renewables by Dec 2026 (5.23 GW in 2025 alone)"
+    },
+    {
+      "value": "4-Stage Playbook",
+      "label": "Sequences C&I wheeling first, ring-fenced SPVs & PPA buyouts second, DPI lifeline rebates third, and residential tariff reform fourth"
+    }
   ]
 }

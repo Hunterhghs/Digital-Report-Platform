@@ -20,11 +20,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
   "themeColor": "#0f766e",
   "topics": [
-    "Global Clean Infrastructure",
-    "Century-Scale Outlook (2100)",
-    "Seven Infrastructure Systems",
-    "Infrastructure Convergence",
-    "Sustainable Infrastructure Finance"
+    "Clean Economic Convergence",
+    "Clean Energy & Electrification",
+    "Development Finance & Capital"
   ],
   "keywords": [
     "Global Clean Infrastructure Development",
@@ -37,22 +35,63 @@
     "cooling infrastructure",
     "clean industrial zones",
     "Hunter Hughes",
-    "H Heuristics"
+    "H Heuristics",
+    "Global Clean Infrastructure",
+    "Century-Scale Outlook (2100)",
+    "Seven Infrastructure Systems",
+    "Infrastructure Convergence",
+    "Sustainable Infrastructure Finance"
   ],
   "sections": [
-    { "id": "abstract", "label": "Abstract" },
-    { "id": "overview", "label": "1. Overview" },
-    { "id": "systems", "label": "2. Seven Systems" },
-    { "id": "deficits", "label": "3. 2026 Deficits" },
-    { "id": "financing", "label": "4. $94T & 4.5% GDP" },
-    { "id": "simulator", "label": "5. 2100 Simulator" },
-    { "id": "horizons", "label": "6. 2026–2100" },
-    { "id": "references", "label": "References" }
+    {
+      "id": "abstract",
+      "label": "Abstract"
+    },
+    {
+      "id": "overview",
+      "label": "1. Overview"
+    },
+    {
+      "id": "systems",
+      "label": "2. Seven Systems"
+    },
+    {
+      "id": "deficits",
+      "label": "3. 2026 Deficits"
+    },
+    {
+      "id": "financing",
+      "label": "4. $94T & 4.5% GDP"
+    },
+    {
+      "id": "simulator",
+      "label": "5. 2100 Simulator"
+    },
+    {
+      "id": "horizons",
+      "label": "6. 2026–2100"
+    },
+    {
+      "id": "references",
+      "label": "References"
+    }
   ],
   "highlights": [
-    { "value": "4.5% GDP / $1.5T", "label": "World Bank Beyond the Gap shows LMICs can achieve universal clean infrastructure and full decarbonization for 4.5% of GDP/yr" },
-    { "value": "$94T / $15T Gap", "label": "Global infrastructure needs reach $94T by 2040 ($15T baseline gap), with EMDEs representing 2/3 of need but 1/3 of private capital (GI Hub)" },
-    { "value": "76% / 2.0B Offline", "label": "ITU Facts and Figures 2026 shows 6.3B online (93% HIC vs. 32% LIC; 86% vs. 4% 5G coverage) while 2.0B remain digitally unconnected" },
-    { "value": ">50% O&M Savings", "label": "Consistent operations and maintenance cut total lifecycle costs of transport, water, and sanitation infrastructure by more than 50% (World Bank)" }
+    {
+      "value": "4.5% GDP / $1.5T",
+      "label": "World Bank Beyond the Gap shows LMICs can achieve universal clean infrastructure and full decarbonization for 4.5% of GDP/yr"
+    },
+    {
+      "value": "$94T / $15T Gap",
+      "label": "Global infrastructure needs reach $94T by 2040 ($15T baseline gap), with EMDEs representing 2/3 of need but 1/3 of private capital (GI Hub)"
+    },
+    {
+      "value": "76% / 2.0B Offline",
+      "label": "ITU Facts and Figures 2026 shows 6.3B online (93% HIC vs. 32% LIC; 86% vs. 4% 5G coverage) while 2.0B remain digitally unconnected"
+    },
+    {
+      "value": ">50% O&M Savings",
+      "label": "Consistent operations and maintenance cut total lifecycle costs of transport, water, and sanitation infrastructure by more than 50% (World Bank)"
+    }
   ]
 }

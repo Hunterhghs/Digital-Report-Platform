@@ -20,11 +20,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
   "themeColor": "#0369a1",
   "topics": [
-    "Human Exposure Reduction",
-    "Systemic Vulnerability",
-    "Clean Air & Safe Water",
-    "Cooling & Disease Prevention",
-    "Resilient Infrastructure"
+    "Climate & Environmental Economics",
+    "Human Capital & Public Health",
+    "Systemic Risk & Resilience"
   ],
   "keywords": [
     "Long-Term Human Exposure Reduction",
@@ -36,22 +34,61 @@
     "immunization ROI",
     "resilient infrastructure",
     "Hunter Hughes",
-    "H Heuristics"
+    "H Heuristics",
+    "Human Exposure Reduction",
+    "Clean Air & Safe Water",
+    "Cooling & Disease Prevention"
   ],
   "sections": [
-    { "id": "abstract", "label": "Abstract" },
-    { "id": "premise", "label": "1. Premise" },
-    { "id": "mechanisms", "label": "2. Five Mechanisms" },
-    { "id": "baselines", "label": "3. Global Exposure" },
-    { "id": "economics", "label": "4. Prevention ROI" },
-    { "id": "simulator", "label": "5. Simulator" },
-    { "id": "pathways", "label": "6. Pathways" },
-    { "id": "references", "label": "References" }
+    {
+      "id": "abstract",
+      "label": "Abstract"
+    },
+    {
+      "id": "premise",
+      "label": "1. Premise"
+    },
+    {
+      "id": "mechanisms",
+      "label": "2. Five Mechanisms"
+    },
+    {
+      "id": "baselines",
+      "label": "3. Global Exposure"
+    },
+    {
+      "id": "economics",
+      "label": "4. Prevention ROI"
+    },
+    {
+      "id": "simulator",
+      "label": "5. Simulator"
+    },
+    {
+      "id": "pathways",
+      "label": "6. Pathways"
+    },
+    {
+      "id": "references",
+      "label": "References"
+    }
   ],
   "highlights": [
-    { "value": "$8.1T / 6.1% GDP", "label": "PM2.5 air pollution costs $8.1T/yr in global health damages; 99% breathe air exceeding WHO limits (World Bank / WHO)" },
-    { "value": "2.1B & 3.4B", "label": "2.1B people still lack safely managed drinking water and 3.4B lack safely managed sanitation globally (WHO/UNICEF JMP 2025)" },
-    { "value": "1.0B+ High-Risk", "label": "Over 1B people face high-risk heat without cooling (projected 1.05B by 2030), plus 2.83B at medium risk (SEforALL 2025)" },
-    { "value": "$20–$54 ROI", "label": "Immunization across 94–98 LMICs returns $20–$21 per $1 in avoided illness costs and $52–$54 in VSL benefits (Gavi/IVAC)" }
+    {
+      "value": "$8.1T / 6.1% GDP",
+      "label": "PM2.5 air pollution costs $8.1T/yr in global health damages; 99% breathe air exceeding WHO limits (World Bank / WHO)"
+    },
+    {
+      "value": "2.1B & 3.4B",
+      "label": "2.1B people still lack safely managed drinking water and 3.4B lack safely managed sanitation globally (WHO/UNICEF JMP 2025)"
+    },
+    {
+      "value": "1.0B+ High-Risk",
+      "label": "Over 1B people face high-risk heat without cooling (projected 1.05B by 2030), plus 2.83B at medium risk (SEforALL 2025)"
+    },
+    {
+      "value": "$20–$54 ROI",
+      "label": "Immunization across 94–98 LMICs returns $20–$21 per $1 in avoided illness costs and $52–$54 in VSL benefits (Gavi/IVAC)"
+    }
   ]
 }

@@ -21,10 +21,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@700;800;900&family=Gupter:wght@400;500;700&family=Sofia+Sans+Condensed:wght@400;500;600;700&display=swap",
   "themeColor": "#10232a",
   "topics": [
-    "Climate Adaptation",
-    "Demography",
-    "Human Development",
-    "Systemic Risk"
+    "Systemic Risk & Resilience",
+    "Global Development & Emerging Markets",
+    "Climate & Environmental Economics"
   ],
   "keywords": [
     "human exposure",
@@ -39,26 +38,78 @@
     "Wittgenstein Centre",
     "2100 projections",
     "polycrisis",
-    "dashboard"
+    "dashboard",
+    "Climate Adaptation",
+    "Demography",
+    "Human Development",
+    "Systemic Risk"
   ],
   "sections": [
-    { "id": "overview", "label": "Overview" },
-    { "id": "exposure", "label": "1. The Exposure Century" },
-    { "id": "geography", "label": "2. Where Exposure Moves" },
-    { "id": "ageing", "label": "3. Exposure Grows Old" },
-    { "id": "protection", "label": "4. Protection Rises" },
-    { "id": "race", "label": "5. The Race" },
-    { "id": "patterns", "label": "6. Six Patterns" },
-    { "id": "atlas", "label": "7. The Atlas" },
-    { "id": "simulator", "label": "8. Protection Simulator" },
-    { "id": "priorities", "label": "9. Building Protection" },
-    { "id": "method", "label": "10. Method" },
-    { "id": "references", "label": "Sources" }
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "exposure",
+      "label": "1. The Exposure Century"
+    },
+    {
+      "id": "geography",
+      "label": "2. Where Exposure Moves"
+    },
+    {
+      "id": "ageing",
+      "label": "3. Exposure Grows Old"
+    },
+    {
+      "id": "protection",
+      "label": "4. Protection Rises"
+    },
+    {
+      "id": "race",
+      "label": "5. The Race"
+    },
+    {
+      "id": "patterns",
+      "label": "6. Six Patterns"
+    },
+    {
+      "id": "atlas",
+      "label": "7. The Atlas"
+    },
+    {
+      "id": "simulator",
+      "label": "8. Protection Simulator"
+    },
+    {
+      "id": "priorities",
+      "label": "9. Building Protection"
+    },
+    {
+      "id": "method",
+      "label": "10. Method"
+    },
+    {
+      "id": "references",
+      "label": "Sources"
+    }
   ],
   "highlights": [
-    { "value": "3.4 → 6.2 bn", "label": "People living with frequent heat, extreme rain or long dry spells, 2020 to 2090s (SSP2-4.5)" },
-    { "value": "0.14 → 1.34 bn", "label": "People aged 65+ living with frequent humid heat" },
-    { "value": "−71% vs −7%", "label": "Protection-adjusted harm by the 2090s, SSP2-4.5 vs SSP3-7.0" },
-    { "value": "63", "label": "Countries where SSP3 schooling falls short of offsetting exposure growth" }
+    {
+      "value": "3.4 → 6.2 bn",
+      "label": "People living with frequent heat, extreme rain or long dry spells, 2020 to 2090s (SSP2-4.5)"
+    },
+    {
+      "value": "0.14 → 1.34 bn",
+      "label": "People aged 65+ living with frequent humid heat"
+    },
+    {
+      "value": "−71% vs −7%",
+      "label": "Protection-adjusted harm by the 2090s, SSP2-4.5 vs SSP3-7.0"
+    },
+    {
+      "value": "63",
+      "label": "Countries where SSP3 schooling falls short of offsetting exposure growth"
+    }
   ]
 }

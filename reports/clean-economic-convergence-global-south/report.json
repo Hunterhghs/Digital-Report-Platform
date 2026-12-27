@@ -20,11 +20,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
   "themeColor": "#15803d",
   "topics": [
-    "Emerging Markets",
-    "Energy Transition",
-    "Development Finance",
-    "Infrastructure",
-    "Technology"
+    "Global Development & Emerging Markets",
+    "Development Finance & Capital",
+    "Clean Energy & Electrification"
   ],
   "keywords": [
     "clean economic convergence",
@@ -36,21 +34,59 @@
     "solar microgrids",
     "green industrialization",
     "H Heuristics",
-    "Hunter Hughes"
+    "Hunter Hughes",
+    "Emerging Markets",
+    "Energy Transition",
+    "Development Finance",
+    "Infrastructure",
+    "Technology"
   ],
   "sections": [
-    { "id": "abstract", "label": "Abstract" },
-    { "id": "dual", "label": "1. Dual Challenge" },
-    { "id": "leapfrog", "label": "2. Leapfrog Paths" },
-    { "id": "capital", "label": "3. Capital Gap" },
-    { "id": "model", "label": "4. Simulator" },
-    { "id": "policy", "label": "5. Action Agenda" },
-    { "id": "references", "label": "References" }
+    {
+      "id": "abstract",
+      "label": "Abstract"
+    },
+    {
+      "id": "dual",
+      "label": "1. Dual Challenge"
+    },
+    {
+      "id": "leapfrog",
+      "label": "2. Leapfrog Paths"
+    },
+    {
+      "id": "capital",
+      "label": "3. Capital Gap"
+    },
+    {
+      "id": "model",
+      "label": "4. Simulator"
+    },
+    {
+      "id": "policy",
+      "label": "5. Action Agenda"
+    },
+    {
+      "id": "references",
+      "label": "References"
+    }
   ],
   "highlights": [
-    { "value": "2 Challenges", "label": "Simultaneously narrowing economic gaps and avoiding pollution- and resource-intensive industrial lock-in" },
-    { "value": "~15%", "label": "Share of global clean-energy investment flowing to emerging and developing economies outside China (IEA 2024)" },
-    { "value": "5 Pathways", "label": "Solar microgrids, e-cooking, electric 2-/3-wheelers, DPI/PAYGO finance, and green industrial parks" },
-    { "value": "WACC Barrier", "label": "Lowering developing-market financing costs from 12%–15% toward 5%–7% is the single highest-leverage unlock" }
+    {
+      "value": "2 Challenges",
+      "label": "Simultaneously narrowing economic gaps and avoiding pollution- and resource-intensive industrial lock-in"
+    },
+    {
+      "value": "~15%",
+      "label": "Share of global clean-energy investment flowing to emerging and developing economies outside China (IEA 2024)"
+    },
+    {
+      "value": "5 Pathways",
+      "label": "Solar microgrids, e-cooking, electric 2-/3-wheelers, DPI/PAYGO finance, and green industrial parks"
+    },
+    {
+      "value": "WACC Barrier",
+      "label": "Lowering developing-market financing costs from 12%–15% toward 5%–7% is the single highest-leverage unlock"
+    }
   ]
 }

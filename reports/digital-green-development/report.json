@@ -20,11 +20,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
   "themeColor": "#0284c7",
   "topics": [
-    "Digital-Green Development",
-    "Twin Transition",
-    "Green Data Centers & AI",
-    "Circular Digital Economy",
-    "Global Convergence"
+    "Digital Economy & Infrastructure",
+    "Technology & AI Economics",
+    "Climate & Environmental Economics"
   ],
   "keywords": [
     "Digital-Green Development",
@@ -36,22 +34,60 @@
     "e-waste collection",
     "smart grids",
     "Hunter Hughes",
-    "H Heuristics"
+    "H Heuristics",
+    "Green Data Centers & AI",
+    "Global Convergence"
   ],
   "sections": [
-    { "id": "abstract", "label": "Abstract" },
-    { "id": "objective", "label": "1. Objective" },
-    { "id": "domains", "label": "2. Five Domains" },
-    { "id": "benchmarks", "label": "3. Twin Metrics" },
-    { "id": "nexus", "label": "4. AI & Circularity" },
-    { "id": "simulator", "label": "5. Simulator" },
-    { "id": "policy", "label": "6. Policy" },
-    { "id": "references", "label": "References" }
+    {
+      "id": "abstract",
+      "label": "Abstract"
+    },
+    {
+      "id": "objective",
+      "label": "1. Objective"
+    },
+    {
+      "id": "domains",
+      "label": "2. Five Domains"
+    },
+    {
+      "id": "benchmarks",
+      "label": "3. Twin Metrics"
+    },
+    {
+      "id": "nexus",
+      "label": "4. AI & Circularity"
+    },
+    {
+      "id": "simulator",
+      "label": "5. Simulator"
+    },
+    {
+      "id": "policy",
+      "label": "6. Policy"
+    },
+    {
+      "id": "references",
+      "label": "References"
+    }
   ],
   "highlights": [
-    { "value": "Up to 20% Cut", "label": "Digital technologies can cut emissions up to 20% by 2050 across energy, materials, and mobility; 2/3 of EMDEs link tech to climate plans (World Bank)" },
-    { "value": "945 TWh / +75%", "label": "Data-center electricity is projected to double to ~945 TWh by 2030 as hyperscaler CapEx jumps +75% in 2026 above $400B (IEA)" },
-    { "value": "2.5x Performance", "label": "Companies pursuing a combined digital-green twin transformation are 2.5x more likely to outperform peers (Accenture / WEF)" },
-    { "value": "7.5% E-Waste", "label": "Only 24% of e-waste globally—and 7.5% in developing countries—is formally collected as IoT heads to 39B devices by 2029 (UNCTAD)" }
+    {
+      "value": "Up to 20% Cut",
+      "label": "Digital technologies can cut emissions up to 20% by 2050 across energy, materials, and mobility; 2/3 of EMDEs link tech to climate plans (World Bank)"
+    },
+    {
+      "value": "945 TWh / +75%",
+      "label": "Data-center electricity is projected to double to ~945 TWh by 2030 as hyperscaler CapEx jumps +75% in 2026 above $400B (IEA)"
+    },
+    {
+      "value": "2.5x Performance",
+      "label": "Companies pursuing a combined digital-green twin transformation are 2.5x more likely to outperform peers (Accenture / WEF)"
+    },
+    {
+      "value": "7.5% E-Waste",
+      "label": "Only 24% of e-waste globally—and 7.5% in developing countries—is formally collected as IoT heads to 39B devices by 2029 (UNCTAD)"
+    }
   ]
 }

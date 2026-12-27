@@ -21,10 +21,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Hedvig+Letters+Serif&family=Gothic+A1:wght@400;500;700&family=Pragati+Narrow:wght@400;700&display=swap",
   "themeColor": "#141a2e",
   "topics": [
-    "Human Capital",
-    "Systemic Risk",
-    "Climate Adaptation",
-    "Public Health"
+    "Climate & Environmental Economics",
+    "Human Capital & Public Health",
+    "Systemic Risk & Resilience"
   ],
   "keywords": [
     "human development",
@@ -39,27 +38,82 @@
     "sustainable development",
     "decoupling",
     "UNDP",
-    "dashboard"
+    "dashboard",
+    "Human Capital",
+    "Systemic Risk",
+    "Climate Adaptation",
+    "Public Health"
   ],
   "sections": [
-    { "id": "overview", "label": "Overview" },
-    { "id": "slowdown", "label": "1. The Slowdown" },
-    { "id": "climate", "label": "2. Climate Vulnerability" },
-    { "id": "health", "label": "3. Health Vulnerability" },
-    { "id": "economy", "label": "4. Economic Vulnerability" },
-    { "id": "gradients", "label": "5. The Risk-Reduction Gradient" },
-    { "id": "carbon", "label": "6. Development Without Carbon" },
-    { "id": "dividend", "label": "7. The Acceleration Dividend" },
-    { "id": "atlas", "label": "8. The Atlas" },
-    { "id": "simulator", "label": "9. Risk-Reduction Simulator" },
-    { "id": "response", "label": "10. Accelerating Development as Risk Policy" },
-    { "id": "method", "label": "11. Method" },
-    { "id": "references", "label": "Sources" }
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "slowdown",
+      "label": "1. The Slowdown"
+    },
+    {
+      "id": "climate",
+      "label": "2. Climate Vulnerability"
+    },
+    {
+      "id": "health",
+      "label": "3. Health Vulnerability"
+    },
+    {
+      "id": "economy",
+      "label": "4. Economic Vulnerability"
+    },
+    {
+      "id": "gradients",
+      "label": "5. The Risk-Reduction Gradient"
+    },
+    {
+      "id": "carbon",
+      "label": "6. Development Without Carbon"
+    },
+    {
+      "id": "dividend",
+      "label": "7. The Acceleration Dividend"
+    },
+    {
+      "id": "atlas",
+      "label": "8. The Atlas"
+    },
+    {
+      "id": "simulator",
+      "label": "9. Risk-Reduction Simulator"
+    },
+    {
+      "id": "response",
+      "label": "10. Accelerating Development as Risk Policy"
+    },
+    {
+      "id": "method",
+      "label": "11. Method"
+    },
+    {
+      "id": "references",
+      "label": "Sources"
+    }
   ],
   "highlights": [
-    { "value": "3.6 vs 7.5", "label": "Annual HDI gains in 2019–23 vs the 2000s (thousandths)" },
-    { "value": "−40%", "label": "People affected by climate disasters per 0.1 HDI rise, within countries" },
-    { "value": "−62%", "label": "Near-poor share per 0.1 higher HDI" },
-    { "value": "23 of 61", "label": "Very-high-HDI countries emitting below the world average" }
+    {
+      "value": "3.6 vs 7.5",
+      "label": "Annual HDI gains in 2019–23 vs the 2000s (thousandths)"
+    },
+    {
+      "value": "−40%",
+      "label": "People affected by climate disasters per 0.1 HDI rise, within countries"
+    },
+    {
+      "value": "−62%",
+      "label": "Near-poor share per 0.1 higher HDI"
+    },
+    {
+      "value": "23 of 61",
+      "label": "Very-high-HDI countries emitting below the world average"
+    }
   ]
 }

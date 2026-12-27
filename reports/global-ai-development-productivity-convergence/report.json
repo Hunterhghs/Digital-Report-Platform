@@ -20,11 +20,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
   "themeColor": "#6d28d9",
   "topics": [
-    "Global AI Development",
-    "Productivity Convergence",
-    "AI Development Multiplier",
-    "Open-Weight AI & Compute",
-    "21st-Century Economic Growth"
+    "Clean Economic Convergence",
+    "Technology & AI Economics",
+    "Global Development & Emerging Markets"
   ],
   "keywords": [
     "Global AI Development",
@@ -36,22 +34,60 @@
     "OECD AI productivity",
     "open-weight AI models",
     "Hunter Hughes",
-    "H Heuristics"
+    "H Heuristics",
+    "Open-Weight AI & Compute",
+    "21st-Century Economic Growth"
   ],
   "sections": [
-    { "id": "abstract", "label": "Abstract" },
-    { "id": "concept", "label": "1. Core Concept" },
-    { "id": "channels", "label": "2. Five Channels" },
-    { "id": "evidence", "label": "3. Adoption & Divide" },
-    { "id": "macro", "label": "4. Productivity" },
-    { "id": "simulator", "label": "5. Simulator" },
-    { "id": "strategy", "label": "6. Strategy" },
-    { "id": "references", "label": "References" }
+    {
+      "id": "abstract",
+      "label": "Abstract"
+    },
+    {
+      "id": "concept",
+      "label": "1. Core Concept"
+    },
+    {
+      "id": "channels",
+      "label": "2. Five Channels"
+    },
+    {
+      "id": "evidence",
+      "label": "3. Adoption & Divide"
+    },
+    {
+      "id": "macro",
+      "label": "4. Productivity"
+    },
+    {
+      "id": "simulator",
+      "label": "5. Simulator"
+    },
+    {
+      "id": "strategy",
+      "label": "6. Strategy"
+    },
+    {
+      "id": "references",
+      "label": "References"
+    }
   ],
   "highlights": [
-    { "value": "88% / 280x Drop", "label": "Organizational AI adoption reached 88% while GPT-3.5-level inference costs fell >280-fold and open-weight gaps hit 1.7% (Stanford HAI)" },
-    { "value": "0.2–0.6 pp/yr", "label": "OECD (Dec 2026) estimates widespread AI adoption can lift annual productivity growth by 0.2–0.6 percentage points" },
-    { "value": "60% vs. 26%", "label": "IMF finds 60% of advanced-economy jobs are exposed to AI vs. 40% in emerging markets and 26% in low-income nations" },
-    { "value": "$4.8T / 118 Nations", "label": "AI market is projected to hit $4.8T by 2033, yet 118 countries lack representation in global AI governance (UNCTAD 2025)" }
+    {
+      "value": "88% / 280x Drop",
+      "label": "Organizational AI adoption reached 88% while GPT-3.5-level inference costs fell >280-fold and open-weight gaps hit 1.7% (Stanford HAI)"
+    },
+    {
+      "value": "0.2–0.6 pp/yr",
+      "label": "OECD (Dec 2026) estimates widespread AI adoption can lift annual productivity growth by 0.2–0.6 percentage points"
+    },
+    {
+      "value": "60% vs. 26%",
+      "label": "IMF finds 60% of advanced-economy jobs are exposed to AI vs. 40% in emerging markets and 26% in low-income nations"
+    },
+    {
+      "value": "$4.8T / 118 Nations",
+      "label": "AI market is projected to hit $4.8T by 2033, yet 118 countries lack representation in global AI governance (UNCTAD 2025)"
+    }
   ]
 }

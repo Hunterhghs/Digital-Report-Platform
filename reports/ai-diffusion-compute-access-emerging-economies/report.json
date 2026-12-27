@@ -20,11 +20,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
   "themeColor": "#6d28d9",
   "topics": [
-    "Technology",
-    "Emerging Markets",
-    "Digital Infrastructure",
-    "Innovation Diffusion",
-    "Energy Transition"
+    "Technology & AI Economics",
+    "Global Development & Emerging Markets",
+    "Digital Economy & Infrastructure"
   ],
   "keywords": [
     "AI diffusion",
@@ -37,22 +35,63 @@
     "IndiaAI Mission",
     "data center power",
     "H Heuristics",
-    "Hunter Hughes"
+    "Hunter Hughes",
+    "Technology",
+    "Emerging Markets",
+    "Digital Infrastructure",
+    "Innovation Diffusion",
+    "Energy Transition"
   ],
   "sections": [
-    { "id": "abstract", "label": "Abstract" },
-    { "id": "paradox", "label": "1. Paradox" },
-    { "id": "divide", "label": "2. Compute" },
-    { "id": "layers", "label": "3. Stack" },
-    { "id": "benchmarks", "label": "4. Benchmarks" },
-    { "id": "model", "label": "5. Simulator" },
-    { "id": "policy", "label": "6. Blueprint" },
-    { "id": "references", "label": "References" }
+    {
+      "id": "abstract",
+      "label": "Abstract"
+    },
+    {
+      "id": "paradox",
+      "label": "1. Paradox"
+    },
+    {
+      "id": "divide",
+      "label": "2. Compute"
+    },
+    {
+      "id": "layers",
+      "label": "3. Stack"
+    },
+    {
+      "id": "benchmarks",
+      "label": "4. Benchmarks"
+    },
+    {
+      "id": "model",
+      "label": "5. Simulator"
+    },
+    {
+      "id": "policy",
+      "label": "6. Blueprint"
+    },
+    {
+      "id": "references",
+      "label": "References"
+    }
   ],
   "highlights": [
-    { "value": "280× Drop", "label": "Inference costs for GPT-3.5-equivalent capability fell over 280-fold in under two years (Stanford HAI)" },
-    { "value": "$700B+ CapEx", "label": "Global hyperscaler capital expenditure exceeds $700B in 2026, straining power grids worldwide (IEA)" },
-    { "value": "92% Share", "label": "North America (41%), Asia-Pacific (28%), and Europe (23%) capture 92% of global GPU rental revenue" },
-    { "value": "45,000+ GPUs", "label": "India’s shared national IndiaAI compute pool offers a scalable public-private blueprint for emerging markets" }
+    {
+      "value": "280× Drop",
+      "label": "Inference costs for GPT-3.5-equivalent capability fell over 280-fold in under two years (Stanford HAI)"
+    },
+    {
+      "value": "$700B+ CapEx",
+      "label": "Global hyperscaler capital expenditure exceeds $700B in 2026, straining power grids worldwide (IEA)"
+    },
+    {
+      "value": "92% Share",
+      "label": "North America (41%), Asia-Pacific (28%), and Europe (23%) capture 92% of global GPU rental revenue"
+    },
+    {
+      "value": "45,000+ GPUs",
+      "label": "India’s shared national IndiaAI compute pool offers a scalable public-private blueprint for emerging markets"
+    }
   ]
 }

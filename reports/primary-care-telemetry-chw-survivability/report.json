@@ -20,11 +20,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
   "themeColor": "#be185d",
   "topics": [
-    "Public Health",
-    "Human Capital",
-    "Technology",
-    "Emerging Markets",
-    "Development Finance"
+    "Human Capital & Public Health",
+    "Global Development & Emerging Markets",
+    "Development Finance & Capital"
   ],
   "keywords": [
     "primary care telemetry",
@@ -37,22 +35,63 @@
     "sepsis detection",
     "human survivability dividend",
     "H Heuristics",
-    "Hunter Hughes"
+    "Hunter Hughes",
+    "Public Health",
+    "Human Capital",
+    "Technology",
+    "Emerging Markets",
+    "Development Finance"
   ],
   "sections": [
-    { "id": "abstract", "label": "Abstract" },
-    { "id": "paradox", "label": "1. Late Detection" },
-    { "id": "clinical", "label": "2. Three Gaps" },
-    { "id": "stack", "label": "3. Telemetry Stack" },
-    { "id": "benchmarks", "label": "4. Benchmarks" },
-    { "id": "model", "label": "5. Simulator" },
-    { "id": "policy", "label": "6. Blueprint" },
-    { "id": "references", "label": "References" }
+    {
+      "id": "abstract",
+      "label": "Abstract"
+    },
+    {
+      "id": "paradox",
+      "label": "1. Late Detection"
+    },
+    {
+      "id": "clinical",
+      "label": "2. Three Gaps"
+    },
+    {
+      "id": "stack",
+      "label": "3. Telemetry Stack"
+    },
+    {
+      "id": "benchmarks",
+      "label": "4. Benchmarks"
+    },
+    {
+      "id": "model",
+      "label": "5. Simulator"
+    },
+    {
+      "id": "policy",
+      "label": "6. Blueprint"
+    },
+    {
+      "id": "references",
+      "label": "References"
+    }
   ],
   "highlights": [
-    { "value": "10:1 CHW ROI", "label": "Salaried, equipped community health workers deliver 10:1 returns and can save 3M+ lives/yr (Financing Alliance)" },
-    { "value": "23% Controlled", "label": "Of 1.4B adults with hypertension globally (two-thirds in LMICs), 44% are unaware and only 23% are controlled (WHO 2025)" },
-    { "value": "-16% Errors", "label": "A 40,000-visit Nairobi primary-care trial cut diagnostic errors 16% and history omissions 32% via AI decision support" },
-    { "value": "$4.4B Gap", "label": "Closing Africa’s entire $4.4B/yr community-health funding gap unlocks population-scale frontline triage" }
+    {
+      "value": "10:1 CHW ROI",
+      "label": "Salaried, equipped community health workers deliver 10:1 returns and can save 3M+ lives/yr (Financing Alliance)"
+    },
+    {
+      "value": "23% Controlled",
+      "label": "Of 1.4B adults with hypertension globally (two-thirds in LMICs), 44% are unaware and only 23% are controlled (WHO 2025)"
+    },
+    {
+      "value": "-16% Errors",
+      "label": "A 40,000-visit Nairobi primary-care trial cut diagnostic errors 16% and history omissions 32% via AI decision support"
+    },
+    {
+      "value": "$4.4B Gap",
+      "label": "Closing Africa’s entire $4.4B/yr community-health funding gap unlocks population-scale frontline triage"
+    }
   ]
 }

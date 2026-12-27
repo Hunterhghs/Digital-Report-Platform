@@ -21,10 +21,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Readex+Pro:wght@500;600;700&family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,700;1,400&family=Share+Tech+Mono&display=swap",
   "themeColor": "#17171c",
   "topics": [
-    "Systemic Risk",
-    "Institutions & Governance",
-    "Emerging Markets",
-    "Environment & Biodiversity"
+    "Climate & Environmental Economics",
+    "Global Development & Emerging Markets",
+    "Systemic Risk & Resilience"
   ],
   "keywords": [
     "risk interdependencies",
@@ -39,24 +38,69 @@
     "digital divide",
     "debt service",
     "global risks report",
-    "dashboard"
+    "dashboard",
+    "Institutions & Governance",
+    "Emerging Markets",
+    "Environment & Biodiversity"
   ],
   "sections": [
-    { "id": "overview", "label": "Overview" },
-    { "id": "web", "label": "1. The Web" },
-    { "id": "poverty", "label": "2. The Poverty Core" },
-    { "id": "survive", "label": "3. Links That Survive" },
-    { "id": "loops", "label": "4. Reinforcing Clusters" },
-    { "id": "stack", "label": "5. Stacked Pressures" },
-    { "id": "global", "label": "6. What the Map Misses" },
-    { "id": "hubs", "label": "7. Breaking the Web" },
-    { "id": "method", "label": "8. Method" },
-    { "id": "references", "label": "Sources" }
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "web",
+      "label": "1. The Web"
+    },
+    {
+      "id": "poverty",
+      "label": "2. The Poverty Core"
+    },
+    {
+      "id": "survive",
+      "label": "3. Links That Survive"
+    },
+    {
+      "id": "loops",
+      "label": "4. Reinforcing Clusters"
+    },
+    {
+      "id": "stack",
+      "label": "5. Stacked Pressures"
+    },
+    {
+      "id": "global",
+      "label": "6. What the Map Misses"
+    },
+    {
+      "id": "hubs",
+      "label": "7. Breaking the Web"
+    },
+    {
+      "id": "method",
+      "label": "8. Method"
+    },
+    {
+      "id": "references",
+      "label": "Sources"
+    }
   ],
   "highlights": [
-    { "value": "56 of 153", "label": "Pairs of pressures linked across countries at ρ ≥ 0.4 — 49 of them across domains" },
-    { "value": "0.33 → 0.16", "label": "Average link strength before and after holding income constant: half the web is poverty" },
-    { "value": "0.65", "label": "Income-controlled link between conflict hazard and uprooted people, the strongest cross-domain link" },
-    { "value": "3% → 88%", "label": "Share of countries highly unstable with no stressed domain and with three or more" }
+    {
+      "value": "56 of 153",
+      "label": "Pairs of pressures linked across countries at ρ ≥ 0.4 — 49 of them across domains"
+    },
+    {
+      "value": "0.33 → 0.16",
+      "label": "Average link strength before and after holding income constant: half the web is poverty"
+    },
+    {
+      "value": "0.65",
+      "label": "Income-controlled link between conflict hazard and uprooted people, the strongest cross-domain link"
+    },
+    {
+      "value": "3% → 88%",
+      "label": "Share of countries highly unstable with no stressed domain and with three or more"
+    }
   ]
 }

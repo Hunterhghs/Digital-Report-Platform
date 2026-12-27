@@ -20,11 +20,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
   "themeColor": "#334155",
   "topics": [
-    "Research Impact Valuation",
-    "Open-Access Bibliometrics",
-    "Silent Diffusion",
-    "AI Overviews",
-    "Expected Value Modeling"
+    "Technology & AI Economics",
+    "Climate & Environmental Economics",
+    "Human Capital & Public Health"
   ],
   "keywords": [
     "The Impact of H Heuristics Publications",
@@ -36,22 +34,60 @@
     "Hunter Hughes",
     "H Heuristics",
     "open-access bibliometrics",
-    "human exposure mitigation"
+    "human exposure mitigation",
+    "Research Impact Valuation",
+    "Expected Value Modeling"
   ],
   "sections": [
-    { "id": "abstract", "label": "Abstract" },
-    { "id": "corpus", "label": "1. Open-Access Corpus" },
-    { "id": "fermi", "label": "2. Fermi Valuation" },
-    { "id": "diffusion", "label": "3. Silent Diffusion & AI" },
-    { "id": "scenarios", "label": "4. Scenario Benchmarks" },
-    { "id": "model", "label": "5. Fermi Simulator" },
-    { "id": "activation", "label": "6. 95% Activation Gap" },
-    { "id": "references", "label": "References" }
+    {
+      "id": "abstract",
+      "label": "Abstract"
+    },
+    {
+      "id": "corpus",
+      "label": "1. Open-Access Corpus"
+    },
+    {
+      "id": "fermi",
+      "label": "2. Fermi Valuation"
+    },
+    {
+      "id": "diffusion",
+      "label": "3. Silent Diffusion & AI"
+    },
+    {
+      "id": "scenarios",
+      "label": "4. Scenario Benchmarks"
+    },
+    {
+      "id": "model",
+      "label": "5. Fermi Simulator"
+    },
+    {
+      "id": "activation",
+      "label": "6. 95% Activation Gap"
+    },
+    {
+      "id": "references",
+      "label": "References"
+    }
   ],
   "highlights": [
-    { "value": "1,218+ Works", "label": "404 standalone open-access reports (408 with briefs) + 814 Substack essays licensed CC BY 4.0 with permanent Zenodo DOIs" },
-    { "value": "$25M–$500M EV", "label": "74-year Fermi expected value (2027–2100): $25.1M Conservative, $150.5M Central, $500.3M Upper-Bound vs. ~$0 passive median" },
-    { "value": "5k–50k Lives", "label": "People materially protected across Cooling Access, Clean Cooking, Clean Economic Convergence, and Preventive Investment Yield" },
-    { "value": "95%+ Locked", "label": "Passive online publication captures a 74-year call option, but 95%+ of total impact requires four 2027–2035 activation levers" }
+    {
+      "value": "1,218+ Works",
+      "label": "404 standalone open-access reports (408 with briefs) + 814 Substack essays licensed CC BY 4.0 with permanent Zenodo DOIs"
+    },
+    {
+      "value": "$25M–$500M EV",
+      "label": "74-year Fermi expected value (2027–2100): $25.1M Conservative, $150.5M Central, $500.3M Upper-Bound vs. ~$0 passive median"
+    },
+    {
+      "value": "5k–50k Lives",
+      "label": "People materially protected across Cooling Access, Clean Cooking, Clean Economic Convergence, and Preventive Investment Yield"
+    },
+    {
+      "value": "95%+ Locked",
+      "label": "Passive online publication captures a 74-year call option, but 95%+ of total impact requires four 2027–2035 activation levers"
+    }
   ]
 }

@@ -21,9 +21,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Urbanist:wght@600;700;800&family=Onest:wght@400;500;600;700&family=Ubuntu+Sans+Mono:wght@400;500;600&display=swap",
   "themeColor": "#0f3b40",
   "topics": [
-    "Public Health",
-    "Environment & Biodiversity",
-    "Climate Adaptation"
+    "Climate & Environmental Economics",
+    "Human Capital & Public Health",
+    "Clean Energy & Electrification"
   ],
   "keywords": [
     "pollution",
@@ -39,24 +39,69 @@
     "clean cooking",
     "short-lived climate pollutants",
     "co-benefits",
-    "dashboard"
+    "dashboard",
+    "Public Health",
+    "Environment & Biodiversity",
+    "Climate Adaptation"
   ],
   "sections": [
-    { "id": "overview", "label": "Overview" },
-    { "id": "loops", "label": "1. Five Loops" },
-    { "id": "fire", "label": "2. The Fire Loop" },
-    { "id": "methane", "label": "3. Methane and Ozone" },
-    { "id": "heat", "label": "4. Heat and Air" },
-    { "id": "oceans", "label": "5. Oceans" },
-    { "id": "cooking", "label": "6. The Cooking Loop" },
-    { "id": "breaking", "label": "7. Breaking Loops" },
-    { "id": "method", "label": "8. Method" },
-    { "id": "references", "label": "Sources" }
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "loops",
+      "label": "1. Five Loops"
+    },
+    {
+      "id": "fire",
+      "label": "2. The Fire Loop"
+    },
+    {
+      "id": "methane",
+      "label": "3. Methane and Ozone"
+    },
+    {
+      "id": "heat",
+      "label": "4. Heat and Air"
+    },
+    {
+      "id": "oceans",
+      "label": "5. Oceans"
+    },
+    {
+      "id": "cooking",
+      "label": "6. The Cooking Loop"
+    },
+    {
+      "id": "breaking",
+      "label": "7. Breaking Loops"
+    },
+    {
+      "id": "method",
+      "label": "8. Method"
+    },
+    {
+      "id": "references",
+      "label": "Sources"
+    }
   ],
   "highlights": [
-    { "value": "2.2×", "label": "Increase in the frequency of extreme wildfires, 2003–2023" },
-    { "value": "17.7 ppb", "label": "Record methane growth in 2021, driven largely by warming-sensitive wetlands" },
-    { "value": "12.4%", "label": "Global soybean yield lost to ozone pollution" },
-    { "value": "≈ 30%", "label": "Share of fossil-fuel methane abatable at no net cost — the cheapest link in the methane–ozone loop" }
+    {
+      "value": "2.2×",
+      "label": "Increase in the frequency of extreme wildfires, 2003–2023"
+    },
+    {
+      "value": "17.7 ppb",
+      "label": "Record methane growth in 2021, driven largely by warming-sensitive wetlands"
+    },
+    {
+      "value": "12.4%",
+      "label": "Global soybean yield lost to ozone pollution"
+    },
+    {
+      "value": "≈ 30%",
+      "label": "Share of fossil-fuel methane abatable at no net cost — the cheapest link in the methane–ozone loop"
+    }
   ]
 }

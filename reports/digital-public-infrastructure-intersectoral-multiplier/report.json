@@ -20,11 +20,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
   "themeColor": "#b45309",
   "topics": [
-    "Digital Infrastructure",
-    "Emerging Markets",
-    "Development Finance",
-    "Institutions & Governance",
-    "Innovation Diffusion"
+    "Digital Economy & Infrastructure",
+    "Global Development & Emerging Markets",
+    "Development Finance & Capital"
   ],
   "keywords": [
     "digital public infrastructure",
@@ -37,22 +35,63 @@
     "fast payment systems",
     "financial inclusion",
     "H Heuristics",
-    "Hunter Hughes"
+    "Hunter Hughes",
+    "Digital Infrastructure",
+    "Emerging Markets",
+    "Development Finance",
+    "Institutions & Governance",
+    "Innovation Diffusion"
   ],
   "sections": [
-    { "id": "abstract", "label": "Abstract" },
-    { "id": "multiplier", "label": "1. Multiplier" },
-    { "id": "architecture", "label": "2. Three Rails" },
-    { "id": "spillovers", "label": "3. Five Sectors" },
-    { "id": "benchmarks", "label": "4. Benchmarks" },
-    { "id": "model", "label": "5. Simulator" },
-    { "id": "governance", "label": "6. Governance" },
-    { "id": "references", "label": "References" }
+    {
+      "id": "abstract",
+      "label": "Abstract"
+    },
+    {
+      "id": "multiplier",
+      "label": "1. Multiplier"
+    },
+    {
+      "id": "architecture",
+      "label": "2. Three Rails"
+    },
+    {
+      "id": "spillovers",
+      "label": "3. Five Sectors"
+    },
+    {
+      "id": "benchmarks",
+      "label": "4. Benchmarks"
+    },
+    {
+      "id": "model",
+      "label": "5. Simulator"
+    },
+    {
+      "id": "governance",
+      "label": "6. Governance"
+    },
+    {
+      "id": "references",
+      "label": "References"
+    }
   ],
   "highlights": [
-    { "value": "Up to 33%", "label": "Financial DPI can accelerate LMIC economic growth by up to 33% and add $200–$280B in GDP by 2030 (UNDP)" },
-    { "value": "49% Global", "label": "India’s UPI processes 241.6B annual transactions (~49% of global real-time payment volume in 2025–26)" },
-    { "value": "170M+ Users", "label": "Brazil’s Pix reaches ~70% of the population with zero fees for individuals and microentrepreneurs" },
-    { "value": "5-Sector Lift", "label": "Shared ID, payment, and data rails compound returns across finance, clean energy, climate relief, health, and justice" }
+    {
+      "value": "Up to 33%",
+      "label": "Financial DPI can accelerate LMIC economic growth by up to 33% and add $200–$280B in GDP by 2030 (UNDP)"
+    },
+    {
+      "value": "49% Global",
+      "label": "India’s UPI processes 241.6B annual transactions (~49% of global real-time payment volume in 2025–26)"
+    },
+    {
+      "value": "170M+ Users",
+      "label": "Brazil’s Pix reaches ~70% of the population with zero fees for individuals and microentrepreneurs"
+    },
+    {
+      "value": "5-Sector Lift",
+      "label": "Shared ID, payment, and data rails compound returns across finance, clean energy, climate relief, health, and justice"
+    }
   ]
 }

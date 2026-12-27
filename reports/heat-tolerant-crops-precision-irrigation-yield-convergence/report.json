@@ -20,11 +20,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
   "themeColor": "#4d7c0f",
   "topics": [
-    "Climate Adaptation",
-    "Emerging Markets",
-    "Technology",
-    "Development Finance",
-    "Environment & Biodiversity"
+    "Climate & Environmental Economics",
+    "Global Development & Emerging Markets",
+    "Clean Economic Convergence"
   ],
   "keywords": [
     "heat-tolerant crops",
@@ -37,22 +35,63 @@
     "South Asia",
     "adaptation economics",
     "H Heuristics",
-    "Hunter Hughes"
+    "Hunter Hughes",
+    "Climate Adaptation",
+    "Emerging Markets",
+    "Technology",
+    "Development Finance",
+    "Environment & Biodiversity"
   ],
   "sections": [
-    { "id": "abstract", "label": "Abstract" },
-    { "id": "heat", "label": "1. Heat Stress" },
-    { "id": "gap", "label": "2. Yield Gap" },
-    { "id": "bundle", "label": "3. ROI Bundle" },
-    { "id": "benchmarks", "label": "4. Benchmarks" },
-    { "id": "model", "label": "5. Simulator" },
-    { "id": "policy", "label": "6. Blueprint" },
-    { "id": "references", "label": "References" }
+    {
+      "id": "abstract",
+      "label": "Abstract"
+    },
+    {
+      "id": "heat",
+      "label": "1. Heat Stress"
+    },
+    {
+      "id": "gap",
+      "label": "2. Yield Gap"
+    },
+    {
+      "id": "bundle",
+      "label": "3. ROI Bundle"
+    },
+    {
+      "id": "benchmarks",
+      "label": "4. Benchmarks"
+    },
+    {
+      "id": "model",
+      "label": "5. Simulator"
+    },
+    {
+      "id": "policy",
+      "label": "6. Blueprint"
+    },
+    {
+      "id": "references",
+      "label": "References"
+    }
   ],
   "highlights": [
-    { "value": "-17.3% at +2°C", "label": "Dryland maize faces nonlinear heat losses (-7.9% at +1°C jumping to -17.3% at +2°C), amplified 70% by drought" },
-    { "value": "6% Irrigated", "label": "Only 6% of Sub-Saharan African farmland is irrigated vs. 20% globally (which produces 40% of world food)" },
-    { "value": "12:1–17:1 ROI", "label": "CGIAR drought-tolerant maize breeding delivers 12:1–17:1 benefit-cost ratios and +20%–30% drought yields" },
-    { "value": "Moisture Shield", "label": "Solar drip + soil-moisture telemetry cuts the 30°C+ heat penalty while protecting South Asian aquifers" }
+    {
+      "value": "-17.3% at +2°C",
+      "label": "Dryland maize faces nonlinear heat losses (-7.9% at +1°C jumping to -17.3% at +2°C), amplified 70% by drought"
+    },
+    {
+      "value": "6% Irrigated",
+      "label": "Only 6% of Sub-Saharan African farmland is irrigated vs. 20% globally (which produces 40% of world food)"
+    },
+    {
+      "value": "12:1–17:1 ROI",
+      "label": "CGIAR drought-tolerant maize breeding delivers 12:1–17:1 benefit-cost ratios and +20%–30% drought yields"
+    },
+    {
+      "value": "Moisture Shield",
+      "label": "Solar drip + soil-moisture telemetry cuts the 30°C+ heat penalty while protecting South Asian aquifers"
+    }
   ]
 }

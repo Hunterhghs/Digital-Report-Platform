@@ -23,12 +23,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500;600;700&display=swap",
   "themeColor": "#162447",
   "topics": [
-    "Systemic Risk",
-    "Climate Adaptation",
-    "Emerging Markets",
-    "Infrastructure",
-    "Human Capital",
-    "Institutions & Governance"
+    "Climate & Environmental Economics",
+    "Human Capital & Public Health",
+    "Systemic Risk & Resilience"
   ],
   "keywords": [
     "demographic shifts",
@@ -43,24 +40,69 @@
     "millennium horizon adaptation",
     "Polycrisis Resilience",
     "H Heuristics",
-    "Hunter Hughes"
+    "Hunter Hughes",
+    "Systemic Risk",
+    "Climate Adaptation",
+    "Emerging Markets",
+    "Infrastructure",
+    "Human Capital",
+    "Institutions & Governance"
   ],
   "sections": [
-    { "id": "overview", "label": "Overview" },
-    { "id": "bifurcation", "label": "1. Demographic Shift" },
-    { "id": "niche", "label": "2. Climate Niche & Cities" },
-    { "id": "dimensions", "label": "3. Four Dimensions" },
-    { "id": "corridors", "label": "4. Exposure Corridors" },
-    { "id": "simulator", "label": "5. Century Simulator" },
-    { "id": "millennium", "label": "6. Millennium Horizon" },
-    { "id": "faq", "label": "Key Questions" },
-    { "id": "references", "label": "Sources" }
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "bifurcation",
+      "label": "1. Demographic Shift"
+    },
+    {
+      "id": "niche",
+      "label": "2. Climate Niche & Cities"
+    },
+    {
+      "id": "dimensions",
+      "label": "3. Four Dimensions"
+    },
+    {
+      "id": "corridors",
+      "label": "4. Exposure Corridors"
+    },
+    {
+      "id": "simulator",
+      "label": "5. Century Simulator"
+    },
+    {
+      "id": "millennium",
+      "label": "6. Millennium Horizon"
+    },
+    {
+      "id": "faq",
+      "label": "Key Questions"
+    },
+    {
+      "id": "references",
+      "label": "Sources"
+    }
   ],
   "highlights": [
-    { "value": "10.3 bn", "label": "Projected global population peak in the mid-2080s (UN WPP 2024), while 63 countries (28%) have already peaked" },
-    { "value": "2.0–3.7 bn", "label": "People projected outside the historical human climate niche (MAT > 29 °C) by 2080–2100 under 2.7 °C warming" },
-    { "value": "1.81 bn", "label": "People (23% of world population) already directly exposed to 1-in-100-year floods, overwhelmingly in LMICs" },
-    { "value": "1.16 bn", "label": "Urban residents living in informal settlements in 2024 (up from 895M in 2000), expanding fastest in secondary cities" }
+    {
+      "value": "10.3 bn",
+      "label": "Projected global population peak in the mid-2080s (UN WPP 2024), while 63 countries (28%) have already peaked"
+    },
+    {
+      "value": "2.0–3.7 bn",
+      "label": "People projected outside the historical human climate niche (MAT > 29 °C) by 2080–2100 under 2.7 °C warming"
+    },
+    {
+      "value": "1.81 bn",
+      "label": "People (23% of world population) already directly exposed to 1-in-100-year floods, overwhelmingly in LMICs"
+    },
+    {
+      "value": "1.16 bn",
+      "label": "Urban residents living in informal settlements in 2024 (up from 895M in 2000), expanding fastest in secondary cities"
+    }
   ],
   "faq": [
     {

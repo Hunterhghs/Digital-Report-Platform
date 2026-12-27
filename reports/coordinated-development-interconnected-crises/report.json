@@ -20,25 +20,89 @@
   "charts": true,
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,500;0,600;0,700;1,500&family=Quattrocento+Sans:ital,wght@0,400;0,700;1,400&family=Podkova:wght@400;600;700&display=swap",
   "themeColor": "#241b3a",
-  "topics": ["Development", "Polycrisis", "Systems", "Coordination"],
-  "keywords": ["coordinated development", "interconnected systems", "spillovers", "bottlenecks", "balanced development", "water and sanitation", "electricity access", "digital", "vulnerability", "polycrisis", "dashboard"],
+  "topics": [
+    "Systemic Risk & Resilience",
+    "Water, Food & Agriculture",
+    "Human Capital & Public Health"
+  ],
+  "keywords": [
+    "coordinated development",
+    "interconnected systems",
+    "spillovers",
+    "bottlenecks",
+    "balanced development",
+    "water and sanitation",
+    "electricity access",
+    "digital",
+    "vulnerability",
+    "polycrisis",
+    "dashboard",
+    "Development",
+    "Systems",
+    "Coordination"
+  ],
   "sections": [
-    {"id": "overview", "label": "Overview"},
-    {"id": "systems", "label": "1. Seven Systems"},
-    {"id": "spill", "label": "2. Spillover Map"},
-    {"id": "real", "label": "3. Is It Real?"},
-    {"id": "balance", "label": "4. Balance"},
-    {"id": "bottleneck", "label": "5. Bottlenecks"},
-    {"id": "calculator", "label": "6. Calculator"},
-    {"id": "atlas", "label": "7. The Atlas"},
-    {"id": "agenda", "label": "8. Framework"},
-    {"id": "method", "label": "9. Method"},
-    {"id": "references", "label": "Sources"}
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "systems",
+      "label": "1. Seven Systems"
+    },
+    {
+      "id": "spill",
+      "label": "2. Spillover Map"
+    },
+    {
+      "id": "real",
+      "label": "3. Is It Real?"
+    },
+    {
+      "id": "balance",
+      "label": "4. Balance"
+    },
+    {
+      "id": "bottleneck",
+      "label": "5. Bottlenecks"
+    },
+    {
+      "id": "calculator",
+      "label": "6. Calculator"
+    },
+    {
+      "id": "atlas",
+      "label": "7. The Atlas"
+    },
+    {
+      "id": "agenda",
+      "label": "8. Framework"
+    },
+    {
+      "id": "method",
+      "label": "9. Method"
+    },
+    {
+      "id": "references",
+      "label": "Sources"
+    }
   ],
   "highlights": [
-    {"value": "9 of 42", "label": "Cross-system spillovers significant (chance: 2); mean coefficient +0.095"},
-    {"value": "0.46", "label": "Spillover of water and sanitation progress to later education and power progress"},
-    {"value": "−0.33", "label": "Survival effect (SD) of one SD more imbalance across six social systems"},
-    {"value": "47 · 29%", "label": "Countries and share of people where water and sanitation is the highest-leverage bottleneck"}
+    {
+      "value": "9 of 42",
+      "label": "Cross-system spillovers significant (chance: 2); mean coefficient +0.095"
+    },
+    {
+      "value": "0.46",
+      "label": "Spillover of water and sanitation progress to later education and power progress"
+    },
+    {
+      "value": "−0.33",
+      "label": "Survival effect (SD) of one SD more imbalance across six social systems"
+    },
+    {
+      "value": "47 · 29%",
+      "label": "Countries and share of people where water and sanitation is the highest-leverage bottleneck"
+    }
   ]
 }

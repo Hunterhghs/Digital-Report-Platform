@@ -20,26 +20,92 @@
   "charts": true,
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Playfair+Display+SC:ital,wght@0,400;0,700;1,400&family=Amiri:ital,wght@0,400;0,700;1,400&family=Overlock:wght@400;700&display=swap",
   "themeColor": "#1c2230",
-  "topics": ["Polycrisis", "Risk Assessment", "Framework", "Resilience"],
-  "keywords": ["unified framework", "global polycrisis", "risk assessment", "environmental risk", "economic risk", "technological risk", "geopolitical risk", "composite index robustness", "INFORM", "mitigation levers", "dashboard"],
+  "topics": [
+    "Systemic Risk & Resilience",
+    "Climate & Environmental Economics"
+  ],
+  "keywords": [
+    "unified framework",
+    "global polycrisis",
+    "risk assessment",
+    "environmental risk",
+    "economic risk",
+    "technological risk",
+    "geopolitical risk",
+    "composite index robustness",
+    "INFORM",
+    "mitigation levers",
+    "dashboard",
+    "Polycrisis",
+    "Framework",
+    "Resilience"
+  ],
   "sections": [
-    {"id": "overview", "label": "Overview"},
-    {"id": "domains", "label": "1. Four Domains"},
-    {"id": "unity", "label": "2. How Unified?"},
-    {"id": "profiles", "label": "3. Profiles"},
-    {"id": "robust", "label": "4. Robustness"},
-    {"id": "validate", "label": "5. Validation"},
-    {"id": "levers", "label": "6. Levers"},
-    {"id": "explorer", "label": "7. Explorer"},
-    {"id": "atlas", "label": "8. The Atlas"},
-    {"id": "agenda", "label": "9. Using It"},
-    {"id": "method", "label": "10. Method"},
-    {"id": "references", "label": "Sources"}
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "domains",
+      "label": "1. Four Domains"
+    },
+    {
+      "id": "unity",
+      "label": "2. How Unified?"
+    },
+    {
+      "id": "profiles",
+      "label": "3. Profiles"
+    },
+    {
+      "id": "robust",
+      "label": "4. Robustness"
+    },
+    {
+      "id": "validate",
+      "label": "5. Validation"
+    },
+    {
+      "id": "levers",
+      "label": "6. Levers"
+    },
+    {
+      "id": "explorer",
+      "label": "7. Explorer"
+    },
+    {
+      "id": "atlas",
+      "label": "8. The Atlas"
+    },
+    {
+      "id": "agenda",
+      "label": "9. Using It"
+    },
+    {
+      "id": "method",
+      "label": "10. Method"
+    },
+    {
+      "id": "references",
+      "label": "Sources"
+    }
   ],
   "highlights": [
-    {"value": "|r| ≤ 0.05", "label": "Correlation of environmental exposure with each other domain across 146 countries"},
-    {"value": "3 of 146", "label": "Countries in the worst twenty in 90%+ of random weightings (Haiti, Mozambique, Yemen)"},
-    {"value": "62 places", "label": "Median width of a country's rank interval across weightings"},
-    {"value": "0.31 vs 0.09", "label": "Rank correlation with realised 2020–23 harm: environmental domain vs unified score"}
+    {
+      "value": "|r| ≤ 0.05",
+      "label": "Correlation of environmental exposure with each other domain across 146 countries"
+    },
+    {
+      "value": "3 of 146",
+      "label": "Countries in the worst twenty in 90%+ of random weightings (Haiti, Mozambique, Yemen)"
+    },
+    {
+      "value": "62 places",
+      "label": "Median width of a country's rank interval across weightings"
+    },
+    {
+      "value": "0.31 vs 0.09",
+      "label": "Rank correlation with realised 2020–23 harm: environmental domain vs unified score"
+    }
   ]
 }

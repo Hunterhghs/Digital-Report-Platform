@@ -21,10 +21,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Figtree:wght@300;400;500;600;700&family=Space+Mono:wght@400;700&display=swap",
   "themeColor": "#0d1014",
   "topics": [
-    "Public Health",
-    "Emerging Markets",
-    "Energy Transition",
-    "Institutions & Governance"
+    "Global Development & Emerging Markets",
+    "Human Capital & Public Health",
+    "Clean Energy & Electrification"
   ],
   "keywords": [
     "air pollution",
@@ -40,24 +39,70 @@
     "emerging economies",
     "integrated policy",
     "time preference",
-    "subsidy reform"
+    "subsidy reform",
+    "Public Health",
+    "Emerging Markets",
+    "Energy Transition",
+    "Institutions & Governance"
   ],
   "sections": [
-    { "id": "executive-summary", "label": "Executive Summary" },
-    { "id": "one-household", "label": "1. Three Problems, One Household" },
-    { "id": "three-clocks", "label": "2. Three Clocks" },
-    { "id": "trap", "label": "3. How the Trap Closes" },
-    { "id": "climate-leg", "label": "4. Amplifier and Free Rider" },
-    { "id": "portfolio", "label": "5. The Integrated Portfolio" },
-    { "id": "subsidy", "label": "6. The Subsidy Inversion" },
-    { "id": "evidence", "label": "7. Evidence from the Record" },
-    { "id": "agenda", "label": "8. Appraise on the Fastest Clock" },
-    { "id": "references", "label": "References" }
+    {
+      "id": "executive-summary",
+      "label": "Executive Summary"
+    },
+    {
+      "id": "one-household",
+      "label": "1. Three Problems, One Household"
+    },
+    {
+      "id": "three-clocks",
+      "label": "2. Three Clocks"
+    },
+    {
+      "id": "trap",
+      "label": "3. How the Trap Closes"
+    },
+    {
+      "id": "climate-leg",
+      "label": "4. Amplifier and Free Rider"
+    },
+    {
+      "id": "portfolio",
+      "label": "5. The Integrated Portfolio"
+    },
+    {
+      "id": "subsidy",
+      "label": "6. The Subsidy Inversion"
+    },
+    {
+      "id": "evidence",
+      "label": "7. Evidence from the Record"
+    },
+    {
+      "id": "agenda",
+      "label": "8. Appraise on the Fastest Clock"
+    },
+    {
+      "id": "references",
+      "label": "References"
+    }
   ],
   "highlights": [
-    { "value": "8.1M", "label": "Deaths a year from air pollution — second-leading risk factor worldwide" },
-    { "value": "1.6bn", "label": "People pushed into or deeper into poverty by health costs in one year" },
-    { "value": "$6.7tn", "label": "Implicit fossil subsidy — harm absorbed by households, not paid by treasuries" },
-    { "value": "Months vs decades", "label": "The gap between the fastest-paying leg and the slowest" }
+    {
+      "value": "8.1M",
+      "label": "Deaths a year from air pollution — second-leading risk factor worldwide"
+    },
+    {
+      "value": "1.6bn",
+      "label": "People pushed into or deeper into poverty by health costs in one year"
+    },
+    {
+      "value": "$6.7tn",
+      "label": "Implicit fossil subsidy — harm absorbed by households, not paid by treasuries"
+    },
+    {
+      "value": "Months vs decades",
+      "label": "The gap between the fastest-paying leg and the slowest"
+    }
   ]
 }

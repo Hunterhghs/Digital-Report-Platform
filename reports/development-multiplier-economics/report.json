@@ -20,11 +20,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
   "themeColor": "#b45309",
   "topics": [
-    "Development Finance",
-    "Emerging Markets",
-    "Infrastructure",
-    "Human Capital",
-    "Institutions & Governance"
+    "Global Development & Emerging Markets",
+    "Development Finance & Capital",
+    "Clean Economic Convergence"
   ],
   "keywords": [
     "development multiplier economics",
@@ -35,21 +33,59 @@
     "growth diagnostics",
     "clean economic convergence",
     "H Heuristics",
-    "Hunter Hughes"
+    "Hunter Hughes",
+    "Development Finance",
+    "Emerging Markets",
+    "Infrastructure",
+    "Human Capital",
+    "Institutions & Governance"
   ],
   "sections": [
-    { "id": "abstract", "label": "Abstract" },
-    { "id": "foundations", "label": "1. Foundations" },
-    { "id": "mechanics", "label": "2. Mechanics" },
-    { "id": "sequencing", "label": "3. Sequencing" },
-    { "id": "model", "label": "4. Multiplier Model" },
-    { "id": "policy", "label": "5. Allocation" },
-    { "id": "references", "label": "References" }
+    {
+      "id": "abstract",
+      "label": "Abstract"
+    },
+    {
+      "id": "foundations",
+      "label": "1. Foundations"
+    },
+    {
+      "id": "mechanics",
+      "label": "2. Mechanics"
+    },
+    {
+      "id": "sequencing",
+      "label": "3. Sequencing"
+    },
+    {
+      "id": "model",
+      "label": "4. Multiplier Model"
+    },
+    {
+      "id": "policy",
+      "label": "5. Allocation"
+    },
+    {
+      "id": "references",
+      "label": "References"
+    }
   ],
   "highlights": [
-    { "value": "1st → 4th Order", "label": "Evaluates investments across immediate outputs plus compounding economic, social, technological, and institutional cascades" },
-    { "value": "4 Channels", "label": "Complementarities, human-capital & time-poverty dividends, fiscal/institutional loops, and technological spillovers" },
-    { "value": "Portfolio Shift", "label": "Prioritizes catalytic investments—digital rails, clean energy, clean cooking, water—with the highest cumulative returns" },
-    { "value": "Sequencing Rule", "label": "Multipliers compound only when complementary bottlenecks and institutional absorptive capacity are aligned" }
+    {
+      "value": "1st → 4th Order",
+      "label": "Evaluates investments across immediate outputs plus compounding economic, social, technological, and institutional cascades"
+    },
+    {
+      "value": "4 Channels",
+      "label": "Complementarities, human-capital & time-poverty dividends, fiscal/institutional loops, and technological spillovers"
+    },
+    {
+      "value": "Portfolio Shift",
+      "label": "Prioritizes catalytic investments—digital rails, clean energy, clean cooking, water—with the highest cumulative returns"
+    },
+    {
+      "value": "Sequencing Rule",
+      "label": "Multipliers compound only when complementary bottlenecks and institutional absorptive capacity are aligned"
+    }
   ]
 }

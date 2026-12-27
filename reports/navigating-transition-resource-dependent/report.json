@@ -21,10 +21,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,600;1,6..96,400&family=Outfit:wght@300;400;500;600&family=Spline+Sans+Mono:wght@400;500;600&display=swap",
   "themeColor": "#16324b",
   "topics": [
-    "Energy Transition",
-    "Emerging Markets",
-    "Development Finance",
-    "Institutions & Governance"
+    "Institutions, Governance & Policy",
+    "Clean Energy & Electrification",
+    "Development Finance & Capital"
   ],
   "keywords": [
     "resource dependence",
@@ -40,25 +39,73 @@
     "diversification",
     "energy transition",
     "polycrisis",
-    "asset liability management"
+    "asset liability management",
+    "Emerging Markets",
+    "Development Finance",
+    "Institutions & Governance"
   ],
   "sections": [
-    { "id": "executive-summary", "label": "Executive Summary" },
-    { "id": "not-obsolescence", "label": "1. Not Obsolescence" },
-    { "id": "mismatch", "label": "2. The Mismatch" },
-    { "id": "hedge", "label": "3. Hedge the Variance" },
-    { "id": "lengthen", "label": "4. Lengthen the Asset" },
-    { "id": "liabilities", "label": "5. Shorten the Liability" },
-    { "id": "convert", "label": "6. Convert the Resource" },
-    { "id": "sequence", "label": "7. Sequence and Archetypes" },
-    { "id": "recommendations", "label": "8. Recommendations" },
-    { "id": "conclusions", "label": "9. Conclusions" },
-    { "id": "references", "label": "References" }
+    {
+      "id": "executive-summary",
+      "label": "Executive Summary"
+    },
+    {
+      "id": "not-obsolescence",
+      "label": "1. Not Obsolescence"
+    },
+    {
+      "id": "mismatch",
+      "label": "2. The Mismatch"
+    },
+    {
+      "id": "hedge",
+      "label": "3. Hedge the Variance"
+    },
+    {
+      "id": "lengthen",
+      "label": "4. Lengthen the Asset"
+    },
+    {
+      "id": "liabilities",
+      "label": "5. Shorten the Liability"
+    },
+    {
+      "id": "convert",
+      "label": "6. Convert the Resource"
+    },
+    {
+      "id": "sequence",
+      "label": "7. Sequence and Archetypes"
+    },
+    {
+      "id": "recommendations",
+      "label": "8. Recommendations"
+    },
+    {
+      "id": "conclusions",
+      "label": "9. Conclusions"
+    },
+    {
+      "id": "references",
+      "label": "References"
+    }
   ],
   "highlights": [
-    { "value": "102 vs 113", "label": "Million barrels a day: two IEA scenarios, opposite directions" },
-    { "value": "53%", "label": "Of UNCTAD member states are commodity-dependent" },
-    { "value": "3%", "label": "Norway's spending rule — and Timor-Leste's legislated sustainable income" },
-    { "value": "$6bn → $30bn", "label": "Indonesia's nickel-related exports, 2013 to 2022" }
+    {
+      "value": "102 vs 113",
+      "label": "Million barrels a day: two IEA scenarios, opposite directions"
+    },
+    {
+      "value": "53%",
+      "label": "Of UNCTAD member states are commodity-dependent"
+    },
+    {
+      "value": "3%",
+      "label": "Norway's spending rule — and Timor-Leste's legislated sustainable income"
+    },
+    {
+      "value": "$6bn → $30bn",
+      "label": "Indonesia's nickel-related exports, 2013 to 2022"
+    }
   ]
 }

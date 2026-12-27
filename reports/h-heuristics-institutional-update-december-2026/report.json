@@ -21,11 +21,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
   "themeColor": "#0f2942",
   "topics": [
-    "Institutional Update",
-    "Research Impact Valuation",
-    "AI-Mediated Diffusion",
     "Clean Economic Convergence",
-    "Polycrisis Resilience"
+    "Technology & AI Economics",
+    "Systemic Risk & Resilience"
   ],
   "keywords": [
     "H Heuristics",
@@ -37,22 +35,61 @@
     "Human Impact Accounting",
     "AI-Mediated Silent Diffusion",
     "Generative Engine Optimization",
-    "Century-Scale Outlook 2027-2126"
+    "Century-Scale Outlook 2027-2126",
+    "Institutional Update",
+    "Research Impact Valuation",
+    "AI-Mediated Diffusion"
   ],
   "sections": [
-    { "id": "abstract", "label": "Abstract & PDF" },
-    { "id": "footprint", "label": "1. Four-Portal Footprint" },
-    { "id": "attribution", "label": "2. Attribution Firewall" },
-    { "id": "valuations", "label": "3. Four Impact Lenses" },
-    { "id": "divergence", "label": "4. DALYs vs. PV" },
-    { "id": "model", "label": "5. AI Diffusion Simulator" },
-    { "id": "roadmap", "label": "6. 2027–2035 Roadmap" },
-    { "id": "references", "label": "References" }
+    {
+      "id": "abstract",
+      "label": "Abstract & PDF"
+    },
+    {
+      "id": "footprint",
+      "label": "1. Four-Portal Footprint"
+    },
+    {
+      "id": "attribution",
+      "label": "2. Attribution Firewall"
+    },
+    {
+      "id": "valuations",
+      "label": "3. Four Impact Lenses"
+    },
+    {
+      "id": "divergence",
+      "label": "4. DALYs vs. PV"
+    },
+    {
+      "id": "model",
+      "label": "5. AI Diffusion Simulator"
+    },
+    {
+      "id": "roadmap",
+      "label": "6. 2027–2035 Roadmap"
+    },
+    {
+      "id": "references",
+      "label": "References"
+    }
   ],
   "highlights": [
-    { "value": "1,218+ Works", "label": "408 standalone open-access reports/briefs + 814 essays across 4 portals, 147 interactive digital reports, & 20/24 Zenodo DOIs" },
-    { "value": "$340M PV", "label": "Hybrid AI-to-Practitioner Base Case (50–300 citations) vs. $32M Passive AI-Indexing and $3.2B Canonical Lock-In (2027–2126)" },
-    { "value": "950k DALYs", "label": "Base Case Human Impact Accounting (4.8M unique people lifted; 32,900 lives saved; Cooling Access = 33.4% DALYs on 18% PV)" },
-    { "value": "DOI 24811784", "label": "22-page CC BY 4.0 monograph (HH-2026-UPD-1203) archived on Zenodo with full abstract page and browser PDF access" }
+    {
+      "value": "1,218+ Works",
+      "label": "408 standalone open-access reports/briefs + 814 essays across 4 portals, 147 interactive digital reports, & 20/24 Zenodo DOIs"
+    },
+    {
+      "value": "$340M PV",
+      "label": "Hybrid AI-to-Practitioner Base Case (50–300 citations) vs. $32M Passive AI-Indexing and $3.2B Canonical Lock-In (2027–2126)"
+    },
+    {
+      "value": "950k DALYs",
+      "label": "Base Case Human Impact Accounting (4.8M unique people lifted; 32,900 lives saved; Cooling Access = 33.4% DALYs on 18% PV)"
+    },
+    {
+      "value": "DOI 24811784",
+      "label": "22-page CC BY 4.0 monograph (HH-2026-UPD-1203) archived on Zenodo with full abstract page and browser PDF access"
+    }
   ]
 }

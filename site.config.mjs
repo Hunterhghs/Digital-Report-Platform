@@ -52,20 +52,24 @@ export default {
     url: 'https://creativecommons.org/licenses/by-nc-nd/4.0/',
   },
 
-  // Display order for topic facets. Anything not listed sorts alphabetically
-  // after these, so a new topic on a new report never breaks the build.
+  // Display order for canonical umbrella topic facets.
   topicOrder: [
-    'Systemic Risk',
-    'Climate Adaptation',
-    'Energy Transition',
-    'Development Finance',
-    'Infrastructure',
-    'Institutions & Governance',
-    'Emerging Markets',
-    'Public Health',
-    'Human Capital',
-    'Environment & Biodiversity',
-    'Technology',
+    'Clean Economic Convergence',
+    'Clean Energy & Electrification',
+    'Digital Economy & Infrastructure',
+    'Digital Finance & FinTech',
+    'Development Finance & Capital',
+    'Technology & AI Economics',
+    'Climate & Environmental Economics',
+    'Global Development & Emerging Markets',
+    'Industrialization & Trade',
+    'Urbanization & Physical Infrastructure',
+    'Water, Food & Agriculture',
+    'Human Capital & Public Health',
+    'Demography & Population',
+    'Macroeconomics & Fiscal Policy',
+    'Institutions, Governance & Policy',
+    'Systemic Risk & Resilience',
   ],
 
   nav: [

@@ -20,11 +20,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
   "themeColor": "#3f6212",
   "topics": [
-    "Energy Transition",
-    "Emerging Markets",
-    "Economic Development",
-    "Infrastructure",
-    "Development Finance"
+    "Clean Energy & Electrification",
+    "Global Development & Emerging Markets",
+    "Development Finance & Capital"
   ],
   "keywords": [
     "pathways to clean economic convergence",
@@ -36,21 +34,59 @@
     "electric mobility",
     "blended finance",
     "H Heuristics",
-    "Hunter Hughes"
+    "Hunter Hughes",
+    "Energy Transition",
+    "Emerging Markets",
+    "Economic Development",
+    "Infrastructure",
+    "Development Finance"
   ],
   "sections": [
-    { "id": "abstract", "label": "Abstract" },
-    { "id": "plurality", "label": "1. Plural Paths" },
-    { "id": "taxonomy", "label": "2. Five Pathways" },
-    { "id": "curves", "label": "3. Cost Curves" },
-    { "id": "model", "label": "4. Simulator" },
-    { "id": "sequencing", "label": "5. Sequencing" },
-    { "id": "references", "label": "References" }
+    {
+      "id": "abstract",
+      "label": "Abstract"
+    },
+    {
+      "id": "plurality",
+      "label": "1. Plural Paths"
+    },
+    {
+      "id": "taxonomy",
+      "label": "2. Five Pathways"
+    },
+    {
+      "id": "curves",
+      "label": "3. Cost Curves"
+    },
+    {
+      "id": "model",
+      "label": "4. Simulator"
+    },
+    {
+      "id": "sequencing",
+      "label": "5. Sequencing"
+    },
+    {
+      "id": "references",
+      "label": "References"
+    }
   ],
   "highlights": [
-    { "value": "5 Pathways", "label": "Rural energy/cooking, green industrialization, urban e-mobility, digital-clean finance, and regional power pools" },
-    { "value": "-70% to -85%", "label": "Decadal cost declines in utility solar PV and battery storage reshaping the economics of catch-up growth (IRENA 2024)" },
-    { "value": "Tailored Fit", "label": "Matching clean pathways to national endowments avoids stranded assets and accelerates domestic value capture" },
-    { "value": "3-Stage Sequence", "label": "De-risk clean power first, couple with productive loads and DPI, then scale export-ready green manufacturing" }
+    {
+      "value": "5 Pathways",
+      "label": "Rural energy/cooking, green industrialization, urban e-mobility, digital-clean finance, and regional power pools"
+    },
+    {
+      "value": "-70% to -85%",
+      "label": "Decadal cost declines in utility solar PV and battery storage reshaping the economics of catch-up growth (IRENA 2024)"
+    },
+    {
+      "value": "Tailored Fit",
+      "label": "Matching clean pathways to national endowments avoids stranded assets and accelerates domestic value capture"
+    },
+    {
+      "value": "3-Stage Sequence",
+      "label": "De-risk clean power first, couple with productive loads and DPI, then scale export-ready green manufacturing"
+    }
   ]
 }

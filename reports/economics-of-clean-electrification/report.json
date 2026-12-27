@@ -20,11 +20,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
   "themeColor": "#0f766e",
   "topics": [
-    "Clean Electrification",
-    "Renewable Cost Economics",
-    "Age of Electricity",
-    "Energy Access & Mission 300",
-    "Economic Convergence"
+    "Clean Energy & Electrification",
+    "Clean Economic Convergence",
+    "Development Finance & Capital"
   ],
   "keywords": [
     "Economics of Clean Electrification",
@@ -36,22 +34,62 @@
     "solar PV costs",
     "grid modernization",
     "Hunter Hughes",
-    "H Heuristics"
+    "H Heuristics",
+    "Clean Electrification",
+    "Renewable Cost Economics",
+    "Energy Access & Mission 300",
+    "Economic Convergence"
   ],
   "sections": [
-    { "id": "abstract", "label": "Abstract" },
-    { "id": "objective", "label": "1. Objective" },
-    { "id": "systems", "label": "2. Five Systems" },
-    { "id": "costs", "label": "3. Cost Inflection" },
-    { "id": "access", "label": "4. Capital & Access" },
-    { "id": "simulator", "label": "5. Simulator" },
-    { "id": "pathways", "label": "6. Pathways" },
-    { "id": "references", "label": "References" }
+    {
+      "id": "abstract",
+      "label": "Abstract"
+    },
+    {
+      "id": "objective",
+      "label": "1. Objective"
+    },
+    {
+      "id": "systems",
+      "label": "2. Five Systems"
+    },
+    {
+      "id": "costs",
+      "label": "3. Cost Inflection"
+    },
+    {
+      "id": "access",
+      "label": "4. Capital & Access"
+    },
+    {
+      "id": "simulator",
+      "label": "5. Simulator"
+    },
+    {
+      "id": "pathways",
+      "label": "6. Pathways"
+    },
+    {
+      "id": "references",
+      "label": "References"
+    }
   ],
   "highlights": [
-    { "value": "$2.2T / $2.0T", "label": "Clean energy investment reached $2.2T in 2026, with electricity supply, grids, and end-use electrification hitting $2.0T (IEA 2026)" },
-    { "value": "33.8% Share", "label": "Renewables overtook coal for the first time in 100 years in 2025; solar (+30%) and wind met 99% of demand growth (Ember 2026)" },
-    { "value": "$33 / $44 MWh", "label": "Onshore wind ($33/MWh) and solar PV ($44/MWh) beat fossil power in >90% of new projects, saving $480B in fuel costs (IRENA 2026)" },
-    { "value": "720M / Mission 300", "label": "Global access deficit fell by 15M to 720M in 2025, led by a record 8M reduction in Sub-Saharan Africa (IEA / World Bank)" }
+    {
+      "value": "$2.2T / $2.0T",
+      "label": "Clean energy investment reached $2.2T in 2026, with electricity supply, grids, and end-use electrification hitting $2.0T (IEA 2026)"
+    },
+    {
+      "value": "33.8% Share",
+      "label": "Renewables overtook coal for the first time in 100 years in 2025; solar (+30%) and wind met 99% of demand growth (Ember 2026)"
+    },
+    {
+      "value": "$33 / $44 MWh",
+      "label": "Onshore wind ($33/MWh) and solar PV ($44/MWh) beat fossil power in >90% of new projects, saving $480B in fuel costs (IRENA 2026)"
+    },
+    {
+      "value": "720M / Mission 300",
+      "label": "Global access deficit fell by 15M to 720M in 2025, led by a record 8M reduction in Sub-Saharan Africa (IEA / World Bank)"
+    }
   ]
 }

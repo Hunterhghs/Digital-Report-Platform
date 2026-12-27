@@ -20,11 +20,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
   "themeColor": "#1d4ed8",
   "topics": [
-    "Technology Diffusion Economics",
-    "Innovation & Technology",
-    "Productivity Convergence",
-    "General-Purpose Technologies",
-    "Development Economics"
+    "Technology & AI Economics",
+    "Clean Economic Convergence",
+    "Global Development & Emerging Markets"
   ],
   "keywords": [
     "Technology Diffusion Economics",
@@ -36,22 +34,61 @@
     "general-purpose technologies",
     "GPTs",
     "Hunter Hughes",
-    "H Heuristics"
+    "H Heuristics",
+    "Innovation & Technology",
+    "Productivity Convergence",
+    "Development Economics"
   ],
   "sections": [
-    { "id": "abstract", "label": "Abstract" },
-    { "id": "definition", "label": "1. Core Thesis" },
-    { "id": "determinants", "label": "2. Six Determinants" },
-    { "id": "empirical", "label": "3. Lags & Margins" },
-    { "id": "firms-gpts", "label": "4. Firms & GPTs" },
-    { "id": "simulator", "label": "5. Simulator" },
-    { "id": "architecture", "label": "6. H Heuristics Fit" },
-    { "id": "references", "label": "References" }
+    {
+      "id": "abstract",
+      "label": "Abstract"
+    },
+    {
+      "id": "definition",
+      "label": "1. Core Thesis"
+    },
+    {
+      "id": "determinants",
+      "label": "2. Six Determinants"
+    },
+    {
+      "id": "empirical",
+      "label": "3. Lags & Margins"
+    },
+    {
+      "id": "firms-gpts",
+      "label": "4. Firms & GPTs"
+    },
+    {
+      "id": "simulator",
+      "label": "5. Simulator"
+    },
+    {
+      "id": "architecture",
+      "label": "6. H Heuristics Fit"
+    },
+    {
+      "id": "references",
+      "label": "References"
+    }
   ],
   "highlights": [
-    { "value": "45-Yr Avg Lag", "label": "Across 166 countries and 15 technologies, adoption lags averaged 45 years post-invention (Comin & Hobijn, AER 2010)" },
-    { "value": "≥25% → 80%", "label": "Adoption timing explains ≥25% of income disparities; extensive + intensive diffusion explains ~80% of the Great Divergence" },
-    { "value": "6 Determinants", "label": "Infrastructure, capital availability, education, institutional capacity, market structures, and technological readiness" },
-    { "value": "40% AI Reach", "label": "UNCTAD (2025) estimates AI could affect 40% of global jobs, making inclusive GPT diffusion a top development priority" }
+    {
+      "value": "45-Yr Avg Lag",
+      "label": "Across 166 countries and 15 technologies, adoption lags averaged 45 years post-invention (Comin & Hobijn, AER 2010)"
+    },
+    {
+      "value": "≥25% → 80%",
+      "label": "Adoption timing explains ≥25% of income disparities; extensive + intensive diffusion explains ~80% of the Great Divergence"
+    },
+    {
+      "value": "6 Determinants",
+      "label": "Infrastructure, capital availability, education, institutional capacity, market structures, and technological readiness"
+    },
+    {
+      "value": "40% AI Reach",
+      "label": "UNCTAD (2025) estimates AI could affect 40% of global jobs, making inclusive GPT diffusion a top development priority"
+    }
   ]
 }

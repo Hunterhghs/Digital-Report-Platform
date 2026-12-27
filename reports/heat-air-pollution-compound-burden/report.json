@@ -21,10 +21,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@50..150,600..900&family=Gantari:wght@400;500;600&family=Oxygen+Mono&display=swap",
   "themeColor": "#14121a",
   "topics": [
-    "Public Health",
-    "Climate Adaptation",
-    "Inequality",
-    "Cities"
+    "Climate & Environmental Economics",
+    "Human Capital & Public Health",
+    "Urbanization & Physical Infrastructure"
   ],
   "keywords": [
     "extreme heat",
@@ -40,23 +39,66 @@
     "health inequality",
     "ERA5",
     "CAMS",
-    "dashboard"
+    "dashboard",
+    "Public Health",
+    "Climate Adaptation",
+    "Inequality",
+    "Cities"
   ],
   "sections": [
-    { "id": "overview", "label": "Overview" },
-    { "id": "days", "label": "1. The Same Days" },
-    { "id": "body", "label": "2. The Body" },
-    { "id": "map", "label": "3. Double Exposure" },
-    { "id": "burden", "label": "4. Unequal Burden" },
-    { "id": "warming", "label": "5. A Hotter Season" },
-    { "id": "protect", "label": "6. Joined-up Protection" },
-    { "id": "method", "label": "7. Method" },
-    { "id": "references", "label": "Sources" }
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "days",
+      "label": "1. The Same Days"
+    },
+    {
+      "id": "body",
+      "label": "2. The Body"
+    },
+    {
+      "id": "map",
+      "label": "3. Double Exposure"
+    },
+    {
+      "id": "burden",
+      "label": "4. Unequal Burden"
+    },
+    {
+      "id": "warming",
+      "label": "5. A Hotter Season"
+    },
+    {
+      "id": "protect",
+      "label": "6. Joined-up Protection"
+    },
+    {
+      "id": "method",
+      "label": "7. Method"
+    },
+    {
+      "id": "references",
+      "label": "Sources"
+    }
   ],
   "highlights": [
-    { "value": "5.3% → 12.8%", "label": "Extra deaths on a very hot day at low vs high particle pollution, 620 cities" },
-    { "value": "131 / 149", "label": "Large cities where ozone was higher on hot days in 2024" },
-    { "value": "2.6 bn", "label": "People in countries that are both hot and polluted" },
-    { "value": "74% vs 4%", "label": "Doubly exposed share of the population, lower-middle- vs high-income countries" }
+    {
+      "value": "5.3% → 12.8%",
+      "label": "Extra deaths on a very hot day at low vs high particle pollution, 620 cities"
+    },
+    {
+      "value": "131 / 149",
+      "label": "Large cities where ozone was higher on hot days in 2024"
+    },
+    {
+      "value": "2.6 bn",
+      "label": "People in countries that are both hot and polluted"
+    },
+    {
+      "value": "74% vs 4%",
+      "label": "Doubly exposed share of the population, lower-middle- vs high-income countries"
+    }
   ]
 }

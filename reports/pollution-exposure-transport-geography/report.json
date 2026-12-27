@@ -21,10 +21,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Funnel+Display:wght@500;700&family=Host+Grotesk:wght@400;500;600&family=Iosevka+Charon+Mono:wght@400;700&display=swap",
   "themeColor": "#121823",
   "topics": [
-    "Public Health",
-    "Environment & Biodiversity",
-    "Inequality",
-    "Urbanisation"
+    "Climate & Environmental Economics",
+    "Human Capital & Public Health",
+    "Urbanization & Physical Infrastructure"
   ],
   "keywords": [
     "air pollution",
@@ -39,24 +38,70 @@
     "environmental inequality",
     "GHSL",
     "CAMS",
-    "dashboard"
+    "dashboard",
+    "Public Health",
+    "Environment & Biodiversity",
+    "Inequality",
+    "Urbanisation"
   ],
   "sections": [
-    { "id": "overview", "label": "Overview" },
-    { "id": "density", "label": "1. Where People Crowd" },
-    { "id": "colocation", "label": "2. Pollution Follows People" },
-    { "id": "transport", "label": "3. Air Has No Borders" },
-    { "id": "wind", "label": "4. Upwind, Downwind" },
-    { "id": "unequal", "label": "5. Unequal Burdens" },
-    { "id": "atlas", "label": "6. Exposure Atlas" },
-    { "id": "action", "label": "7. Matching Action to Geography" },
-    { "id": "method", "label": "8. Method" },
-    { "id": "references", "label": "Sources" }
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "density",
+      "label": "1. Where People Crowd"
+    },
+    {
+      "id": "colocation",
+      "label": "2. Pollution Follows People"
+    },
+    {
+      "id": "transport",
+      "label": "3. Air Has No Borders"
+    },
+    {
+      "id": "wind",
+      "label": "4. Upwind, Downwind"
+    },
+    {
+      "id": "unequal",
+      "label": "5. Unequal Burdens"
+    },
+    {
+      "id": "atlas",
+      "label": "6. Exposure Atlas"
+    },
+    {
+      "id": "action",
+      "label": "7. Matching Action to Geography"
+    },
+    {
+      "id": "method",
+      "label": "8. Method"
+    },
+    {
+      "id": "references",
+      "label": "Sources"
+    }
   ],
   "highlights": [
-    { "value": "×1.53", "label": "How much dirtier the air of the average person is than that of the average inhabited square kilometre" },
-    { "value": "79%", "label": "Regional background as a share of centre-city PM2.5 in the median of 149 large cities" },
-    { "value": "41.7 vs 12.9", "label": "Population-weighted PM2.5 (µg/m³), lower-middle-income vs high-income countries" },
-    { "value": "98.5%", "label": "Share of people living above the WHO annual guideline of 5 µg/m³" }
+    {
+      "value": "×1.53",
+      "label": "How much dirtier the air of the average person is than that of the average inhabited square kilometre"
+    },
+    {
+      "value": "79%",
+      "label": "Regional background as a share of centre-city PM2.5 in the median of 149 large cities"
+    },
+    {
+      "value": "41.7 vs 12.9",
+      "label": "Population-weighted PM2.5 (µg/m³), lower-middle-income vs high-income countries"
+    },
+    {
+      "value": "98.5%",
+      "label": "Share of people living above the WHO annual guideline of 5 µg/m³"
+    }
   ]
 }

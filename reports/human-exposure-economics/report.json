@@ -20,11 +20,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
   "themeColor": "#c2410c",
   "topics": [
-    "Public Health",
-    "Human Capital",
-    "Climate Adaptation",
-    "Infrastructure",
-    "Emerging Markets"
+    "Climate & Environmental Economics",
+    "Human Capital & Public Health",
+    "Global Development & Emerging Markets"
   ],
   "keywords": [
     "human exposure economics",
@@ -35,21 +33,58 @@
     "human capital",
     "clean economic convergence",
     "H Heuristics",
-    "Hunter Hughes"
+    "Hunter Hughes",
+    "Public Health",
+    "Climate Adaptation",
+    "Infrastructure",
+    "Emerging Markets"
   ],
   "sections": [
-    { "id": "abstract", "label": "Abstract" },
-    { "id": "foundations", "label": "1. Exposure" },
-    { "id": "channels", "label": "2. Consequences" },
-    { "id": "buffers", "label": "3. Buffers" },
-    { "id": "model", "label": "4. Exposure Model" },
-    { "id": "policy", "label": "5. Policy" },
-    { "id": "references", "label": "References" }
+    {
+      "id": "abstract",
+      "label": "Abstract"
+    },
+    {
+      "id": "foundations",
+      "label": "1. Exposure"
+    },
+    {
+      "id": "channels",
+      "label": "2. Consequences"
+    },
+    {
+      "id": "buffers",
+      "label": "3. Buffers"
+    },
+    {
+      "id": "model",
+      "label": "4. Exposure Model"
+    },
+    {
+      "id": "policy",
+      "label": "5. Policy"
+    },
+    {
+      "id": "references",
+      "label": "References"
+    }
   ],
   "highlights": [
-    { "value": "5 Hazard Domains", "label": "Environmental, climatic, technological, social, and geopolitical risks mediated by geography and protective buffers" },
-    { "value": "6 Channels", "label": "Labor productivity, health, human capital, household expenditures, infrastructure losses, and slower development" },
-    { "value": "~6.1% GDP", "label": "Estimated global welfare cost of PM2.5 air pollution alone—heavily skewed toward developing economies (World Bank)" },
-    { "value": "Decoupling", "label": "Infrastructure, clean tech diffusion, and adaptation sever the link between ambient hazard and economic loss" }
+    {
+      "value": "5 Hazard Domains",
+      "label": "Environmental, climatic, technological, social, and geopolitical risks mediated by geography and protective buffers"
+    },
+    {
+      "value": "6 Channels",
+      "label": "Labor productivity, health, human capital, household expenditures, infrastructure losses, and slower development"
+    },
+    {
+      "value": "~6.1% GDP",
+      "label": "Estimated global welfare cost of PM2.5 air pollution alone—heavily skewed toward developing economies (World Bank)"
+    },
+    {
+      "value": "Decoupling",
+      "label": "Infrastructure, clean tech diffusion, and adaptation sever the link between ambient hazard and economic loss"
+    }
   ]
 }

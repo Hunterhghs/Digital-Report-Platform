@@ -20,11 +20,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
   "themeColor": "#0f766e",
   "topics": [
-    "Clean Development Economics",
-    "Development Economics",
-    "Energy Access",
-    "Green Industrialization",
-    "Clean Economic Convergence"
+    "Clean Economic Convergence",
+    "Global Development & Emerging Markets",
+    "Industrialization & Trade"
   ],
   "keywords": [
     "Clean Development Economics",
@@ -37,22 +35,60 @@
     "Clean Development Mechanism",
     "renewable energy jobs",
     "Hunter Hughes",
-    "H Heuristics"
+    "H Heuristics",
+    "Development Economics",
+    "Energy Access"
   ],
   "sections": [
-    { "id": "abstract", "label": "Abstract" },
-    { "id": "definition", "label": "1. Core Thesis" },
-    { "id": "mechanisms", "label": "2. Five Mechanisms" },
-    { "id": "access", "label": "3. Access Gaps" },
-    { "id": "linkages", "label": "4. Jobs & Industry" },
-    { "id": "simulator", "label": "5. Simulator" },
-    { "id": "architecture", "label": "6. H Heuristics Fit" },
-    { "id": "references", "label": "References" }
+    {
+      "id": "abstract",
+      "label": "Abstract"
+    },
+    {
+      "id": "definition",
+      "label": "1. Core Thesis"
+    },
+    {
+      "id": "mechanisms",
+      "label": "2. Five Mechanisms"
+    },
+    {
+      "id": "access",
+      "label": "3. Access Gaps"
+    },
+    {
+      "id": "linkages",
+      "label": "4. Jobs & Industry"
+    },
+    {
+      "id": "simulator",
+      "label": "5. Simulator"
+    },
+    {
+      "id": "architecture",
+      "label": "6. H Heuristics Fit"
+    },
+    {
+      "id": "references",
+      "label": "References"
+    }
   ],
   "highlights": [
-    { "value": "655M / 2.0B", "label": "655M lack electricity (560M in Sub-Saharan Africa) and 2.0B lack clean cooking (970M in SSA) per Tracking SDG 7 (2026)" },
-    { "value": "16.6M Jobs", "label": "Global renewable-energy employment reached 16.6M in IRENA/ILO’s 2025 review—more than double 2012’s 7.3M" },
-    { "value": "$24.6B ODA", "label": "International public clean-energy flows to developing nations sit at just $24.6B, underscoring the need for blended capital" },
-    { "value": "CDM → Art. 6.4", "label": "Evolution from Kyoto offsets to Paris Agreement Crediting Mechanism (PACM) with mandatory sustainable-development safeguards" }
+    {
+      "value": "655M / 2.0B",
+      "label": "655M lack electricity (560M in Sub-Saharan Africa) and 2.0B lack clean cooking (970M in SSA) per Tracking SDG 7 (2026)"
+    },
+    {
+      "value": "16.6M Jobs",
+      "label": "Global renewable-energy employment reached 16.6M in IRENA/ILO’s 2025 review—more than double 2012’s 7.3M"
+    },
+    {
+      "value": "$24.6B ODA",
+      "label": "International public clean-energy flows to developing nations sit at just $24.6B, underscoring the need for blended capital"
+    },
+    {
+      "value": "CDM → Art. 6.4",
+      "label": "Evolution from Kyoto offsets to Paris Agreement Crediting Mechanism (PACM) with mandatory sustainable-development safeguards"
+    }
   ]
 }

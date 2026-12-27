@@ -21,10 +21,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;600;700;800&family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Fira+Mono:wght@400;500&display=swap",
   "themeColor": "#134e5e",
   "topics": [
-    "Public Health",
-    "Energy Transition",
-    "Systemic Risk",
-    "Institutions & Governance"
+    "Systemic Risk & Resilience",
+    "Institutions, Governance & Policy",
+    "Clean Energy & Electrification"
   ],
   "keywords": [
     "air pollution",
@@ -40,23 +39,66 @@
     "unmasking",
     "stock and flow pollutants",
     "end-of-pipe control",
-    "climate policy"
+    "climate policy",
+    "Public Health",
+    "Energy Transition",
+    "Systemic Risk",
+    "Institutions & Governance"
   ],
   "sections": [
-    { "id": "executive-summary", "label": "Executive Summary" },
-    { "id": "two-signs", "label": "1. One Source, Two Signs" },
-    { "id": "stock-and-flow", "label": "2. A Stock and a Flow" },
-    { "id": "cooling-subsidy", "label": "3. The Cooling Subsidy" },
-    { "id": "imo", "label": "4. The Natural Experiment" },
-    { "id": "china", "label": "5. Clean Air Without Carbon" },
-    { "id": "ranking", "label": "6. Intervention Choice" },
-    { "id": "agenda", "label": "7. Two Targets, One Plan" },
-    { "id": "references", "label": "References" }
+    {
+      "id": "executive-summary",
+      "label": "Executive Summary"
+    },
+    {
+      "id": "two-signs",
+      "label": "1. One Source, Two Signs"
+    },
+    {
+      "id": "stock-and-flow",
+      "label": "2. A Stock and a Flow"
+    },
+    {
+      "id": "cooling-subsidy",
+      "label": "3. The Cooling Subsidy"
+    },
+    {
+      "id": "imo",
+      "label": "4. The Natural Experiment"
+    },
+    {
+      "id": "china",
+      "label": "5. Clean Air Without Carbon"
+    },
+    {
+      "id": "ranking",
+      "label": "6. Intervention Choice"
+    },
+    {
+      "id": "agenda",
+      "label": "7. Two Targets, One Plan"
+    },
+    {
+      "id": "references",
+      "label": "References"
+    }
   ],
   "highlights": [
-    { "value": "−0.5°C", "label": "Warming currently masked by aerosols — 1.4°C observed against nearly 2°C" },
-    { "value": "170 Gt", "label": "Remaining 1.5°C budget, about four years of emissions" },
-    { "value": "+0.073 W/m²", "label": "Warming impulse from the 2020 shipping sulphur cap alone" },
-    { "value": "−41%", "label": "China's particulate fall since 2013, while its carbon emissions rose" }
+    {
+      "value": "−0.5°C",
+      "label": "Warming currently masked by aerosols — 1.4°C observed against nearly 2°C"
+    },
+    {
+      "value": "170 Gt",
+      "label": "Remaining 1.5°C budget, about four years of emissions"
+    },
+    {
+      "value": "+0.073 W/m²",
+      "label": "Warming impulse from the 2020 shipping sulphur cap alone"
+    },
+    {
+      "value": "−41%",
+      "label": "China's particulate fall since 2013, while its carbon emissions rose"
+    }
   ]
 }

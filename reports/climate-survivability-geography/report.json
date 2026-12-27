@@ -21,10 +21,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Petrona:ital,wght@0,600;0,800;1,500&family=Golos+Text:wght@400;500;600&family=Lekton:wght@400;700&display=swap",
   "themeColor": "#0f1d2b",
   "topics": [
-    "Climate Adaptation",
-    "Systemic Risk",
-    "Public Health",
-    "Infrastructure"
+    "Climate & Environmental Economics",
+    "Human Capital & Public Health",
+    "Systemic Risk & Resilience"
   ],
   "keywords": [
     "survivability",
@@ -39,24 +38,70 @@
     "avoidable mortality",
     "EM-DAT",
     "INFORM",
-    "dashboard"
+    "dashboard",
+    "Climate Adaptation",
+    "Systemic Risk",
+    "Public Health",
+    "Infrastructure"
   ],
   "sections": [
-    { "id": "overview", "label": "Overview" },
-    { "id": "edge", "label": "1. The Physiological Edge" },
-    { "id": "ledger", "label": "2. The Ledger of Loss" },
-    { "id": "gradient", "label": "3. The Survivability Gradient" },
-    { "id": "infra", "label": "4. Infrastructure Deficits" },
-    { "id": "avoidable", "label": "5. Avoidable Mortality" },
-    { "id": "map", "label": "6. The Map" },
-    { "id": "invest", "label": "7. Where to Invest" },
-    { "id": "method", "label": "8. Method" },
-    { "id": "references", "label": "Sources" }
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "edge",
+      "label": "1. The Physiological Edge"
+    },
+    {
+      "id": "ledger",
+      "label": "2. The Ledger of Loss"
+    },
+    {
+      "id": "gradient",
+      "label": "3. The Survivability Gradient"
+    },
+    {
+      "id": "infra",
+      "label": "4. Infrastructure Deficits"
+    },
+    {
+      "id": "avoidable",
+      "label": "5. Avoidable Mortality"
+    },
+    {
+      "id": "map",
+      "label": "6. The Map"
+    },
+    {
+      "id": "invest",
+      "label": "7. Where to Invest"
+    },
+    {
+      "id": "method",
+      "label": "8. Method"
+    },
+    {
+      "id": "references",
+      "label": "Sources"
+    }
   ],
   "highlights": [
-    { "value": "14×", "label": "Recorded climate-disaster death rate, weak vs strong coping capacity, in the most exposed countries" },
-    { "value": "0.6", "label": "Deaths per million a year with strong coping capacity — at low, middle and high hazard alike" },
-    { "value": "≈ 14,400", "label": "Recorded deaths a year above that benchmark, 2000–2024" },
-    { "value": "32.1 °C", "label": "Peak 2024 wet-bulb temperature in Dubai; seven large cities passed 30 °C" }
+    {
+      "value": "14×",
+      "label": "Recorded climate-disaster death rate, weak vs strong coping capacity, in the most exposed countries"
+    },
+    {
+      "value": "0.6",
+      "label": "Deaths per million a year with strong coping capacity — at low, middle and high hazard alike"
+    },
+    {
+      "value": "≈ 14,400",
+      "label": "Recorded deaths a year above that benchmark, 2000–2024"
+    },
+    {
+      "value": "32.1 °C",
+      "label": "Peak 2024 wet-bulb temperature in Dubai; seven large cities passed 30 °C"
+    }
   ]
 }

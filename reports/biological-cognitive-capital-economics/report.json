@@ -20,11 +20,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
   "themeColor": "#15803d",
   "topics": [
-    "Human Capital",
-    "Public Health",
-    "Emerging Markets",
-    "Development Finance",
-    "Environment & Biodiversity"
+    "Climate & Environmental Economics",
+    "Human Capital & Public Health",
+    "Global Development & Emerging Markets"
   ],
   "keywords": [
     "biological capital",
@@ -36,22 +34,63 @@
     "human capital economics",
     "benefit-cost ratio",
     "H Heuristics",
-    "Hunter Hughes"
+    "Hunter Hughes",
+    "Human Capital",
+    "Public Health",
+    "Emerging Markets",
+    "Development Finance",
+    "Environment & Biodiversity"
   ],
   "sections": [
-    { "id": "abstract", "label": "Abstract" },
-    { "id": "foundation", "label": "1. Capital" },
-    { "id": "threats", "label": "2. Three Drags" },
-    { "id": "economics", "label": "3. Returns" },
-    { "id": "benchmarks", "label": "4. Benchmarks" },
-    { "id": "model", "label": "5. Simulator" },
-    { "id": "policy", "label": "6. Blueprint" },
-    { "id": "references", "label": "References" }
+    {
+      "id": "abstract",
+      "label": "Abstract"
+    },
+    {
+      "id": "foundation",
+      "label": "1. Capital"
+    },
+    {
+      "id": "threats",
+      "label": "2. Three Drags"
+    },
+    {
+      "id": "economics",
+      "label": "3. Returns"
+    },
+    {
+      "id": "benchmarks",
+      "label": "4. Benchmarks"
+    },
+    {
+      "id": "model",
+      "label": "5. Simulator"
+    },
+    {
+      "id": "policy",
+      "label": "6. Blueprint"
+    },
+    {
+      "id": "references",
+      "label": "References"
+    }
   ],
   "highlights": [
-    { "value": "$6.0T Lead", "label": "Global lead exposure costs $6.0T/yr (6.9% of GDP) and erases 765M IQ points in children under 5 (Lancet)" },
-    { "value": "$8.1T PM2.5", "label": "Fine particulate air pollution imposes $8.1T in annual health damages—6.1% of global GDP (World Bank)" },
-    { "value": "23:1 Return", "label": "Scaling high-impact nutrition generates $23 per $1 invested—and 40.3:1 for stunting reduction (World Bank 2024)" },
-    { "value": "$2 / Child", "label": "Investing $1.6B over 15 years (<15¢/child/yr) can end childhood lead poisoning in LMICs by 2040 (UNICEF PLF)" }
+    {
+      "value": "$6.0T Lead",
+      "label": "Global lead exposure costs $6.0T/yr (6.9% of GDP) and erases 765M IQ points in children under 5 (Lancet)"
+    },
+    {
+      "value": "$8.1T PM2.5",
+      "label": "Fine particulate air pollution imposes $8.1T in annual health damages—6.1% of global GDP (World Bank)"
+    },
+    {
+      "value": "23:1 Return",
+      "label": "Scaling high-impact nutrition generates $23 per $1 invested—and 40.3:1 for stunting reduction (World Bank 2024)"
+    },
+    {
+      "value": "$2 / Child",
+      "label": "Investing $1.6B over 15 years (<15¢/child/yr) can end childhood lead poisoning in LMICs by 2040 (UNICEF PLF)"
+    }
   ]
 }

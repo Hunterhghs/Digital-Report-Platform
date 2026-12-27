@@ -20,11 +20,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
   "themeColor": "#4338ca",
   "topics": [
-    "AI Diffusion Economics",
-    "Technology Absorption",
-    "Total Factor Productivity",
-    "20-Market Diagnostic Matrix",
-    "Emerging Markets"
+    "Technology & AI Economics",
+    "Global Development & Emerging Markets",
+    "Digital Economy & Infrastructure"
   ],
   "keywords": [
     "Hardware Import to Productive Capability",
@@ -37,21 +35,58 @@
     "low-resource language datasets",
     "SME workflow integration",
     "Hunter Hughes",
-    "H Heuristics"
+    "H Heuristics",
+    "Technology Absorption",
+    "Total Factor Productivity",
+    "20-Market Diagnostic Matrix",
+    "Emerging Markets"
   ],
   "sections": [
-    { "id": "abstract", "label": "Abstract" },
-    { "id": "paradox", "label": "1. The TFP Paradox" },
-    { "id": "constraints", "label": "2. Four Bottlenecks" },
-    { "id": "matrix", "label": "3. 20-Market Matrix" },
-    { "id": "simulator", "label": "4. TFP Simulator" },
-    { "id": "policy", "label": "5. Policy Agenda" },
-    { "id": "references", "label": "References" }
+    {
+      "id": "abstract",
+      "label": "Abstract"
+    },
+    {
+      "id": "paradox",
+      "label": "1. The TFP Paradox"
+    },
+    {
+      "id": "constraints",
+      "label": "2. Four Bottlenecks"
+    },
+    {
+      "id": "matrix",
+      "label": "3. 20-Market Matrix"
+    },
+    {
+      "id": "simulator",
+      "label": "4. TFP Simulator"
+    },
+    {
+      "id": "policy",
+      "label": "5. Policy Agenda"
+    },
+    {
+      "id": "references",
+      "label": "References"
+    }
   ],
   "highlights": [
-    { "value": "88% vs. 0.46", "label": "Global organizational AI adoption hit 88% (Stanford HAI 2026), yet emerging markets average 0.46 on the IMF AI Preparedness Index (vs. 0.68 in advanced economies)" },
-    { "value": "3.16% vs. 3.18%", "label": "Across 42 emerging economies, 2023–2025 real GDP growth matched pre-pandemic baselines, showing raw tool imports have not yet triggered broad TFP catch-up" },
-    { "value": "4Cs Bottlenecks", "label": "World Bank 2025 identifies Connectivity, Compute, Context (local language data), and Competency as the four binding foundations of productive AI absorption" },
-    { "value": "20-Market Matrix", "label": "Diagnoses primary and secondary absorption bottlenecks across 20 major emerging markets in Asia-Pacific, Latin America, Sub-Saharan Africa, and MENA" }
+    {
+      "value": "88% vs. 0.46",
+      "label": "Global organizational AI adoption hit 88% (Stanford HAI 2026), yet emerging markets average 0.46 on the IMF AI Preparedness Index (vs. 0.68 in advanced economies)"
+    },
+    {
+      "value": "3.16% vs. 3.18%",
+      "label": "Across 42 emerging economies, 2023–2025 real GDP growth matched pre-pandemic baselines, showing raw tool imports have not yet triggered broad TFP catch-up"
+    },
+    {
+      "value": "4Cs Bottlenecks",
+      "label": "World Bank 2025 identifies Connectivity, Compute, Context (local language data), and Competency as the four binding foundations of productive AI absorption"
+    },
+    {
+      "value": "20-Market Matrix",
+      "label": "Diagnoses primary and secondary absorption bottlenecks across 20 major emerging markets in Asia-Pacific, Latin America, Sub-Saharan Africa, and MENA"
+    }
   ]
 }

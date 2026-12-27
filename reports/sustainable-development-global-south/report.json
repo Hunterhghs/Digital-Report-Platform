@@ -21,10 +21,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Gloock&family=Nunito+Sans:ital,opsz,wght@0,6..12,300;0,6..12,400;0,6..12,600;0,6..12,700;1,6..12,400&family=Inconsolata:wght@400;500;600&display=swap",
   "themeColor": "#3b2a20",
   "topics": [
-    "Emerging Markets",
-    "Human Capital",
-    "Development Finance",
-    "Public Health"
+    "Global Development & Emerging Markets",
+    "Human Capital & Public Health",
+    "Development Finance & Capital"
   ],
   "keywords": [
     "sustainable development",
@@ -40,25 +39,74 @@
     "extreme poverty",
     "official development assistance",
     "planetary boundaries",
-    "human development"
+    "human development",
+    "Emerging Markets",
+    "Human Capital",
+    "Development Finance",
+    "Public Health"
   ],
   "sections": [
-    { "id": "executive-summary", "label": "Executive Summary" },
-    { "id": "two-thirds", "label": "1. Two-Thirds Through" },
-    { "id": "products", "label": "2. What Moved" },
-    { "id": "services", "label": "3. What Stalled" },
-    { "id": "fiscal", "label": "4. Why Services Stall" },
-    { "id": "systems", "label": "5. What Reversed" },
-    { "id": "frontier", "label": "6. The Frontier" },
-    { "id": "sustainable", "label": "7. The 'Sustainable' Half" },
-    { "id": "agenda", "label": "8. An Agenda" },
-    { "id": "conclusions", "label": "9. Conclusions" },
-    { "id": "references", "label": "References" }
+    {
+      "id": "executive-summary",
+      "label": "Executive Summary"
+    },
+    {
+      "id": "two-thirds",
+      "label": "1. Two-Thirds Through"
+    },
+    {
+      "id": "products",
+      "label": "2. What Moved"
+    },
+    {
+      "id": "services",
+      "label": "3. What Stalled"
+    },
+    {
+      "id": "fiscal",
+      "label": "4. Why Services Stall"
+    },
+    {
+      "id": "systems",
+      "label": "5. What Reversed"
+    },
+    {
+      "id": "frontier",
+      "label": "6. The Frontier"
+    },
+    {
+      "id": "sustainable",
+      "label": "7. The 'Sustainable' Half"
+    },
+    {
+      "id": "agenda",
+      "label": "8. An Agenda"
+    },
+    {
+      "id": "conclusions",
+      "label": "9. Conclusions"
+    },
+    {
+      "id": "references",
+      "label": "References"
+    }
   ],
   "highlights": [
-    { "value": "36 / 49 / 15", "label": "Per cent of SDG targets on track, too slow, and regressed (UN, 2026)" },
-    { "value": "3.7bn", "label": "People in countries where interest exceeds health or education spending" },
-    { "value": "9.7%", "label": "Social protection coverage in low-income countries, against 52.4% worldwide" },
-    { "value": "−23.1%", "label": "The fall in official development assistance in 2025 — a record" }
+    {
+      "value": "36 / 49 / 15",
+      "label": "Per cent of SDG targets on track, too slow, and regressed (UN, 2026)"
+    },
+    {
+      "value": "3.7bn",
+      "label": "People in countries where interest exceeds health or education spending"
+    },
+    {
+      "value": "9.7%",
+      "label": "Social protection coverage in low-income countries, against 52.4% worldwide"
+    },
+    {
+      "value": "−23.1%",
+      "label": "The fall in official development assistance in 2025 — a record"
+    }
   ]
 }

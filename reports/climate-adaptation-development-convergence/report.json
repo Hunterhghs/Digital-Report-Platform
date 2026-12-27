@@ -21,10 +21,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Spectral:wght@400;500;600;700&family=Source+Sans+3:wght@300;400;500;600;700&family=Roboto+Mono:wght@400;500&display=swap",
   "themeColor": "#1e1b4b",
   "topics": [
-    "Climate Adaptation",
-    "Emerging Markets",
-    "Development Finance",
-    "Infrastructure"
+    "Development Finance & Capital",
+    "Climate & Environmental Economics",
+    "Global Development & Emerging Markets"
   ],
   "keywords": [
     "economic convergence",
@@ -40,24 +39,69 @@
     "heat and productivity",
     "middle-income trap",
     "Global South",
-    "resilient infrastructure"
+    "resilient infrastructure",
+    "Emerging Markets",
+    "Development Finance",
+    "Infrastructure"
   ],
   "sections": [
-    { "id": "executive-summary", "label": "Executive Summary" },
-    { "id": "convergence-interrupted", "label": "1. Convergence, Interrupted" },
-    { "id": "net-rate", "label": "2. Convergence Is a Net Rate" },
-    { "id": "erosion", "label": "3. The Four Erosion Channels" },
-    { "id": "asymmetry", "label": "4. Why the Drag Falls on the Converging" },
-    { "id": "retention", "label": "5. Adaptation as Retention Policy" },
-    { "id": "worth", "label": "6. What Retention Is Worth" },
-    { "id": "evidence", "label": "7. Evidence from the Record" },
-    { "id": "agenda", "label": "8. An Agenda for Retention" },
-    { "id": "references", "label": "References" }
+    {
+      "id": "executive-summary",
+      "label": "Executive Summary"
+    },
+    {
+      "id": "convergence-interrupted",
+      "label": "1. Convergence, Interrupted"
+    },
+    {
+      "id": "net-rate",
+      "label": "2. Convergence Is a Net Rate"
+    },
+    {
+      "id": "erosion",
+      "label": "3. The Four Erosion Channels"
+    },
+    {
+      "id": "asymmetry",
+      "label": "4. Why the Drag Falls on the Converging"
+    },
+    {
+      "id": "retention",
+      "label": "5. Adaptation as Retention Policy"
+    },
+    {
+      "id": "worth",
+      "label": "6. What Retention Is Worth"
+    },
+    {
+      "id": "evidence",
+      "label": "7. Evidence from the Record"
+    },
+    {
+      "id": "agenda",
+      "label": "8. An Agenda for Retention"
+    },
+    {
+      "id": "references",
+      "label": "References"
+    }
   ],
   "highlights": [
-    { "value": "1–2 pp", "label": "Annual gap-closing — the entire margin convergence runs on" },
-    { "value": "1–2%", "label": "Of GDP lost each year to hazard in low- and middle-income countries" },
-    { "value": "3×", "label": "Cost of capital for African power against Europe and North America" },
-    { "value": "+54%", "label": "Income after 30 years from retention alone, on identical accumulation" }
+    {
+      "value": "1–2 pp",
+      "label": "Annual gap-closing — the entire margin convergence runs on"
+    },
+    {
+      "value": "1–2%",
+      "label": "Of GDP lost each year to hazard in low- and middle-income countries"
+    },
+    {
+      "value": "3×",
+      "label": "Cost of capital for African power against Europe and North America"
+    },
+    {
+      "value": "+54%",
+      "label": "Income after 30 years from retention alone, on identical accumulation"
+    }
   ]
 }

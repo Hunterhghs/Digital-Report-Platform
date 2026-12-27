@@ -21,10 +21,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Hind:wght@400;500;600&family=B612+Mono:wght@400;700&display=swap",
   "themeColor": "#1e2228",
   "topics": [
-    "Systemic Risk",
-    "Climate Adaptation",
-    "Public Health",
-    "Human Capital"
+    "Climate & Environmental Economics",
+    "Systemic Risk & Resilience",
+    "Human Capital & Public Health"
   ],
   "keywords": [
     "cumulative exposure",
@@ -39,24 +38,70 @@
     "compound risk",
     "2100",
     "scenario builder",
-    "dashboard"
+    "dashboard",
+    "Systemic Risk",
+    "Climate Adaptation",
+    "Public Health",
+    "Human Capital"
   ],
   "sections": [
-    { "id": "overview", "label": "Overview" },
-    { "id": "ledger", "label": "1. The Century's Ledger" },
-    { "id": "air", "label": "2. Air" },
-    { "id": "heat", "label": "3. Heat" },
-    { "id": "risk", "label": "4. Risk" },
-    { "id": "overlap", "label": "5. Overlap" },
-    { "id": "levers", "label": "6. Levers" },
-    { "id": "builder", "label": "7. Scenario Builder" },
-    { "id": "method", "label": "8. Method" },
-    { "id": "references", "label": "Sources" }
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "ledger",
+      "label": "1. The Century's Ledger"
+    },
+    {
+      "id": "air",
+      "label": "2. Air"
+    },
+    {
+      "id": "heat",
+      "label": "3. Heat"
+    },
+    {
+      "id": "risk",
+      "label": "4. Risk"
+    },
+    {
+      "id": "overlap",
+      "label": "5. Overlap"
+    },
+    {
+      "id": "levers",
+      "label": "6. Levers"
+    },
+    {
+      "id": "builder",
+      "label": "7. Scenario Builder"
+    },
+    {
+      "id": "method",
+      "label": "8. Method"
+    },
+    {
+      "id": "references",
+      "label": "Sources"
+    }
   ],
   "highlights": [
-    { "value": "739 bn", "label": "Person-years humanity will live from 2025 to 2100 on the UN medium projection" },
-    { "value": "180 bn", "label": "Person-years under two or more hazards on current trends — a quarter of the century" },
-    { "value": "−71 · −61 · −11 bn", "label": "Overlap avoided by resilience with peace, faster clean air, and SSP1-2.6 instead of SSP2-4.5" },
-    { "value": "12.5 → 131 bn", "label": "Person-years in countries with a mean temperature of 29°C or more, SSP1-2.6 to SSP5-8.5" }
+    {
+      "value": "739 bn",
+      "label": "Person-years humanity will live from 2025 to 2100 on the UN medium projection"
+    },
+    {
+      "value": "180 bn",
+      "label": "Person-years under two or more hazards on current trends — a quarter of the century"
+    },
+    {
+      "value": "−71 · −61 · −11 bn",
+      "label": "Overlap avoided by resilience with peace, faster clean air, and SSP1-2.6 instead of SSP2-4.5"
+    },
+    {
+      "value": "12.5 → 131 bn",
+      "label": "Person-years in countries with a mean temperature of 29°C or more, SSP1-2.6 to SSP5-8.5"
+    }
   ]
 }

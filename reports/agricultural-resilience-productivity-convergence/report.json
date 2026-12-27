@@ -20,11 +20,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
   "themeColor": "#3f6212",
   "topics": [
-    "Agricultural Productivity Convergence",
-    "Food-System Resilience",
-    "Total Factor Productivity (TFP)",
-    "Climate-Resilient Agriculture",
-    "Agricultural R&D Economics"
+    "Clean Economic Convergence",
+    "Technology & AI Economics",
+    "Water, Food & Agriculture"
   ],
   "keywords": [
     "Agricultural Resilience",
@@ -36,22 +34,63 @@
     "CGIAR R&D ROI",
     "regenerative agriculture",
     "Hunter Hughes",
-    "H Heuristics"
+    "H Heuristics",
+    "Agricultural Productivity Convergence",
+    "Food-System Resilience",
+    "Total Factor Productivity (TFP)",
+    "Climate-Resilient Agriculture",
+    "Agricultural R&D Economics"
   ],
   "sections": [
-    { "id": "abstract", "label": "Abstract" },
-    { "id": "premise", "label": "1. Premise" },
-    { "id": "objectives", "label": "2. Three Objectives" },
-    { "id": "tfp", "label": "3. TFP Slowdown" },
-    { "id": "food", "label": "4. Hunger & R&D" },
-    { "id": "simulator", "label": "5. Simulator" },
-    { "id": "policy", "label": "6. Policy" },
-    { "id": "references", "label": "References" }
+    {
+      "id": "abstract",
+      "label": "Abstract"
+    },
+    {
+      "id": "premise",
+      "label": "1. Premise"
+    },
+    {
+      "id": "objectives",
+      "label": "2. Three Objectives"
+    },
+    {
+      "id": "tfp",
+      "label": "3. TFP Slowdown"
+    },
+    {
+      "id": "food",
+      "label": "4. Hunger & R&D"
+    },
+    {
+      "id": "simulator",
+      "label": "5. Simulator"
+    },
+    {
+      "id": "policy",
+      "label": "6. Policy"
+    },
+    {
+      "id": "references",
+      "label": "References"
+    }
   ],
   "highlights": [
-    { "value": "0.63% vs. 2.10%", "label": "Global farm TFP growth slowed to 0.63%/yr (2015–2024), just 30% of the 2.10%/yr needed through 2050 (2026 GAP Report)" },
-    { "value": "645M / 2.7B", "label": "645M faced hunger in 2025 (down 43M from 2022), yet 2.1B face food insecurity and 2.7B cannot afford healthy diets (SOFI 2026)" },
-    { "value": "+13% / +6% GHG", "label": "OECD–FAO (2026–2035) projects 13% production growth, 6% direct GHG growth, and +9% farm-worker income by 2035" },
-    { "value": "$10 ROI / 1.7%", "label": "CGIAR agricultural R&D yields $10 per $1 invested, yet agriculture receives just 1.7% of global climate finance" }
+    {
+      "value": "0.63% vs. 2.10%",
+      "label": "Global farm TFP growth slowed to 0.63%/yr (2015–2024), just 30% of the 2.10%/yr needed through 2050 (2026 GAP Report)"
+    },
+    {
+      "value": "645M / 2.7B",
+      "label": "645M faced hunger in 2025 (down 43M from 2022), yet 2.1B face food insecurity and 2.7B cannot afford healthy diets (SOFI 2026)"
+    },
+    {
+      "value": "+13% / +6% GHG",
+      "label": "OECD–FAO (2026–2035) projects 13% production growth, 6% direct GHG growth, and +9% farm-worker income by 2035"
+    },
+    {
+      "value": "$10 ROI / 1.7%",
+      "label": "CGIAR agricultural R&D yields $10 per $1 invested, yet agriculture receives just 1.7% of global climate finance"
+    }
   ]
 }

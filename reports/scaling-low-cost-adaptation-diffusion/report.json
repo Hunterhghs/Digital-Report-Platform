@@ -21,10 +21,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Rubik:wght@300;400;500;600&family=Martian+Mono:wght@400;500&display=swap",
   "themeColor": "#5b21a6",
   "topics": [
-    "Climate Adaptation",
-    "Technology",
-    "Emerging Markets",
-    "Public Health"
+    "Climate & Environmental Economics",
+    "Global Development & Emerging Markets",
+    "Human Capital & Public Health"
   ],
   "keywords": [
     "technology diffusion",
@@ -40,24 +39,70 @@
     "product design",
     "last-mile delivery",
     "clean cooking",
-    "resilience capabilities"
+    "resilience capabilities",
+    "Climate Adaptation",
+    "Technology",
+    "Emerging Markets",
+    "Public Health"
   ],
   "sections": [
-    { "id": "executive-summary", "label": "Executive Summary" },
-    { "id": "not-only-money", "label": "1. Not a Money Problem" },
-    { "id": "five-attributes", "label": "2. Five Attributes" },
-    { "id": "observability", "label": "3. The Observability Penalty" },
-    { "id": "what-spread", "label": "4. What Spread" },
-    { "id": "what-didnt", "label": "5. What Did Not" },
-    { "id": "redesign", "label": "6. Re-engineering Attributes" },
-    { "id": "state", "label": "7. What Design Cannot Fix" },
-    { "id": "agenda", "label": "8. An Agenda" },
-    { "id": "references", "label": "References" }
+    {
+      "id": "executive-summary",
+      "label": "Executive Summary"
+    },
+    {
+      "id": "not-only-money",
+      "label": "1. Not a Money Problem"
+    },
+    {
+      "id": "five-attributes",
+      "label": "2. Five Attributes"
+    },
+    {
+      "id": "observability",
+      "label": "3. The Observability Penalty"
+    },
+    {
+      "id": "what-spread",
+      "label": "4. What Spread"
+    },
+    {
+      "id": "what-didnt",
+      "label": "5. What Did Not"
+    },
+    {
+      "id": "redesign",
+      "label": "6. Re-engineering Attributes"
+    },
+    {
+      "id": "state",
+      "label": "7. What Design Cannot Fix"
+    },
+    {
+      "id": "agenda",
+      "label": "8. An Agenda"
+    },
+    {
+      "id": "references",
+      "label": "References"
+    }
   ],
   "highlights": [
-    { "value": "5 of 15", "label": "Weather index insurance's diffusion score — and it behaves like it" },
-    { "value": "Year 2", "label": "When a distributed cookstove's measured smoke reduction had vanished" },
-    { "value": "2.1bn", "label": "Still without clean cooking — the cheapest technology has the biggest gap" },
-    { "value": "+10–30%", "label": "Yield gains from digital advisory, a benefit the farmer can actually see" }
+    {
+      "value": "5 of 15",
+      "label": "Weather index insurance's diffusion score — and it behaves like it"
+    },
+    {
+      "value": "Year 2",
+      "label": "When a distributed cookstove's measured smoke reduction had vanished"
+    },
+    {
+      "value": "2.1bn",
+      "label": "Still without clean cooking — the cheapest technology has the biggest gap"
+    },
+    {
+      "value": "+10–30%",
+      "label": "Yield gains from digital advisory, a benefit the farmer can actually see"
+    }
   ]
 }

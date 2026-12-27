@@ -21,10 +21,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Antonio:wght@400;600;700&family=Sarabun:ital,wght@0,400;0,500;0,600;1,400&family=Google+Sans+Code:wght@400;700&display=swap",
   "themeColor": "#0e2428",
   "topics": [
-    "Climate Change",
-    "Health",
-    "Climate Adaptation",
-    "Inequality"
+    "Climate & Environmental Economics",
+    "Human Capital & Public Health",
+    "Global Development & Emerging Markets"
   ],
   "keywords": [
     "wet-bulb temperature",
@@ -39,23 +38,66 @@
     "South Asia",
     "heat-health action plans",
     "cooling access",
-    "dashboard"
+    "dashboard",
+    "Climate Change",
+    "Health",
+    "Climate Adaptation",
+    "Inequality"
   ],
   "sections": [
-    { "id": "overview", "label": "Overview" },
-    { "id": "limit", "label": "1. The Line Is Lower" },
-    { "id": "now", "label": "2. The Heat Already Here" },
-    { "id": "regimes", "label": "3. Humid Heat, Dry Heat" },
-    { "id": "ladder", "label": "4. The Warming Ladder" },
-    { "id": "duration", "label": "5. Hours, Not Moments" },
-    { "id": "protect", "label": "6. Staying Below the Line" },
-    { "id": "method", "label": "7. Method" },
-    { "id": "references", "label": "Sources" }
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "limit",
+      "label": "1. The Line Is Lower"
+    },
+    {
+      "id": "now",
+      "label": "2. The Heat Already Here"
+    },
+    {
+      "id": "regimes",
+      "label": "3. Humid Heat, Dry Heat"
+    },
+    {
+      "id": "ladder",
+      "label": "4. The Warming Ladder"
+    },
+    {
+      "id": "duration",
+      "label": "5. Hours, Not Moments"
+    },
+    {
+      "id": "protect",
+      "label": "6. Staying Below the Line"
+    },
+    {
+      "id": "method",
+      "label": "7. Method"
+    },
+    {
+      "id": "references",
+      "label": "Sources"
+    }
   ],
   "highlights": [
-    { "value": "30.5 °C", "label": "Wet-bulb temperature at which young, healthy adults could no longer cool themselves in humid heat — 4.5 °C below the theoretical 35 °C" },
-    { "value": "11 of 161", "label": "Sites whose hottest hour in 2024 reached 30.5 °C, led by the Gulf coast, Dubai, Muscat and Kolkata" },
-    { "value": "9 m → 161 m", "label": "People in sampled cities whose hottest hour reaches 30.5 °C, today vs. current policies (≈ 2.8 °C)" },
-    { "value": "4.4 °C", "label": "Lowest warming level at which any site's reanalysis peak reaches the 35 °C ceiling" }
+    {
+      "value": "30.5 °C",
+      "label": "Wet-bulb temperature at which young, healthy adults could no longer cool themselves in humid heat — 4.5 °C below the theoretical 35 °C"
+    },
+    {
+      "value": "11 of 161",
+      "label": "Sites whose hottest hour in 2024 reached 30.5 °C, led by the Gulf coast, Dubai, Muscat and Kolkata"
+    },
+    {
+      "value": "9 m → 161 m",
+      "label": "People in sampled cities whose hottest hour reaches 30.5 °C, today vs. current policies (≈ 2.8 °C)"
+    },
+    {
+      "value": "4.4 °C",
+      "label": "Lowest warming level at which any site's reanalysis peak reaches the 35 °C ceiling"
+    }
   ]
 }

@@ -20,11 +20,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
   "themeColor": "#c2410c",
   "topics": [
-    "Climate & Adaptation",
-    "Emerging Markets",
-    "Development Finance",
-    "Infrastructure",
-    "Fiscal Policy"
+    "Climate & Environmental Economics",
+    "Global Development & Emerging Markets",
+    "Development Finance & Capital"
   ],
   "keywords": [
     "climate adaptation economics",
@@ -36,21 +34,59 @@
     "parametric insurance",
     "climate-smart agriculture",
     "H Heuristics",
-    "Hunter Hughes"
+    "Hunter Hughes",
+    "Climate & Adaptation",
+    "Emerging Markets",
+    "Development Finance",
+    "Infrastructure",
+    "Fiscal Policy"
   ],
   "sections": [
-    { "id": "abstract", "label": "Abstract" },
-    { "id": "imperative", "label": "1. Finance Gap" },
-    { "id": "domains", "label": "2. Five Domains" },
-    { "id": "dividend", "label": "3. Triple Dividend" },
-    { "id": "model", "label": "4. Simulator" },
-    { "id": "policy", "label": "5. Priorities" },
-    { "id": "references", "label": "References" }
+    {
+      "id": "abstract",
+      "label": "Abstract"
+    },
+    {
+      "id": "imperative",
+      "label": "1. Finance Gap"
+    },
+    {
+      "id": "domains",
+      "label": "2. Five Domains"
+    },
+    {
+      "id": "dividend",
+      "label": "3. Triple Dividend"
+    },
+    {
+      "id": "model",
+      "label": "4. Simulator"
+    },
+    {
+      "id": "policy",
+      "label": "5. Priorities"
+    },
+    {
+      "id": "references",
+      "label": "References"
+    }
   ],
   "highlights": [
-    { "value": "2:1 to 10:1", "label": "Empirical benefit-cost ratio across early warning, resilient lifelines, and climate-smart agriculture (GCA 2019)" },
-    { "value": "$187B–$359B", "label": "Estimated annual Global South adaptation need vs. ~$28B in international public flows (UNEP 2024)" },
-    { "value": "+3% Capex", "label": "Incremental upfront cost to build climate-resilient power, water, and transport lifelines (World Bank 2019)" },
-    { "value": "Triple Dividend", "label": "Avoided disaster losses, higher normal-year private investment, and lasting health and ecological co-benefits" }
+    {
+      "value": "2:1 to 10:1",
+      "label": "Empirical benefit-cost ratio across early warning, resilient lifelines, and climate-smart agriculture (GCA 2019)"
+    },
+    {
+      "value": "$187B–$359B",
+      "label": "Estimated annual Global South adaptation need vs. ~$28B in international public flows (UNEP 2024)"
+    },
+    {
+      "value": "+3% Capex",
+      "label": "Incremental upfront cost to build climate-resilient power, water, and transport lifelines (World Bank 2019)"
+    },
+    {
+      "value": "Triple Dividend",
+      "label": "Avoided disaster losses, higher normal-year private investment, and lasting health and ecological co-benefits"
+    }
   ]
 }

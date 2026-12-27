@@ -19,22 +19,74 @@
   "charts": true,
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Yeseva+One&family=Taviraj:ital,wght@0,400;0,600;0,700;1,400&family=Maven+Pro:wght@400;500;600;700&display=swap",
   "themeColor": "#2b2235",
-  "topics": ["Polycrisis", "Adaptation", "Concept", "Resilience"],
-  "keywords": ["polycrisis adaptation", "H Heuristics", "Hunter Hughes", "integrated adaptation", "five dimensions", "multi-risk payoff", "compounding resilience", "concept"],
+  "topics": [
+    "Climate & Environmental Economics",
+    "Systemic Risk & Resilience",
+    "Macroeconomics & Fiscal Policy"
+  ],
+  "keywords": [
+    "polycrisis adaptation",
+    "H Heuristics",
+    "Hunter Hughes",
+    "integrated adaptation",
+    "five dimensions",
+    "multi-risk payoff",
+    "compounding resilience",
+    "concept",
+    "Polycrisis",
+    "Adaptation",
+    "Resilience"
+  ],
   "sections": [
-    {"id": "overview", "label": "Overview"},
-    {"id": "shift", "label": "1. Integrated"},
-    {"id": "dimensions", "label": "2. Five Dimensions"},
-    {"id": "compounding", "label": "3. Compounding"},
-    {"id": "propositions", "label": "4. Propositions"},
-    {"id": "architecture", "label": "5. Where It Sits"},
-    {"id": "practice", "label": "6. Practice"},
-    {"id": "references", "label": "Sources"}
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "shift",
+      "label": "1. Integrated"
+    },
+    {
+      "id": "dimensions",
+      "label": "2. Five Dimensions"
+    },
+    {
+      "id": "compounding",
+      "label": "3. Compounding"
+    },
+    {
+      "id": "propositions",
+      "label": "4. Propositions"
+    },
+    {
+      "id": "architecture",
+      "label": "5. Where It Sits"
+    },
+    {
+      "id": "practice",
+      "label": "6. Practice"
+    },
+    {
+      "id": "references",
+      "label": "Sources"
+    }
   ],
   "highlights": [
-    {"value": "5 → 1", "label": "Five dimensions of adjustment working as one integrated process"},
-    {"value": "−3.7%", "label": "GDP per person eight years after a severe climate shock in low- and lower-middle-income countries"},
-    {"value": "2–87 : 1", "label": "Range of benefit–cost ratios across 17 published prevention and adaptation investments"},
-    {"value": "3 of 4", "label": "Research propositions only partly supported: cross-domain compounding is real but weak"}
+    {
+      "value": "5 → 1",
+      "label": "Five dimensions of adjustment working as one integrated process"
+    },
+    {
+      "value": "−3.7%",
+      "label": "GDP per person eight years after a severe climate shock in low- and lower-middle-income countries"
+    },
+    {
+      "value": "2–87 : 1",
+      "label": "Range of benefit–cost ratios across 17 published prevention and adaptation investments"
+    },
+    {
+      "value": "3 of 4",
+      "label": "Research propositions only partly supported: cross-domain compounding is real but weak"
+    }
   ]
 }

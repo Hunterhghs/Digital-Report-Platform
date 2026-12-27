@@ -21,10 +21,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Domine:wght@500;700&family=Nunito:wght@400;600;700&family=Saira+Condensed:wght@500;600&display=swap",
   "themeColor": "#1f1915",
   "topics": [
-    "Energy Transition",
-    "Public Health",
-    "Emerging Markets",
-    "Inequality"
+    "Clean Energy & Electrification",
+    "Global Development & Emerging Markets",
+    "Human Capital & Public Health"
   ],
   "keywords": [
     "clean cooking",
@@ -39,27 +38,82 @@
     "sub-Saharan Africa",
     "cookstove carbon credits",
     "gender and energy",
-    "dashboard"
+    "dashboard",
+    "Energy Transition",
+    "Public Health",
+    "Emerging Markets",
+    "Inequality"
   ],
   "sections": [
-    { "id": "overview", "label": "Overview" },
-    { "id": "transition", "label": "1. The Transition So Far" },
-    { "id": "pathways", "label": "2. Three Pathways" },
-    { "id": "pace", "label": "3. Pace and the 2030 Gap" },
-    { "id": "ecooking", "label": "4. The eCooking Opportunity" },
-    { "id": "health", "label": "5. The Health Burden" },
-    { "id": "benefits", "label": "6. Climate, Gender and the Economy" },
-    { "id": "country", "label": "7. Country Pathways" },
-    { "id": "atlas", "label": "8. The Atlas" },
-    { "id": "simulator", "label": "9. Pathway Simulator" },
-    { "id": "response", "label": "10. Policy Pathways" },
-    { "id": "method", "label": "11. Method" },
-    { "id": "references", "label": "Sources" }
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "transition",
+      "label": "1. The Transition So Far"
+    },
+    {
+      "id": "pathways",
+      "label": "2. Three Pathways"
+    },
+    {
+      "id": "pace",
+      "label": "3. Pace and the 2030 Gap"
+    },
+    {
+      "id": "ecooking",
+      "label": "4. The eCooking Opportunity"
+    },
+    {
+      "id": "health",
+      "label": "5. The Health Burden"
+    },
+    {
+      "id": "benefits",
+      "label": "6. Climate, Gender and the Economy"
+    },
+    {
+      "id": "country",
+      "label": "7. Country Pathways"
+    },
+    {
+      "id": "atlas",
+      "label": "8. The Atlas"
+    },
+    {
+      "id": "simulator",
+      "label": "9. Pathway Simulator"
+    },
+    {
+      "id": "response",
+      "label": "10. Policy Pathways"
+    },
+    {
+      "id": "method",
+      "label": "11. Method"
+    },
+    {
+      "id": "references",
+      "label": "Sources"
+    }
   ],
   "highlights": [
-    { "value": "2.03 bn", "label": "People in low- and middle-income countries without clean cooking, 2023" },
-    { "value": "1.37 bn", "label": "Already have electricity but cook with polluting fuels" },
-    { "value": "61 → 211 m", "label": "Charcoal users in sub-Saharan Africa, 2000 to 2023" },
-    { "value": "×2.5", "label": "Pace needed for universal access by 2030" }
+    {
+      "value": "2.03 bn",
+      "label": "People in low- and middle-income countries without clean cooking, 2023"
+    },
+    {
+      "value": "1.37 bn",
+      "label": "Already have electricity but cook with polluting fuels"
+    },
+    {
+      "value": "61 → 211 m",
+      "label": "Charcoal users in sub-Saharan Africa, 2000 to 2023"
+    },
+    {
+      "value": "×2.5",
+      "label": "Pace needed for universal access by 2030"
+    }
   ]
 }

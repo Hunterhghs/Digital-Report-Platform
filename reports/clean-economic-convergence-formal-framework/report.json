@@ -21,10 +21,8 @@
   "themeColor": "#1d4ed8",
   "topics": [
     "Clean Economic Convergence",
-    "Development Economics",
-    "Intellectual Provenance",
-    "Green Industrialization",
-    "Emerging Markets"
+    "Clean Energy & Electrification",
+    "Global Development & Emerging Markets"
   ],
   "keywords": [
     "Clean Economic Convergence",
@@ -36,22 +34,62 @@
     "Clean-Capital Tunneling",
     "Report No. 69",
     "Report No. 71",
-    "OpenAlex bibliometric audit"
+    "OpenAlex bibliometric audit",
+    "Development Economics",
+    "Intellectual Provenance",
+    "Green Industrialization",
+    "Emerging Markets"
   ],
   "sections": [
-    { "id": "abstract", "label": "Abstract" },
-    { "id": "origination", "label": "1. Origination" },
-    { "id": "mechanics", "label": "2. Tunneling & CDE" },
-    { "id": "record", "label": "3. Priority Record" },
-    { "id": "bibliometrics", "label": "4. Bibliometrics" },
-    { "id": "model", "label": "5. Simulator" },
-    { "id": "falsifiability", "label": "6. Testability" },
-    { "id": "references", "label": "References" }
+    {
+      "id": "abstract",
+      "label": "Abstract"
+    },
+    {
+      "id": "origination",
+      "label": "1. Origination"
+    },
+    {
+      "id": "mechanics",
+      "label": "2. Tunneling & CDE"
+    },
+    {
+      "id": "record",
+      "label": "3. Priority Record"
+    },
+    {
+      "id": "bibliometrics",
+      "label": "4. Bibliometrics"
+    },
+    {
+      "id": "model",
+      "label": "5. Simulator"
+    },
+    {
+      "id": "falsifiability",
+      "label": "6. Testability"
+    },
+    {
+      "id": "references",
+      "label": "References"
+    }
   ],
   "highlights": [
-    { "value": "Nov 26, 2026", "label": "Formally originated and coined by Hunter Hughes in H Heuristics Research Report No. 69 (DOI 10.5281/zenodo.24705304)" },
-    { "value": "126,150 Works", "label": "2000–2025 OpenAlex bibliometric audit across six adjacent literatures verifying conceptual priority (Report No. 71)" },
-    { "value": "15.2% → 7.6%", "label": "Layered FX hedging, MDB guarantees, and PAYGO telemetry compress EMDE clean-project WACC by half" },
-    { "value": "CDE ≤ 0.40", "label": "Falsifiable Convergence–Decarbonization Elasticity threshold (≤0.40 transitional; ≤0.00 at ≥3.5% growth absolute)" }
+    {
+      "value": "Nov 26, 2026",
+      "label": "Formally originated and coined by Hunter Hughes in H Heuristics Research Report No. 69 (DOI 10.5281/zenodo.24705304)"
+    },
+    {
+      "value": "126,150 Works",
+      "label": "2000–2025 OpenAlex bibliometric audit across six adjacent literatures verifying conceptual priority (Report No. 71)"
+    },
+    {
+      "value": "15.2% → 7.6%",
+      "label": "Layered FX hedging, MDB guarantees, and PAYGO telemetry compress EMDE clean-project WACC by half"
+    },
+    {
+      "value": "CDE ≤ 0.40",
+      "label": "Falsifiable Convergence–Decarbonization Elasticity threshold (≤0.40 transitional; ≤0.00 at ≥3.5% growth absolute)"
+    }
   ]
 }

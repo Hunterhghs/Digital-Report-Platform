@@ -20,25 +20,90 @@
   "charts": true,
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Bellefair&family=Judson:ital,wght@0,400;0,700;1,400&family=Alata&display=swap",
   "themeColor": "#231a22",
-  "topics": ["Polycrisis", "Resilience", "Scenarios", "Disasters"],
-  "keywords": ["polycrisis resilience", "twenty-first century", "2100", "disaster deaths", "tail risk", "scenario simulation", "population projections", "capacity and hazard", "extreme heat", "EM-DAT", "dashboard"],
+  "topics": [
+    "Systemic Risk & Resilience",
+    "Demography & Population",
+    "Climate & Environmental Economics"
+  ],
+  "keywords": [
+    "polycrisis resilience",
+    "twenty-first century",
+    "2100",
+    "disaster deaths",
+    "tail risk",
+    "scenario simulation",
+    "population projections",
+    "capacity and hazard",
+    "extreme heat",
+    "EM-DAT",
+    "dashboard",
+    "Polycrisis",
+    "Resilience",
+    "Scenarios",
+    "Disasters"
+  ],
   "sections": [
-    {"id": "overview", "label": "Overview"},
-    {"id": "past", "label": "1. The Century Behind"},
-    {"id": "clock", "label": "2. Population Clock"},
-    {"id": "futures", "label": "3. Four Futures"},
-    {"id": "tails", "label": "4. The Tails"},
-    {"id": "where", "label": "5. Cost of the Futures"},
-    {"id": "calculator", "label": "6. Simulator"},
-    {"id": "atlas", "label": "7. The Atlas"},
-    {"id": "agenda", "label": "8. Agenda"},
-    {"id": "method", "label": "9. Method"},
-    {"id": "references", "label": "Sources"}
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "past",
+      "label": "1. The Century Behind"
+    },
+    {
+      "id": "clock",
+      "label": "2. Population Clock"
+    },
+    {
+      "id": "futures",
+      "label": "3. Four Futures"
+    },
+    {
+      "id": "tails",
+      "label": "4. The Tails"
+    },
+    {
+      "id": "where",
+      "label": "5. Cost of the Futures"
+    },
+    {
+      "id": "calculator",
+      "label": "6. Simulator"
+    },
+    {
+      "id": "atlas",
+      "label": "7. The Atlas"
+    },
+    {
+      "id": "agenda",
+      "label": "8. Agenda"
+    },
+    {
+      "id": "method",
+      "label": "9. Method"
+    },
+    {
+      "id": "references",
+      "label": "Sources"
+    }
   ],
   "highlights": [
-    {"value": "26 → 0.8", "label": "World disaster deaths per 100,000, 1920s against 1990s; flat at 0.6–1.2 since"},
-    {"value": "3.0 – 9.3 m", "label": "Median disaster deaths 2025–2100 across four capacity and hazard paths"},
-    {"value": "1 in 5", "label": "Years with 100,000 or more disaster deaths worldwide, in every period of the record"},
-    {"value": "58%", "label": "Extreme heat's share of recorded disaster deaths in 2020–25"}
+    {
+      "value": "26 → 0.8",
+      "label": "World disaster deaths per 100,000, 1920s against 1990s; flat at 0.6–1.2 since"
+    },
+    {
+      "value": "3.0 – 9.3 m",
+      "label": "Median disaster deaths 2025–2100 across four capacity and hazard paths"
+    },
+    {
+      "value": "1 in 5",
+      "label": "Years with 100,000 or more disaster deaths worldwide, in every period of the record"
+    },
+    {
+      "value": "58%",
+      "label": "Extreme heat's share of recorded disaster deaths in 2020–25"
+    }
   ]
 }

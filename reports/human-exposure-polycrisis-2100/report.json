@@ -21,10 +21,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,500;0,7..72,700;0,7..72,800;1,7..72,500&family=Red+Hat+Text:ital,wght@0,400;0,500;0,700;1,400&family=PT+Mono&display=swap",
   "themeColor": "#2a1631",
   "topics": [
-    "Systemic Risk",
-    "Human Capital",
-    "Climate Adaptation",
-    "Emerging Markets"
+    "Human Capital & Public Health",
+    "Systemic Risk & Resilience",
+    "Climate & Environmental Economics"
   ],
   "keywords": [
     "polycrisis",
@@ -39,24 +38,70 @@
     "extreme heat",
     "sub-Saharan Africa",
     "2100",
-    "dashboard"
+    "dashboard",
+    "Systemic Risk",
+    "Human Capital",
+    "Climate Adaptation",
+    "Emerging Markets"
   ],
   "sections": [
-    { "id": "overview", "label": "Overview" },
-    { "id": "today", "label": "1. Who Is Exposed Today" },
-    { "id": "momentum", "label": "2. Demographic Momentum" },
-    { "id": "regions", "label": "3. Regions" },
-    { "id": "generations", "label": "4. Generations" },
-    { "id": "heat", "label": "5. Heat and the Young" },
-    { "id": "scenarios", "label": "6. Can Risk Outrun Demography?" },
-    { "id": "priorities", "label": "7. Priorities" },
-    { "id": "method", "label": "8. Method" },
-    { "id": "references", "label": "Sources" }
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "today",
+      "label": "1. Who Is Exposed Today"
+    },
+    {
+      "id": "momentum",
+      "label": "2. Demographic Momentum"
+    },
+    {
+      "id": "regions",
+      "label": "3. Regions"
+    },
+    {
+      "id": "generations",
+      "label": "4. Generations"
+    },
+    {
+      "id": "heat",
+      "label": "5. Heat and the Young"
+    },
+    {
+      "id": "scenarios",
+      "label": "6. Can Risk Outrun Demography?"
+    },
+    {
+      "id": "priorities",
+      "label": "7. Priorities"
+    },
+    {
+      "id": "method",
+      "label": "8. Method"
+    },
+    {
+      "id": "references",
+      "label": "Sources"
+    }
   ],
   "highlights": [
-    { "value": "24.6% → 43.3%", "label": "Share of humanity living in today's high- or very-high-risk countries, 2025 to 2100, with today's risk map held fixed" },
-    { "value": "4.7 of 9.5 bn", "label": "Births projected for 2025–2100 in today's high- and very-high-risk countries" },
-    { "value": "19 vs 38", "label": "Median age in high-risk and in low-risk countries, 2025: exposure falls on the young" },
-    { "value": "→ 11%", "label": "Exposed share in 2100 if every country reaches its income peers' resilience by 2050 and conflict halves" }
+    {
+      "value": "24.6% → 43.3%",
+      "label": "Share of humanity living in today's high- or very-high-risk countries, 2025 to 2100, with today's risk map held fixed"
+    },
+    {
+      "value": "4.7 of 9.5 bn",
+      "label": "Births projected for 2025–2100 in today's high- and very-high-risk countries"
+    },
+    {
+      "value": "19 vs 38",
+      "label": "Median age in high-risk and in low-risk countries, 2025: exposure falls on the young"
+    },
+    {
+      "value": "→ 11%",
+      "label": "Exposed share in 2100 if every country reaches its income peers' resilience by 2050 and conflict halves"
+    }
   ]
 }

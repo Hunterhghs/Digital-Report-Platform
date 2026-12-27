@@ -21,10 +21,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@300;400;500;600;700&family=IBM+Plex+Serif:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap",
   "themeColor": "#1d4438",
   "topics": [
-    "Climate Adaptation",
-    "Development Finance",
-    "Technology",
-    "Emerging Markets"
+    "Development Finance & Capital",
+    "Climate & Environmental Economics",
+    "Technology & AI Economics"
   ],
   "keywords": [
     "climate adaptation",
@@ -40,23 +39,64 @@
     "resilient infrastructure",
     "adaptation gap report",
     "benefit-cost ratio",
-    "last-mile delivery"
+    "last-mile delivery",
+    "Technology",
+    "Emerging Markets"
   ],
   "sections": [
-    { "id": "executive-summary", "label": "Executive Summary" },
-    { "id": "the-gap", "label": "1. The Gap, Measured" },
-    { "id": "two-gates", "label": "2. Two Gates, One Gap" },
-    { "id": "capital-gate", "label": "3. The Capital Gate" },
-    { "id": "diffusion-gate", "label": "4. The Diffusion Gate" },
-    { "id": "returns", "label": "5. The Returns" },
-    { "id": "delivery", "label": "6. Evidence from Delivery" },
-    { "id": "agenda", "label": "7. An Agenda for Both Gates" },
-    { "id": "references", "label": "References" }
+    {
+      "id": "executive-summary",
+      "label": "Executive Summary"
+    },
+    {
+      "id": "the-gap",
+      "label": "1. The Gap, Measured"
+    },
+    {
+      "id": "two-gates",
+      "label": "2. Two Gates, One Gap"
+    },
+    {
+      "id": "capital-gate",
+      "label": "3. The Capital Gate"
+    },
+    {
+      "id": "diffusion-gate",
+      "label": "4. The Diffusion Gate"
+    },
+    {
+      "id": "returns",
+      "label": "5. The Returns"
+    },
+    {
+      "id": "delivery",
+      "label": "6. Evidence from Delivery"
+    },
+    {
+      "id": "agenda",
+      "label": "7. An Agenda for Both Gates"
+    },
+    {
+      "id": "references",
+      "label": "References"
+    }
   ],
   "highlights": [
-    { "value": "12–14×", "label": "Assessed adaptation need runs ahead of adaptation finance — and diverging" },
-    { "value": ">10:1", "label": "Return across 320 real adaptation investments; over half non-contingent" },
-    { "value": "87% → 8%", "label": "Countries with a plan, against finance as a share of assessed need" },
-    { "value": "300,000 → 26", "label": "Bangladesh cyclone deaths, 1970 to 2020, on concrete and volunteers" }
+    {
+      "value": "12–14×",
+      "label": "Assessed adaptation need runs ahead of adaptation finance — and diverging"
+    },
+    {
+      "value": ">10:1",
+      "label": "Return across 320 real adaptation investments; over half non-contingent"
+    },
+    {
+      "value": "87% → 8%",
+      "label": "Countries with a plan, against finance as a share of assessed need"
+    },
+    {
+      "value": "300,000 → 26",
+      "label": "Bangladesh cyclone deaths, 1970 to 2020, on concrete and volunteers"
+    }
   ]
 }

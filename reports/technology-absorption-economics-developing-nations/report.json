@@ -20,11 +20,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
   "themeColor": "#6d28d9",
   "topics": [
-    "Technology",
-    "Emerging Markets",
-    "Economic Development",
-    "Innovation Diffusion",
-    "Productivity"
+    "Technology & AI Economics",
+    "Global Development & Emerging Markets",
+    "Clean Economic Convergence"
   ],
   "keywords": [
     "technology absorption economics",
@@ -36,21 +34,59 @@
     "industrial extension",
     "frugal engineering",
     "H Heuristics",
-    "Hunter Hughes"
+    "Hunter Hughes",
+    "Technology",
+    "Emerging Markets",
+    "Economic Development",
+    "Innovation Diffusion",
+    "Productivity"
   ],
   "sections": [
-    { "id": "abstract", "label": "Abstract" },
-    { "id": "paradox", "label": "1. Paradox" },
-    { "id": "channels", "label": "2. Channels" },
-    { "id": "margin", "label": "3. Intensive Gap" },
-    { "id": "model", "label": "4. Simulator" },
-    { "id": "policy", "label": "5. Priorities" },
-    { "id": "references", "label": "References" }
+    {
+      "id": "abstract",
+      "label": "Abstract"
+    },
+    {
+      "id": "paradox",
+      "label": "1. Paradox"
+    },
+    {
+      "id": "channels",
+      "label": "2. Channels"
+    },
+    {
+      "id": "margin",
+      "label": "3. Intensive Gap"
+    },
+    {
+      "id": "model",
+      "label": "4. Simulator"
+    },
+    {
+      "id": "policy",
+      "label": "5. Priorities"
+    },
+    {
+      "id": "references",
+      "label": "References"
+    }
   ],
   "highlights": [
-    { "value": "Intensive Gap", "label": "Differences in how deeply firms integrate technology—not just arrival speed—drive persistent income divergence" },
-    { "value": "5 Channels", "label": "Firm management, technical/vocational skills, reliable power/standards, FDI supplier linkages, and local adaptation" },
-    { "value": "Complementarity", "label": "Hardware imports without maintenance, management, and working capital yield a fraction of potential TFP gains" },
-    { "value": "SME Extension", "label": "Industrial extension services and technical training offer among the highest returns to public development spending" }
+    {
+      "value": "Intensive Gap",
+      "label": "Differences in how deeply firms integrate technology—not just arrival speed—drive persistent income divergence"
+    },
+    {
+      "value": "5 Channels",
+      "label": "Firm management, technical/vocational skills, reliable power/standards, FDI supplier linkages, and local adaptation"
+    },
+    {
+      "value": "Complementarity",
+      "label": "Hardware imports without maintenance, management, and working capital yield a fraction of potential TFP gains"
+    },
+    {
+      "value": "SME Extension",
+      "label": "Industrial extension services and technical training offer among the highest returns to public development spending"
+    }
   ]
 }

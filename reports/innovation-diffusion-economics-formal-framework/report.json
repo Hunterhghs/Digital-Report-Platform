@@ -20,11 +20,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
   "themeColor": "#b45309",
   "topics": [
-    "Innovation Diffusion",
-    "Productivity Convergence",
-    "Development Economics",
-    "Technology Policy",
-    "Emerging Markets"
+    "Technology & AI Economics",
+    "Clean Economic Convergence",
+    "Global Development & Emerging Markets"
   ],
   "keywords": [
     "Innovation Diffusion Economics",
@@ -36,22 +34,63 @@
     "critical mass tipping",
     "National Innovation Diffusion Index",
     "NIDI",
-    "adoption friction"
+    "adoption friction",
+    "Innovation Diffusion",
+    "Productivity Convergence",
+    "Development Economics",
+    "Technology Policy",
+    "Emerging Markets"
   ],
   "sections": [
-    { "id": "abstract", "label": "Abstract" },
-    { "id": "establishment", "label": "1. Establishment" },
-    { "id": "mechanics", "label": "2. Tipping & J-Curve" },
-    { "id": "frictions", "label": "3. Five Frictions" },
-    { "id": "benchmarks", "label": "4. Benchmarks" },
-    { "id": "model", "label": "5. Simulator" },
-    { "id": "governance", "label": "6. Dual-Engine Policy" },
-    { "id": "references", "label": "References" }
+    {
+      "id": "abstract",
+      "label": "Abstract"
+    },
+    {
+      "id": "establishment",
+      "label": "1. Establishment"
+    },
+    {
+      "id": "mechanics",
+      "label": "2. Tipping & J-Curve"
+    },
+    {
+      "id": "frictions",
+      "label": "3. Five Frictions"
+    },
+    {
+      "id": "benchmarks",
+      "label": "4. Benchmarks"
+    },
+    {
+      "id": "model",
+      "label": "5. Simulator"
+    },
+    {
+      "id": "governance",
+      "label": "6. Dual-Engine Policy"
+    },
+    {
+      "id": "references",
+      "label": "References"
+    }
   ],
   "highlights": [
-    { "value": "58-Term Lexicon", "label": "Reference Glossary (DOI 10.5281/zenodo.24697326) standardizes 58 terms across 9 sections & 4 intellectual domains" },
-    { "value": ">97% Surplus", "label": "Originator innovators capture <3% of long-run social surplus; >97% accrues to downstream adopters (2x–4x social return)" },
-    { "value": "$4–$9 Org Cap", "label": "Resolving the Solow Paradox requires $4–$9 in complementary organizational capital per $1 spent on hardware/software" },
-    { "value": "12%–20% Tip", "label": "Critical-mass network tipping occurs at 12%–20% adoption; open standards compress the pre-tipping incubation phase" }
+    {
+      "value": "58-Term Lexicon",
+      "label": "Reference Glossary (DOI 10.5281/zenodo.24697326) standardizes 58 terms across 9 sections & 4 intellectual domains"
+    },
+    {
+      "value": ">97% Surplus",
+      "label": "Originator innovators capture <3% of long-run social surplus; >97% accrues to downstream adopters (2x–4x social return)"
+    },
+    {
+      "value": "$4–$9 Org Cap",
+      "label": "Resolving the Solow Paradox requires $4–$9 in complementary organizational capital per $1 spent on hardware/software"
+    },
+    {
+      "value": "12%–20% Tip",
+      "label": "Critical-mass network tipping occurs at 12%–20% adoption; open standards compress the pre-tipping incubation phase"
+    }
   ]
 }

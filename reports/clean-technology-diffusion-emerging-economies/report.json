@@ -20,11 +20,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
   "themeColor": "#047857",
   "topics": [
-    "Energy Transition",
-    "Emerging Markets",
-    "Development Finance",
-    "Technology",
-    "Infrastructure"
+    "Clean Energy & Electrification",
+    "Development Finance & Capital",
+    "Global Development & Emerging Markets"
   ],
   "keywords": [
     "clean technology diffusion",
@@ -37,22 +35,63 @@
     "electric mobility",
     "clean cooking",
     "H Heuristics",
-    "Hunter Hughes"
+    "Hunter Hughes",
+    "Energy Transition",
+    "Emerging Markets",
+    "Development Finance",
+    "Technology",
+    "Infrastructure"
   ],
   "sections": [
-    { "id": "abstract", "label": "Abstract" },
-    { "id": "inflection", "label": "1. Inflection" },
-    { "id": "divergence", "label": "2. Divergence" },
-    { "id": "economics", "label": "3. Channels" },
-    { "id": "benchmarks", "label": "4. Benchmarks" },
-    { "id": "model", "label": "5. Simulator" },
-    { "id": "policy", "label": "6. Blueprint" },
-    { "id": "references", "label": "References" }
+    {
+      "id": "abstract",
+      "label": "Abstract"
+    },
+    {
+      "id": "inflection",
+      "label": "1. Inflection"
+    },
+    {
+      "id": "divergence",
+      "label": "2. Divergence"
+    },
+    {
+      "id": "economics",
+      "label": "3. Channels"
+    },
+    {
+      "id": "benchmarks",
+      "label": "4. Benchmarks"
+    },
+    {
+      "id": "model",
+      "label": "5. Simulator"
+    },
+    {
+      "id": "policy",
+      "label": "6. Blueprint"
+    },
+    {
+      "id": "references",
+      "label": "References"
+    }
   ],
   "highlights": [
-    { "value": ">90% Cheaper", "label": "Over 90% of utility-scale renewables commissioned in 2025 undercut the cheapest new fossil-fuel plants (IRENA)" },
-    { "value": "93% BESS Drop", "label": "Utility-scale battery storage installed costs fell from $2,571/kWh in 2010 to $192/kWh by 2024 (IRENA)" },
-    { "value": "20% vs. 3%", "label": "Africa holds ~20% of global population yet receives only ~3% of global energy investment (IEA 2026)" },
-    { "value": "WACC Lever", "label": "Financing costs represent 20–50% of solar PV LCOE; compressing WACC unlocks rapid emerging-market scale" }
+    {
+      "value": ">90% Cheaper",
+      "label": "Over 90% of utility-scale renewables commissioned in 2025 undercut the cheapest new fossil-fuel plants (IRENA)"
+    },
+    {
+      "value": "93% BESS Drop",
+      "label": "Utility-scale battery storage installed costs fell from $2,571/kWh in 2010 to $192/kWh by 2024 (IRENA)"
+    },
+    {
+      "value": "20% vs. 3%",
+      "label": "Africa holds ~20% of global population yet receives only ~3% of global energy investment (IEA 2026)"
+    },
+    {
+      "value": "WACC Lever",
+      "label": "Financing costs represent 20–50% of solar PV LCOE; compressing WACC unlocks rapid emerging-market scale"
+    }
   ]
 }

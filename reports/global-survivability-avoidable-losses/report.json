@@ -21,10 +21,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Bitter:ital,wght@0,500;0,700;0,800;1,500&family=Lato:ital,wght@0,400;0,700;1,400&family=Fira+Code:wght@400;500;600&display=swap",
   "themeColor": "#0f2f2e",
   "topics": [
-    "Systemic Risk",
-    "Public Health",
-    "Human Capital",
-    "Institutions & Governance"
+    "Human Capital & Public Health",
+    "Systemic Risk & Resilience",
+    "Climate & Environmental Economics"
   ],
   "keywords": [
     "survivability",
@@ -40,24 +39,70 @@
     "disaster deaths",
     "COVID-19 excess mortality",
     "2050",
-    "dashboard"
+    "dashboard",
+    "Systemic Risk",
+    "Public Health",
+    "Human Capital",
+    "Institutions & Governance"
   ],
   "sections": [
-    { "id": "overview", "label": "Overview" },
-    { "id": "map", "label": "1. The Survivability Map" },
-    { "id": "shocks", "label": "2. Shocks and Chronic Losses" },
-    { "id": "concentrate", "label": "3. Where Losses Concentrate" },
-    { "id": "capacity", "label": "4. Adaptive Capacity" },
-    { "id": "avoidable", "label": "5. Avoidable Losses" },
-    { "id": "future", "label": "6. The Next 25 Years" },
-    { "id": "priorities", "label": "7. Priorities" },
-    { "id": "method", "label": "8. Method" },
-    { "id": "references", "label": "Sources" }
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "map",
+      "label": "1. The Survivability Map"
+    },
+    {
+      "id": "shocks",
+      "label": "2. Shocks and Chronic Losses"
+    },
+    {
+      "id": "concentrate",
+      "label": "3. Where Losses Concentrate"
+    },
+    {
+      "id": "capacity",
+      "label": "4. Adaptive Capacity"
+    },
+    {
+      "id": "avoidable",
+      "label": "5. Avoidable Losses"
+    },
+    {
+      "id": "future",
+      "label": "6. The Next 25 Years"
+    },
+    {
+      "id": "priorities",
+      "label": "7. Priorities"
+    },
+    {
+      "id": "method",
+      "label": "8. Method"
+    },
+    {
+      "id": "references",
+      "label": "Sources"
+    }
   ],
   "highlights": [
-    { "value": "174 m vs 14.9 m", "label": "Under-five deaths in 2000–2024 against WHO's estimate of pandemic excess deaths in 2020–2021" },
-    { "value": "24.6% → 69%", "label": "High-risk countries' share of world population against their share of under-five deaths" },
-    { "value": "2.37 m a year", "label": "Child deaths averted if every country matched the best quarter of its income group — 49% of the total" },
-    { "value": "103 m → 69 m", "label": "Under-five deaths 2025–2050 on current trends against reaching peer benchmarks by 2035" }
+    {
+      "value": "174 m vs 14.9 m",
+      "label": "Under-five deaths in 2000–2024 against WHO's estimate of pandemic excess deaths in 2020–2021"
+    },
+    {
+      "value": "24.6% → 69%",
+      "label": "High-risk countries' share of world population against their share of under-five deaths"
+    },
+    {
+      "value": "2.37 m a year",
+      "label": "Child deaths averted if every country matched the best quarter of its income group — 49% of the total"
+    },
+    {
+      "value": "103 m → 69 m",
+      "label": "Under-five deaths 2025–2050 on current trends against reaching peer benchmarks by 2035"
+    }
   ]
 }

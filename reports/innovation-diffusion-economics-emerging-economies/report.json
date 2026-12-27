@@ -20,11 +20,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
   "themeColor": "#9f1239",
   "topics": [
-    "Innovation Diffusion",
-    "Emerging Markets",
-    "Technology",
-    "Economic Development",
-    "Digital Infrastructure"
+    "Technology & AI Economics",
+    "Global Development & Emerging Markets",
+    "Clean Economic Convergence"
   ],
   "keywords": [
     "innovation diffusion economics",
@@ -36,22 +34,63 @@
     "network externalities",
     "economic convergence",
     "H Heuristics",
-    "Hunter Hughes"
+    "Hunter Hughes",
+    "Innovation Diffusion",
+    "Emerging Markets",
+    "Technology",
+    "Economic Development",
+    "Digital Infrastructure"
   ],
   "sections": [
-    { "id": "abstract", "label": "Abstract" },
-    { "id": "imperative", "label": "1. Diffusion" },
-    { "id": "scurves", "label": "2. S-Curves" },
-    { "id": "bottlenecks", "label": "3. Bottlenecks" },
-    { "id": "benchmarks", "label": "4. Speed" },
-    { "id": "model", "label": "5. Simulator" },
-    { "id": "policy", "label": "6. Blueprint" },
-    { "id": "references", "label": "References" }
+    {
+      "id": "abstract",
+      "label": "Abstract"
+    },
+    {
+      "id": "imperative",
+      "label": "1. Diffusion"
+    },
+    {
+      "id": "scurves",
+      "label": "2. S-Curves"
+    },
+    {
+      "id": "bottlenecks",
+      "label": "3. Bottlenecks"
+    },
+    {
+      "id": "benchmarks",
+      "label": "4. Speed"
+    },
+    {
+      "id": "model",
+      "label": "5. Simulator"
+    },
+    {
+      "id": "policy",
+      "label": "6. Blueprint"
+    },
+    {
+      "id": "references",
+      "label": "References"
+    }
   ],
   "highlights": [
-    { "value": "Diffusion First", "label": "Mass adoption of proven technologies drives far larger near-term GDP gains in emerging markets than frontier R&D" },
-    { "value": "6–11 Years", "label": "Modern modular digital and clean technologies compress historical 30+ year infrastructure diffusion curves" },
-    { "value": "5 Levers", "label": "PAYGO credit, peer trust networks, open standards, complementary power, and local frugal adaptation" },
-    { "value": "S-Curve Shift", "label": "Lowering upfront capex and interoperability friction flips stalled pilots into self-reinforcing mass adoption" }
+    {
+      "value": "Diffusion First",
+      "label": "Mass adoption of proven technologies drives far larger near-term GDP gains in emerging markets than frontier R&D"
+    },
+    {
+      "value": "6–11 Years",
+      "label": "Modern modular digital and clean technologies compress historical 30+ year infrastructure diffusion curves"
+    },
+    {
+      "value": "5 Levers",
+      "label": "PAYGO credit, peer trust networks, open standards, complementary power, and local frugal adaptation"
+    },
+    {
+      "value": "S-Curve Shift",
+      "label": "Lowering upfront capex and interoperability friction flips stalled pilots into self-reinforcing mass adoption"
+    }
   ]
 }

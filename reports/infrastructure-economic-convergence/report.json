@@ -21,10 +21,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;700;800&family=Rethink+Sans:ital,wght@0,400;0,500;0,700;1,400&family=Noto+Sans+Mono:wght@400;500;600&display=swap",
   "themeColor": "#14202b",
   "topics": [
-    "Infrastructure",
-    "Emerging Markets",
-    "Energy Transition",
-    "Technology"
+    "Clean Energy & Electrification",
+    "Clean Economic Convergence",
+    "Digital Economy & Infrastructure"
   ],
   "keywords": [
     "economic convergence",
@@ -39,25 +38,73 @@
     "broadband",
     "infrastructure",
     "sustainable development",
-    "dashboard"
+    "dashboard",
+    "Emerging Markets",
+    "Energy Transition",
+    "Technology"
   ],
   "sections": [
-    { "id": "overview", "label": "Overview" },
-    { "id": "catchup", "label": "1. Catch-Up Is Conditional" },
-    { "id": "power", "label": "2. The Power Gate" },
-    { "id": "logistics", "label": "3. The Logistics Gate" },
-    { "id": "cooling", "label": "4. The Cooling Gate" },
-    { "id": "connectivity", "label": "5. The Connectivity Gate" },
-    { "id": "gates", "label": "6. Which Gates Bind" },
-    { "id": "calculator", "label": "7. The Convergence Calculator" },
-    { "id": "sustainable", "label": "8. Opening the Gates Sustainably" },
-    { "id": "method", "label": "9. Method" },
-    { "id": "references", "label": "Sources" }
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "catchup",
+      "label": "1. Catch-Up Is Conditional"
+    },
+    {
+      "id": "power",
+      "label": "2. The Power Gate"
+    },
+    {
+      "id": "logistics",
+      "label": "3. The Logistics Gate"
+    },
+    {
+      "id": "cooling",
+      "label": "4. The Cooling Gate"
+    },
+    {
+      "id": "connectivity",
+      "label": "5. The Connectivity Gate"
+    },
+    {
+      "id": "gates",
+      "label": "6. Which Gates Bind"
+    },
+    {
+      "id": "calculator",
+      "label": "7. The Convergence Calculator"
+    },
+    {
+      "id": "sustainable",
+      "label": "8. Opening the Gates Sustainably"
+    },
+    {
+      "id": "method",
+      "label": "9. Method"
+    },
+    {
+      "id": "references",
+      "label": "Sources"
+    }
   ],
   "highlights": [
-    { "value": "R² 0.00 → 0.39", "label": "Catch-up growth explained by starting income alone, and with electricity access and outages added, 110 economies, 2000–2024" },
-    { "value": "94% vs 34%", "label": "Median electricity access in 2000 among fast convergers and among economies that fell behind" },
-    { "value": "35 · 4.1 bn", "label": "Economies, and their people, that grew more than two points a year faster than the OECD since 2000" },
-    { "value": "> $300 bn", "label": "Yearly cost of infrastructure disruptions to firms in low- and middle-income countries" }
+    {
+      "value": "R² 0.00 → 0.39",
+      "label": "Catch-up growth explained by starting income alone, and with electricity access and outages added, 110 economies, 2000–2024"
+    },
+    {
+      "value": "94% vs 34%",
+      "label": "Median electricity access in 2000 among fast convergers and among economies that fell behind"
+    },
+    {
+      "value": "35 · 4.1 bn",
+      "label": "Economies, and their people, that grew more than two points a year faster than the OECD since 2000"
+    },
+    {
+      "value": "> $300 bn",
+      "label": "Yearly cost of infrastructure disruptions to firms in low- and middle-income countries"
+    }
   ]
 }

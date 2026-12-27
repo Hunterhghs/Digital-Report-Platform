@@ -20,11 +20,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
   "themeColor": "#0e4f6e",
   "topics": [
-    "Polycrisis & Resilience",
-    "Emerging Markets",
-    "Infrastructure",
-    "Development Finance",
-    "Climate & Adaptation"
+    "Global Development & Emerging Markets",
+    "Systemic Risk & Resilience",
+    "Development Finance & Capital"
   ],
   "keywords": [
     "polycrisis resilience",
@@ -36,21 +34,59 @@
     "fiscal buffers",
     "systemic resilience",
     "H Heuristics",
-    "Hunter Hughes"
+    "Hunter Hughes",
+    "Polycrisis & Resilience",
+    "Emerging Markets",
+    "Infrastructure",
+    "Development Finance",
+    "Climate & Adaptation"
   ],
   "sections": [
-    { "id": "abstract", "label": "Abstract" },
-    { "id": "exposure", "label": "1. Exposure" },
-    { "id": "pillars", "label": "2. Five Pillars" },
-    { "id": "cascades", "label": "3. Cascades" },
-    { "id": "model", "label": "4. Simulator" },
-    { "id": "policy", "label": "5. Priorities" },
-    { "id": "references", "label": "References" }
+    {
+      "id": "abstract",
+      "label": "Abstract"
+    },
+    {
+      "id": "exposure",
+      "label": "1. Exposure"
+    },
+    {
+      "id": "pillars",
+      "label": "2. Five Pillars"
+    },
+    {
+      "id": "cascades",
+      "label": "3. Cascades"
+    },
+    {
+      "id": "model",
+      "label": "4. Simulator"
+    },
+    {
+      "id": "policy",
+      "label": "5. Priorities"
+    },
+    {
+      "id": "references",
+      "label": "References"
+    }
   ],
   "highlights": [
-    { "value": "Compound Risk", "label": "Simultaneous climate, food, fuel, and debt shocks amplify losses well beyond single-hazard models" },
-    { "value": "5-Pillar Stack", "label": "Decentralized energy/water, local cold chains, digital safety nets, parametric finance, and regional corridors" },
-    { "value": "Dual Dividend", "label": "Modular clean and digital systems raise everyday productivity in normal years while holding under crisis" },
-    { "value": "Pre-Arranged", "label": "Automated parametric payouts and debt-pause clauses prevent liquidity crunches from becoming poverty traps" }
+    {
+      "value": "Compound Risk",
+      "label": "Simultaneous climate, food, fuel, and debt shocks amplify losses well beyond single-hazard models"
+    },
+    {
+      "value": "5-Pillar Stack",
+      "label": "Decentralized energy/water, local cold chains, digital safety nets, parametric finance, and regional corridors"
+    },
+    {
+      "value": "Dual Dividend",
+      "label": "Modular clean and digital systems raise everyday productivity in normal years while holding under crisis"
+    },
+    {
+      "value": "Pre-Arranged",
+      "label": "Automated parametric payouts and debt-pause clauses prevent liquidity crunches from becoming poverty traps"
+    }
   ]
 }

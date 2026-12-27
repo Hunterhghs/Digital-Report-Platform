@@ -20,26 +20,93 @@
   "charts": true,
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Gilda+Display&family=Trirong:ital,wght@0,400;0,600;0,700;1,400&family=Sulphur+Point:wght@400;700&display=swap",
   "themeColor": "#13202b",
-  "topics": ["Polycrisis", "Resilience", "Concept", "Definition"],
-  "keywords": ["polycrisis resilience", "H Heuristics", "definition", "concept", "human survivability", "cascading effects", "convergence", "innovation diffusion", "sustainable development", "adaptive capacity", "preventative intervention", "dashboard"],
+  "topics": [
+    "Systemic Risk & Resilience",
+    "Climate & Environmental Economics",
+    "Clean Economic Convergence"
+  ],
+  "keywords": [
+    "polycrisis resilience",
+    "H Heuristics",
+    "definition",
+    "concept",
+    "human survivability",
+    "cascading effects",
+    "convergence",
+    "innovation diffusion",
+    "sustainable development",
+    "adaptive capacity",
+    "preventative intervention",
+    "dashboard",
+    "Polycrisis",
+    "Resilience"
+  ],
   "sections": [
-    {"id": "overview", "label": "Overview"},
-    {"id": "definition", "label": "1. The Definition"},
-    {"id": "relations", "label": "2. Where It Sits"},
-    {"id": "proposition", "label": "3. The Proposition"},
-    {"id": "matrix", "label": "4. Capacities × Functions"},
-    {"id": "capacities", "label": "5. Measuring Capacity"},
-    {"id": "evidence", "label": "6. The Evidence"},
-    {"id": "explorer", "label": "7. Explorer"},
-    {"id": "atlas", "label": "8. The Atlas"},
-    {"id": "using", "label": "9. Using the Term"},
-    {"id": "agenda", "label": "10. Agenda"},
-    {"id": "references", "label": "Sources"}
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "definition",
+      "label": "1. The Definition"
+    },
+    {
+      "id": "relations",
+      "label": "2. Where It Sits"
+    },
+    {
+      "id": "proposition",
+      "label": "3. The Proposition"
+    },
+    {
+      "id": "matrix",
+      "label": "4. Capacities × Functions"
+    },
+    {
+      "id": "capacities",
+      "label": "5. Measuring Capacity"
+    },
+    {
+      "id": "evidence",
+      "label": "6. The Evidence"
+    },
+    {
+      "id": "explorer",
+      "label": "7. Explorer"
+    },
+    {
+      "id": "atlas",
+      "label": "8. The Atlas"
+    },
+    {
+      "id": "using",
+      "label": "9. Using the Term"
+    },
+    {
+      "id": "agenda",
+      "label": "10. Agenda"
+    },
+    {
+      "id": "references",
+      "label": "Sources"
+    }
   ],
   "highlights": [
-    {"value": "5 · 4 · 1", "label": "Five capacities, four functions, one objective: reduce cascading effects and long-term consequences"},
-    {"value": "81%", "label": "Variance in the five capacities carried by one component: they accumulate together"},
-    {"value": "76 → 22", "label": "Mean composite capacity percentile, high-income against low-income countries"},
-    {"value": "−0.04", "label": "Capacity's rank correlation with resilience in the 2020 episode: the concept is about cascades, not one shock"}
+    {
+      "value": "5 · 4 · 1",
+      "label": "Five capacities, four functions, one objective: reduce cascading effects and long-term consequences"
+    },
+    {
+      "value": "81%",
+      "label": "Variance in the five capacities carried by one component: they accumulate together"
+    },
+    {
+      "value": "76 → 22",
+      "label": "Mean composite capacity percentile, high-income against low-income countries"
+    },
+    {
+      "value": "−0.04",
+      "label": "Capacity's rank correlation with resilience in the 2020 episode: the concept is about cascades, not one shock"
+    }
   ]
 }

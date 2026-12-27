@@ -20,11 +20,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
   "themeColor": "#3f6212",
   "topics": [
-    "Polycrisis Adaptation",
-    "Systemic Risk",
-    "Climate Adaptation",
-    "Development Economics",
-    "Resilience"
+    "Climate & Environmental Economics",
+    "Systemic Risk & Resilience",
+    "Global Development & Emerging Markets"
   ],
   "keywords": [
     "Polycrisis Adaptation",
@@ -36,22 +34,62 @@
     "Polycrisis Resilience",
     "Clean Economic Convergence",
     "compound vulnerability",
-    "adaptive capacity"
+    "adaptive capacity",
+    "Systemic Risk",
+    "Climate Adaptation",
+    "Development Economics",
+    "Resilience"
   ],
   "sections": [
-    { "id": "abstract", "label": "Abstract" },
-    { "id": "formalization", "label": "1. Formalization" },
-    { "id": "capacities", "label": "2. Six Capacities" },
-    { "id": "multirisk", "label": "3. Multi-Risk Stack" },
-    { "id": "benchmarks", "label": "4. Benchmarks" },
-    { "id": "model", "label": "5. Simulator" },
-    { "id": "integration", "label": "6. Architecture" },
-    { "id": "references", "label": "References" }
+    {
+      "id": "abstract",
+      "label": "Abstract"
+    },
+    {
+      "id": "formalization",
+      "label": "1. Formalization"
+    },
+    {
+      "id": "capacities",
+      "label": "2. Six Capacities"
+    },
+    {
+      "id": "multirisk",
+      "label": "3. Multi-Risk Stack"
+    },
+    {
+      "id": "benchmarks",
+      "label": "4. Benchmarks"
+    },
+    {
+      "id": "model",
+      "label": "5. Simulator"
+    },
+    {
+      "id": "integration",
+      "label": "6. Architecture"
+    },
+    {
+      "id": "references",
+      "label": "References"
+    }
   ],
   "highlights": [
-    { "value": "62% Vuln. Cut", "label": "Six adaptive capacities and eight development transformations cut compound vulnerability by 62% by 2050" },
-    { "value": "89% Solar Drop", "label": "Global solar PV LCOE fell 89% (40.8¢ to 4.3¢/kWh, 2010–2024), unlocking multi-risk leapfrog infrastructure" },
-    { "value": "6 Capacities", "label": "Anticipate, Adjust, Transform, Diversify, Converge, and Sustain operate across five linked system dimensions" },
-    { "value": "Multi-Risk ROI", "label": "Evaluates infrastructure by simultaneous payoff across climate, fuel-import, health, fiscal, and digital shocks" }
+    {
+      "value": "62% Vuln. Cut",
+      "label": "Six adaptive capacities and eight development transformations cut compound vulnerability by 62% by 2050"
+    },
+    {
+      "value": "89% Solar Drop",
+      "label": "Global solar PV LCOE fell 89% (40.8¢ to 4.3¢/kWh, 2010–2024), unlocking multi-risk leapfrog infrastructure"
+    },
+    {
+      "value": "6 Capacities",
+      "label": "Anticipate, Adjust, Transform, Diversify, Converge, and Sustain operate across five linked system dimensions"
+    },
+    {
+      "value": "Multi-Risk ROI",
+      "label": "Evaluates infrastructure by simultaneous payoff across climate, fuel-import, health, fiscal, and digital shocks"
+    }
   ]
 }

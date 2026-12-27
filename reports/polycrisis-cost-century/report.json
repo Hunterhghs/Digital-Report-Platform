@@ -21,9 +21,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Old+Standard+TT:wght@400;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=Cousine:wght@400;700&display=swap",
   "themeColor": "#1d2a24",
   "topics": [
-    "Systemic Risk",
-    "Development Finance",
-    "Climate Adaptation"
+    "Climate & Environmental Economics",
+    "Systemic Risk & Resilience",
+    "Development Finance & Capital"
   ],
   "keywords": [
     "polycrisis",
@@ -39,22 +39,61 @@
     "cost-benefit analysis",
     "prevention",
     "adaptation finance",
-    "dashboard"
+    "dashboard",
+    "Systemic Risk",
+    "Development Finance",
+    "Climate Adaptation"
   ],
   "sections": [
-    { "id": "overview", "label": "Overview" },
-    { "id": "ledger", "label": "1. The Annual Ledger" },
-    { "id": "accounting", "label": "2. Why the Number Moves" },
-    { "id": "trajectory", "label": "3. How Losses Grow" },
-    { "id": "century", "label": "4. The Century Bill" },
-    { "id": "prevention", "label": "5. What Prevention Buys" },
-    { "id": "method", "label": "6. Method" },
-    { "id": "references", "label": "Sources" }
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "ledger",
+      "label": "1. The Annual Ledger"
+    },
+    {
+      "id": "accounting",
+      "label": "2. Why the Number Moves"
+    },
+    {
+      "id": "trajectory",
+      "label": "3. How Losses Grow"
+    },
+    {
+      "id": "century",
+      "label": "4. The Century Bill"
+    },
+    {
+      "id": "prevention",
+      "label": "5. What Prevention Buys"
+    },
+    {
+      "id": "method",
+      "label": "6. Method"
+    },
+    {
+      "id": "references",
+      "label": "Sources"
+    }
   ],
   "highlights": [
-    { "value": "$262 tn", "label": "Cost over 2025–2100 of losing 1 per cent of world output every year, at 2.5 per cent growth" },
-    { "value": "1.2–23.5%", "label": "Annual polycrisis cost as a share of 2025 world output, from market losses only to the full ledger" },
-    { "value": "$2.1 qn", "label": "Century bill on a central path of losses rising from 4 to 10 per cent of output (undiscounted)" },
-    { "value": "≈ 2 : 1", "label": "Return on prevention in the calculator's conservative central case" }
+    {
+      "value": "$262 tn",
+      "label": "Cost over 2025–2100 of losing 1 per cent of world output every year, at 2.5 per cent growth"
+    },
+    {
+      "value": "1.2–23.5%",
+      "label": "Annual polycrisis cost as a share of 2025 world output, from market losses only to the full ledger"
+    },
+    {
+      "value": "$2.1 qn",
+      "label": "Century bill on a central path of losses rising from 4 to 10 per cent of output (undiscounted)"
+    },
+    {
+      "value": "≈ 2 : 1",
+      "label": "Return on prevention in the calculator's conservative central case"
+    }
   ]
 }

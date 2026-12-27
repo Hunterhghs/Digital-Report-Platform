@@ -20,11 +20,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
   "themeColor": "#166534",
   "topics": [
-    "Clean Convergence",
-    "Intellectual Provenance",
-    "Bibliometrics",
-    "Development Economics",
-    "Environmental Kuznets Curve"
+    "Clean Economic Convergence",
+    "Climate & Environmental Economics",
+    "Global Development & Emerging Markets"
   ],
   "keywords": [
     "The Origination of Clean Convergence",
@@ -36,22 +34,61 @@
     "Clean-Capital Tunneling",
     "Environmental Kuznets Curve",
     "Clean Convergence Index",
-    "conceptual priority record"
+    "conceptual priority record",
+    "Intellectual Provenance",
+    "Bibliometrics",
+    "Development Economics"
   ],
   "sections": [
-    { "id": "abstract", "label": "Abstract" },
-    { "id": "priority", "label": "1. Priority Record" },
-    { "id": "bibliometrics", "label": "2. OpenAlex Audit" },
-    { "id": "differentiation", "label": "3. Six Dimensions" },
-    { "id": "tunneling", "label": "4. EKC Breakpoint" },
-    { "id": "model", "label": "5. Tunneling Simulator" },
-    { "id": "adoption", "label": "6. Citation & Adoption" },
-    { "id": "references", "label": "References" }
+    {
+      "id": "abstract",
+      "label": "Abstract"
+    },
+    {
+      "id": "priority",
+      "label": "1. Priority Record"
+    },
+    {
+      "id": "bibliometrics",
+      "label": "2. OpenAlex Audit"
+    },
+    {
+      "id": "differentiation",
+      "label": "3. Six Dimensions"
+    },
+    {
+      "id": "tunneling",
+      "label": "4. EKC Breakpoint"
+    },
+    {
+      "id": "model",
+      "label": "5. Tunneling Simulator"
+    },
+    {
+      "id": "adoption",
+      "label": "6. Citation & Adoption"
+    },
+    {
+      "id": "references",
+      "label": "References"
+    }
   ],
   "highlights": [
-    { "value": "126,150 Works", "label": "Live 2000–2025 OpenAlex bibliometric audit across six adjacent literatures verifies zero prior integrated Clean Convergence frameworks" },
-    { "value": "Nov 26, 2026", "label": "Formal archival priority established via Report No. 69 (DOI 10.5281/zenodo.24705304) and Report No. 71 (DOI 10.5281/zenodo.24705499)" },
-    { "value": "1956–2026 Lineage", "label": "Synthesizes 70 years from Solow convergence and EKC to Clean-Capital Tunneling, decoupling tests, and the 24-economy CCI baseline" },
-    { "value": "6-Dim Paradigm", "label": "Differentiates Clean Convergence from Green Growth, EKC, GTFP, and Energy Leapfrogging across six explicit analytical boundaries" }
+    {
+      "value": "126,150 Works",
+      "label": "Live 2000–2025 OpenAlex bibliometric audit across six adjacent literatures verifies zero prior integrated Clean Convergence frameworks"
+    },
+    {
+      "value": "Nov 26, 2026",
+      "label": "Formal archival priority established via Report No. 69 (DOI 10.5281/zenodo.24705304) and Report No. 71 (DOI 10.5281/zenodo.24705499)"
+    },
+    {
+      "value": "1956–2026 Lineage",
+      "label": "Synthesizes 70 years from Solow convergence and EKC to Clean-Capital Tunneling, decoupling tests, and the 24-economy CCI baseline"
+    },
+    {
+      "value": "6-Dim Paradigm",
+      "label": "Differentiates Clean Convergence from Green Growth, EKC, GTFP, and Energy Leapfrogging across six explicit analytical boundaries"
+    }
   ]
 }

@@ -20,11 +20,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
   "themeColor": "#047857",
   "topics": [
-    "Clean Development Multipliers",
-    "Sustainable Infrastructure",
-    "Secondary Economic Benefits",
-    "Climate Resilience",
-    "Global Economic Convergence"
+    "Climate & Environmental Economics",
+    "Clean Economic Convergence",
+    "Urbanization & Physical Infrastructure"
   ],
   "keywords": [
     "Clean Development Multipliers",
@@ -36,22 +34,60 @@
     "climate-resilient irrigation",
     "electric mobility",
     "Hunter Hughes",
-    "H Heuristics"
+    "H Heuristics",
+    "Climate Resilience",
+    "Global Economic Convergence"
   ],
   "sections": [
-    { "id": "abstract", "label": "Abstract" },
-    { "id": "proposition", "label": "1. Proposition" },
-    { "id": "pillars", "label": "2. Five Pillars" },
-    { "id": "multipliers", "label": "3. Evidence" },
-    { "id": "coupling", "label": "4. Spillovers" },
-    { "id": "simulator", "label": "5. Simulator" },
-    { "id": "policy", "label": "6. Policy" },
-    { "id": "references", "label": "References" }
+    {
+      "id": "abstract",
+      "label": "Abstract"
+    },
+    {
+      "id": "proposition",
+      "label": "1. Proposition"
+    },
+    {
+      "id": "pillars",
+      "label": "2. Five Pillars"
+    },
+    {
+      "id": "multipliers",
+      "label": "3. Evidence"
+    },
+    {
+      "id": "coupling",
+      "label": "4. Spillovers"
+    },
+    {
+      "id": "simulator",
+      "label": "5. Simulator"
+    },
+    {
+      "id": "policy",
+      "label": "6. Policy"
+    },
+    {
+      "id": "references",
+      "label": "References"
+    }
   ],
   "highlights": [
-    { "value": "1.1–1.5x GDP", "label": "Clean energy spending generates 1.1–1.5x cumulated output multipliers vs. 0.5–0.6x for fossil-fuel spending (IMF)" },
-    { "value": "$4.2T / 4:1 BCR", "label": "Adding 3% upfront resilience to power, water, and transport infrastructure yields $4 per $1 invested (World Bank)" },
-    { "value": "$4.3–$21 WASH", "label": "Water and sanitation returns $4.3 in healthcare savings alone (WHO) and up to $21/dollar with 122M workdays unlocked" },
-    { "value": "2x+ Farm Yields", "label": "Climate-resilient irrigation more than doubles productivity vs. rain-fed farming and could feed 1.4B more people" }
+    {
+      "value": "1.1–1.5x GDP",
+      "label": "Clean energy spending generates 1.1–1.5x cumulated output multipliers vs. 0.5–0.6x for fossil-fuel spending (IMF)"
+    },
+    {
+      "value": "$4.2T / 4:1 BCR",
+      "label": "Adding 3% upfront resilience to power, water, and transport infrastructure yields $4 per $1 invested (World Bank)"
+    },
+    {
+      "value": "$4.3–$21 WASH",
+      "label": "Water and sanitation returns $4.3 in healthcare savings alone (WHO) and up to $21/dollar with 122M workdays unlocked"
+    },
+    {
+      "value": "2x+ Farm Yields",
+      "label": "Climate-resilient irrigation more than doubles productivity vs. rain-fed farming and could feed 1.4B more people"
+    }
   ]
 }

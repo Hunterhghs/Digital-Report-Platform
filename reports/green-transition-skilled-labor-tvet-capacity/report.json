@@ -20,11 +20,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
   "themeColor": "#1e40af",
   "topics": [
-    "Human Capital",
-    "Energy Transition",
-    "Infrastructure",
-    "Emerging Markets",
-    "Institutions & Governance"
+    "Clean Energy & Electrification",
+    "Human Capital & Public Health",
+    "Global Development & Emerging Markets"
   ],
   "keywords": [
     "green-transition skilled labor",
@@ -37,22 +35,63 @@
     "green skills gap",
     "clean energy jobs",
     "H Heuristics",
-    "Hunter Hughes"
+    "Hunter Hughes",
+    "Human Capital",
+    "Energy Transition",
+    "Infrastructure",
+    "Emerging Markets",
+    "Institutions & Governance"
   ],
   "sections": [
-    { "id": "abstract", "label": "Abstract" },
-    { "id": "bottleneck", "label": "1. Bottleneck" },
-    { "id": "trades", "label": "2. Six Trades" },
-    { "id": "tvet", "label": "3. Modular TVET" },
-    { "id": "benchmarks", "label": "4. Benchmarks" },
-    { "id": "model", "label": "5. Simulator" },
-    { "id": "policy", "label": "6. Blueprint" },
-    { "id": "references", "label": "References" }
+    {
+      "id": "abstract",
+      "label": "Abstract"
+    },
+    {
+      "id": "bottleneck",
+      "label": "1. Bottleneck"
+    },
+    {
+      "id": "trades",
+      "label": "2. Six Trades"
+    },
+    {
+      "id": "tvet",
+      "label": "3. Modular TVET"
+    },
+    {
+      "id": "benchmarks",
+      "label": "4. Benchmarks"
+    },
+    {
+      "id": "model",
+      "label": "5. Simulator"
+    },
+    {
+      "id": "policy",
+      "label": "6. Blueprint"
+    },
+    {
+      "id": "references",
+      "label": "References"
+    }
   ],
   "highlights": [
-    { "value": "2× Demand Gap", "label": "Green hiring grew +25% YoY in 2026 vs. just +13% growth in green talent supply (LinkedIn 2026)" },
-    { "value": "62% vs. 15%", "label": "62% of workers want more green work, yet only 15% receive employer-sponsored training (LinkedIn 2026)" },
-    { "value": "6 Core Trades", "label": "Electricians, line workers, solar installers, HVAC techs, welders & pipefitters top global energy shortages (IEA)" },
-    { "value": "16.6M+ Jobs", "label": "Global renewable energy employment hit at least 16.6M alongside a record 582 GW added (IRENA–ILO 2026)" }
+    {
+      "value": "2× Demand Gap",
+      "label": "Green hiring grew +25% YoY in 2026 vs. just +13% growth in green talent supply (LinkedIn 2026)"
+    },
+    {
+      "value": "62% vs. 15%",
+      "label": "62% of workers want more green work, yet only 15% receive employer-sponsored training (LinkedIn 2026)"
+    },
+    {
+      "value": "6 Core Trades",
+      "label": "Electricians, line workers, solar installers, HVAC techs, welders & pipefitters top global energy shortages (IEA)"
+    },
+    {
+      "value": "16.6M+ Jobs",
+      "label": "Global renewable energy employment hit at least 16.6M alongside a record 582 GW added (IRENA–ILO 2026)"
+    }
   ]
 }

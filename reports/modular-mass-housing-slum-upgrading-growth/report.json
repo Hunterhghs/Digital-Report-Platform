@@ -20,11 +20,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
   "themeColor": "#9a3412",
   "topics": [
-    "Infrastructure",
-    "Emerging Markets",
-    "Climate Adaptation",
-    "Development Finance",
-    "Institutions & Governance"
+    "Climate & Environmental Economics",
+    "Development Finance & Capital",
+    "Global Development & Emerging Markets"
   ],
   "keywords": [
     "modular mass housing",
@@ -37,22 +35,63 @@
     "low-carbon construction",
     "urban resilience",
     "H Heuristics",
-    "Hunter Hughes"
+    "Hunter Hughes",
+    "Infrastructure",
+    "Emerging Markets",
+    "Climate Adaptation",
+    "Development Finance",
+    "Institutions & Governance"
   ],
   "sections": [
-    { "id": "abstract", "label": "Abstract" },
-    { "id": "deficit", "label": "1. Deficit" },
-    { "id": "engines", "label": "2. Three Engines" },
-    { "id": "channels", "label": "3. Growth Matrix" },
-    { "id": "benchmarks", "label": "4. Benchmarks" },
-    { "id": "model", "label": "5. Simulator" },
-    { "id": "policy", "label": "6. Blueprint" },
-    { "id": "references", "label": "References" }
+    {
+      "id": "abstract",
+      "label": "Abstract"
+    },
+    {
+      "id": "deficit",
+      "label": "1. Deficit"
+    },
+    {
+      "id": "engines",
+      "label": "2. Three Engines"
+    },
+    {
+      "id": "channels",
+      "label": "3. Growth Matrix"
+    },
+    {
+      "id": "benchmarks",
+      "label": "4. Benchmarks"
+    },
+    {
+      "id": "model",
+      "label": "5. Simulator"
+    },
+    {
+      "id": "policy",
+      "label": "6. Blueprint"
+    },
+    {
+      "id": "references",
+      "label": "References"
+    }
   ],
   "highlights": [
-    { "value": "1.16 Billion", "label": "Population living in informal settlements rose from 895M in 2000 to 1.16B in 2024 (UN-Habitat 2026)" },
-    { "value": "Up to +10.5%", "label": "National-scale informal settlement upgrading can lift GDP/capita by up to 10.5% and schooling by 28% (Habitat/IIED)" },
-    { "value": "50% Faster", "label": "Industrialized modular construction accelerates delivery timelines up to 50% and cuts material waste (McKinsey 2025)" },
-    { "value": "2%–4% GDP Drag", "label": "Inadequate urban sanitation alone drains >2% of GDP in Africa/East Asia and ~4% in South Asia (World Bank 2025)" }
+    {
+      "value": "1.16 Billion",
+      "label": "Population living in informal settlements rose from 895M in 2000 to 1.16B in 2024 (UN-Habitat 2026)"
+    },
+    {
+      "value": "Up to +10.5%",
+      "label": "National-scale informal settlement upgrading can lift GDP/capita by up to 10.5% and schooling by 28% (Habitat/IIED)"
+    },
+    {
+      "value": "50% Faster",
+      "label": "Industrialized modular construction accelerates delivery timelines up to 50% and cuts material waste (McKinsey 2025)"
+    },
+    {
+      "value": "2%–4% GDP Drag",
+      "label": "Inadequate urban sanitation alone drains >2% of GDP in Africa/East Asia and ~4% in South Asia (World Bank 2025)"
+    }
   ]
 }

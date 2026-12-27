@@ -20,11 +20,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
   "themeColor": "#1d4ed8",
   "topics": [
-    "Adaptation Economics",
-    "Adaptive Capacity",
-    "Resilience Finance",
-    "Institutional Economics",
-    "Development Economics"
+    "Climate & Environmental Economics",
+    "Systemic Risk & Resilience",
+    "Global Development & Emerging Markets"
   ],
   "keywords": [
     "Adaptation Economics",
@@ -36,22 +34,62 @@
     "HH-2026-124",
     "Triple Resilience Dividend",
     "adaptive efficiency",
-    "risk-layering finance"
+    "risk-layering finance",
+    "Adaptive Capacity",
+    "Resilience Finance",
+    "Institutional Economics",
+    "Development Economics"
   ],
   "sections": [
-    { "id": "abstract", "label": "Abstract" },
-    { "id": "establishment", "label": "1. Establishment" },
-    { "id": "axioms", "label": "2. Five Axioms" },
-    { "id": "npva", "label": "3. NPVA & Risk Stack" },
-    { "id": "aci", "label": "4. ACI Architecture" },
-    { "id": "model", "label": "5. NPVA Simulator" },
-    { "id": "governance", "label": "6. Policy & Governance" },
-    { "id": "references", "label": "References" }
+    {
+      "id": "abstract",
+      "label": "Abstract"
+    },
+    {
+      "id": "establishment",
+      "label": "1. Establishment"
+    },
+    {
+      "id": "axioms",
+      "label": "2. Five Axioms"
+    },
+    {
+      "id": "npva",
+      "label": "3. NPVA & Risk Stack"
+    },
+    {
+      "id": "aci",
+      "label": "4. ACI Architecture"
+    },
+    {
+      "id": "model",
+      "label": "5. NPVA Simulator"
+    },
+    {
+      "id": "governance",
+      "label": "6. Policy & Governance"
+    },
+    {
+      "id": "references",
+      "label": "References"
+    }
   ],
   "highlights": [
-    { "value": "3%–10% CapEx", "label": "Incremental upfront resilience outlays typically represent 3%–10% of initial project CapEx and achieve macro-fiscal break-even in 7–10 years" },
-    { "value": "2:1 to 10:1+ BCR", "label": "Preemptive adaptation generates 2:1 to over 10:1 lifecycle benefit-cost ratios across the Triple Resilience Dividend (avoided loss, risk, productivity)" },
-    { "value": "5-Pillar ACI", "label": "H Heuristics Adaptive Capacity Index weights Infrastructure (25%), Fiscal (20%), Tech (20%), Institutional (20%), and Human Capital (15%)" },
-    { "value": "5 Core Axioms", "label": "Formalizes Non-Stationarity, Asymmetric Adjustment Costs, Hysteresis Scarring, Hard/Soft Complementarity, and Flexibility Option Value" }
+    {
+      "value": "3%–10% CapEx",
+      "label": "Incremental upfront resilience outlays typically represent 3%–10% of initial project CapEx and achieve macro-fiscal break-even in 7–10 years"
+    },
+    {
+      "value": "2:1 to 10:1+ BCR",
+      "label": "Preemptive adaptation generates 2:1 to over 10:1 lifecycle benefit-cost ratios across the Triple Resilience Dividend (avoided loss, risk, productivity)"
+    },
+    {
+      "value": "5-Pillar ACI",
+      "label": "H Heuristics Adaptive Capacity Index weights Infrastructure (25%), Fiscal (20%), Tech (20%), Institutional (20%), and Human Capital (15%)"
+    },
+    {
+      "value": "5 Core Axioms",
+      "label": "Formalizes Non-Stationarity, Asymmetric Adjustment Costs, Hysteresis Scarring, Hard/Soft Complementarity, and Flexibility Option Value"
+    }
   ]
 }

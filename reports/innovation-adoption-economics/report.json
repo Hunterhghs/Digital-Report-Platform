@@ -20,11 +20,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
   "themeColor": "#9a3412",
   "topics": [
-    "Innovation Adoption Economics",
-    "Innovation & Technology",
-    "Microeconomics of Development",
-    "Productivity Convergence",
-    "Firm Capabilities"
+    "Technology & AI Economics",
+    "Clean Economic Convergence",
+    "Development Finance & Capital"
   ],
   "keywords": [
     "Innovation Adoption Economics",
@@ -36,22 +34,62 @@
     "credit constraints",
     "firm-level technology adoption",
     "Hunter Hughes",
-    "H Heuristics"
+    "H Heuristics",
+    "Innovation & Technology",
+    "Microeconomics of Development",
+    "Productivity Convergence",
+    "Firm Capabilities"
   ],
   "sections": [
-    { "id": "abstract", "label": "Abstract" },
-    { "id": "definition", "label": "1. Core Thesis" },
-    { "id": "determinants", "label": "2. Determinants" },
-    { "id": "curve", "label": "3. Adopter Curve" },
-    { "id": "micro", "label": "4. Micro Evidence" },
-    { "id": "simulator", "label": "5. Simulator" },
-    { "id": "architecture", "label": "6. H Heuristics Fit" },
-    { "id": "references", "label": "References" }
+    {
+      "id": "abstract",
+      "label": "Abstract"
+    },
+    {
+      "id": "definition",
+      "label": "1. Core Thesis"
+    },
+    {
+      "id": "determinants",
+      "label": "2. Determinants"
+    },
+    {
+      "id": "curve",
+      "label": "3. Adopter Curve"
+    },
+    {
+      "id": "micro",
+      "label": "4. Micro Evidence"
+    },
+    {
+      "id": "simulator",
+      "label": "5. Simulator"
+    },
+    {
+      "id": "architecture",
+      "label": "6. H Heuristics Fit"
+    },
+    {
+      "id": "references",
+      "label": "References"
+    }
   ],
   "highlights": [
-    { "value": "8 Determinants", "label": "Affordability, accessibility, institutional capacity, infrastructure, knowledge, readiness, incentives, and expected returns" },
-    { "value": "5 Adopter Groups", "label": "Innovators (2.5%), Early Adopters (13.5%), Early Majority (34%), Late Majority (34%), and Laggards (16%)" },
-    { "value": "Origin · Slope · K", "label": "Griliches (1957) decomposed adoption into supply origin (10% mark), acceptance slope, and equilibrium ceiling K" },
-    { "value": "Net Returns", "label": "Suri (2011) & Foster–Rosenzweig (2010) show heterogeneous net returns, credit, and supply distance govern real-world uptake" }
+    {
+      "value": "8 Determinants",
+      "label": "Affordability, accessibility, institutional capacity, infrastructure, knowledge, readiness, incentives, and expected returns"
+    },
+    {
+      "value": "5 Adopter Groups",
+      "label": "Innovators (2.5%), Early Adopters (13.5%), Early Majority (34%), Late Majority (34%), and Laggards (16%)"
+    },
+    {
+      "value": "Origin · Slope · K",
+      "label": "Griliches (1957) decomposed adoption into supply origin (10% mark), acceptance slope, and equilibrium ceiling K"
+    },
+    {
+      "value": "Net Returns",
+      "label": "Suri (2011) & Foster–Rosenzweig (2010) show heterogeneous net returns, credit, and supply distance govern real-world uptake"
+    }
   ]
 }

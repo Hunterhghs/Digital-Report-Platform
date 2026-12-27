@@ -20,11 +20,8 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
   "themeColor": "#0e7490",
   "topics": [
-    "Cooling Access Economics",
-    "Thermal Equity",
-    "Passive Cooling",
-    "Cooling-as-a-Service",
-    "Cold Chains"
+    "Climate & Environmental Economics",
+    "Human Capital & Public Health"
   ],
   "keywords": [
     "Cooling Access Economics",
@@ -37,22 +34,61 @@
     "WBGT labor capacity",
     "First-Cost Trap",
     "Hunter Hughes",
-    "H Heuristics"
+    "H Heuristics",
+    "Thermal Equity",
+    "Passive Cooling",
+    "Cold Chains"
   ],
   "sections": [
-    { "id": "abstract", "label": "Abstract" },
-    { "id": "dual-challenge", "label": "1. Dual Challenge" },
-    { "id": "constructs", "label": "2. Core Constructs" },
-    { "id": "wbgt", "label": "3. WBGT & Health" },
-    { "id": "stack", "label": "4. Four-Layer Stack" },
-    { "id": "simulator", "label": "5. TCO Simulator" },
-    { "id": "policy", "label": "6. Policy & Agenda" },
-    { "id": "references", "label": "References" }
+    {
+      "id": "abstract",
+      "label": "Abstract"
+    },
+    {
+      "id": "dual-challenge",
+      "label": "1. Dual Challenge"
+    },
+    {
+      "id": "constructs",
+      "label": "2. Core Constructs"
+    },
+    {
+      "id": "wbgt",
+      "label": "3. WBGT & Health"
+    },
+    {
+      "id": "stack",
+      "label": "4. Four-Layer Stack"
+    },
+    {
+      "id": "simulator",
+      "label": "5. TCO Simulator"
+    },
+    {
+      "id": "policy",
+      "label": "6. Policy & Agenda"
+    },
+    {
+      "id": "references",
+      "label": "References"
+    }
   ],
   "highlights": [
-    { "value": "1.05B / $2.4T", "label": "1.05B people at high cooling risk by 2030 (SEforALL) and $2.4T/yr in projected heat-stress GDP loss (ILO)" },
-    { "value": "$2,520 → $1,450", "label": "Best-available inverters cut 10-year room-AC TCO by 42%; passive design cuts AC loads 50%–70%" },
-    { "value": "$17T / $8.0T", "label": "Sustainable cooling path saves $17T (2025–2050, UNEP) while unlocking an $8.0T EMDE market (IFC)" },
-    { "value": "38.6% Deaths", "label": "Accounts for 38.6% of prevented deaths and 33.4% of DALYs preserved in H Heuristics’ century impact model" }
+    {
+      "value": "1.05B / $2.4T",
+      "label": "1.05B people at high cooling risk by 2030 (SEforALL) and $2.4T/yr in projected heat-stress GDP loss (ILO)"
+    },
+    {
+      "value": "$2,520 → $1,450",
+      "label": "Best-available inverters cut 10-year room-AC TCO by 42%; passive design cuts AC loads 50%–70%"
+    },
+    {
+      "value": "$17T / $8.0T",
+      "label": "Sustainable cooling path saves $17T (2025–2050, UNEP) while unlocking an $8.0T EMDE market (IFC)"
+    },
+    {
+      "value": "38.6% Deaths",
+      "label": "Accounts for 38.6% of prevented deaths and 33.4% of DALYs preserved in H Heuristics’ century impact model"
+    }
   ]
 }

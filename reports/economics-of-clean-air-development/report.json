@@ -20,11 +20,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
   "themeColor": "#0369a1",
   "topics": [
-    "Clean Air Development",
-    "Productive Infrastructure",
-    "PM2.5 & Human Capital",
-    "Air Quality Finance",
-    "Ozone & Agricultural Yields"
+    "Climate & Environmental Economics",
+    "Water, Food & Agriculture",
+    "Human Capital & Public Health"
   ],
   "keywords": [
     "Economics of Clean Air Development",
@@ -36,22 +34,63 @@
     "super pollutants",
     "productive economic infrastructure",
     "Hunter Hughes",
-    "H Heuristics"
+    "H Heuristics",
+    "Clean Air Development",
+    "Productive Infrastructure",
+    "PM2.5 & Human Capital",
+    "Air Quality Finance",
+    "Ozone & Agricultural Yields"
   ],
   "sections": [
-    { "id": "abstract", "label": "Abstract" },
-    { "id": "proposition", "label": "1. Proposition" },
-    { "id": "channels", "label": "2. Five Channels" },
-    { "id": "funding", "label": "3. Finance Gap" },
-    { "id": "dividends", "label": "4. 2040 Dividends" },
-    { "id": "simulator", "label": "5. Simulator" },
-    { "id": "pathways", "label": "6. Pathways" },
-    { "id": "references", "label": "References" }
+    {
+      "id": "abstract",
+      "label": "Abstract"
+    },
+    {
+      "id": "proposition",
+      "label": "1. Proposition"
+    },
+    {
+      "id": "channels",
+      "label": "2. Five Channels"
+    },
+    {
+      "id": "funding",
+      "label": "3. Finance Gap"
+    },
+    {
+      "id": "dividends",
+      "label": "4. 2040 Dividends"
+    },
+    {
+      "id": "simulator",
+      "label": "5. Simulator"
+    },
+    {
+      "id": "pathways",
+      "label": "6. Pathways"
+    },
+    {
+      "id": "references",
+      "label": "References"
+    }
   ],
   "highlights": [
-    { "value": "~5% Global GDP", "label": "Outdoor air pollution kills 5.7M people/yr and costs nearly 5% of global GDP, cutting children’s IQ by 0.27 pts per µg/m³ PM2.5 (World Bank)" },
-    { "value": "$1.9T–$2.4T", "label": "Integrated clean-air policies cut severe PM2.5 exposure (>35 µg/m³) from 2.3B to 0.9B by 2040, delivering $1.9T–$2.4T in benefits (World Bank)" },
-    { "value": "<1% Dev Finance", "label": "Just 0.9% ($4.7B in 2024) of international development finance explicitly targets outdoor air quality, and 89% comes as loans (CAF 2026)" },
-    { "value": "2 Yrs Lifespan", "label": "Particulate pollution cuts ~2 years off global life expectancy; China’s clean-air war since 2014 added 1.8 years to residents’ lives (EPIC AQLI)" }
+    {
+      "value": "~5% Global GDP",
+      "label": "Outdoor air pollution kills 5.7M people/yr and costs nearly 5% of global GDP, cutting children’s IQ by 0.27 pts per µg/m³ PM2.5 (World Bank)"
+    },
+    {
+      "value": "$1.9T–$2.4T",
+      "label": "Integrated clean-air policies cut severe PM2.5 exposure (>35 µg/m³) from 2.3B to 0.9B by 2040, delivering $1.9T–$2.4T in benefits (World Bank)"
+    },
+    {
+      "value": "<1% Dev Finance",
+      "label": "Just 0.9% ($4.7B in 2024) of international development finance explicitly targets outdoor air quality, and 89% comes as loans (CAF 2026)"
+    },
+    {
+      "value": "2 Yrs Lifespan",
+      "label": "Particulate pollution cuts ~2 years off global life expectancy; China’s clean-air war since 2014 added 1.8 years to residents’ lives (EPIC AQLI)"
+    }
   ]
 }

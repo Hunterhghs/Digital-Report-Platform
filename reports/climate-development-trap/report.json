@@ -21,10 +21,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Piazzolla:wght@600;800&family=Ysabeau+Office:wght@400;500;600&family=Jura:wght@500;600;700&display=swap",
   "themeColor": "#1d1720",
   "topics": [
-    "Climate Adaptation",
-    "Systemic Risk",
-    "Emerging Markets",
-    "Inequality"
+    "Climate & Environmental Economics",
+    "Systemic Risk & Resilience",
+    "Global Development & Emerging Markets"
   ],
   "keywords": [
     "climate–development trap",
@@ -39,26 +38,78 @@
     "early warning",
     "disaster risk finance",
     "adaptation finance",
-    "dashboard"
+    "dashboard",
+    "Climate Adaptation",
+    "Systemic Risk",
+    "Emerging Markets",
+    "Inequality"
   ],
   "sections": [
-    { "id": "overview", "label": "Overview" },
-    { "id": "trap", "label": "1. The Trap" },
-    { "id": "shock", "label": "2. Measuring the Scar" },
-    { "id": "what", "label": "3. What Scars and What Does Not" },
-    { "id": "exposure", "label": "4. More Shocks, Poorer Countries" },
-    { "id": "recovery", "label": "5. The Recovery and Visibility Gaps" },
-    { "id": "buffers", "label": "6. The Missing Buffers" },
-    { "id": "atlas", "label": "7. The Atlas" },
-    { "id": "simulator", "label": "8. Trap Simulator" },
-    { "id": "response", "label": "9. Breaking the Trap" },
-    { "id": "method", "label": "10. Method" },
-    { "id": "references", "label": "Sources" }
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "trap",
+      "label": "1. The Trap"
+    },
+    {
+      "id": "shock",
+      "label": "2. Measuring the Scar"
+    },
+    {
+      "id": "what",
+      "label": "3. What Scars and What Does Not"
+    },
+    {
+      "id": "exposure",
+      "label": "4. More Shocks, Poorer Countries"
+    },
+    {
+      "id": "recovery",
+      "label": "5. The Recovery and Visibility Gaps"
+    },
+    {
+      "id": "buffers",
+      "label": "6. The Missing Buffers"
+    },
+    {
+      "id": "atlas",
+      "label": "7. The Atlas"
+    },
+    {
+      "id": "simulator",
+      "label": "8. Trap Simulator"
+    },
+    {
+      "id": "response",
+      "label": "9. Breaking the Trap"
+    },
+    {
+      "id": "method",
+      "label": "10. Method"
+    },
+    {
+      "id": "references",
+      "label": "Sources"
+    }
   ],
   "highlights": [
-    { "value": "−3.7%", "label": "GDP per person eight years after a severe climate shock in lower-income countries" },
-    { "value": "22%", "label": "Low-income climate shocks with any recorded economic damage" },
-    { "value": "26 per 100", "label": "Climate shocks per 100 low-income country-years in the 2020s" },
-    { "value": "18× → 25×", "label": "Rich-to-poor median income gap, 1990 to 2024" }
+    {
+      "value": "−3.7%",
+      "label": "GDP per person eight years after a severe climate shock in lower-income countries"
+    },
+    {
+      "value": "22%",
+      "label": "Low-income climate shocks with any recorded economic damage"
+    },
+    {
+      "value": "26 per 100",
+      "label": "Climate shocks per 100 low-income country-years in the 2020s"
+    },
+    {
+      "value": "18× → 25×",
+      "label": "Rich-to-poor median income gap, 1990 to 2024"
+    }
   ]
 }

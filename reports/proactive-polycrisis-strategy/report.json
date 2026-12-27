@@ -21,10 +21,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Jost:wght@300;400;500;600;700&family=Courier+Prime:wght@400;700&display=swap",
   "themeColor": "#7a1f2b",
   "topics": [
-    "Systemic Risk",
-    "Institutions & Governance",
-    "Development Finance",
-    "Energy Transition"
+    "Systemic Risk & Resilience",
+    "Clean Energy & Electrification",
+    "Institutions, Governance & Policy"
   ],
   "keywords": [
     "polycrisis",
@@ -40,23 +39,66 @@
     "clean energy transition",
     "development strategy",
     "absorptive capacity",
-    "pledge and review"
+    "pledge and review",
+    "Systemic Risk",
+    "Institutions & Governance",
+    "Development Finance",
+    "Energy Transition"
   ],
   "sections": [
-    { "id": "executive-summary", "label": "Executive Summary" },
-    { "id": "same-list", "label": "1. The Same List, Every Time" },
-    { "id": "geometries", "label": "2. Four Goods, Four Geometries" },
-    { "id": "mitigation", "label": "3. The Coordination Problem" },
-    { "id": "adaptation", "label": "4. The Category Error" },
-    { "id": "capability", "label": "5. The Un-importable Good" },
-    { "id": "interactions", "label": "6. Output and Input" },
-    { "id": "strategy", "label": "7. What Proactive Requires" },
-    { "id": "references", "label": "References" }
+    {
+      "id": "executive-summary",
+      "label": "Executive Summary"
+    },
+    {
+      "id": "same-list",
+      "label": "1. The Same List, Every Time"
+    },
+    {
+      "id": "geometries",
+      "label": "2. Four Goods, Four Geometries"
+    },
+    {
+      "id": "mitigation",
+      "label": "3. The Coordination Problem"
+    },
+    {
+      "id": "adaptation",
+      "label": "4. The Category Error"
+    },
+    {
+      "id": "capability",
+      "label": "5. The Un-importable Good"
+    },
+    {
+      "id": "interactions",
+      "label": "6. Output and Input"
+    },
+    {
+      "id": "strategy",
+      "label": "7. What Proactive Requires"
+    },
+    {
+      "id": "references",
+      "label": "References"
+    }
   ],
   "highlights": [
-    { "value": "15×", "label": "Spread in carbon prices for a chemically identical externality" },
-    { "value": "70×", "label": "Fossil subsidies against all carbon-pricing revenue combined" },
-    { "value": "$2.2tn vs $26bn", "label": "Clean-energy investment against adaptation finance — one sells a product" },
-    { "value": "87% → 62%", "label": "Countries that can declare, against those that can operate" }
+    {
+      "value": "15×",
+      "label": "Spread in carbon prices for a chemically identical externality"
+    },
+    {
+      "value": "70×",
+      "label": "Fossil subsidies against all carbon-pricing revenue combined"
+    },
+    {
+      "value": "$2.2tn vs $26bn",
+      "label": "Clean-energy investment against adaptation finance — one sells a product"
+    },
+    {
+      "value": "87% → 62%",
+      "label": "Countries that can declare, against those that can operate"
+    }
   ]
 }

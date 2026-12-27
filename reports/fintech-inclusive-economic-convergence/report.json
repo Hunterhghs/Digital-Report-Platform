@@ -20,11 +20,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
   "themeColor": "#1d4ed8",
   "topics": [
-    "Financial Technology (FinTech)",
-    "Inclusive Economic Convergence",
-    "Fast Payment Systems (UPI & Pix)",
-    "Mobile Money & Global Findex",
-    "Remittance Cost Compression"
+    "Clean Economic Convergence",
+    "Digital Finance & FinTech",
+    "Global Development & Emerging Markets"
   ],
   "keywords": [
     "Financial Technology",
@@ -36,22 +34,62 @@
     "fast payment systems",
     "remittance costs",
     "Hunter Hughes",
-    "H Heuristics"
+    "H Heuristics",
+    "Financial Technology (FinTech)",
+    "Fast Payment Systems (UPI & Pix)",
+    "Mobile Money & Global Findex",
+    "Remittance Cost Compression"
   ],
   "sections": [
-    { "id": "abstract", "label": "Abstract" },
-    { "id": "objective", "label": "1. Objective" },
-    { "id": "channels", "label": "2. Five Channels" },
-    { "id": "costs", "label": "3. Cost Compression" },
-    { "id": "rails", "label": "4. UPI, Pix & Mobile" },
-    { "id": "simulator", "label": "5. Simulator" },
-    { "id": "policy", "label": "6. Policy" },
-    { "id": "references", "label": "References" }
+    {
+      "id": "abstract",
+      "label": "Abstract"
+    },
+    {
+      "id": "objective",
+      "label": "1. Objective"
+    },
+    {
+      "id": "channels",
+      "label": "2. Five Channels"
+    },
+    {
+      "id": "costs",
+      "label": "3. Cost Compression"
+    },
+    {
+      "id": "rails",
+      "label": "4. UPI, Pix & Mobile"
+    },
+    {
+      "id": "simulator",
+      "label": "5. Simulator"
+    },
+    {
+      "id": "policy",
+      "label": "6. Policy"
+    },
+    {
+      "id": "references",
+      "label": "References"
+    }
   ],
   "highlights": [
-    { "value": "79% / 40% Saving", "label": "Global adult account ownership hit 79% (75% in LMICs) and developing formal savings surged +16 pp to 40%, though 1.3B remain unbanked (Findex 2025)" },
-    { "value": "$2T+ Mobile Money", "label": "Mobile money surpassed $2T in 2025 across 2.3B accounts (Sub-Saharan Africa $1.4T; merchant payments $155B) (GSMA 2026)" },
-    { "value": "23.2B / 7B Monthly", "label": "India’s UPI processed 23.2B transactions and Brazil’s Pix surpassed 7B monthly transactions in May 2026 (NPCI / BCB / World Bank)" },
-    { "value": "3.54% vs. 14.99%", "label": "Digital-only MTOs cut cross-border remittance costs to 3.54% vs. 14.99% at banks and 6.36% globally (World Bank RPW)" }
+    {
+      "value": "79% / 40% Saving",
+      "label": "Global adult account ownership hit 79% (75% in LMICs) and developing formal savings surged +16 pp to 40%, though 1.3B remain unbanked (Findex 2025)"
+    },
+    {
+      "value": "$2T+ Mobile Money",
+      "label": "Mobile money surpassed $2T in 2025 across 2.3B accounts (Sub-Saharan Africa $1.4T; merchant payments $155B) (GSMA 2026)"
+    },
+    {
+      "value": "23.2B / 7B Monthly",
+      "label": "India’s UPI processed 23.2B transactions and Brazil’s Pix surpassed 7B monthly transactions in May 2026 (NPCI / BCB / World Bank)"
+    },
+    {
+      "value": "3.54% vs. 14.99%",
+      "label": "Digital-only MTOs cut cross-border remittance costs to 3.54% vs. 14.99% at banks and 6.36% globally (World Bank RPW)"
+    }
   ]
 }

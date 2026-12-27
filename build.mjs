@@ -20,6 +20,7 @@ import { fileURLToPath } from 'node:url';
 
 import site, { isProduction } from './site.config.mjs';
 import { esc, escAttr } from './lib/inline.mjs';
+import { normalizeTopics } from './lib/topics.mjs';
 import {
   setAssets,
   head,
@@ -82,6 +83,7 @@ function loadReports() {
       record.dir = base;
       record.hasCustomPage = hasCustomPage;
       record.body = read(hasCustomPage ? pagePath : bodyPath);
+      record.topics = normalizeTopics(record);
 
       // Optional per-report assets, detected rather than declared, so dropping
       // the file in is all it takes to give a report its own look or card.

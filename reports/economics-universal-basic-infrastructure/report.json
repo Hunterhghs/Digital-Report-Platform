@@ -20,11 +20,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
   "themeColor": "#9a3412",
   "topics": [
-    "Universal Basic Infrastructure",
-    "Public Capital",
-    "Development Economics",
-    "Infrastructure Finance",
-    "Sustainable Convergence"
+    "Urbanization & Physical Infrastructure",
+    "Development Finance & Capital",
+    "Global Development & Emerging Markets"
   ],
   "keywords": [
     "Universal Basic Infrastructure",
@@ -36,22 +34,62 @@
     "benefit-cost ratio",
     "rural electrification",
     "water and sanitation economics",
-    "broadband connectivity"
+    "broadband connectivity",
+    "Public Capital",
+    "Development Economics",
+    "Infrastructure Finance",
+    "Sustainable Convergence"
   ],
   "sections": [
-    { "id": "abstract", "label": "Abstract" },
-    { "id": "thesis", "label": "1. Productive Capital" },
-    { "id": "baseline", "label": "2. 2024–25 Deficits" },
-    { "id": "pillars", "label": "3. Four Pillars & Synergies" },
-    { "id": "bcrs", "label": "4. Verified BCRs" },
-    { "id": "model", "label": "5. 2050 Ledger Simulator" },
-    { "id": "delivery", "label": "6. Financing & Guardrails" },
-    { "id": "references", "label": "References" }
+    {
+      "id": "abstract",
+      "label": "Abstract"
+    },
+    {
+      "id": "thesis",
+      "label": "1. Productive Capital"
+    },
+    {
+      "id": "baseline",
+      "label": "2. 2024–25 Deficits"
+    },
+    {
+      "id": "pillars",
+      "label": "3. Four Pillars & Synergies"
+    },
+    {
+      "id": "bcrs",
+      "label": "4. Verified BCRs"
+    },
+    {
+      "id": "model",
+      "label": "5. 2050 Ledger Simulator"
+    },
+    {
+      "id": "delivery",
+      "label": "6. Financing & Guardrails"
+    },
+    {
+      "id": "references",
+      "label": "References"
+    }
   ],
   "highlights": [
-    { "value": "$14.5T → $95T", "label": "Closing the 2026–2050 global UBI gap requires $14.5T–$18.0T CapEx (central $16.2T) and unlocks $68T–$95T in economic capacity (4.7x–5.3x)" },
-    { "value": "6.5x–9.4x BCR", "label": "Co-locating electricity, water, transport, and broadband triggers a 35%–55% super-additive complementarity premium over standalone pillars" },
-    { "value": "14 WDI Series", "label": "Reproducible 0–100 UBI Composite Score built from 7,317 World Bank observations across 24 developing and benchmark economies" },
-    { "value": "55.1% Power", "label": "Sub-Saharan Africa averages 55.1% electricity (35.7% rural), 32.4% safely managed water, 37.1% sanitation, and 1.12 fixed broadband/100" }
+    {
+      "value": "$14.5T → $95T",
+      "label": "Closing the 2026–2050 global UBI gap requires $14.5T–$18.0T CapEx (central $16.2T) and unlocks $68T–$95T in economic capacity (4.7x–5.3x)"
+    },
+    {
+      "value": "6.5x–9.4x BCR",
+      "label": "Co-locating electricity, water, transport, and broadband triggers a 35%–55% super-additive complementarity premium over standalone pillars"
+    },
+    {
+      "value": "14 WDI Series",
+      "label": "Reproducible 0–100 UBI Composite Score built from 7,317 World Bank observations across 24 developing and benchmark economies"
+    },
+    {
+      "value": "55.1% Power",
+      "label": "Sub-Saharan Africa averages 55.1% electricity (35.7% rural), 32.4% safely managed water, 37.1% sanitation, and 1.12 fixed broadband/100"
+    }
   ]
 }

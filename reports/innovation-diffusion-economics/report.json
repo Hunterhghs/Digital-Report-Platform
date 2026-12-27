@@ -20,11 +20,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
   "themeColor": "#2563eb",
   "topics": [
-    "Technology",
-    "Emerging Markets",
-    "Infrastructure",
-    "Institutions & Governance",
-    "Energy Transition"
+    "Global Development & Emerging Markets",
+    "Institutions, Governance & Policy",
+    "Clean Economic Convergence"
   ],
   "keywords": [
     "innovation diffusion economics",
@@ -36,21 +34,59 @@
     "productivity",
     "leapfrog infrastructure",
     "H Heuristics",
-    "Hunter Hughes"
+    "Hunter Hughes",
+    "Technology",
+    "Emerging Markets",
+    "Infrastructure",
+    "Institutions & Governance",
+    "Energy Transition"
   ],
   "sections": [
-    { "id": "overview", "label": "Overview" },
-    { "id": "mechanisms", "label": "1. Mechanisms" },
-    { "id": "constraints", "label": "2. Constraints" },
-    { "id": "simulator", "label": "3. Value Engine" },
-    { "id": "outcomes", "label": "4. Outcomes" },
-    { "id": "agenda", "label": "5. Policy Agenda" },
-    { "id": "references", "label": "References" }
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "mechanisms",
+      "label": "1. Mechanisms"
+    },
+    {
+      "id": "constraints",
+      "label": "2. Constraints"
+    },
+    {
+      "id": "simulator",
+      "label": "3. Value Engine"
+    },
+    {
+      "id": "outcomes",
+      "label": "4. Outcomes"
+    },
+    {
+      "id": "agenda",
+      "label": "5. Policy Agenda"
+    },
+    {
+      "id": "references",
+      "label": "References"
+    }
   ],
   "highlights": [
-    { "value": "~25%–50%", "label": "Share of cross-country per-capita income differences explained by technology adoption lags and intensity (Comin & Hobijn / Comin & Mestieri)" },
-    { "value": "89%", "label": "Decline in utility-scale solar PV levelized cost (2010–2023) driven by Wright's Law manufacturing learning curves (IRENA)" },
-    { "value": "4× faster", "label": "Typical adoption compression of modular leapfrog technologies (mobile, PAYGO solar) versus legacy grid-heavy systems" },
-    { "value": "6 Constraints", "label": "Core economic frictions—finance, infrastructure, institutions, education, incentives, and access—governing realized value" }
+    {
+      "value": "~25%–50%",
+      "label": "Share of cross-country per-capita income differences explained by technology adoption lags and intensity (Comin & Hobijn / Comin & Mestieri)"
+    },
+    {
+      "value": "89%",
+      "label": "Decline in utility-scale solar PV levelized cost (2010–2023) driven by Wright's Law manufacturing learning curves (IRENA)"
+    },
+    {
+      "value": "4× faster",
+      "label": "Typical adoption compression of modular leapfrog technologies (mobile, PAYGO solar) versus legacy grid-heavy systems"
+    },
+    {
+      "value": "6 Constraints",
+      "label": "Core economic frictions—finance, infrastructure, institutions, education, incentives, and access—governing realized value"
+    }
   ]
 }

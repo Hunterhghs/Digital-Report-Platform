@@ -21,10 +21,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;800&family=Encode+Sans:wght@400;500;600&family=Ubuntu+Mono:wght@400;700&display=swap",
   "themeColor": "#b53048",
   "topics": [
-    "Public Health",
-    "Inequality",
-    "Urbanisation",
-    "Energy Access"
+    "Clean Energy & Electrification",
+    "Human Capital & Public Health",
+    "Climate & Environmental Economics"
   ],
   "keywords": [
     "air pollution",
@@ -39,23 +38,65 @@
     "concentration curve",
     "SatPM",
     "WHO air quality guideline",
-    "dashboard"
+    "dashboard",
+    "Public Health",
+    "Inequality",
+    "Urbanisation"
   ],
   "sections": [
-    { "id": "overview", "label": "Overview" },
-    { "id": "map", "label": "1. The Map" },
-    { "id": "gradient", "label": "2. The Income Gradient" },
-    { "id": "drivers", "label": "3. Four Drivers" },
-    { "id": "explorer", "label": "4. Driver Explorer" },
-    { "id": "divergence", "label": "5. Divergence" },
-    { "id": "pathways", "label": "6. Pathways" },
-    { "id": "method", "label": "7. Method" },
-    { "id": "references", "label": "Sources" }
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "map",
+      "label": "1. The Map"
+    },
+    {
+      "id": "gradient",
+      "label": "2. The Income Gradient"
+    },
+    {
+      "id": "drivers",
+      "label": "3. Four Drivers"
+    },
+    {
+      "id": "explorer",
+      "label": "4. Driver Explorer"
+    },
+    {
+      "id": "divergence",
+      "label": "5. Divergence"
+    },
+    {
+      "id": "pathways",
+      "label": "6. Pathways"
+    },
+    {
+      "id": "method",
+      "label": "7. Method"
+    },
+    {
+      "id": "references",
+      "label": "Sources"
+    }
   ],
   "highlights": [
-    { "value": "30.0 µg/m³", "label": "Population-weighted world average PM2.5 in 2024, six times the WHO guideline" },
-    { "value": "66%", "label": "Share of exposure above the guideline borne by the poorest half of humanity" },
-    { "value": "42.5 vs 12.5", "label": "µg/m³ in lower-middle-income vs high-income countries, 2024" },
-    { "value": "R² 0.62", "label": "Cross-country variation explained by income, industry, urban form, energy access and rainfall" }
+    {
+      "value": "30.0 µg/m³",
+      "label": "Population-weighted world average PM2.5 in 2024, six times the WHO guideline"
+    },
+    {
+      "value": "66%",
+      "label": "Share of exposure above the guideline borne by the poorest half of humanity"
+    },
+    {
+      "value": "42.5 vs 12.5",
+      "label": "µg/m³ in lower-middle-income vs high-income countries, 2024"
+    },
+    {
+      "value": "R² 0.62",
+      "label": "Cross-country variation explained by income, industry, urban form, energy access and rainfall"
+    }
   ]
 }

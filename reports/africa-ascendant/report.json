@@ -21,9 +21,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&family=Albert+Sans:ital,wght@0,400;0,600;0,700;1,400&family=Victor+Mono:wght@400;500;600&display=swap",
   "themeColor": "#1b1f3d",
   "topics": [
-    "Emerging Markets",
-    "Human Capital",
-    "Institutions & Governance"
+    "Global Development & Emerging Markets",
+    "Human Capital & Public Health",
+    "Demography & Population"
   ],
   "keywords": [
     "Africa",
@@ -39,24 +39,69 @@
     "long-run scenarios",
     "youth bulge",
     "Africa Ascendant",
-    "dashboard"
+    "dashboard",
+    "Emerging Markets",
+    "Human Capital",
+    "Institutions & Governance"
   ],
   "sections": [
-    { "id": "overview", "label": "Overview" },
-    { "id": "arc", "label": "1. A Thousand-Year Arc" },
-    { "id": "century", "label": "2. The UN Century" },
-    { "id": "beyond", "label": "3. Beyond 2100" },
-    { "id": "diaspora", "label": "4. The Diaspora" },
-    { "id": "prevalence", "label": "5. Prevalence, Not Proportion" },
-    { "id": "worldwide", "label": "6. African Ancestry Worldwide" },
-    { "id": "meaning", "label": "7. What It Means" },
-    { "id": "method", "label": "8. Method" },
-    { "id": "references", "label": "Sources" }
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "arc",
+      "label": "1. A Thousand-Year Arc"
+    },
+    {
+      "id": "century",
+      "label": "2. The UN Century"
+    },
+    {
+      "id": "beyond",
+      "label": "3. Beyond 2100"
+    },
+    {
+      "id": "diaspora",
+      "label": "4. The Diaspora"
+    },
+    {
+      "id": "prevalence",
+      "label": "5. Prevalence, Not Proportion"
+    },
+    {
+      "id": "worldwide",
+      "label": "6. African Ancestry Worldwide"
+    },
+    {
+      "id": "meaning",
+      "label": "7. What It Means"
+    },
+    {
+      "id": "method",
+      "label": "8. Method"
+    },
+    {
+      "id": "references",
+      "label": "Sources"
+    }
   ],
   "highlights": [
-    { "value": "13% → 8% → 37.5%", "label": "Africa's share of humanity in 1700, 1920 and (UN projection) 2100" },
-    { "value": "20.7 m", "label": "African-born people living outside Africa in 2024 — 1.4 per cent of Africa's population" },
-    { "value": "43% vs 10%", "label": "Share with any of a group's ancestry after ten generations of moderate mixing, against its unchanged average share" },
-    { "value": "44–54%", "label": "Humanity with any recent African ancestry by 2100 across mixing scenarios (illustrative)" }
+    {
+      "value": "13% → 8% → 37.5%",
+      "label": "Africa's share of humanity in 1700, 1920 and (UN projection) 2100"
+    },
+    {
+      "value": "20.7 m",
+      "label": "African-born people living outside Africa in 2024 — 1.4 per cent of Africa's population"
+    },
+    {
+      "value": "43% vs 10%",
+      "label": "Share with any of a group's ancestry after ten generations of moderate mixing, against its unchanged average share"
+    },
+    {
+      "value": "44–54%",
+      "label": "Humanity with any recent African ancestry by 2100 across mixing scenarios (illustrative)"
+    }
   ]
 }

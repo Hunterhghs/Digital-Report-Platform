@@ -21,10 +21,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Rokkitt:wght@500;800&family=Anek+Latin:wght@400;500;600&family=Geologica:wght@400;500;600&display=swap",
   "themeColor": "#1b1e15",
   "topics": [
-    "Environment & Biodiversity",
-    "Public Health",
-    "Inequality",
-    "Emerging Markets"
+    "Climate & Environmental Economics",
+    "Global Development & Emerging Markets",
+    "Clean Energy & Electrification"
   ],
   "keywords": [
     "pollution-poverty trap",
@@ -39,27 +38,82 @@
     "air pollution",
     "natural capital",
     "sub-Saharan Africa",
-    "dashboard"
+    "dashboard",
+    "Environment & Biodiversity",
+    "Public Health",
+    "Inequality",
+    "Emerging Markets"
   ],
   "sections": [
-    { "id": "overview", "label": "Overview" },
-    { "id": "cycles", "label": "1. Five Cycles" },
-    { "id": "cluster", "label": "2. Do the Cycles Reinforce Each Other?" },
-    { "id": "multi", "label": "3. The Multi-Cycle Trap" },
-    { "id": "household", "label": "4. Fuel, Forests and Sanitation" },
-    { "id": "escapes", "label": "5. Escapes Since 2000" },
-    { "id": "air", "label": "6. Air: The Cycle Growth Hasn't Broken" },
-    { "id": "wealth", "label": "7. Wealth Drawdown" },
-    { "id": "atlas", "label": "8. The Atlas" },
-    { "id": "clock", "label": "9. The Escape Clock" },
-    { "id": "response", "label": "10. Breaking the Cycles" },
-    { "id": "method", "label": "11. Method" },
-    { "id": "references", "label": "Sources" }
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "cycles",
+      "label": "1. Five Cycles"
+    },
+    {
+      "id": "cluster",
+      "label": "2. Do the Cycles Reinforce Each Other?"
+    },
+    {
+      "id": "multi",
+      "label": "3. The Multi-Cycle Trap"
+    },
+    {
+      "id": "household",
+      "label": "4. Fuel, Forests and Sanitation"
+    },
+    {
+      "id": "escapes",
+      "label": "5. Escapes Since 2000"
+    },
+    {
+      "id": "air",
+      "label": "6. Air: The Cycle Growth Hasn't Broken"
+    },
+    {
+      "id": "wealth",
+      "label": "7. Wealth Drawdown"
+    },
+    {
+      "id": "atlas",
+      "label": "8. The Atlas"
+    },
+    {
+      "id": "clock",
+      "label": "9. The Escape Clock"
+    },
+    {
+      "id": "response",
+      "label": "10. Breaking the Cycles"
+    },
+    {
+      "id": "method",
+      "label": "11. Method"
+    },
+    {
+      "id": "references",
+      "label": "Sources"
+    }
   ],
   "highlights": [
-    { "value": "78%", "label": "Of the world's extremely poor live in countries trapped in two or more degradation cycles" },
-    { "value": "r = 0.56", "label": "Polluting fuel and missing sanitation move together at the same income" },
-    { "value": "52", "label": "Countries escaped at least one cycle since 2000" },
-    { "value": "73% → 7%", "label": "Open defecation in India, 2000 to 2024" }
+    {
+      "value": "78%",
+      "label": "Of the world's extremely poor live in countries trapped in two or more degradation cycles"
+    },
+    {
+      "value": "r = 0.56",
+      "label": "Polluting fuel and missing sanitation move together at the same income"
+    },
+    {
+      "value": "52",
+      "label": "Countries escaped at least one cycle since 2000"
+    },
+    {
+      "value": "73% → 7%",
+      "label": "Open defecation in India, 2000 to 2024"
+    }
   ]
 }

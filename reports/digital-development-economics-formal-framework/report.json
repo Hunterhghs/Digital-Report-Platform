@@ -20,11 +20,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
   "themeColor": "#4338ca",
   "topics": [
-    "Digital Development",
-    "Digital Public Infrastructure",
-    "Artificial Intelligence",
-    "Economic Convergence",
-    "Emerging Markets"
+    "Clean Economic Convergence",
+    "Digital Economy & Infrastructure",
+    "Technology & AI Economics"
   ],
   "keywords": [
     "Digital Development Economics",
@@ -36,22 +34,62 @@
     "Digital-Clean Nexus",
     "Digital Development Readiness Index",
     "DDRI",
-    "Clean Economic Convergence"
+    "Clean Economic Convergence",
+    "Digital Development",
+    "Artificial Intelligence",
+    "Economic Convergence",
+    "Emerging Markets"
   ],
   "sections": [
-    { "id": "abstract", "label": "Abstract" },
-    { "id": "establishment", "label": "1. Establishment" },
-    { "id": "pillars", "label": "2. DPI & Edge AI" },
-    { "id": "architecture", "label": "3. Multiplier Stack" },
-    { "id": "benchmarks", "label": "4. Benchmarks" },
-    { "id": "model", "label": "5. Simulator" },
-    { "id": "guardrails", "label": "6. Guardrails" },
-    { "id": "references", "label": "References" }
+    {
+      "id": "abstract",
+      "label": "Abstract"
+    },
+    {
+      "id": "establishment",
+      "label": "1. Establishment"
+    },
+    {
+      "id": "pillars",
+      "label": "2. DPI & Edge AI"
+    },
+    {
+      "id": "architecture",
+      "label": "3. Multiplier Stack"
+    },
+    {
+      "id": "benchmarks",
+      "label": "4. Benchmarks"
+    },
+    {
+      "id": "model",
+      "label": "5. Simulator"
+    },
+    {
+      "id": "guardrails",
+      "label": "6. Guardrails"
+    },
+    {
+      "id": "references",
+      "label": "References"
+    }
   ],
   "highlights": [
-    { "value": "+4.1 pp GDP", "label": "Cumulative 5-year real GDP lift from a coupled Broadband + DPI + AI stack (DOI 10.5281/zenodo.24741676)" },
-    { "value": "-94% e-KYC", "label": "Open Digital Public Infrastructure slashes onboarding costs 94% while Solar 4G + LEO cuts rural backhaul CapEx 84%" },
-    { "value": "+78% SME Lift", "label": "Digital ledgers + offline-first Frugal Edge AI raise SME output per worker 78% and inventory turnover 29%" },
-    { "value": "DDRI 55+ Knee", "label": "Five-pillar Digital Development Readiness Index identifies the nonlinear DDRI 55+ convergence takeoff threshold" }
+    {
+      "value": "+4.1 pp GDP",
+      "label": "Cumulative 5-year real GDP lift from a coupled Broadband + DPI + AI stack (DOI 10.5281/zenodo.24741676)"
+    },
+    {
+      "value": "-94% e-KYC",
+      "label": "Open Digital Public Infrastructure slashes onboarding costs 94% while Solar 4G + LEO cuts rural backhaul CapEx 84%"
+    },
+    {
+      "value": "+78% SME Lift",
+      "label": "Digital ledgers + offline-first Frugal Edge AI raise SME output per worker 78% and inventory turnover 29%"
+    },
+    {
+      "value": "DDRI 55+ Knee",
+      "label": "Five-pillar Digital Development Readiness Index identifies the nonlinear DDRI 55+ convergence takeoff threshold"
+    }
   ]
 }

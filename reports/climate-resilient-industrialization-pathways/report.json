@@ -21,10 +21,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Lexend:wght@300;400;500;600&family=Anonymous+Pro:wght@400;700&display=swap",
   "themeColor": "#35618f",
   "topics": [
-    "Emerging Markets",
-    "Energy Transition",
-    "Infrastructure",
-    "Climate Adaptation"
+    "Clean Energy & Electrification",
+    "Climate & Environmental Economics",
+    "Global Development & Emerging Markets"
   ],
   "keywords": [
     "industrialization",
@@ -40,24 +39,70 @@
     "industrial zones",
     "manufacturing competitiveness",
     "binding constraint",
-    "green convergence"
+    "green convergence",
+    "Emerging Markets",
+    "Energy Transition",
+    "Infrastructure",
+    "Climate Adaptation"
   ],
   "sections": [
-    { "id": "executive-summary", "label": "Executive Summary" },
-    { "id": "four-constraints", "label": "1. Four Constraints" },
-    { "id": "power", "label": "2. Price and Reliability" },
-    { "id": "exposure", "label": "3. Heat and Flood" },
-    { "id": "compliance", "label": "4. Market Access" },
-    { "id": "archetypes", "label": "5. Three Archetypes" },
-    { "id": "pathways", "label": "6. Pathways and Sequence" },
-    { "id": "recommendations", "label": "7. Recommendations" },
-    { "id": "conclusions", "label": "8. Conclusions" },
-    { "id": "references", "label": "References" }
+    {
+      "id": "executive-summary",
+      "label": "Executive Summary"
+    },
+    {
+      "id": "four-constraints",
+      "label": "1. Four Constraints"
+    },
+    {
+      "id": "power",
+      "label": "2. Price and Reliability"
+    },
+    {
+      "id": "exposure",
+      "label": "3. Heat and Flood"
+    },
+    {
+      "id": "compliance",
+      "label": "4. Market Access"
+    },
+    {
+      "id": "archetypes",
+      "label": "5. Three Archetypes"
+    },
+    {
+      "id": "pathways",
+      "label": "6. Pathways and Sequence"
+    },
+    {
+      "id": "recommendations",
+      "label": "7. Recommendations"
+    },
+    {
+      "id": "conclusions",
+      "label": "8. Conclusions"
+    },
+    {
+      "id": "references",
+      "label": "References"
+    }
   ],
   "highlights": [
-    { "value": "−2%/°C", "label": "Annual output of an Indian factory per degree of warming" },
-    { "value": "$82bn", "label": "Annual sales lost to power outages across surveyed firms" },
-    { "value": "904", "label": "Factories inundated in Thailand's 2011 floods, across seven industrial estates" },
-    { "value": "6", "label": "Sectors covered by CBAM — every one of them power-price-bound" }
+    {
+      "value": "−2%/°C",
+      "label": "Annual output of an Indian factory per degree of warming"
+    },
+    {
+      "value": "$82bn",
+      "label": "Annual sales lost to power outages across surveyed firms"
+    },
+    {
+      "value": "904",
+      "label": "Factories inundated in Thailand's 2011 floods, across seven industrial estates"
+    },
+    {
+      "value": "6",
+      "label": "Sectors covered by CBAM — every one of them power-price-bound"
+    }
   ]
 }

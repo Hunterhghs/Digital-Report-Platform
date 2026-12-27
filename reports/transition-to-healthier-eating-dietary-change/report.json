@@ -20,11 +20,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
   "themeColor": "#2f6f4e",
   "topics": [
-    "Public Health",
-    "Human Capital",
-    "Environment & Biodiversity",
-    "Dietary Change",
-    "Food Systems"
+    "Human Capital & Public Health",
+    "Climate & Environmental Economics",
+    "Water, Food & Agriculture"
   ],
   "keywords": [
     "Transition to Healthier Eating",
@@ -36,21 +34,59 @@
     "front-of-package warning labels",
     "food affordability 2.69 billion",
     "Hunter Hughes",
-    "H Heuristics"
+    "H Heuristics",
+    "Public Health",
+    "Human Capital",
+    "Environment & Biodiversity",
+    "Dietary Change",
+    "Food Systems"
   ],
   "sections": [
-    { "id": "abstract", "label": "Abstract" },
-    { "id": "economic", "label": "1. Economic Reality" },
-    { "id": "nutritional", "label": "2. Nutrition & UPFs" },
-    { "id": "behavioral", "label": "3. Behavioral Drivers" },
-    { "id": "environmental", "label": "4. Planetary Health" },
-    { "id": "simulator", "label": "5. 10-Yr Simulator" },
-    { "id": "references", "label": "References" }
+    {
+      "id": "abstract",
+      "label": "Abstract"
+    },
+    {
+      "id": "economic",
+      "label": "1. Economic Reality"
+    },
+    {
+      "id": "nutritional",
+      "label": "2. Nutrition & UPFs"
+    },
+    {
+      "id": "behavioral",
+      "label": "3. Behavioral Drivers"
+    },
+    {
+      "id": "environmental",
+      "label": "4. Planetary Health"
+    },
+    {
+      "id": "simulator",
+      "label": "5. 10-Yr Simulator"
+    },
+    {
+      "id": "references",
+      "label": "References"
+    }
   ],
   "highlights": [
-    { "value": "$4.28 / 2.69B", "label": "SOFI 2026 shows a healthy diet cost $4.28 PPP/day in 2025, placing it out of reach for 2.69B people (32.7% globally; 66.6% in Africa)" },
-    { "value": "15M Lives / yr", "label": "The 2025 EAT-Lancet Commission finds shifting to Planetary Health Diets could prevent up to 15 million premature deaths annually (~27% of mortality)" },
-    { "value": "23%–38% CVD", "label": "Research presented at ICO 2026 links 23%–38% of cardiovascular deaths in high-income cohorts to ultra-processed food (UPF) consumption" },
-    { "value": ">50% GHG Cut", "label": "Food systems drive ~30% of global GHG emissions and breach five planetary boundaries, yet dietary and waste shifts can halve emissions" }
+    {
+      "value": "$4.28 / 2.69B",
+      "label": "SOFI 2026 shows a healthy diet cost $4.28 PPP/day in 2025, placing it out of reach for 2.69B people (32.7% globally; 66.6% in Africa)"
+    },
+    {
+      "value": "15M Lives / yr",
+      "label": "The 2025 EAT-Lancet Commission finds shifting to Planetary Health Diets could prevent up to 15 million premature deaths annually (~27% of mortality)"
+    },
+    {
+      "value": "23%–38% CVD",
+      "label": "Research presented at ICO 2026 links 23%–38% of cardiovascular deaths in high-income cohorts to ultra-processed food (UPF) consumption"
+    },
+    {
+      "value": ">50% GHG Cut",
+      "label": "Food systems drive ~30% of global GHG emissions and breach five planetary boundaries, yet dietary and waste shifts can halve emissions"
+    }
   ]
 }

@@ -21,10 +21,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Tenor+Sans&family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400&family=Sofia+Sans+Extra+Condensed:wght@400;500;600;700&display=swap",
   "themeColor": "#0e2433",
   "topics": [
-    "Global Health",
-    "Human Development",
-    "Inequality",
-    "Development Finance"
+    "Human Capital & Public Health",
+    "Clean Economic Convergence",
+    "Development Finance & Capital"
   ],
   "keywords": [
     "health convergence",
@@ -39,27 +38,82 @@
     "Disease Control Priorities",
     "primary health care",
     "development assistance for health",
-    "dashboard"
+    "dashboard",
+    "Global Health",
+    "Human Development",
+    "Inequality",
+    "Development Finance"
   ],
   "sections": [
-    { "id": "overview", "label": "Overview" },
-    { "id": "outcomes", "label": "1. The Great Convergence" },
-    { "id": "coverage", "label": "2. Coverage" },
-    { "id": "spending", "label": "3. Spending" },
-    { "id": "lowcost", "label": "4. Good Health at Low Cost" },
-    { "id": "whopays", "label": "5. Who Pays" },
-    { "id": "package", "label": "6. An Affordable Package" },
-    { "id": "outlook", "label": "7. Can Convergence Restart?" },
-    { "id": "atlas", "label": "8. The Atlas" },
-    { "id": "simulator", "label": "9. Financing Simulator" },
-    { "id": "blocks", "label": "10. Building Affordable Systems" },
-    { "id": "method", "label": "11. Method" },
-    { "id": "references", "label": "Sources" }
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "outcomes",
+      "label": "1. The Great Convergence"
+    },
+    {
+      "id": "coverage",
+      "label": "2. Coverage"
+    },
+    {
+      "id": "spending",
+      "label": "3. Spending"
+    },
+    {
+      "id": "lowcost",
+      "label": "4. Good Health at Low Cost"
+    },
+    {
+      "id": "whopays",
+      "label": "5. Who Pays"
+    },
+    {
+      "id": "package",
+      "label": "6. An Affordable Package"
+    },
+    {
+      "id": "outlook",
+      "label": "7. Can Convergence Restart?"
+    },
+    {
+      "id": "atlas",
+      "label": "8. The Atlas"
+    },
+    {
+      "id": "simulator",
+      "label": "9. Financing Simulator"
+    },
+    {
+      "id": "blocks",
+      "label": "10. Building Affordable Systems"
+    },
+    {
+      "id": "method",
+      "label": "11. Method"
+    },
+    {
+      "id": "references",
+      "label": "Sources"
+    }
   ],
   "highlights": [
-    { "value": "24.9 → 8.4 yrs", "label": "Life-expectancy gap, developing vs high-income countries, 1960 to 2024" },
-    { "value": "0.93 → 0.38", "label": "Annual gain in the global UHC index, before vs after 2015" },
-    { "value": "$7", "label": "Government health spending per person, median low-income country" },
-    { "value": "$100 / $165", "label": "Essential UHC package per person, low / lower-middle income (2023 $)" }
+    {
+      "value": "24.9 → 8.4 yrs",
+      "label": "Life-expectancy gap, developing vs high-income countries, 1960 to 2024"
+    },
+    {
+      "value": "0.93 → 0.38",
+      "label": "Annual gain in the global UHC index, before vs after 2015"
+    },
+    {
+      "value": "$7",
+      "label": "Government health spending per person, median low-income country"
+    },
+    {
+      "value": "$100 / $165",
+      "label": "Essential UHC package per person, low / lower-middle income (2023 $)"
+    }
   ]
 }

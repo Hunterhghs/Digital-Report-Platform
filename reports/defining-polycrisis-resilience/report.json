@@ -20,26 +20,92 @@
   "charts": true,
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Cormorant+Upright:wght@400;500;600;700&family=Tinos:ital,wght@0,400;0,700;1,400&family=Arimo:wght@400;700&display=swap",
   "themeColor": "#14233a",
-  "topics": ["Polycrisis", "Resilience", "Definitions", "Measurement"],
-  "keywords": ["polycrisis resilience", "definition of resilience", "resistance and recovery", "financial crisis 2009", "pandemic 2020", "resilience measurement", "persistence", "reference path", "UNDRR", "dashboard"],
+  "topics": [
+    "Systemic Risk & Resilience",
+    "Global Development & Emerging Markets"
+  ],
+  "keywords": [
+    "polycrisis resilience",
+    "definition of resilience",
+    "resistance and recovery",
+    "financial crisis 2009",
+    "pandemic 2020",
+    "resilience measurement",
+    "persistence",
+    "reference path",
+    "UNDRR",
+    "dashboard",
+    "Polycrisis",
+    "Resilience",
+    "Definitions",
+    "Measurement"
+  ],
   "sections": [
-    {"id": "overview", "label": "Overview"},
-    {"id": "meaning", "label": "1. What It Means"},
-    {"id": "measures", "label": "2. Five Dimensions"},
-    {"id": "agree", "label": "3. Do They Agree?"},
-    {"id": "trait", "label": "4. A Trait?"},
-    {"id": "predict", "label": "5. What Predicts It"},
-    {"id": "working", "label": "6. Working Definition"},
-    {"id": "explorer", "label": "7. Explorer"},
-    {"id": "atlas", "label": "8. The Atlas"},
-    {"id": "agenda", "label": "9. Using It"},
-    {"id": "method", "label": "10. Method"},
-    {"id": "references", "label": "Sources"}
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "meaning",
+      "label": "1. What It Means"
+    },
+    {
+      "id": "measures",
+      "label": "2. Five Dimensions"
+    },
+    {
+      "id": "agree",
+      "label": "3. Do They Agree?"
+    },
+    {
+      "id": "trait",
+      "label": "4. A Trait?"
+    },
+    {
+      "id": "predict",
+      "label": "5. What Predicts It"
+    },
+    {
+      "id": "working",
+      "label": "6. Working Definition"
+    },
+    {
+      "id": "explorer",
+      "label": "7. Explorer"
+    },
+    {
+      "id": "atlas",
+      "label": "8. The Atlas"
+    },
+    {
+      "id": "agenda",
+      "label": "9. Using It"
+    },
+    {
+      "id": "method",
+      "label": "10. Method"
+    },
+    {
+      "id": "references",
+      "label": "Sources"
+    }
   ],
   "highlights": [
-    {"value": "0.09", "label": "Rank correlation of composite resilience between the 2009 crisis and the 2020 pandemic"},
-    {"value": "4 of 153", "label": "Countries in the top third in both episodes (chance: 4.5)"},
-    {"value": "0.80 → 0.35", "label": "Correlation of resistance and recovery, 2009 against 2020"},
-    {"value": "0.20 vs 0.07", "label": "Variance in composite resilience explained by structure, 2009 against 2020"}
+    {
+      "value": "0.09",
+      "label": "Rank correlation of composite resilience between the 2009 crisis and the 2020 pandemic"
+    },
+    {
+      "value": "4 of 153",
+      "label": "Countries in the top third in both episodes (chance: 4.5)"
+    },
+    {
+      "value": "0.80 → 0.35",
+      "label": "Correlation of resistance and recovery, 2009 against 2020"
+    },
+    {
+      "value": "0.20 vs 0.07",
+      "label": "Variance in composite resilience explained by structure, 2009 against 2020"
+    }
   ]
 }

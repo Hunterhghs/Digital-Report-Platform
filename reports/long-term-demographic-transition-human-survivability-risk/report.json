@@ -23,12 +23,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400&family=Source+Sans+3:ital,wght@0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@400;500;600&display=swap",
   "themeColor": "#133429",
   "topics": [
-    "Systemic Risk",
-    "Human Capital",
-    "Climate Adaptation",
-    "Emerging Markets",
-    "Institutions & Governance",
-    "Long-Term Outlook"
+    "Climate & Environmental Economics",
+    "Systemic Risk & Resilience",
+    "Global Development & Emerging Markets"
   ],
   "keywords": [
     "Survivability Equilibrium Trap",
@@ -42,24 +39,69 @@
     "Adaptive Escape Velocity",
     "UN World Population Prospects 2024",
     "H Heuristics",
-    "Hunter Hughes"
+    "Hunter Hughes",
+    "Systemic Risk",
+    "Human Capital",
+    "Climate Adaptation",
+    "Emerging Markets",
+    "Institutions & Governance",
+    "Long-Term Outlook"
   ],
   "sections": [
-    { "id": "overview", "label": "Overview" },
-    { "id": "distinctions", "label": "1. Three Distinctions" },
-    { "id": "inversion", "label": "2. Demographic Inversion" },
-    { "id": "trap", "label": "3. Survivability Trap" },
-    { "id": "deep-time", "label": "4. Deep-Time Horizon" },
-    { "id": "simulator", "label": "5. Equilibrium Sim" },
-    { "id": "escape", "label": "6. Escape Velocity" },
-    { "id": "faq", "label": "Key Questions" },
-    { "id": "references", "label": "Sources" }
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "distinctions",
+      "label": "1. Three Distinctions"
+    },
+    {
+      "id": "inversion",
+      "label": "2. Demographic Inversion"
+    },
+    {
+      "id": "trap",
+      "label": "3. Survivability Trap"
+    },
+    {
+      "id": "deep-time",
+      "label": "4. Deep-Time Horizon"
+    },
+    {
+      "id": "simulator",
+      "label": "5. Equilibrium Sim"
+    },
+    {
+      "id": "escape",
+      "label": "6. Escape Velocity"
+    },
+    {
+      "id": "faq",
+      "label": "Key Questions"
+    },
+    {
+      "id": "references",
+      "label": "Sources"
+    }
   ],
   "highlights": [
-    { "value": "3.81B vs 592M", "label": "Projected 2100 population of Africa vs. Europe (UN WPP 2024), reversing 1900's 139M vs. 407M ratio" },
-    { "value": "1.59 TFR", "label": "Projected global total fertility rate by 2100, with 97% of countries below replacement (The Lancet 2024)" },
-    { "value": "10,000+ yrs", "label": "Duration that 21st-century CO₂ emissions keep Earth's climate above Holocene norms (Clark et al. 2016)" },
-    { "value": "2.0–3.7 bn", "label": "People projected outside the historical climate niche at 2.7 °C warming as population shifts south" }
+    {
+      "value": "3.81B vs 592M",
+      "label": "Projected 2100 population of Africa vs. Europe (UN WPP 2024), reversing 1900's 139M vs. 407M ratio"
+    },
+    {
+      "value": "1.59 TFR",
+      "label": "Projected global total fertility rate by 2100, with 97% of countries below replacement (The Lancet 2024)"
+    },
+    {
+      "value": "10,000+ yrs",
+      "label": "Duration that 21st-century CO₂ emissions keep Earth's climate above Holocene norms (Clark et al. 2016)"
+    },
+    {
+      "value": "2.0–3.7 bn",
+      "label": "People projected outside the historical climate niche at 2.7 °C warming as population shifts south"
+    }
   ],
   "faq": [
     {

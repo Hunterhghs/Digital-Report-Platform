@@ -20,26 +20,93 @@
   "charts": true,
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Cormorant+Infant:ital,wght@0,500;0,600;0,700;1,500&family=Quattrocento:wght@400;700&family=Catamaran:wght@400;600;700&display=swap",
   "themeColor": "#16302b",
-  "topics": ["Resilience", "Economics", "Growth", "Systemic Risk"],
-  "keywords": ["economics of resilience", "growth shortfalls", "volatility", "scarring", "risk pooling", "adaptation", "productivity", "polycrisis", "resilience dividend", "dashboard"],
+  "topics": [
+    "Macroeconomics & Fiscal Policy",
+    "Systemic Risk & Resilience",
+    "Technology & AI Economics"
+  ],
+  "keywords": [
+    "economics of resilience",
+    "growth shortfalls",
+    "volatility",
+    "scarring",
+    "risk pooling",
+    "adaptation",
+    "productivity",
+    "polycrisis",
+    "resilience dividend",
+    "dashboard",
+    "Resilience",
+    "Economics",
+    "Growth",
+    "Systemic Risk"
+  ],
   "sections": [
-    {"id": "overview", "label": "Overview"},
-    {"id": "identity", "label": "1. The Identity"},
-    {"id": "development", "label": "2. Development"},
-    {"id": "volatility", "label": "3. Volatility"},
-    {"id": "scarring", "label": "4. Productivity"},
-    {"id": "causes", "label": "5. Adaptation"},
-    {"id": "systemic", "label": "6. Systemic Risk"},
-    {"id": "calculator", "label": "7. Dividend"},
-    {"id": "atlas", "label": "8. The Atlas"},
-    {"id": "agenda", "label": "9. Implications"},
-    {"id": "method", "label": "10. Method"},
-    {"id": "references", "label": "Sources"}
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "identity",
+      "label": "1. The Identity"
+    },
+    {
+      "id": "development",
+      "label": "2. Development"
+    },
+    {
+      "id": "volatility",
+      "label": "3. Volatility"
+    },
+    {
+      "id": "scarring",
+      "label": "4. Productivity"
+    },
+    {
+      "id": "causes",
+      "label": "5. Adaptation"
+    },
+    {
+      "id": "systemic",
+      "label": "6. Systemic Risk"
+    },
+    {
+      "id": "calculator",
+      "label": "7. Dividend"
+    },
+    {
+      "id": "atlas",
+      "label": "8. The Atlas"
+    },
+    {
+      "id": "agenda",
+      "label": "9. Implications"
+    },
+    {
+      "id": "method",
+      "label": "10. Method"
+    },
+    {
+      "id": "references",
+      "label": "Sources"
+    }
   ],
   "highlights": [
-    {"value": "0.04 vs 0.9 pp", "label": "Growth cost of volatility as such against growth lost to shortfalls, per year"},
-    {"value": "0.72 – 1.06", "label": "Permanent share of a growth shortfall five years on"},
-    {"value": "65 · 32 · 4%", "label": "Shortfall loss: other idiosyncratic, global-year, disaster-linked"},
-    {"value": "+8% · +5%", "label": "Income gain after twenty years if every shortfall had been halved: average and median country"}
+    {
+      "value": "0.04 vs 0.9 pp",
+      "label": "Growth cost of volatility as such against growth lost to shortfalls, per year"
+    },
+    {
+      "value": "0.72 – 1.06",
+      "label": "Permanent share of a growth shortfall five years on"
+    },
+    {
+      "value": "65 · 32 · 4%",
+      "label": "Shortfall loss: other idiosyncratic, global-year, disaster-linked"
+    },
+    {
+      "value": "+8% · +5%",
+      "label": "Income gain after twenty years if every shortfall had been halved: average and median country"
+    }
   ]
 }

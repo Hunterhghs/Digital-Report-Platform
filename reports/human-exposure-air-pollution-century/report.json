@@ -23,12 +23,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Albert+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500;600&display=swap",
   "themeColor": "#121626",
   "topics": [
-    "Human Capital",
-    "Systemic Risk",
-    "Climate Adaptation",
-    "Energy Transition",
-    "Emerging Markets",
-    "Institutions & Governance"
+    "Clean Energy & Electrification",
+    "Climate & Environmental Economics",
+    "Human Capital & Public Health"
   ],
   "keywords": [
     "human exposure to air pollution",
@@ -42,25 +39,73 @@
     "World Bank air pollution GDP cost",
     "clean air convergence",
     "H Heuristics",
-    "Hunter Hughes"
+    "Hunter Hughes",
+    "Human Capital",
+    "Systemic Risk",
+    "Climate Adaptation",
+    "Energy Transition",
+    "Emerging Markets",
+    "Institutions & Governance"
   ],
   "sections": [
-    { "id": "overview", "label": "Overview" },
-    { "id": "paradox", "label": "1. Exposure Inequality" },
-    { "id": "dimensions", "label": "2. Seven Dimensions" },
-    { "id": "double-burden", "label": "3. Triple Hazard" },
-    { "id": "abatement", "label": "4. Proven Gains" },
-    { "id": "airsheds", "label": "5. Airshed Ledger" },
-    { "id": "simulator", "label": "6. Clean-Air Sim" },
-    { "id": "roadmap", "label": "7. 2100 Roadmap" },
-    { "id": "faq", "label": "Key Questions" },
-    { "id": "references", "label": "Sources" }
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "paradox",
+      "label": "1. Exposure Inequality"
+    },
+    {
+      "id": "dimensions",
+      "label": "2. Seven Dimensions"
+    },
+    {
+      "id": "double-burden",
+      "label": "3. Triple Hazard"
+    },
+    {
+      "id": "abatement",
+      "label": "4. Proven Gains"
+    },
+    {
+      "id": "airsheds",
+      "label": "5. Airshed Ledger"
+    },
+    {
+      "id": "simulator",
+      "label": "6. Clean-Air Sim"
+    },
+    {
+      "id": "roadmap",
+      "label": "7. 2100 Roadmap"
+    },
+    {
+      "id": "faq",
+      "label": "Key Questions"
+    },
+    {
+      "id": "references",
+      "label": "Sources"
+    }
   ],
   "highlights": [
-    { "value": "8.1 million", "label": "Annual global deaths attributable to air pollution — 2nd leading risk factor worldwide (HEI & UNICEF)" },
-    { "value": "$8.1 tn", "label": "Estimated annual global health cost of PM2.5 air pollution — 6.1% of global GDP (World Bank)" },
-    { "value": "24.1 µg/m³", "label": "Global average PM2.5 (~5× WHO 5 µg/m³ guideline), cutting average life expectancy by 1.9 years (AQLI 2025)" },
-    { "value": "-37% / -53%", "label": "China PM2.5 drop since 2013 and global under-5 air-pollution death decline since 2000 — proving abatement works" }
+    {
+      "value": "8.1 million",
+      "label": "Annual global deaths attributable to air pollution — 2nd leading risk factor worldwide (HEI & UNICEF)"
+    },
+    {
+      "value": "$8.1 tn",
+      "label": "Estimated annual global health cost of PM2.5 air pollution — 6.1% of global GDP (World Bank)"
+    },
+    {
+      "value": "24.1 µg/m³",
+      "label": "Global average PM2.5 (~5× WHO 5 µg/m³ guideline), cutting average life expectancy by 1.9 years (AQLI 2025)"
+    },
+    {
+      "value": "-37% / -53%",
+      "label": "China PM2.5 drop since 2013 and global under-5 air-pollution death decline since 2000 — proving abatement works"
+    }
   ],
   "faq": [
     {

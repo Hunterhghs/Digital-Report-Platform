@@ -20,11 +20,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
   "themeColor": "#1e3a8a",
   "topics": [
-    "Technology Absorption",
-    "Innovation & Technology",
-    "Productivity Convergence",
-    "Emerging Markets",
-    "Industrial Policy"
+    "Clean Economic Convergence",
+    "Technology & AI Economics",
+    "Institutions, Governance & Policy"
   ],
   "keywords": [
     "Technology Absorption Economics",
@@ -36,22 +34,63 @@
     "local adaptation",
     "SME diffusion",
     "Clean Economic Convergence",
-    "TAEI metrics"
+    "TAEI metrics",
+    "Technology Absorption",
+    "Innovation & Technology",
+    "Productivity Convergence",
+    "Emerging Markets",
+    "Industrial Policy"
   ],
   "sections": [
-    { "id": "abstract", "label": "Abstract" },
-    { "id": "proposition", "label": "1. Core Thesis" },
-    { "id": "divergence", "label": "2. Utilization Gap" },
-    { "id": "dimensions", "label": "3. 7 Dimensions" },
-    { "id": "benchmarks", "label": "4. Benchmarks" },
-    { "id": "model", "label": "5. Simulator" },
-    { "id": "roadmap", "label": "6. Policy Stack" },
-    { "id": "references", "label": "References" }
+    {
+      "id": "abstract",
+      "label": "Abstract"
+    },
+    {
+      "id": "proposition",
+      "label": "1. Core Thesis"
+    },
+    {
+      "id": "divergence",
+      "label": "2. Utilization Gap"
+    },
+    {
+      "id": "dimensions",
+      "label": "3. 7 Dimensions"
+    },
+    {
+      "id": "benchmarks",
+      "label": "4. Benchmarks"
+    },
+    {
+      "id": "model",
+      "label": "5. Simulator"
+    },
+    {
+      "id": "roadmap",
+      "label": "6. Policy Stack"
+    },
+    {
+      "id": "references",
+      "label": "References"
+    }
   ],
   "highlights": [
-    { "value": "7.5x TFP Spread", "label": "Identical external machinery yields +34.0% 3-yr TFP in top-quartile managed firms vs. +4.5% in weakly managed firms" },
-    { "value": "2x Uptime Lift", "label": "Local power, climate, and workflow adaptation lifts 5-yr sustained utilization from 29%–44% to 82%–91%" },
-    { "value": "54 pp Lag", "label": "Intensive-margin utilization gaps persist despite fast entry, explaining 60%–75% of cross-country income divergence" },
-    { "value": "7 Dimensions", "label": "Unifies acquisition, adoption, absorptive capacity, integration, adaptation, utilization, and national SME diffusion" }
+    {
+      "value": "7.5x TFP Spread",
+      "label": "Identical external machinery yields +34.0% 3-yr TFP in top-quartile managed firms vs. +4.5% in weakly managed firms"
+    },
+    {
+      "value": "2x Uptime Lift",
+      "label": "Local power, climate, and workflow adaptation lifts 5-yr sustained utilization from 29%–44% to 82%–91%"
+    },
+    {
+      "value": "54 pp Lag",
+      "label": "Intensive-margin utilization gaps persist despite fast entry, explaining 60%–75% of cross-country income divergence"
+    },
+    {
+      "value": "7 Dimensions",
+      "label": "Unifies acquisition, adoption, absorptive capacity, integration, adaptation, utilization, and national SME diffusion"
+    }
   ]
 }

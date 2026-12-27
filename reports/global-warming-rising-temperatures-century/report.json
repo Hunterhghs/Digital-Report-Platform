@@ -23,12 +23,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Antonio:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
   "themeColor": "#0d1117",
   "topics": [
-    "Climate Adaptation",
-    "Systemic Risk",
-    "Energy Transition",
-    "Infrastructure",
-    "Human Capital",
-    "Emerging Markets"
+    "Climate & Environmental Economics",
+    "Global Development & Emerging Markets",
+    "Human Capital & Public Health"
   ],
   "keywords": [
     "global warming",
@@ -43,24 +40,69 @@
     "heat stress labor productivity",
     "planetary resilience",
     "H Heuristics",
-    "Hunter Hughes"
+    "Hunter Hughes",
+    "Climate Adaptation",
+    "Systemic Risk",
+    "Energy Transition",
+    "Infrastructure",
+    "Human Capital",
+    "Emerging Markets"
   ],
   "sections": [
-    { "id": "overview", "label": "Overview" },
-    { "id": "acceleration", "label": "1. Thermal Acceleration" },
-    { "id": "gap", "label": "2. Emissions Gap" },
-    { "id": "multiplier", "label": "3. Pressure Multiplier" },
-    { "id": "tipping", "label": "4. Tipping Points" },
-    { "id": "simulator", "label": "5. Warming Simulator" },
-    { "id": "resilience", "label": "6. Planetary Resilience" },
-    { "id": "faq", "label": "Key Questions" },
-    { "id": "references", "label": "Sources" }
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "acceleration",
+      "label": "1. Thermal Acceleration"
+    },
+    {
+      "id": "gap",
+      "label": "2. Emissions Gap"
+    },
+    {
+      "id": "multiplier",
+      "label": "3. Pressure Multiplier"
+    },
+    {
+      "id": "tipping",
+      "label": "4. Tipping Points"
+    },
+    {
+      "id": "simulator",
+      "label": "5. Warming Simulator"
+    },
+    {
+      "id": "resilience",
+      "label": "6. Planetary Resilience"
+    },
+    {
+      "id": "faq",
+      "label": "Key Questions"
+    },
+    {
+      "id": "references",
+      "label": "Sources"
+    }
   ],
   "highlights": [
-    { "value": "1.55 °C", "label": "2024 global mean temperature anomaly above 1850–1900 (WMO) — warmest year in the 175-year record" },
-    { "value": "2.8 °C", "label": "Projected 21st-century warming under current policies (UNEP Emissions Gap Report 2025)" },
-    { "value": "57.7 Gt", "label": "Record 2024 global GHG emissions (GtCO₂e, +2.3% YoY), nearly 4× the 2010s annual growth rate" },
-    { "value": "4 of 16", "label": "Major climate tipping elements likely to cross self-perpetuating thresholds at ~1.5 °C warming" }
+    {
+      "value": "1.55 °C",
+      "label": "2024 global mean temperature anomaly above 1850–1900 (WMO) — warmest year in the 175-year record"
+    },
+    {
+      "value": "2.8 °C",
+      "label": "Projected 21st-century warming under current policies (UNEP Emissions Gap Report 2025)"
+    },
+    {
+      "value": "57.7 Gt",
+      "label": "Record 2024 global GHG emissions (GtCO₂e, +2.3% YoY), nearly 4× the 2010s annual growth rate"
+    },
+    {
+      "value": "4 of 16",
+      "label": "Major climate tipping elements likely to cross self-perpetuating thresholds at ~1.5 °C warming"
+    }
   ],
   "faq": [
     {

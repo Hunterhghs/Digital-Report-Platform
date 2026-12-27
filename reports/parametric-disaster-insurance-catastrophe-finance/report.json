@@ -20,11 +20,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
   "themeColor": "#3730a3",
   "topics": [
-    "Systemic Risk",
-    "Climate Adaptation",
-    "Development Finance",
-    "Emerging Markets",
-    "Institutions & Governance"
+    "Systemic Risk & Resilience",
+    "Development Finance & Capital",
+    "Climate & Environmental Economics"
   ],
   "keywords": [
     "parametric disaster insurance",
@@ -37,22 +35,63 @@
     "shock-responsive social protection",
     "polycrisis resilience",
     "H Heuristics",
-    "Hunter Hughes"
+    "Hunter Hughes",
+    "Systemic Risk",
+    "Climate Adaptation",
+    "Development Finance",
+    "Emerging Markets",
+    "Institutions & Governance"
   ],
   "sections": [
-    { "id": "abstract", "label": "Abstract" },
-    { "id": "timing", "label": "1. Late Aid" },
-    { "id": "parametric", "label": "2. 14-Day Rule" },
-    { "id": "layering", "label": "3. Risk Stack" },
-    { "id": "benchmarks", "label": "4. Benchmarks" },
-    { "id": "model", "label": "5. Simulator" },
-    { "id": "policy", "label": "6. Blueprint" },
-    { "id": "references", "label": "References" }
+    {
+      "id": "abstract",
+      "label": "Abstract"
+    },
+    {
+      "id": "timing",
+      "label": "1. Late Aid"
+    },
+    {
+      "id": "parametric",
+      "label": "2. 14-Day Rule"
+    },
+    {
+      "id": "layering",
+      "label": "3. Risk Stack"
+    },
+    {
+      "id": "benchmarks",
+      "label": "4. Benchmarks"
+    },
+    {
+      "id": "model",
+      "label": "5. Simulator"
+    },
+    {
+      "id": "policy",
+      "label": "6. Blueprint"
+    },
+    {
+      "id": "references",
+      "label": "References"
+    }
   ],
   "highlights": [
-    { "value": "14 Days", "label": "All 82 CCRIF SPC parametric payouts ($483M total, incl. $91.9M to Jamaica) arrived within 14 days of impact" },
-    { "value": "1.2% Pre-Set", "label": "Only 1.2% of donor crisis financing is pre-arranged; 98.8% remains slow ex-post relief (Centre for Disaster Protection)" },
-    { "value": "<7% to LICs", "label": "Low-income and fragile nations receive under 7% of global pre-arranged finance despite highest exposure" },
-    { "value": "$2T+ Total", "label": "Global disaster costs surpass $2T/yr including indirect economic cascades (UNDRR/World Bank 2026)" }
+    {
+      "value": "14 Days",
+      "label": "All 82 CCRIF SPC parametric payouts ($483M total, incl. $91.9M to Jamaica) arrived within 14 days of impact"
+    },
+    {
+      "value": "1.2% Pre-Set",
+      "label": "Only 1.2% of donor crisis financing is pre-arranged; 98.8% remains slow ex-post relief (Centre for Disaster Protection)"
+    },
+    {
+      "value": "<7% to LICs",
+      "label": "Low-income and fragile nations receive under 7% of global pre-arranged finance despite highest exposure"
+    },
+    {
+      "value": "$2T+ Total",
+      "label": "Global disaster costs surpass $2T/yr including indirect economic cascades (UNDRR/World Bank 2026)"
+    }
   ]
 }

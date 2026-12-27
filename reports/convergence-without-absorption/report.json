@@ -21,10 +21,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Young+Serif&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Fragment+Mono:ital@0;1&display=swap",
   "themeColor": "#1d1f3a",
   "topics": [
-    "Emerging Markets",
-    "Human Capital",
-    "Technology",
-    "Institutions & Governance"
+    "Global Development & Emerging Markets",
+    "Human Capital & Public Health",
+    "Institutions, Governance & Policy"
   ],
   "keywords": [
     "economic convergence",
@@ -40,24 +39,70 @@
     "services exports",
     "productivity",
     "labour markets",
-    "Africa jobs"
+    "Africa jobs",
+    "Emerging Markets",
+    "Human Capital",
+    "Technology",
+    "Institutions & Governance"
   ],
   "sections": [
-    { "id": "executive-summary", "label": "Executive Summary" },
-    { "id": "which-convergence", "label": "1. Which Convergence?" },
-    { "id": "what-the-escalator-did", "label": "2. What the Escalator Did" },
-    { "id": "replacements", "label": "3. The Replacements" },
-    { "id": "arithmetic", "label": "4. The Arithmetic" },
-    { "id": "two-track", "label": "5. Two Tracks" },
-    { "id": "polycrisis", "label": "6. What Polycrisis Changes" },
-    { "id": "recommendations", "label": "7. Recommendations" },
-    { "id": "conclusions", "label": "8. Conclusions" },
-    { "id": "references", "label": "References" }
+    {
+      "id": "executive-summary",
+      "label": "Executive Summary"
+    },
+    {
+      "id": "which-convergence",
+      "label": "1. Which Convergence?"
+    },
+    {
+      "id": "what-the-escalator-did",
+      "label": "2. What the Escalator Did"
+    },
+    {
+      "id": "replacements",
+      "label": "3. The Replacements"
+    },
+    {
+      "id": "arithmetic",
+      "label": "4. The Arithmetic"
+    },
+    {
+      "id": "two-track",
+      "label": "5. Two Tracks"
+    },
+    {
+      "id": "polycrisis",
+      "label": "6. What Polycrisis Changes"
+    },
+    {
+      "id": "recommendations",
+      "label": "7. Recommendations"
+    },
+    {
+      "id": "conclusions",
+      "label": "8. Conclusions"
+    },
+    {
+      "id": "references",
+      "label": "References"
+    }
   ],
   "highlights": [
-    { "value": "Half", "label": "Of developing economies have not narrowed the income gap since 2019" },
-    { "value": "$3,000", "label": "Income at which China's manufacturing employment began to shrink; the UK's peaked near $11–14,000" },
-    { "value": "10–12m", "label": "Young Africans entering the labour market each year, against about 3 million formal jobs" },
-    { "value": "85%", "label": "Informal share of African employment in 2024 — barely moved in two decades" }
+    {
+      "value": "Half",
+      "label": "Of developing economies have not narrowed the income gap since 2019"
+    },
+    {
+      "value": "$3,000",
+      "label": "Income at which China's manufacturing employment began to shrink; the UK's peaked near $11–14,000"
+    },
+    {
+      "value": "10–12m",
+      "label": "Young Africans entering the labour market each year, against about 3 million formal jobs"
+    },
+    {
+      "value": "85%",
+      "label": "Informal share of African employment in 2024 — barely moved in two decades"
+    }
   ]
 }

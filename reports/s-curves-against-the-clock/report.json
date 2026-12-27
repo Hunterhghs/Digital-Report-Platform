@@ -21,10 +21,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;800&family=Wix+Madefor+Text:ital,wght@0,400;0,500;0,700;1,400&family=M+PLUS+1+Code:wght@400;500;700&display=swap",
   "themeColor": "#10261c",
   "topics": [
-    "Energy Transition",
-    "Technology",
-    "Systemic Risk",
-    "Environment & Biodiversity"
+    "Clean Energy & Electrification",
+    "Climate & Environmental Economics",
+    "Macroeconomics & Fiscal Policy"
   ],
   "keywords": [
     "S-curves",
@@ -39,24 +38,70 @@
     "positive tipping points",
     "Wright's law",
     "climate overshoot",
-    "dashboard"
+    "dashboard",
+    "Energy Transition",
+    "Technology",
+    "Systemic Risk",
+    "Environment & Biodiversity"
   ],
   "sections": [
-    { "id": "overview", "label": "Overview" },
-    { "id": "fast", "label": "1. Fast Curves" },
-    { "id": "slow", "label": "2. The Slow Curve" },
-    { "id": "clock", "label": "3. The Clock" },
-    { "id": "thresholds", "label": "4. Thresholds" },
-    { "id": "race", "label": "5. The Race" },
-    { "id": "enough", "label": "6. How Fast Is Fast Enough" },
-    { "id": "steepen", "label": "7. Steepening the System Curve" },
-    { "id": "method", "label": "8. Method" },
-    { "id": "references", "label": "Sources" }
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "fast",
+      "label": "1. Fast Curves"
+    },
+    {
+      "id": "slow",
+      "label": "2. The Slow Curve"
+    },
+    {
+      "id": "clock",
+      "label": "3. The Clock"
+    },
+    {
+      "id": "thresholds",
+      "label": "4. Thresholds"
+    },
+    {
+      "id": "race",
+      "label": "5. The Race"
+    },
+    {
+      "id": "enough",
+      "label": "6. How Fast Is Fast Enough"
+    },
+    {
+      "id": "steepen",
+      "label": "7. Steepening the System Curve"
+    },
+    {
+      "id": "method",
+      "label": "8. Method"
+    },
+    {
+      "id": "references",
+      "label": "Sources"
+    }
   ],
   "highlights": [
-    { "value": "10 vs 170 yrs", "label": "Time to go from 10% to 90% on the fitted S-curves of electric-car sales and of the energy system's low-carbon share" },
-    { "value": "≈ 2028", "label": "Year the 1.5°C carbon budget runs out on every adoption path in the race model" },
-    { "value": "40 · 27 · 20 yrs", "label": "System-wide 10%-to-90% times needed to keep peak warming below 2.0°C, 1.8°C and 1.7°C" },
-    { "value": "−89%", "label": "Fall in solar module prices since 2010; battery packs reached $108 per kWh in 2025" }
+    {
+      "value": "10 vs 170 yrs",
+      "label": "Time to go from 10% to 90% on the fitted S-curves of electric-car sales and of the energy system's low-carbon share"
+    },
+    {
+      "value": "≈ 2028",
+      "label": "Year the 1.5°C carbon budget runs out on every adoption path in the race model"
+    },
+    {
+      "value": "40 · 27 · 20 yrs",
+      "label": "System-wide 10%-to-90% times needed to keep peak warming below 2.0°C, 1.8°C and 1.7°C"
+    },
+    {
+      "value": "−89%",
+      "label": "Fall in solar module prices since 2010; battery packs reached $108 per kWh in 2025"
+    }
   ]
 }

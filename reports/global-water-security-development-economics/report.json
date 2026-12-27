@@ -20,11 +20,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
   "themeColor": "#0284c7",
   "topics": [
-    "Global Water Security",
-    "Development Economics",
-    "Water Forward Compacts",
-    "Hydrological Risk & GDP",
-    "Agricultural Water Efficiency"
+    "Global Development & Emerging Markets",
+    "Water, Food & Agriculture",
+    "Systemic Risk & Resilience"
   ],
   "keywords": [
     "Global Water Security",
@@ -36,22 +34,62 @@
     "agricultural water withdrawals",
     "Water Compacts",
     "Hunter Hughes",
-    "H Heuristics"
+    "H Heuristics",
+    "Development Economics",
+    "Water Forward Compacts",
+    "Hydrological Risk & GDP",
+    "Agricultural Water Efficiency"
   ],
   "sections": [
-    { "id": "abstract", "label": "Abstract" },
-    { "id": "objective", "label": "1. Objective" },
-    { "id": "pillars", "label": "2. Five Pillars" },
-    { "id": "macro", "label": "3. Macro Risk" },
-    { "id": "compacts", "label": "4. Water Forward" },
-    { "id": "simulator", "label": "5. Simulator" },
-    { "id": "pathways", "label": "6. Pathways" },
-    { "id": "references", "label": "References" }
+    {
+      "id": "abstract",
+      "label": "Abstract"
+    },
+    {
+      "id": "objective",
+      "label": "1. Objective"
+    },
+    {
+      "id": "pillars",
+      "label": "2. Five Pillars"
+    },
+    {
+      "id": "macro",
+      "label": "3. Macro Risk"
+    },
+    {
+      "id": "compacts",
+      "label": "4. Water Forward"
+    },
+    {
+      "id": "simulator",
+      "label": "5. Simulator"
+    },
+    {
+      "id": "pathways",
+      "label": "6. Pathways"
+    },
+    {
+      "id": "references",
+      "label": "References"
+    }
   ],
   "highlights": [
-    { "value": "8%–15% GDP", "label": "Water crisis threatens 8% global GDP loss and 10%–15% in lower-income nations by 2050, plus >50% of food output (GCEW)" },
-    { "value": "$70T / 31% GDP", "label": "31% of global GDP ($70T) will face high water stress by 2050; 4B people already experience monthly scarcity (WRI Aqueduct)" },
-    { "value": "72% Agriculture", "label": "Agriculture accounts for 72% of global freshwater withdrawals vs. 15% industry and 13% services (FAO AQUASTAT / UNSD 2026)" },
-    { "value": "1B People / 2030", "label": "World Bank Water Forward (April 2026) targets water security for 1B people via country compacts supporting 1.7B jobs" }
+    {
+      "value": "8%–15% GDP",
+      "label": "Water crisis threatens 8% global GDP loss and 10%–15% in lower-income nations by 2050, plus >50% of food output (GCEW)"
+    },
+    {
+      "value": "$70T / 31% GDP",
+      "label": "31% of global GDP ($70T) will face high water stress by 2050; 4B people already experience monthly scarcity (WRI Aqueduct)"
+    },
+    {
+      "value": "72% Agriculture",
+      "label": "Agriculture accounts for 72% of global freshwater withdrawals vs. 15% industry and 13% services (FAO AQUASTAT / UNSD 2026)"
+    },
+    {
+      "value": "1B People / 2030",
+      "label": "World Bank Water Forward (April 2026) targets water security for 1B people via country compacts supporting 1.7B jobs"
+    }
   ]
 }

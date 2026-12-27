@@ -21,10 +21,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap",
   "themeColor": "#0f5c54",
   "topics": [
-    "Technology",
-    "Climate Adaptation",
-    "Development Finance",
-    "Emerging Markets"
+    "Development Finance & Capital",
+    "Climate & Environmental Economics",
+    "Clean Energy & Electrification"
   ],
   "keywords": [
     "innovation adoption",
@@ -40,22 +39,61 @@
     "spillovers",
     "climate adaptation",
     "early warning",
-    "behaviour change"
+    "behaviour change",
+    "Technology",
+    "Development Finance",
+    "Emerging Markets"
   ],
   "sections": [
-    { "id": "executive-summary", "label": "Executive Summary" },
-    { "id": "slow-good-idea", "label": "1. The Puzzle of the Slow Good Idea" },
-    { "id": "costs-of-adopting", "label": "2. What Adoption Costs" },
-    { "id": "polycrisis-math", "label": "3. What a Polycrisis Changes" },
-    { "id": "curve-pays-back", "label": "4. The Curve That Pays You Back" },
-    { "id": "private-choice", "label": "5. When Good Ideas Stay Private" },
-    { "id": "cheap-to-adopt", "label": "6. Making Resilience Cheap to Adopt" },
-    { "id": "references", "label": "References" }
+    {
+      "id": "executive-summary",
+      "label": "Executive Summary"
+    },
+    {
+      "id": "slow-good-idea",
+      "label": "1. The Puzzle of the Slow Good Idea"
+    },
+    {
+      "id": "costs-of-adopting",
+      "label": "2. What Adoption Costs"
+    },
+    {
+      "id": "polycrisis-math",
+      "label": "3. What a Polycrisis Changes"
+    },
+    {
+      "id": "curve-pays-back",
+      "label": "4. The Curve That Pays You Back"
+    },
+    {
+      "id": "private-choice",
+      "label": "5. When Good Ideas Stay Private"
+    },
+    {
+      "id": "cheap-to-adopt",
+      "label": "6. Making Resilience Cheap to Adopt"
+    },
+    {
+      "id": "references",
+      "label": "References"
+    }
   ],
   "highlights": [
-    { "value": "90%", "label": "Fall in the cost of solar power between 2010 and 2023, driven by adoption itself" },
-    { "value": "75 → 4", "label": "Years the telephone needed to reach 50 million users, against four for the internet" },
-    { "value": "27", "label": "Billion-dollar weather disasters in the United States in 2024 alone" },
-    { "value": "23 vs 9", "label": "Average US billion-dollar disasters per year, 2020–2024, against the 1980–2024 average" }
+    {
+      "value": "90%",
+      "label": "Fall in the cost of solar power between 2010 and 2023, driven by adoption itself"
+    },
+    {
+      "value": "75 → 4",
+      "label": "Years the telephone needed to reach 50 million users, against four for the internet"
+    },
+    {
+      "value": "27",
+      "label": "Billion-dollar weather disasters in the United States in 2024 alone"
+    },
+    {
+      "value": "23 vs 9",
+      "label": "Average US billion-dollar disasters per year, 2020–2024, against the 1980–2024 average"
+    }
   ]
 }

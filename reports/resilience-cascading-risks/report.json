@@ -21,10 +21,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Epilogue:wght@500;700;800&family=Instrument+Sans:ital,wght@0,400;0,600;0,700;1,400&family=Reddit+Mono:wght@400;500;600&display=swap",
   "themeColor": "#0e4a55",
   "topics": [
-    "Systemic Risk",
-    "Food Security",
-    "Emerging Markets",
-    "Institutions & Governance"
+    "Systemic Risk & Resilience",
+    "Water, Food & Agriculture",
+    "Global Development & Emerging Markets"
   ],
   "keywords": [
     "polycrisis",
@@ -40,23 +39,65 @@
     "social protection",
     "export restrictions",
     "Strait of Hormuz",
-    "dashboard"
+    "dashboard",
+    "Food Security",
+    "Emerging Markets",
+    "Institutions & Governance"
   ],
   "sections": [
-    { "id": "overview", "label": "Overview" },
-    { "id": "framework", "label": "1. The Framework" },
-    { "id": "clock", "label": "2. The Cascade Clock" },
-    { "id": "domestic", "label": "3. The Domestic Leg" },
-    { "id": "amplifiers", "label": "4. What Amplifies" },
-    { "id": "live", "label": "5. The 2026 Cascade" },
-    { "id": "navigate", "label": "6. Navigating" },
-    { "id": "method", "label": "7. Method" },
-    { "id": "references", "label": "Sources" }
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "framework",
+      "label": "1. The Framework"
+    },
+    {
+      "id": "clock",
+      "label": "2. The Cascade Clock"
+    },
+    {
+      "id": "domestic",
+      "label": "3. The Domestic Leg"
+    },
+    {
+      "id": "amplifiers",
+      "label": "4. What Amplifies"
+    },
+    {
+      "id": "live",
+      "label": "5. The 2026 Cascade"
+    },
+    {
+      "id": "navigate",
+      "label": "6. Navigating"
+    },
+    {
+      "id": "method",
+      "label": "7. Method"
+    },
+    {
+      "id": "references",
+      "label": "Sources"
+    }
   ],
   "highlights": [
-    { "value": "1,358% → 69%", "label": "Peak rise from the 2019 average: European gas against world food prices — a cascade loses height as it travels" },
-    { "value": "9 months", "label": "Median lag from the world food-price peak to each country's own food-inflation peak, 183 countries" },
-    { "value": "53% vs 13%", "label": "Median peak food inflation where the currency fell more than 25% against where it moved less than 5%, 2021–23" },
-    { "value": "+20%", "label": "Grains index, September 2026 against February, as the Hormuz shock moves down the same chain" }
+    {
+      "value": "1,358% → 69%",
+      "label": "Peak rise from the 2019 average: European gas against world food prices — a cascade loses height as it travels"
+    },
+    {
+      "value": "9 months",
+      "label": "Median lag from the world food-price peak to each country's own food-inflation peak, 183 countries"
+    },
+    {
+      "value": "53% vs 13%",
+      "label": "Median peak food inflation where the currency fell more than 25% against where it moved less than 5%, 2021–23"
+    },
+    {
+      "value": "+20%",
+      "label": "Grains index, September 2026 against February, as the Hormuz shock moves down the same chain"
+    }
   ]
 }

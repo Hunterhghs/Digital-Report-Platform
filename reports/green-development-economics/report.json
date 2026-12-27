@@ -20,11 +20,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
   "themeColor": "#15803d",
   "topics": [
-    "Green Development Economics",
-    "Natural Capital",
-    "Circular Economy",
-    "Carbon Pricing",
-    "Sustainable Development"
+    "Climate & Environmental Economics",
+    "Global Development & Emerging Markets",
+    "Macroeconomics & Fiscal Policy"
   ],
   "keywords": [
     "Green Development Economics",
@@ -37,22 +35,60 @@
     "ecosystem services",
     "just transition",
     "Hunter Hughes",
-    "H Heuristics"
+    "H Heuristics",
+    "Natural Capital",
+    "Sustainable Development"
   ],
   "sections": [
-    { "id": "abstract", "label": "Abstract" },
-    { "id": "definition", "label": "1. Core Scope" },
-    { "id": "pillars", "label": "2. Four Pillars" },
-    { "id": "natural-capital", "label": "3. Natural Capital" },
-    { "id": "circularity", "label": "4. Circularity & Pricing" },
-    { "id": "simulator", "label": "5. Simulator" },
-    { "id": "architecture", "label": "6. H Heuristics Fit" },
-    { "id": "references", "label": "References" }
+    {
+      "id": "abstract",
+      "label": "Abstract"
+    },
+    {
+      "id": "definition",
+      "label": "1. Core Scope"
+    },
+    {
+      "id": "pillars",
+      "label": "2. Four Pillars"
+    },
+    {
+      "id": "natural-capital",
+      "label": "3. Natural Capital"
+    },
+    {
+      "id": "circularity",
+      "label": "4. Circularity & Pricing"
+    },
+    {
+      "id": "simulator",
+      "label": "5. Simulator"
+    },
+    {
+      "id": "architecture",
+      "label": "6. H Heuristics Fit"
+    },
+    {
+      "id": "references",
+      "label": "References"
+    }
   ],
   "highlights": [
-    { "value": "$2.7T / yr", "label": "Partial ecosystem collapse would cut 2030 global GDP by $2.7T/yr (−2.3%), hitting −9.7% in Sub-Saharan Africa (World Bank)" },
-    { "value": "100 Gt · 6.9%", "label": "Global material extraction topped 100B tonnes/yr (+60% by 2060 on trend) while circularity fell to 6.9% (CGR 2025)" },
-    { "value": "$107B Pricing", "label": "Direct carbon pricing raised >$107B in 2025 across 87 policies covering >29% of global emissions at ~$21/tCO₂e (World Bank 2026)" },
-    { "value": "Beyond GDP", "label": "Renewable natural capital per capita fell >20% globally and nearly 50% in low-income nations over 25 years (CWON 2024)" }
+    {
+      "value": "$2.7T / yr",
+      "label": "Partial ecosystem collapse would cut 2030 global GDP by $2.7T/yr (−2.3%), hitting −9.7% in Sub-Saharan Africa (World Bank)"
+    },
+    {
+      "value": "100 Gt · 6.9%",
+      "label": "Global material extraction topped 100B tonnes/yr (+60% by 2060 on trend) while circularity fell to 6.9% (CGR 2025)"
+    },
+    {
+      "value": "$107B Pricing",
+      "label": "Direct carbon pricing raised >$107B in 2025 across 87 policies covering >29% of global emissions at ~$21/tCO₂e (World Bank 2026)"
+    },
+    {
+      "value": "Beyond GDP",
+      "label": "Renewable natural capital per capita fell >20% globally and nearly 50% in low-income nations over 25 years (CWON 2024)"
+    }
   ]
 }

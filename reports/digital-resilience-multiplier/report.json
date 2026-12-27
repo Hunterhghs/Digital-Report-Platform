@@ -21,10 +21,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Oxanium:wght@500;700&family=Inter:wght@400;500;600&family=Cascadia+Code:wght@400;700&display=swap",
   "themeColor": "#12142e",
   "topics": [
-    "Technology",
-    "Systemic Risk",
-    "Emerging Markets",
-    "Institutions & Governance"
+    "Institutions, Governance & Policy",
+    "Systemic Risk & Resilience",
+    "Global Development & Emerging Markets"
   ],
   "keywords": [
     "digital public infrastructure",
@@ -39,25 +38,74 @@
     "state capacity",
     "resilience",
     "Global Findex",
-    "dashboard"
+    "dashboard",
+    "Technology",
+    "Systemic Risk",
+    "Emerging Markets",
+    "Institutions & Governance"
   ],
   "sections": [
-    { "id": "overview", "label": "Overview" },
-    { "id": "rails", "label": "1. Three Rails" },
-    { "id": "speed", "label": "2. The Speed Dividend" },
-    { "id": "episodes", "label": "3. Do Digital Economies Recover Faster?" },
-    { "id": "pandemic", "label": "4. The Pandemic Test" },
-    { "id": "weak", "label": "5. A Multiplier for Weak States" },
-    { "id": "atlas", "label": "6. Readiness Atlas" },
-    { "id": "risks", "label": "7. When the Rails Fail" },
-    { "id": "build", "label": "8. Building the Multiplier" },
-    { "id": "method", "label": "9. Method" },
-    { "id": "references", "label": "Sources" }
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "rails",
+      "label": "1. Three Rails"
+    },
+    {
+      "id": "speed",
+      "label": "2. The Speed Dividend"
+    },
+    {
+      "id": "episodes",
+      "label": "3. Do Digital Economies Recover Faster?"
+    },
+    {
+      "id": "pandemic",
+      "label": "4. The Pandemic Test"
+    },
+    {
+      "id": "weak",
+      "label": "5. A Multiplier for Weak States"
+    },
+    {
+      "id": "atlas",
+      "label": "6. Readiness Atlas"
+    },
+    {
+      "id": "risks",
+      "label": "7. When the Rails Fail"
+    },
+    {
+      "id": "build",
+      "label": "8. Building the Multiplier"
+    },
+    {
+      "id": "method",
+      "label": "9. Method"
+    },
+    {
+      "id": "references",
+      "label": "Sources"
+    }
   ],
   "highlights": [
-    { "value": "7–8 days", "label": "From announcement to first emergency payment in India, Brazil and Pakistan in 2020, using existing accounts and registries" },
-    { "value": "13 pt-yrs", "label": "Less output lost over five years per standard deviation of government effectiveness — internet use alone predicts nothing" },
-    { "value": "≈ 7 pt-yrs", "label": "Less lost output by 2023 per 10 extra points of account ownership, in weak-governance states only" },
-    { "value": "19% vs 94%", "label": "Internet use in the median low-income vs high-income country" }
+    {
+      "value": "7–8 days",
+      "label": "From announcement to first emergency payment in India, Brazil and Pakistan in 2020, using existing accounts and registries"
+    },
+    {
+      "value": "13 pt-yrs",
+      "label": "Less output lost over five years per standard deviation of government effectiveness — internet use alone predicts nothing"
+    },
+    {
+      "value": "≈ 7 pt-yrs",
+      "label": "Less lost output by 2023 per 10 extra points of account ownership, in weak-governance states only"
+    },
+    {
+      "value": "19% vs 94%",
+      "label": "Internet use in the median low-income vs high-income country"
+    }
   ]
 }

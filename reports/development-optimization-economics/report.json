@@ -20,11 +20,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
   "themeColor": "#1d4ed8",
   "topics": [
-    "Development Finance",
-    "Emerging Markets",
-    "Institutions & Governance",
-    "Human Capital",
-    "Infrastructure"
+    "Global Development & Emerging Markets",
+    "Development Finance & Capital",
+    "Human Capital & Public Health"
   ],
   "keywords": [
     "development optimization economics",
@@ -35,21 +33,59 @@
     "institutional development",
     "clean economic convergence",
     "H Heuristics",
-    "Hunter Hughes"
+    "Hunter Hughes",
+    "Development Finance",
+    "Emerging Markets",
+    "Institutions & Governance",
+    "Human Capital",
+    "Infrastructure"
   ],
   "sections": [
-    { "id": "abstract", "label": "Abstract" },
-    { "id": "foundations", "label": "1. Imperative" },
-    { "id": "dimensions", "label": "2. Six Dimensions" },
-    { "id": "frontier", "label": "3. Frontier" },
-    { "id": "model", "label": "4. Optimizer" },
-    { "id": "governance", "label": "5. Governance" },
-    { "id": "references", "label": "References" }
+    {
+      "id": "abstract",
+      "label": "Abstract"
+    },
+    {
+      "id": "foundations",
+      "label": "1. Imperative"
+    },
+    {
+      "id": "dimensions",
+      "label": "2. Six Dimensions"
+    },
+    {
+      "id": "frontier",
+      "label": "3. Frontier"
+    },
+    {
+      "id": "model",
+      "label": "4. Optimizer"
+    },
+    {
+      "id": "governance",
+      "label": "5. Governance"
+    },
+    {
+      "id": "references",
+      "label": "References"
+    }
   ],
   "highlights": [
-    { "value": "5 Variables", "label": "Allocation, sequencing, coordination, efficiency, and cumulative effects—not merely spending quantity" },
-    { "value": "6 Dimensions", "label": "Economic, human, technological, institutional, environmental development, and systemic resilience" },
-    { "value": "~30%–40%", "label": "Average public-investment efficiency gap in emerging and low-income economies recoverable via better governance (IMF)" },
-    { "value": "Frontier Goal", "label": "Maximizing cumulative human and economic development per unit of scarce public and private capital" }
+    {
+      "value": "5 Variables",
+      "label": "Allocation, sequencing, coordination, efficiency, and cumulative effects—not merely spending quantity"
+    },
+    {
+      "value": "6 Dimensions",
+      "label": "Economic, human, technological, institutional, environmental development, and systemic resilience"
+    },
+    {
+      "value": "~30%–40%",
+      "label": "Average public-investment efficiency gap in emerging and low-income economies recoverable via better governance (IMF)"
+    },
+    {
+      "value": "Frontier Goal",
+      "label": "Maximizing cumulative human and economic development per unit of scarce public and private capital"
+    }
   ]
 }

@@ -20,11 +20,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
   "themeColor": "#1e40af",
   "topics": [
-    "Intersectoral Development Multipliers",
-    "Global Economic Assessment",
-    "Public Investment Efficiency",
-    "Cross-Sector Spillovers",
-    "21st-Century Convergence"
+    "Clean Economic Convergence",
+    "Development Finance & Capital",
+    "Clean Energy & Electrification"
   ],
   "keywords": [
     "Intersectoral Development Multipliers",
@@ -36,22 +34,60 @@
     "resilient infrastructure",
     "clean electricity",
     "Hunter Hughes",
-    "H Heuristics"
+    "H Heuristics",
+    "Public Investment Efficiency",
+    "21st-Century Convergence"
   ],
   "sections": [
-    { "id": "abstract", "label": "Abstract" },
-    { "id": "proposition", "label": "1. Proposition" },
-    { "id": "matrix", "label": "2. Ten Multipliers" },
-    { "id": "evidence", "label": "3. Macro Returns" },
-    { "id": "synergy", "label": "4. Governance & Skills" },
-    { "id": "simulator", "label": "5. Simulator" },
-    { "id": "agenda", "label": "6. Global Agenda" },
-    { "id": "references", "label": "References" }
+    {
+      "id": "abstract",
+      "label": "Abstract"
+    },
+    {
+      "id": "proposition",
+      "label": "1. Proposition"
+    },
+    {
+      "id": "matrix",
+      "label": "2. Ten Multipliers"
+    },
+    {
+      "id": "evidence",
+      "label": "3. Macro Returns"
+    },
+    {
+      "id": "synergy",
+      "label": "4. Governance & Skills"
+    },
+    {
+      "id": "simulator",
+      "label": "5. Simulator"
+    },
+    {
+      "id": "agenda",
+      "label": "6. Global Agenda"
+    },
+    {
+      "id": "references",
+      "label": "References"
+    }
   ],
   "highlights": [
-    { "value": "3.5% & 6.0% GDP", "label": "IMF Fiscal Monitor (Oct 2025) finds infrastructure (+3.5%) and human-capital (+6.0%) reallocations deliver 2x+ higher long-term GDP lifts in EMDEs than AEs" },
-    { "value": "+2.5% to 7.5%", "label": "Closing public spending efficiency gaps magnifies long-term EMDE output by an additional 2.5%–7.5% (IMF Fiscal Monitor 2025)" },
-    { "value": "1.5x–1.6x", "label": "Across 3,000+ estimates from 200+ studies, public infrastructure averages a 1.5x medium-term fiscal multiplier, rising to 1.6x in downturns (G20 GI Hub)" },
-    { "value": "~9% / >10% ROI", "label": "One extra year of schooling yields ~9% private and >10% social annual returns across 139 countries, compounding absorption across all 10 sectors (World Bank)" }
+    {
+      "value": "3.5% & 6.0% GDP",
+      "label": "IMF Fiscal Monitor (Oct 2025) finds infrastructure (+3.5%) and human-capital (+6.0%) reallocations deliver 2x+ higher long-term GDP lifts in EMDEs than AEs"
+    },
+    {
+      "value": "+2.5% to 7.5%",
+      "label": "Closing public spending efficiency gaps magnifies long-term EMDE output by an additional 2.5%–7.5% (IMF Fiscal Monitor 2025)"
+    },
+    {
+      "value": "1.5x–1.6x",
+      "label": "Across 3,000+ estimates from 200+ studies, public infrastructure averages a 1.5x medium-term fiscal multiplier, rising to 1.6x in downturns (G20 GI Hub)"
+    },
+    {
+      "value": "~9% / >10% ROI",
+      "label": "One extra year of schooling yields ~9% private and >10% social annual returns across 139 countries, compounding absorption across all 10 sectors (World Bank)"
+    }
   ]
 }

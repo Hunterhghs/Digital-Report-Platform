@@ -20,11 +20,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
   "themeColor": "#5b21b6",
   "topics": [
-    "Polycrisis Resilience",
-    "Systemic Risk",
-    "Preventive Development",
-    "Climate Adaptation",
-    "Human Vulnerability"
+    "Climate & Environmental Economics",
+    "Global Development & Emerging Markets",
+    "Systemic Risk & Resilience"
   ],
   "keywords": [
     "Polycrisis Resilience",
@@ -36,22 +34,61 @@
     "six resilience dimensions",
     "ten development pathways",
     "Clean Economic Convergence",
-    "Polycrisis Adaptation"
+    "Polycrisis Adaptation",
+    "Systemic Risk",
+    "Climate Adaptation",
+    "Human Vulnerability"
   ],
   "sections": [
-    { "id": "abstract", "label": "Abstract" },
-    { "id": "foundation", "label": "1. Foundation" },
-    { "id": "dimensions", "label": "2. Six Dimensions" },
-    { "id": "record", "label": "3. Two-Layer Record" },
-    { "id": "benchmarks", "label": "4. Exposure Screen" },
-    { "id": "model", "label": "5. Simulator" },
-    { "id": "significance", "label": "6. Significance" },
-    { "id": "references", "label": "References" }
+    {
+      "id": "abstract",
+      "label": "Abstract"
+    },
+    {
+      "id": "foundation",
+      "label": "1. Foundation"
+    },
+    {
+      "id": "dimensions",
+      "label": "2. Six Dimensions"
+    },
+    {
+      "id": "record",
+      "label": "3. Two-Layer Record"
+    },
+    {
+      "id": "benchmarks",
+      "label": "4. Exposure Screen"
+    },
+    {
+      "id": "model",
+      "label": "5. Simulator"
+    },
+    {
+      "id": "significance",
+      "label": "6. Significance"
+    },
+    {
+      "id": "references",
+      "label": "References"
+    }
   ],
   "highlights": [
-    { "value": "Mar 2025 → Nov 2026", "label": "Two-layer documentary origin: three March 16–18, 2025 essays followed by November 2026 DOI monographs" },
-    { "value": "1.45B Severe", "label": "182-economy Survivability-Risk Screen places 1.45B people in a Severe tier today—rising to 39% by 2100 if static" },
-    { "value": "6×10 Architecture", "label": "Connects 6 resilience dimensions & 6 complementary capacities to 10 mutually reinforcing development pathways" },
-    { "value": "217 Economies", "label": "Empirical 2026–2100 vulnerability framework grounded in 217-economy international datasets and 8 testable propositions" }
+    {
+      "value": "Mar 2025 → Nov 2026",
+      "label": "Two-layer documentary origin: three March 16–18, 2025 essays followed by November 2026 DOI monographs"
+    },
+    {
+      "value": "1.45B Severe",
+      "label": "182-economy Survivability-Risk Screen places 1.45B people in a Severe tier today—rising to 39% by 2100 if static"
+    },
+    {
+      "value": "6×10 Architecture",
+      "label": "Connects 6 resilience dimensions & 6 complementary capacities to 10 mutually reinforcing development pathways"
+    },
+    {
+      "value": "217 Economies",
+      "label": "Empirical 2026–2100 vulnerability framework grounded in 217-economy international datasets and 8 testable propositions"
+    }
   ]
 }

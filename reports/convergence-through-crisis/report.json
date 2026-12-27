@@ -21,10 +21,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Hanken+Grotesk:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Sometype+Mono:wght@400;500;600&display=swap",
   "themeColor": "#4a1f4d",
   "topics": [
-    "Energy Transition",
-    "Emerging Markets",
-    "Technology",
-    "Infrastructure"
+    "Clean Energy & Electrification",
+    "Global Development & Emerging Markets",
+    "Clean Economic Convergence"
   ],
   "keywords": [
     "leapfrogging",
@@ -40,24 +39,70 @@
     "energy policy",
     "economic convergence",
     "crisis response",
-    "preparedness"
+    "preparedness",
+    "Energy Transition",
+    "Emerging Markets",
+    "Technology",
+    "Infrastructure"
   ],
   "sections": [
-    { "id": "executive-summary", "label": "Executive Summary" },
-    { "id": "why-nothing-changes", "label": "1. Why Nothing Changes" },
-    { "id": "windows", "label": "2. Five Windows" },
-    { "id": "wrong-way", "label": "3. The Wrong Way" },
-    { "id": "window-test", "label": "4. The Window Test" },
-    { "id": "pre-positioning", "label": "5. Pre-positioning" },
-    { "id": "convergence", "label": "6. Convergence" },
-    { "id": "recommendations", "label": "7. Recommendations" },
-    { "id": "conclusions", "label": "8. Conclusions" },
-    { "id": "references", "label": "References" }
+    {
+      "id": "executive-summary",
+      "label": "Executive Summary"
+    },
+    {
+      "id": "why-nothing-changes",
+      "label": "1. Why Nothing Changes"
+    },
+    {
+      "id": "windows",
+      "label": "2. Five Windows"
+    },
+    {
+      "id": "wrong-way",
+      "label": "3. The Wrong Way"
+    },
+    {
+      "id": "window-test",
+      "label": "4. The Window Test"
+    },
+    {
+      "id": "pre-positioning",
+      "label": "5. Pre-positioning"
+    },
+    {
+      "id": "convergence",
+      "label": "6. Convergence"
+    },
+    {
+      "id": "recommendations",
+      "label": "7. Recommendations"
+    },
+    {
+      "id": "conclusions",
+      "label": "8. Conclusions"
+    },
+    {
+      "id": "references",
+      "label": "References"
+    }
   ],
   "highlights": [
-    { "value": "17 GW", "label": "Solar panels Pakistan imported in 2024, double the year before" },
-    { "value": "0.98 → 7.3 GW", "label": "South African rooftop solar through the load-shedding years" },
-    { "value": "6 GW", "label": "Of Vietnam's 2020 rooftop solar installed in the final month before a deadline" },
-    { "value": "R21.5bn", "label": "Eskom's diesel bill in FY2023 — 19% of generation cost for 2% of output" }
+    {
+      "value": "17 GW",
+      "label": "Solar panels Pakistan imported in 2024, double the year before"
+    },
+    {
+      "value": "0.98 → 7.3 GW",
+      "label": "South African rooftop solar through the load-shedding years"
+    },
+    {
+      "value": "6 GW",
+      "label": "Of Vietnam's 2020 rooftop solar installed in the final month before a deadline"
+    },
+    {
+      "value": "R21.5bn",
+      "label": "Eskom's diesel bill in FY2023 — 19% of generation cost for 2% of output"
+    }
   ]
 }

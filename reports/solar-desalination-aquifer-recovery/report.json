@@ -20,11 +20,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
   "themeColor": "#0369a1",
   "topics": [
-    "Climate Adaptation",
-    "Energy Transition",
-    "Infrastructure",
-    "Emerging Markets",
-    "Environment & Biodiversity"
+    "Clean Energy & Electrification",
+    "Climate & Environmental Economics",
+    "Global Development & Emerging Markets"
   ],
   "keywords": [
     "solar desalination",
@@ -37,22 +35,63 @@
     "levelized cost of water",
     "water security",
     "H Heuristics",
-    "Hunter Hughes"
+    "Hunter Hughes",
+    "Climate Adaptation",
+    "Energy Transition",
+    "Infrastructure",
+    "Emerging Markets",
+    "Environment & Biodiversity"
   ],
   "sections": [
-    { "id": "abstract", "label": "Abstract" },
-    { "id": "inflection", "label": "1. Solar SWRO" },
-    { "id": "brine", "label": "2. Brine & Lift" },
-    { "id": "thresholds", "label": "3. Thresholds" },
-    { "id": "benchmarks", "label": "4. Energy" },
-    { "id": "model", "label": "5. Simulator" },
-    { "id": "policy", "label": "6. Blueprint" },
-    { "id": "references", "label": "References" }
+    {
+      "id": "abstract",
+      "label": "Abstract"
+    },
+    {
+      "id": "inflection",
+      "label": "1. Solar SWRO"
+    },
+    {
+      "id": "brine",
+      "label": "2. Brine & Lift"
+    },
+    {
+      "id": "thresholds",
+      "label": "3. Thresholds"
+    },
+    {
+      "id": "benchmarks",
+      "label": "4. Energy"
+    },
+    {
+      "id": "model",
+      "label": "5. Simulator"
+    },
+    {
+      "id": "policy",
+      "label": "6. Blueprint"
+    },
+    {
+      "id": "references",
+      "label": "References"
+    }
   ],
   "highlights": [
-    { "value": "$0.40–$0.70/m³", "label": "Utility-scale solar SWRO plant-gate LCOW in arid regions as solar LCOE drops below $0.03/kWh" },
-    { "value": "60%–70% Cut", "label": "Isobaric energy recovery devices cut SWRO energy use from 7–12 kWh/m³ down to 2.5–3.5 kWh/m³" },
-    { "value": "100m = 100km", "label": "Every 100m of vertical elevation lift adds ~$0.05–$0.06/m³, matching 100km of horizontal pipeline" },
-    { "value": "10× MAR Scale", "label": "Injecting surplus solar-desalinated water into depleted aquifers turns groundwater into zero-evaporation storage" }
+    {
+      "value": "$0.40–$0.70/m³",
+      "label": "Utility-scale solar SWRO plant-gate LCOW in arid regions as solar LCOE drops below $0.03/kWh"
+    },
+    {
+      "value": "60%–70% Cut",
+      "label": "Isobaric energy recovery devices cut SWRO energy use from 7–12 kWh/m³ down to 2.5–3.5 kWh/m³"
+    },
+    {
+      "value": "100m = 100km",
+      "label": "Every 100m of vertical elevation lift adds ~$0.05–$0.06/m³, matching 100km of horizontal pipeline"
+    },
+    {
+      "value": "10× MAR Scale",
+      "label": "Injecting surplus solar-desalinated water into depleted aquifers turns groundwater into zero-evaporation storage"
+    }
   ]
 }

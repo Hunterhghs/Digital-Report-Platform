@@ -20,11 +20,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
   "themeColor": "#1d4ed8",
   "topics": [
-    "Energy Transition",
-    "Emerging Markets",
-    "Infrastructure",
-    "Development Finance",
-    "Technology"
+    "Clean Energy & Electrification",
+    "Global Development & Emerging Markets",
+    "Clean Economic Convergence"
   ],
   "keywords": [
     "green industrial convergence",
@@ -37,22 +35,62 @@
     "industrial decarbonization",
     "CBAM",
     "H Heuristics",
-    "Hunter Hughes"
+    "Hunter Hughes",
+    "Energy Transition",
+    "Infrastructure",
+    "Development Finance",
+    "Technology"
   ],
   "sections": [
-    { "id": "abstract", "label": "Abstract" },
-    { "id": "imperative", "label": "1. Greenfield" },
-    { "id": "pathways", "label": "2. Pathways" },
-    { "id": "comparison", "label": "3. Economics" },
-    { "id": "benchmarks", "label": "4. Benchmarks" },
-    { "id": "model", "label": "5. Simulator" },
-    { "id": "policy", "label": "6. Blueprint" },
-    { "id": "references", "label": "References" }
+    {
+      "id": "abstract",
+      "label": "Abstract"
+    },
+    {
+      "id": "imperative",
+      "label": "1. Greenfield"
+    },
+    {
+      "id": "pathways",
+      "label": "2. Pathways"
+    },
+    {
+      "id": "comparison",
+      "label": "3. Economics"
+    },
+    {
+      "id": "benchmarks",
+      "label": "4. Benchmarks"
+    },
+    {
+      "id": "model",
+      "label": "5. Simulator"
+    },
+    {
+      "id": "policy",
+      "label": "6. Blueprint"
+    },
+    {
+      "id": "references",
+      "label": "References"
+    }
   ],
   "highlights": [
-    { "value": "42% Pipeline", "label": "India alone accounts for 42% of global steelmaking capacity under development (357 Mtpa)" },
-    { "value": "Up to 40% Cut", "label": "Limestone calcined clay cement (LC3) cuts carbon intensity up to 40% using abundant local clays" },
-    { "value": "6%–13% Premium", "label": "Greenfield DRI-EAF steel premiums in India can narrow to 6%–13% with low-cost power and carbon pricing" },
-    { "value": "80% H2 Surge", "label": "Global low-emissions hydrogen investment rose 80% YoY to nearly $8B in 2025 (IEA ETP 2026)" }
+    {
+      "value": "42% Pipeline",
+      "label": "India alone accounts for 42% of global steelmaking capacity under development (357 Mtpa)"
+    },
+    {
+      "value": "Up to 40% Cut",
+      "label": "Limestone calcined clay cement (LC3) cuts carbon intensity up to 40% using abundant local clays"
+    },
+    {
+      "value": "6%–13% Premium",
+      "label": "Greenfield DRI-EAF steel premiums in India can narrow to 6%–13% with low-cost power and carbon pricing"
+    },
+    {
+      "value": "80% H2 Surge",
+      "label": "Global low-emissions hydrogen investment rose 80% YoY to nearly $8B in 2025 (IEA ETP 2026)"
+    }
   ]
 }

@@ -21,10 +21,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@400;500;600;700&family=Manrope:wght@300;400;500;600;700&family=Source+Code+Pro:wght@400;500&display=swap",
   "themeColor": "#0f3d5c",
   "topics": [
-    "Infrastructure",
-    "Climate Adaptation",
-    "Systemic Risk",
-    "Emerging Markets"
+    "Climate & Environmental Economics",
+    "Global Development & Emerging Markets",
+    "Systemic Risk & Resilience"
   ],
   "keywords": [
     "climate adaptation",
@@ -40,23 +39,64 @@
     "binding constraint",
     "lifelines",
     "systemic risk",
-    "vulnerable economies"
+    "vulnerable economies",
+    "Infrastructure",
+    "Emerging Markets"
   ],
   "sections": [
-    { "id": "executive-summary", "label": "Executive Summary" },
-    { "id": "stocks-and-services", "label": "1. Stocks and Services" },
-    { "id": "product-not-sum", "label": "2. Reliability Is a Product" },
-    { "id": "chain", "label": "3. Anatomy of a Chain" },
-    { "id": "common-mode", "label": "4. Common-Mode Failure" },
-    { "id": "shared-nodes", "label": "5. The Shared Nodes" },
-    { "id": "evidence", "label": "6. Chains Held and Broken" },
-    { "id": "agenda", "label": "7. Designing for Couplings" },
-    { "id": "references", "label": "References" }
+    {
+      "id": "executive-summary",
+      "label": "Executive Summary"
+    },
+    {
+      "id": "stocks-and-services",
+      "label": "1. Stocks and Services"
+    },
+    {
+      "id": "product-not-sum",
+      "label": "2. Reliability Is a Product"
+    },
+    {
+      "id": "chain",
+      "label": "3. Anatomy of a Chain"
+    },
+    {
+      "id": "common-mode",
+      "label": "4. Common-Mode Failure"
+    },
+    {
+      "id": "shared-nodes",
+      "label": "5. The Shared Nodes"
+    },
+    {
+      "id": "evidence",
+      "label": "6. Chains Held and Broken"
+    },
+    {
+      "id": "agenda",
+      "label": "7. Designing for Couplings"
+    },
+    {
+      "id": "references",
+      "label": "References"
+    }
   ],
   "highlights": [
-    { "value": "59%", "label": "Availability of a service on five links each 90% reliable" },
-    { "value": "37×", "label": "Difference between spending at the binding link and the strongest one" },
-    { "value": "526 Mt", "label": "Food lost yearly for want of refrigeration — one missing link" },
-    { "value": "31%", "label": "Of sales lost to outages by the worst-affected African firms" }
+    {
+      "value": "59%",
+      "label": "Availability of a service on five links each 90% reliable"
+    },
+    {
+      "value": "37×",
+      "label": "Difference between spending at the binding link and the strongest one"
+    },
+    {
+      "value": "526 Mt",
+      "label": "Food lost yearly for want of refrigeration — one missing link"
+    },
+    {
+      "value": "31%",
+      "label": "Of sales lost to outages by the worst-affected African firms"
+    }
   ]
 }

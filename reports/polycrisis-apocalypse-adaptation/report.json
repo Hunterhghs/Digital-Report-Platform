@@ -20,10 +20,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
   "themeColor": "#e11d48",
   "topics": [
-    "Systemic Risk",
-    "Climate Adaptation",
-    "Infrastructure",
-    "Institutions & Governance"
+    "Climate & Environmental Economics",
+    "Systemic Risk & Resilience",
+    "Institutions, Governance & Policy"
   ],
   "keywords": [
     "polycrisis apocalypse adaptation",
@@ -35,20 +34,53 @@
     "technological redundancy",
     "institutional resilience",
     "H Heuristics",
-    "Hunter Hughes"
+    "Hunter Hughes",
+    "Climate Adaptation",
+    "Infrastructure",
+    "Institutions & Governance"
   ],
   "sections": [
-    { "id": "taxonomy", "label": "Taxonomy" },
-    { "id": "vectors", "label": "Stress Vectors" },
-    { "id": "stress-lab", "label": "Continuity Lab" },
-    { "id": "architecture", "label": "6 Systems" },
-    { "id": "leverage", "label": "Anticipatory Leverage" },
-    { "id": "references", "label": "References" }
+    {
+      "id": "taxonomy",
+      "label": "Taxonomy"
+    },
+    {
+      "id": "vectors",
+      "label": "Stress Vectors"
+    },
+    {
+      "id": "stress-lab",
+      "label": "Continuity Lab"
+    },
+    {
+      "id": "architecture",
+      "label": "6 Systems"
+    },
+    {
+      "id": "leverage",
+      "label": "Anticipatory Leverage"
+    },
+    {
+      "id": "references",
+      "label": "References"
+    }
   ],
   "highlights": [
-    { "value": "6 Systems", "label": "Human, economic, technological, institutional, environmental, and infrastructural systems coordinated together" },
-    { "value": "7 Vectors", "label": "Interacting global crises—climate, ecology, resources, geopolitics, economy, demographics, and infrastructure" },
-    { "value": "7 Pillars", "label": "Anticipatory adaptation, institutional resilience, redundancy, decentralization, resource security, food/energy, vulnerability reduction" },
-    { "value": "3 Goals", "label": "Maintain survivability, continuity, and functional capacity while preserving recovery and development" }
+    {
+      "value": "6 Systems",
+      "label": "Human, economic, technological, institutional, environmental, and infrastructural systems coordinated together"
+    },
+    {
+      "value": "7 Vectors",
+      "label": "Interacting global crises—climate, ecology, resources, geopolitics, economy, demographics, and infrastructure"
+    },
+    {
+      "value": "7 Pillars",
+      "label": "Anticipatory adaptation, institutional resilience, redundancy, decentralization, resource security, food/energy, vulnerability reduction"
+    },
+    {
+      "value": "3 Goals",
+      "label": "Maintain survivability, continuity, and functional capacity while preserving recovery and development"
+    }
   ]
 }

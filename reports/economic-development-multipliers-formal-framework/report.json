@@ -20,11 +20,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
   "themeColor": "#86198f",
   "topics": [
-    "Development Multipliers",
-    "Development Economics",
-    "Infrastructure",
-    "Structural Transformation",
-    "Emerging Markets"
+    "Global Development & Emerging Markets",
+    "Technology & AI Economics",
+    "Industrialization & Trade"
   ],
   "keywords": [
     "Economic Development Multipliers",
@@ -36,22 +34,63 @@
     "backward and forward linkages",
     "Universal Basic Infrastructure",
     "productivity propagation",
-    "project appraisal"
+    "project appraisal",
+    "Development Multipliers",
+    "Development Economics",
+    "Infrastructure",
+    "Structural Transformation",
+    "Emerging Markets"
   ],
   "sections": [
-    { "id": "abstract", "label": "Abstract" },
-    { "id": "definition", "label": "1. Definition" },
-    { "id": "transmission", "label": "2. Four Channels" },
-    { "id": "comparison", "label": "3. Classical vs. Structural" },
-    { "id": "benchmarks", "label": "4. Benchmarks" },
-    { "id": "model", "label": "5. Simulator" },
-    { "id": "appraisal", "label": "6. Appraisal Rules" },
-    { "id": "references", "label": "References" }
+    {
+      "id": "abstract",
+      "label": "Abstract"
+    },
+    {
+      "id": "definition",
+      "label": "1. Definition"
+    },
+    {
+      "id": "transmission",
+      "label": "2. Four Channels"
+    },
+    {
+      "id": "comparison",
+      "label": "3. Classical vs. Structural"
+    },
+    {
+      "id": "benchmarks",
+      "label": "4. Benchmarks"
+    },
+    {
+      "id": "model",
+      "label": "5. Simulator"
+    },
+    {
+      "id": "appraisal",
+      "label": "6. Appraisal Rules"
+    },
+    {
+      "id": "references",
+      "label": "References"
+    }
   ],
   "highlights": [
-    { "value": "3.6x Bundled", "label": "Co-deploying a 5-pillar Universal Basic Infrastructure floor lifts multipliers from 1.3x–1.4x standalone to 3.6x (CDM)" },
-    { "value": "2.4% → 16.9%", "label": "Four-stage structural propagation lifts 15-year GDP gains from 2.4% direct impact to 16.9% under cumulative coordination" },
-    { "value": "2.3x–3.4x Core", "label": "Verified emerging-market multipliers span 2.30x transport, 2.80x clean power, 3.10x clean cooking/WASH, & 3.40x education" },
-    { "value": "4 Channels", "label": "Unites direct, indirect supply-chain, induced consumption, and human-capital/institutional spillovers in one framework" }
+    {
+      "value": "3.6x Bundled",
+      "label": "Co-deploying a 5-pillar Universal Basic Infrastructure floor lifts multipliers from 1.3x–1.4x standalone to 3.6x (CDM)"
+    },
+    {
+      "value": "2.4% → 16.9%",
+      "label": "Four-stage structural propagation lifts 15-year GDP gains from 2.4% direct impact to 16.9% under cumulative coordination"
+    },
+    {
+      "value": "2.3x–3.4x Core",
+      "label": "Verified emerging-market multipliers span 2.30x transport, 2.80x clean power, 3.10x clean cooking/WASH, & 3.40x education"
+    },
+    {
+      "value": "4 Channels",
+      "label": "Unites direct, indirect supply-chain, induced consumption, and human-capital/institutional spillovers in one framework"
+    }
   ]
 }

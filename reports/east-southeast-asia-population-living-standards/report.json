@@ -20,11 +20,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
   "themeColor": "#15803d",
   "topics": [
-    "East & Southeast Asia",
-    "Multi-Century Demographics",
-    "Living-Standard Convergence",
-    "Population & Prosperity",
-    "Automation & Aging"
+    "Clean Economic Convergence",
+    "Technology & AI Economics",
+    "Global Development & Emerging Markets"
   ],
   "keywords": [
     "East and Southeast Asia population",
@@ -36,22 +34,63 @@
     "demographic aging automation IFR 2026",
     "Clean Economic Convergence",
     "Hunter Hughes",
-    "H Heuristics"
+    "H Heuristics",
+    "East & Southeast Asia",
+    "Multi-Century Demographics",
+    "Living-Standard Convergence",
+    "Population & Prosperity",
+    "Automation & Aging"
   ],
   "sections": [
-    { "id": "abstract", "label": "Abstract" },
-    { "id": "overview", "label": "1. Overview" },
-    { "id": "demographics", "label": "2. Demographics" },
-    { "id": "benchmarks", "label": "3. Benchmarks" },
-    { "id": "economies", "label": "4. Country Matrix" },
-    { "id": "automation", "label": "5. Automation" },
-    { "id": "simulator", "label": "6. 2150 Explorer" },
-    { "id": "references", "label": "References" }
+    {
+      "id": "abstract",
+      "label": "Abstract"
+    },
+    {
+      "id": "overview",
+      "label": "1. Overview"
+    },
+    {
+      "id": "demographics",
+      "label": "2. Demographics"
+    },
+    {
+      "id": "benchmarks",
+      "label": "3. Benchmarks"
+    },
+    {
+      "id": "economies",
+      "label": "4. Country Matrix"
+    },
+    {
+      "id": "automation",
+      "label": "5. Automation"
+    },
+    {
+      "id": "simulator",
+      "label": "6. 2150 Explorer"
+    },
+    {
+      "id": "references",
+      "label": "References"
+    }
   ],
   "highlights": [
-    { "value": "1.15B in 2150", "label": "Central 2150 scenario projects 1.15 billion residents across East & Southeast Asia: 978m (85%) above and 173m (15%) below developed-world benchmarks" },
-    { "value": "47% of 2020", "label": "UN WPP 2024 projects Eastern Asia to contract to ~47% of its 2020 population by 2100 (China 1.42B → 633–639M), while Southeast Asia stabilizes near 2020 scale" },
-    { "value": "$6K–$163K PPP", "label": "2025 World Bank PPP income spans 27× from Myanmar ($6,012) and Philippines ($12,577) to China ($29,333), Malaysia ($41,498), Japan ($55,422), Korea ($63,125), and Singapore ($163,354)" },
-    { "value": "59% Global Robots", "label": "China installed 354,000 industrial robots in 2025 (59% of global deployments, IFR 2026), offsetting shrinking working-age cohorts alongside Japan and South Korea" }
+    {
+      "value": "1.15B in 2150",
+      "label": "Central 2150 scenario projects 1.15 billion residents across East & Southeast Asia: 978m (85%) above and 173m (15%) below developed-world benchmarks"
+    },
+    {
+      "value": "47% of 2020",
+      "label": "UN WPP 2024 projects Eastern Asia to contract to ~47% of its 2020 population by 2100 (China 1.42B → 633–639M), while Southeast Asia stabilizes near 2020 scale"
+    },
+    {
+      "value": "$6K–$163K PPP",
+      "label": "2025 World Bank PPP income spans 27× from Myanmar ($6,012) and Philippines ($12,577) to China ($29,333), Malaysia ($41,498), Japan ($55,422), Korea ($63,125), and Singapore ($163,354)"
+    },
+    {
+      "value": "59% Global Robots",
+      "label": "China installed 354,000 industrial robots in 2025 (59% of global deployments, IFR 2026), offsetting shrinking working-age cohorts alongside Japan and South Korea"
+    }
   ]
 }

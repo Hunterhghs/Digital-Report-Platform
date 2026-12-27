@@ -20,11 +20,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
   "themeColor": "#6d28d9",
   "topics": [
-    "Infrastructure",
-    "Technology",
-    "Institutions & Governance",
-    "Emerging Markets",
-    "Development Finance"
+    "Institutions, Governance & Policy",
+    "Digital Economy & Infrastructure",
+    "Development Finance & Capital"
   ],
   "keywords": [
     "digital infrastructure economics",
@@ -36,21 +34,59 @@
     "financial inclusion",
     "general-purpose technology",
     "H Heuristics",
-    "Hunter Hughes"
+    "Hunter Hughes",
+    "Infrastructure",
+    "Technology",
+    "Institutions & Governance",
+    "Emerging Markets",
+    "Development Finance"
   ],
   "sections": [
-    { "id": "abstract", "label": "Abstract" },
-    { "id": "foundations", "label": "1. Foundations" },
-    { "id": "pillars", "label": "2. Four Pillars" },
-    { "id": "deployment", "label": "3. Deployment" },
-    { "id": "model", "label": "4. Spillover Model" },
-    { "id": "governance", "label": "5. Governance" },
-    { "id": "references", "label": "References" }
+    {
+      "id": "abstract",
+      "label": "Abstract"
+    },
+    {
+      "id": "foundations",
+      "label": "1. Foundations"
+    },
+    {
+      "id": "pillars",
+      "label": "2. Four Pillars"
+    },
+    {
+      "id": "deployment",
+      "label": "3. Deployment"
+    },
+    {
+      "id": "model",
+      "label": "4. Spillover Model"
+    },
+    {
+      "id": "governance",
+      "label": "5. Governance"
+    },
+    {
+      "id": "references",
+      "label": "References"
+    }
   ],
   "highlights": [
-    { "value": "4 Pillars", "label": "Connectivity, digital identity, digital payment systems, and data infrastructure forming the modern economic base" },
-    { "value": "5 Channels", "label": "Spillovers beyond tech: financial inclusion, public service delivery, business formation, innovation diffusion, productivity" },
-    { "value": "Open vs. Siloed", "label": "Interoperable open-protocol rails prevent rent extraction and multiply private-sector innovation on top of shared foundations" },
-    { "value": "GPT Role", "label": "Functions as a general-purpose foundation analogous to 19th-century railways and 20th-century electrification" }
+    {
+      "value": "4 Pillars",
+      "label": "Connectivity, digital identity, digital payment systems, and data infrastructure forming the modern economic base"
+    },
+    {
+      "value": "5 Channels",
+      "label": "Spillovers beyond tech: financial inclusion, public service delivery, business formation, innovation diffusion, productivity"
+    },
+    {
+      "value": "Open vs. Siloed",
+      "label": "Interoperable open-protocol rails prevent rent extraction and multiply private-sector innovation on top of shared foundations"
+    },
+    {
+      "value": "GPT Role",
+      "label": "Functions as a general-purpose foundation analogous to 19th-century railways and 20th-century electrification"
+    }
   ]
 }

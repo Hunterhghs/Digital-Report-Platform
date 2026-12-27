@@ -21,10 +21,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,600;0,800;1,500&family=Mukta:wght@400;500;600&family=Nova+Mono&display=swap",
   "themeColor": "#0d1a24",
   "topics": [
-    "Systemic Risk",
-    "Ecosystems",
-    "Climate Change",
-    "Governance"
+    "Climate & Environmental Economics",
+    "Institutions, Governance & Policy",
+    "Systemic Risk & Resilience"
   ],
   "keywords": [
     "planetary boundaries",
@@ -39,23 +38,66 @@
     "Montreal Protocol",
     "Kunming-Montreal Global Biodiversity Framework",
     "science communication",
-    "dashboard"
+    "dashboard",
+    "Systemic Risk",
+    "Ecosystems",
+    "Climate Change",
+    "Governance"
   ],
   "sections": [
-    { "id": "overview", "label": "Overview" },
-    { "id": "count", "label": "1. From Six to Seven" },
-    { "id": "dashboard", "label": "2. The Dashboard" },
-    { "id": "distance", "label": "3. How Far Beyond" },
-    { "id": "translate", "label": "4. Translating the Science" },
-    { "id": "actors", "label": "5. Who Holds the Levers" },
-    { "id": "proof", "label": "6. Proof It Can Be Done" },
-    { "id": "method", "label": "7. Method" },
-    { "id": "references", "label": "Sources" }
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "count",
+      "label": "1. From Six to Seven"
+    },
+    {
+      "id": "dashboard",
+      "label": "2. The Dashboard"
+    },
+    {
+      "id": "distance",
+      "label": "3. How Far Beyond"
+    },
+    {
+      "id": "translate",
+      "label": "4. Translating the Science"
+    },
+    {
+      "id": "actors",
+      "label": "5. Who Holds the Levers"
+    },
+    {
+      "id": "proof",
+      "label": "6. Proof It Can Be Done"
+    },
+    {
+      "id": "method",
+      "label": "7. Method"
+    },
+    {
+      "id": "references",
+      "label": "Sources"
+    }
   ],
   "highlights": [
-    { "value": "7 of 9", "label": "Boundaries transgressed in the 2025 and 2026 Planetary Health Checks — up from six in 2023" },
-    { "value": "3.1×", "label": "Human-caused radiative forcing relative to its safe level" },
-    { "value": "11–111×", "label": "Extinction rate as a multiple of the safe disturbance" },
-    { "value": "−99%", "label": "Ozone-depleting substance consumption since 1989 — the boundary that came back" }
+    {
+      "value": "7 of 9",
+      "label": "Boundaries transgressed in the 2025 and 2026 Planetary Health Checks — up from six in 2023"
+    },
+    {
+      "value": "3.1×",
+      "label": "Human-caused radiative forcing relative to its safe level"
+    },
+    {
+      "value": "11–111×",
+      "label": "Extinction rate as a multiple of the safe disturbance"
+    },
+    {
+      "value": "−99%",
+      "label": "Ozone-depleting substance consumption since 1989 — the boundary that came back"
+    }
   ]
 }

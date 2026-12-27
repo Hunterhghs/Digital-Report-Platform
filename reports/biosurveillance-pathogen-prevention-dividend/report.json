@@ -20,11 +20,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
   "themeColor": "#0f766e",
   "topics": [
-    "Public Health",
-    "Systemic Risk",
-    "Emerging Markets",
-    "Development Finance",
-    "Institutions & Governance"
+    "Global Development & Emerging Markets",
+    "Development Finance & Capital",
+    "Industrialization & Trade"
   ],
   "keywords": [
     "biosurveillance",
@@ -37,22 +35,63 @@
     "AMR",
     "preventive development economics",
     "H Heuristics",
-    "Hunter Hughes"
+    "Hunter Hughes",
+    "Public Health",
+    "Systemic Risk",
+    "Emerging Markets",
+    "Development Finance",
+    "Institutions & Governance"
   ],
   "sections": [
-    { "id": "abstract", "label": "Abstract" },
-    { "id": "asymmetry", "label": "1. Asymmetry" },
-    { "id": "pillars", "label": "2. Three Pillars" },
-    { "id": "matrix", "label": "3. Returns" },
-    { "id": "benchmarks", "label": "4. Benchmarks" },
-    { "id": "model", "label": "5. Simulator" },
-    { "id": "policy", "label": "6. Blueprint" },
-    { "id": "references", "label": "References" }
+    {
+      "id": "abstract",
+      "label": "Abstract"
+    },
+    {
+      "id": "asymmetry",
+      "label": "1. Asymmetry"
+    },
+    {
+      "id": "pillars",
+      "label": "2. Three Pillars"
+    },
+    {
+      "id": "matrix",
+      "label": "3. Returns"
+    },
+    {
+      "id": "benchmarks",
+      "label": "4. Benchmarks"
+    },
+    {
+      "id": "model",
+      "label": "5. Simulator"
+    },
+    {
+      "id": "policy",
+      "label": "6. Blueprint"
+    },
+    {
+      "id": "references",
+      "label": "References"
+    }
   ],
   "highlights": [
-    { "value": "$1.30 / Person", "label": "Closing the $10.5B/yr international PPR gap costs ~$1.30 per person globally vs. trillions in pandemic losses (WHO/WB)" },
-    { "value": "$1,450 / Capita", "label": "A 5-day wastewater early-warning lead yields $1,450/person net benefit in a severe pandemic year (RAND)" },
-    { "value": "1% → 60%", "label": "Africa CDC PAVM/PHAHM targets lifting local vaccine & health-product manufacturing from ~1% to 60% by 2040" },
-    { "value": "3.8% GDP Risk", "label": "Unchecked AMR could erase up to 3.8% of annual global GDP by 2050; containment adds $960B to GDP (World Bank/EcoAMR)" }
+    {
+      "value": "$1.30 / Person",
+      "label": "Closing the $10.5B/yr international PPR gap costs ~$1.30 per person globally vs. trillions in pandemic losses (WHO/WB)"
+    },
+    {
+      "value": "$1,450 / Capita",
+      "label": "A 5-day wastewater early-warning lead yields $1,450/person net benefit in a severe pandemic year (RAND)"
+    },
+    {
+      "value": "1% → 60%",
+      "label": "Africa CDC PAVM/PHAHM targets lifting local vaccine & health-product manufacturing from ~1% to 60% by 2040"
+    },
+    {
+      "value": "3.8% GDP Risk",
+      "label": "Unchecked AMR could erase up to 3.8% of annual global GDP by 2050; containment adds $960B to GDP (World Bank/EcoAMR)"
+    }
   ]
 }

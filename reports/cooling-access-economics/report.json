@@ -20,11 +20,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
   "themeColor": "#0284c7",
   "topics": [
-    "Climate Adaptation",
-    "Energy Transition",
-    "Infrastructure",
-    "Public Health",
-    "Emerging Markets"
+    "Climate & Environmental Economics",
+    "Clean Energy & Electrification",
+    "Global Development & Emerging Markets"
   ],
   "keywords": [
     "cooling access economics",
@@ -35,21 +33,59 @@
     "heat productivity",
     "clean economic convergence",
     "H Heuristics",
-    "Hunter Hughes"
+    "Hunter Hughes",
+    "Climate Adaptation",
+    "Energy Transition",
+    "Infrastructure",
+    "Public Health",
+    "Emerging Markets"
   ],
   "sections": [
-    { "id": "abstract", "label": "Abstract" },
-    { "id": "foundations", "label": "1. Foundations" },
-    { "id": "trilemma", "label": "2. Access Gap" },
-    { "id": "stack", "label": "3. Seven Pillars" },
-    { "id": "model", "label": "4. Cooling Model" },
-    { "id": "policy", "label": "5. Policy" },
-    { "id": "references", "label": "References" }
+    {
+      "id": "abstract",
+      "label": "Abstract"
+    },
+    {
+      "id": "foundations",
+      "label": "1. Foundations"
+    },
+    {
+      "id": "trilemma",
+      "label": "2. Access Gap"
+    },
+    {
+      "id": "stack",
+      "label": "3. Seven Pillars"
+    },
+    {
+      "id": "model",
+      "label": "4. Cooling Model"
+    },
+    {
+      "id": "policy",
+      "label": "5. Policy"
+    },
+    {
+      "id": "references",
+      "label": "References"
+    }
   ],
   "highlights": [
-    { "value": "1.1B+", "label": "People globally at high risk from lack of access to cooling for nutrition, health, and thermal safety (SEforALL)" },
-    { "value": "$2.4T", "label": "Projected annual global economic losses from heat stress by 2030, concentrated in developing regions (ILO)" },
-    { "value": "<10%", "label": "Household air-conditioning ownership in hot emerging markets like India and much of Sub-Saharan Africa vs. ~90% in the U.S. (IEA)" },
-    { "value": "−60%", "label": "Potential cut in 2050 cooling emissions and peak grid strain through passive-first design and high-efficiency standards (UNEP)" }
+    {
+      "value": "1.1B+",
+      "label": "People globally at high risk from lack of access to cooling for nutrition, health, and thermal safety (SEforALL)"
+    },
+    {
+      "value": "$2.4T",
+      "label": "Projected annual global economic losses from heat stress by 2030, concentrated in developing regions (ILO)"
+    },
+    {
+      "value": "<10%",
+      "label": "Household air-conditioning ownership in hot emerging markets like India and much of Sub-Saharan Africa vs. ~90% in the U.S. (IEA)"
+    },
+    {
+      "value": "−60%",
+      "label": "Potential cut in 2050 cooling emissions and peak grid strain through passive-first design and high-efficiency standards (UNEP)"
+    }
   ]
 }

@@ -21,10 +21,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Libre+Bodoni:wght@500;700&family=Asap:wght@400;600&family=Pathway+Gothic+One&display=swap",
   "themeColor": "#0f2c24",
   "topics": [
-    "Energy Transition",
-    "Inequality",
-    "Development Finance",
-    "Emerging Markets"
+    "Clean Energy & Electrification",
+    "Global Development & Emerging Markets",
+    "Human Capital & Public Health"
   ],
   "keywords": [
     "green development dividend",
@@ -39,27 +38,82 @@
     "inclusive growth",
     "social protection",
     "co-benefits",
-    "dashboard"
+    "dashboard",
+    "Energy Transition",
+    "Inequality",
+    "Development Finance",
+    "Emerging Markets"
   ],
   "sections": [
-    { "id": "overview", "label": "Overview" },
-    { "id": "ledger", "label": "1. Two Ledgers, One Dividend" },
-    { "id": "cost", "label": "2. The Carbon Price of Ending Poverty" },
-    { "id": "crossing", "label": "3. Leaving Poverty on Little Carbon" },
-    { "id": "decoupling", "label": "4. Decoupling in the SDG Era" },
-    { "id": "joint", "label": "5. Joint Progress" },
-    { "id": "energy", "label": "6. The Clean-Energy Route" },
-    { "id": "fiscal", "label": "7. The Fiscal Dividend" },
-    { "id": "atlas", "label": "8. The Atlas" },
-    { "id": "calculator", "label": "9. Dividend Calculator" },
-    { "id": "response", "label": "10. Capturing the Dividend" },
-    { "id": "method", "label": "11. Method" },
-    { "id": "references", "label": "Sources" }
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "ledger",
+      "label": "1. Two Ledgers, One Dividend"
+    },
+    {
+      "id": "cost",
+      "label": "2. The Carbon Price of Ending Poverty"
+    },
+    {
+      "id": "crossing",
+      "label": "3. Leaving Poverty on Little Carbon"
+    },
+    {
+      "id": "decoupling",
+      "label": "4. Decoupling in the SDG Era"
+    },
+    {
+      "id": "joint",
+      "label": "5. Joint Progress"
+    },
+    {
+      "id": "energy",
+      "label": "6. The Clean-Energy Route"
+    },
+    {
+      "id": "fiscal",
+      "label": "7. The Fiscal Dividend"
+    },
+    {
+      "id": "atlas",
+      "label": "8. The Atlas"
+    },
+    {
+      "id": "calculator",
+      "label": "9. Dividend Calculator"
+    },
+    {
+      "id": "response",
+      "label": "10. Capturing the Dividend"
+    },
+    {
+      "id": "method",
+      "label": "11. Method"
+    },
+    {
+      "id": "references",
+      "label": "Sources"
+    }
   ],
   "highlights": [
-    { "value": "0.07%", "label": "Added to global CO₂ by closing every extreme-poverty gap with targeted transfers" },
-    { "value": "×100", "label": "More carbon if the same goal is reached by growth at today's intensity" },
-    { "value": "1.9 t", "label": "Median CO₂ per person when countries escaped mass extreme poverty" },
-    { "value": "4.2 bn", "label": "People in 44 countries that cut poverty and carbon intensity together" }
+    {
+      "value": "0.07%",
+      "label": "Added to global CO₂ by closing every extreme-poverty gap with targeted transfers"
+    },
+    {
+      "value": "×100",
+      "label": "More carbon if the same goal is reached by growth at today's intensity"
+    },
+    {
+      "value": "1.9 t",
+      "label": "Median CO₂ per person when countries escaped mass extreme poverty"
+    },
+    {
+      "value": "4.2 bn",
+      "label": "People in 44 countries that cut poverty and carbon intensity together"
+    }
   ]
 }

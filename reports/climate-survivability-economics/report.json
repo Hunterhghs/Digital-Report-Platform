@@ -20,11 +20,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
   "themeColor": "#0f766e",
   "topics": [
-    "Climate Adaptation",
-    "Public Health",
-    "Infrastructure",
-    "Energy Transition",
-    "Emerging Markets"
+    "Climate & Environmental Economics",
+    "Clean Energy & Electrification",
+    "Global Development & Emerging Markets"
   ],
   "keywords": [
     "climate survivability economics",
@@ -36,21 +34,59 @@
     "water security",
     "clean economic convergence",
     "H Heuristics",
-    "Hunter Hughes"
+    "Hunter Hughes",
+    "Climate Adaptation",
+    "Public Health",
+    "Infrastructure",
+    "Energy Transition",
+    "Emerging Markets"
   ],
   "sections": [
-    { "id": "abstract", "label": "Abstract" },
-    { "id": "foundations", "label": "1. Thresholds" },
-    { "id": "pillars", "label": "2. Seven Pillars" },
-    { "id": "allocation", "label": "3. Allocation" },
-    { "id": "model", "label": "4. Survivability Model" },
-    { "id": "limits", "label": "5. Limits" },
-    { "id": "references", "label": "References" }
+    {
+      "id": "abstract",
+      "label": "Abstract"
+    },
+    {
+      "id": "foundations",
+      "label": "1. Thresholds"
+    },
+    {
+      "id": "pillars",
+      "label": "2. Seven Pillars"
+    },
+    {
+      "id": "allocation",
+      "label": "3. Allocation"
+    },
+    {
+      "id": "model",
+      "label": "4. Survivability Model"
+    },
+    {
+      "id": "limits",
+      "label": "5. Limits"
+    },
+    {
+      "id": "references",
+      "label": "References"
+    }
   ],
   "highlights": [
-    { "value": "7 Pillars", "label": "Resilient infrastructure, affordable cooling, clean energy, water security, adaptive agriculture, public health, resilient settlements" },
-    { "value": "30.5°C–31°C", "label": "Empirical wet-bulb temperature range where uncompensated human heat stress begins even for healthy adults (Vecellio et al.)" },
-    { "value": "Dual Objective", "label": "Treats human survivability and productive-system continuity as interconnected macroeconomic priorities" },
-    { "value": "Report № 100", "label": "Milestone 100th publication in the H Heuristics Digital Report series" }
+    {
+      "value": "7 Pillars",
+      "label": "Resilient infrastructure, affordable cooling, clean energy, water security, adaptive agriculture, public health, resilient settlements"
+    },
+    {
+      "value": "30.5°C–31°C",
+      "label": "Empirical wet-bulb temperature range where uncompensated human heat stress begins even for healthy adults (Vecellio et al.)"
+    },
+    {
+      "value": "Dual Objective",
+      "label": "Treats human survivability and productive-system continuity as interconnected macroeconomic priorities"
+    },
+    {
+      "value": "Report № 100",
+      "label": "Milestone 100th publication in the H Heuristics Digital Report series"
+    }
   ]
 }

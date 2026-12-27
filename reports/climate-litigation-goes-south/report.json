@@ -21,10 +21,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=Public+Sans:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap",
   "themeColor": "#1d4438",
   "topics": [
-    "Institutions & Governance",
-    "Emerging Markets",
-    "Energy Transition",
-    "Environment & Biodiversity"
+    "Climate & Environmental Economics",
+    "Global Development & Emerging Markets",
+    "Institutions, Governance & Policy"
   ],
   "keywords": [
     "climate litigation",
@@ -43,24 +42,70 @@
     "Escazú",
     "transition risk",
     "adaptation governance",
-    "environmental defenders"
+    "environmental defenders",
+    "Institutions & Governance",
+    "Emerging Markets",
+    "Energy Transition",
+    "Environment & Biodiversity"
   ],
   "sections": [
-    { "id": "executive-summary", "label": "Executive Summary" },
-    { "id": "docket-moves-south", "label": "1. The Docket Moves South" },
-    { "id": "lahore", "label": "2. A Farmer in Lahore" },
-    { "id": "bogota", "label": "3. Twenty-Five Children and a Rights-Bearing Forest" },
-    { "id": "constitutional-turn", "label": "4. The Constitutional Turn" },
-    { "id": "coal-forests-purse", "label": "5. Coal, Forests and the Purse" },
-    { "id": "three-benches", "label": "6. Three Benches, One Wave" },
-    { "id": "limits", "label": "7. What a Court Can and Cannot Do" },
-    { "id": "next-docket", "label": "8. The Next Docket" },
-    { "id": "references", "label": "References" }
+    {
+      "id": "executive-summary",
+      "label": "Executive Summary"
+    },
+    {
+      "id": "docket-moves-south",
+      "label": "1. The Docket Moves South"
+    },
+    {
+      "id": "lahore",
+      "label": "2. A Farmer in Lahore"
+    },
+    {
+      "id": "bogota",
+      "label": "3. Twenty-Five Children and a Rights-Bearing Forest"
+    },
+    {
+      "id": "constitutional-turn",
+      "label": "4. The Constitutional Turn"
+    },
+    {
+      "id": "coal-forests-purse",
+      "label": "5. Coal, Forests and the Purse"
+    },
+    {
+      "id": "three-benches",
+      "label": "6. Three Benches, One Wave"
+    },
+    {
+      "id": "limits",
+      "label": "7. What a Court Can and Cannot Do"
+    },
+    {
+      "id": "next-docket",
+      "label": "8. The Next Docket"
+    },
+    {
+      "id": "references",
+      "label": "References"
+    }
   ],
   "highlights": [
-    { "value": "2,666", "label": "Climate cases on record by mid-2024, per the LSE–Sabin snapshot" },
-    { "value": "55", "label": "Countries where at least one climate case has been filed" },
-    { "value": "3rd", "label": "Brazil's rank in the global case count, behind the United States and the United Kingdom" },
-    { "value": "2025", "label": "The year two international courts read the climate as a human-rights emergency" }
+    {
+      "value": "2,666",
+      "label": "Climate cases on record by mid-2024, per the LSE–Sabin snapshot"
+    },
+    {
+      "value": "55",
+      "label": "Countries where at least one climate case has been filed"
+    },
+    {
+      "value": "3rd",
+      "label": "Brazil's rank in the global case count, behind the United States and the United Kingdom"
+    },
+    {
+      "value": "2025",
+      "label": "The year two international courts read the climate as a human-rights emergency"
+    }
   ]
 }

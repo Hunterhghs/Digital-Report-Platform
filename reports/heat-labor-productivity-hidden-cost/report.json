@@ -21,10 +21,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Zilla+Slab:ital,wght@0,500;0,700;1,500&family=Radio+Canada:wght@400;500;600&family=Xanh+Mono&display=swap",
   "themeColor": "#201d1b",
   "topics": [
-    "Climate Adaptation",
-    "Labour",
-    "Economic Growth",
-    "Inequality"
+    "Climate & Environmental Economics",
+    "Human Capital & Public Health",
+    "Macroeconomics & Fiscal Policy"
   ],
   "keywords": [
     "heat stress",
@@ -39,24 +38,70 @@
     "agriculture",
     "adaptation",
     "working hours",
-    "dashboard"
+    "dashboard",
+    "Climate Adaptation",
+    "Labour",
+    "Economic Growth",
+    "Inequality"
   ],
   "sections": [
-    { "id": "overview", "label": "Overview" },
-    { "id": "why", "label": "1. The Hidden Cost" },
-    { "id": "curves", "label": "2. From Heat to Capacity" },
-    { "id": "cities", "label": "3. Hour by Hour" },
-    { "id": "countries", "label": "4. Country by Country" },
-    { "id": "models", "label": "5. The Missing Line" },
-    { "id": "warming", "label": "6. Each Degree Costs More" },
-    { "id": "adapt", "label": "7. Recovering the Hours" },
-    { "id": "method", "label": "8. Method" },
-    { "id": "references", "label": "Sources" }
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "why",
+      "label": "1. The Hidden Cost"
+    },
+    {
+      "id": "curves",
+      "label": "2. From Heat to Capacity"
+    },
+    {
+      "id": "cities",
+      "label": "3. Hour by Hour"
+    },
+    {
+      "id": "countries",
+      "label": "4. Country by Country"
+    },
+    {
+      "id": "models",
+      "label": "5. The Missing Line"
+    },
+    {
+      "id": "warming",
+      "label": "6. Each Degree Costs More"
+    },
+    {
+      "id": "adapt",
+      "label": "7. Recovering the Hours"
+    },
+    {
+      "id": "method",
+      "label": "8. Method"
+    },
+    {
+      "id": "references",
+      "label": "Sources"
+    }
   ],
   "highlights": [
-    { "value": "$492 bn", "label": "Output at risk from heat-reduced work capacity in 2024 — a conservative, shade-based estimate" },
-    { "value": "3.0% vs 0.19%", "label": "Work hours lost to heat, lower-middle-income vs high-income countries" },
-    { "value": "+73%", "label": "Rise in the loss if every working hour were 1 °C hotter" },
-    { "value": "−30%", "label": "Loss avoided by a split shift that skips the hottest afternoon hours" }
+    {
+      "value": "$492 bn",
+      "label": "Output at risk from heat-reduced work capacity in 2024 — a conservative, shade-based estimate"
+    },
+    {
+      "value": "3.0% vs 0.19%",
+      "label": "Work hours lost to heat, lower-middle-income vs high-income countries"
+    },
+    {
+      "value": "+73%",
+      "label": "Rise in the loss if every working hour were 1 °C hotter"
+    },
+    {
+      "value": "−30%",
+      "label": "Loss avoided by a split shift that skips the hottest afternoon hours"
+    }
   ]
 }

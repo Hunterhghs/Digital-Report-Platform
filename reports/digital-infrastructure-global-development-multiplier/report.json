@@ -20,11 +20,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
   "themeColor": "#0284c7",
   "topics": [
-    "Digital Infrastructure",
-    "Global Development Multiplier",
-    "Digital Public Infrastructure",
-    "AI & Compute Access",
-    "Economic Convergence"
+    "Digital Economy & Infrastructure",
+    "Technology & AI Economics",
+    "Global Development & Emerging Markets"
   ],
   "keywords": [
     "digital infrastructure",
@@ -37,22 +35,59 @@
     "connectivity usage gap",
     "economic convergence",
     "Hunter Hughes",
-    "H Heuristics"
+    "H Heuristics",
+    "AI & Compute Access"
   ],
   "sections": [
-    { "id": "abstract", "label": "Abstract" },
-    { "id": "thesis", "label": "1. Central Thesis" },
-    { "id": "stack", "label": "2. Four Layers" },
-    { "id": "broadband", "label": "3. GDP Multipliers" },
-    { "id": "dpi-ai", "label": "4. DPI & AI 4Cs" },
-    { "id": "simulator", "label": "5. Simulator" },
-    { "id": "proposition", "label": "6. Conversion Rule" },
-    { "id": "references", "label": "References" }
+    {
+      "id": "abstract",
+      "label": "Abstract"
+    },
+    {
+      "id": "thesis",
+      "label": "1. Central Thesis"
+    },
+    {
+      "id": "stack",
+      "label": "2. Four Layers"
+    },
+    {
+      "id": "broadband",
+      "label": "3. GDP Multipliers"
+    },
+    {
+      "id": "dpi-ai",
+      "label": "4. DPI & AI 4Cs"
+    },
+    {
+      "id": "simulator",
+      "label": "5. Simulator"
+    },
+    {
+      "id": "proposition",
+      "label": "6. Conversion Rule"
+    },
+    {
+      "id": "references",
+      "label": "References"
+    }
   ],
   "highlights": [
-    { "value": "+2.5%–2.8%", "label": "A 10% rise in mobile broadband penetration lifts GDP per capita by 2.5%–2.8% in LDCs, LLDCs, and SIDS (UN / ITU)" },
-    { "value": "20%–33% DPI", "label": "Financial DPI could accelerate 2030 growth by 20%–33% (UNDP), yet 2.9B people still lack digital IDs (World Bank 2026)" },
-    { "value": "4Cs AI Stack", "label": "World Bank DPTR 2025 benchmarks AI readiness across Connectivity, Compute, Context, and Competency" },
-    { "value": "50% vs. 20%", "label": "Across the OECD in 2025, >50% of firms used cloud computing while only 20% adopted AI (52% among large firms)" }
+    {
+      "value": "+2.5%–2.8%",
+      "label": "A 10% rise in mobile broadband penetration lifts GDP per capita by 2.5%–2.8% in LDCs, LLDCs, and SIDS (UN / ITU)"
+    },
+    {
+      "value": "20%–33% DPI",
+      "label": "Financial DPI could accelerate 2030 growth by 20%–33% (UNDP), yet 2.9B people still lack digital IDs (World Bank 2026)"
+    },
+    {
+      "value": "4Cs AI Stack",
+      "label": "World Bank DPTR 2025 benchmarks AI readiness across Connectivity, Compute, Context, and Competency"
+    },
+    {
+      "value": "50% vs. 20%",
+      "label": "Across the OECD in 2025, >50% of firms used cloud computing while only 20% adopted AI (52% among large firms)"
+    }
   ]
 }

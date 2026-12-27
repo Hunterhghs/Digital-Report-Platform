@@ -20,11 +20,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
   "themeColor": "#9f1239",
   "topics": [
-    "Polycrisis Adaptation",
-    "Long-Term Economic Resilience",
-    "Cascading Disaster Costs",
-    "Early Warnings for All",
-    "Shock-Absorbing Sovereign Finance"
+    "Climate & Environmental Economics",
+    "Systemic Risk & Resilience",
+    "Global Development & Emerging Markets"
   ],
   "keywords": [
     "Polycrisis Adaptation",
@@ -36,22 +34,60 @@
     "Climate-Resilient Debt Clauses",
     "IMF RST",
     "Hunter Hughes",
-    "H Heuristics"
+    "H Heuristics",
+    "Cascading Disaster Costs",
+    "Shock-Absorbing Sovereign Finance"
   ],
   "sections": [
-    { "id": "abstract", "label": "Abstract" },
-    { "id": "objective", "label": "1. Objective" },
-    { "id": "pathways", "label": "2. Six Pathways" },
-    { "id": "outlook", "label": "3. 2026 Risk Outlook" },
-    { "id": "cascades", "label": "4. $2.3T & Shock Finance" },
-    { "id": "simulator", "label": "5. Simulator" },
-    { "id": "strategy", "label": "6. Strategy" },
-    { "id": "references", "label": "References" }
+    {
+      "id": "abstract",
+      "label": "Abstract"
+    },
+    {
+      "id": "objective",
+      "label": "1. Objective"
+    },
+    {
+      "id": "pathways",
+      "label": "2. Six Pathways"
+    },
+    {
+      "id": "outlook",
+      "label": "3. 2026 Risk Outlook"
+    },
+    {
+      "id": "cascades",
+      "label": "4. $2.3T & Shock Finance"
+    },
+    {
+      "id": "simulator",
+      "label": "5. Simulator"
+    },
+    {
+      "id": "strategy",
+      "label": "6. Strategy"
+    },
+    {
+      "id": "references",
+      "label": "References"
+    }
   ],
   "highlights": [
-    { "value": "$2.3T / 10x", "label": "UNDRR GAR 2025 finds true annual disaster costs exceed $2.3T (nearly 10x direct losses), putting 61 nations at >10% annual fiscal-crisis risk" },
-    { "value": "50% → 57%", "label": "WEF Global Risks Report 2026 shows 50% foresee a turbulent/stormy 2-year outlook rising to 57% over 10 years, vs. 1% calm" },
-    { "value": "6x / >10x ROI", "label": "Comprehensive early warnings cut disaster mortality 6-fold; 24-hour notice cuts damage 30% with >10x ROI ($3B–$16B saved/yr, WMO)" },
-    { "value": "CRDC + RST", "label": "Pre-arranged debt pauses (1–2 yr CRDCs), parametric insurance, and IMF RST break the disaster-debt-uninsurability spiral" }
+    {
+      "value": "$2.3T / 10x",
+      "label": "UNDRR GAR 2025 finds true annual disaster costs exceed $2.3T (nearly 10x direct losses), putting 61 nations at >10% annual fiscal-crisis risk"
+    },
+    {
+      "value": "50% → 57%",
+      "label": "WEF Global Risks Report 2026 shows 50% foresee a turbulent/stormy 2-year outlook rising to 57% over 10 years, vs. 1% calm"
+    },
+    {
+      "value": "6x / >10x ROI",
+      "label": "Comprehensive early warnings cut disaster mortality 6-fold; 24-hour notice cuts damage 30% with >10x ROI ($3B–$16B saved/yr, WMO)"
+    },
+    {
+      "value": "CRDC + RST",
+      "label": "Pre-arranged debt pauses (1–2 yr CRDCs), parametric insurance, and IMF RST break the disaster-debt-uninsurability spiral"
+    }
   ]
 }

@@ -20,11 +20,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
   "themeColor": "#b45309",
   "topics": [
-    "Energy Access Economics",
-    "Development Economics",
-    "Inclusive Growth",
-    "Clean Cooking",
-    "Electrification"
+    "Clean Energy & Electrification",
+    "Macroeconomics & Fiscal Policy",
+    "Climate & Environmental Economics"
   ],
   "keywords": [
     "Energy Access Economics",
@@ -36,22 +34,61 @@
     "grid reliability",
     "productive use of energy",
     "Hunter Hughes",
-    "H Heuristics"
+    "H Heuristics",
+    "Development Economics",
+    "Inclusive Growth",
+    "Electrification"
   ],
   "sections": [
-    { "id": "abstract", "label": "Abstract" },
-    { "id": "foundation", "label": "1. Core Thesis" },
-    { "id": "mtf", "label": "2. Beyond Binary" },
-    { "id": "evidence", "label": "3. Growth & Jobs" },
-    { "id": "health", "label": "4. Health & Capital" },
-    { "id": "simulator", "label": "5. Simulator" },
-    { "id": "alignment", "label": "6. H Heuristics Fit" },
-    { "id": "references", "label": "References" }
+    {
+      "id": "abstract",
+      "label": "Abstract"
+    },
+    {
+      "id": "foundation",
+      "label": "1. Core Thesis"
+    },
+    {
+      "id": "mtf",
+      "label": "2. Beyond Binary"
+    },
+    {
+      "id": "evidence",
+      "label": "3. Growth & Jobs"
+    },
+    {
+      "id": "health",
+      "label": "4. Health & Capital"
+    },
+    {
+      "id": "simulator",
+      "label": "5. Simulator"
+    },
+    {
+      "id": "alignment",
+      "label": "6. H Heuristics Fit"
+    },
+    {
+      "id": "references",
+      "label": "References"
+    }
   ],
   "highlights": [
-    { "value": "1.65% / 0.39%", "label": "Across 154 countries (2000–2020), a 1% rise in electricity or clean cooking access lifts inclusive growth by 1.65% and 0.39%" },
-    { "value": "−5 to −14 pp", "label": "Frequent power blackouts reduce employment rates by 5 to 14 percentage points across Sub-Saharan Africa (World Bank)" },
-    { "value": "2.9M Deaths/yr", "label": "Household air pollution from polluting cooking fuels causes 2.9M deaths/yr (>309k children under 5) and 95M DALYs (WHO)" },
-    { "value": "Mission 300", "label": "World Bank (250M) and AfDB (50M) partnership targeting 300 million new African electricity connections by 2030" }
+    {
+      "value": "1.65% / 0.39%",
+      "label": "Across 154 countries (2000–2020), a 1% rise in electricity or clean cooking access lifts inclusive growth by 1.65% and 0.39%"
+    },
+    {
+      "value": "−5 to −14 pp",
+      "label": "Frequent power blackouts reduce employment rates by 5 to 14 percentage points across Sub-Saharan Africa (World Bank)"
+    },
+    {
+      "value": "2.9M Deaths/yr",
+      "label": "Household air pollution from polluting cooking fuels causes 2.9M deaths/yr (>309k children under 5) and 95M DALYs (WHO)"
+    },
+    {
+      "value": "Mission 300",
+      "label": "World Bank (250M) and AfDB (50M) partnership targeting 300 million new African electricity connections by 2030"
+    }
   ]
 }

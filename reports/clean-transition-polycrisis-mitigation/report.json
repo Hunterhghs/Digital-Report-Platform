@@ -21,10 +21,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Darker+Grotesque:wght@600;700;900&family=Heebo:wght@400;500;700&family=Exo+2:wght@500;600;700&display=swap",
   "themeColor": "#142027",
   "topics": [
-    "Energy Transition",
-    "Systemic Risk",
-    "Public Health",
-    "Emerging Markets"
+    "Clean Energy & Electrification",
+    "Systemic Risk & Resilience",
+    "Human Capital & Public Health"
   ],
   "keywords": [
     "polycrisis",
@@ -39,27 +38,82 @@
     "solar and wind",
     "fossil fuel subsidies",
     "stranded assets",
-    "dashboard"
+    "dashboard",
+    "Energy Transition",
+    "Systemic Risk",
+    "Public Health",
+    "Emerging Markets"
   ],
   "sections": [
-    { "id": "overview", "label": "Overview" },
-    { "id": "registers", "label": "1. One Root, Three Registers" },
-    { "id": "bill", "label": "2. The Fuel Bill" },
-    { "id": "shock", "label": "3. Anatomy of a Shock" },
-    { "id": "health", "label": "4. The Health Register" },
-    { "id": "climate", "label": "5. Climate and the Deployment Gap" },
-    { "id": "exporters", "label": "6. Exporters' Mirror-Image Risk" },
-    { "id": "economics", "label": "7. The Economics of the Shift" },
-    { "id": "atlas", "label": "8. The Atlas" },
-    { "id": "calculator", "label": "9. Shock-Absorber Calculator" },
-    { "id": "strategy", "label": "10. A Polycrisis Mitigation Strategy" },
-    { "id": "method", "label": "11. Method" },
-    { "id": "references", "label": "Sources" }
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "registers",
+      "label": "1. One Root, Three Registers"
+    },
+    {
+      "id": "bill",
+      "label": "2. The Fuel Bill"
+    },
+    {
+      "id": "shock",
+      "label": "3. Anatomy of a Shock"
+    },
+    {
+      "id": "health",
+      "label": "4. The Health Register"
+    },
+    {
+      "id": "climate",
+      "label": "5. Climate and the Deployment Gap"
+    },
+    {
+      "id": "exporters",
+      "label": "6. Exporters' Mirror-Image Risk"
+    },
+    {
+      "id": "economics",
+      "label": "7. The Economics of the Shift"
+    },
+    {
+      "id": "atlas",
+      "label": "8. The Atlas"
+    },
+    {
+      "id": "calculator",
+      "label": "9. Shock-Absorber Calculator"
+    },
+    {
+      "id": "strategy",
+      "label": "10. A Polycrisis Mitigation Strategy"
+    },
+    {
+      "id": "method",
+      "label": "11. Method"
+    },
+    {
+      "id": "references",
+      "label": "Sources"
+    }
   ],
   "highlights": [
-    { "value": "4.5% → 7.4%", "label": "Median importer's fuel bill as a share of GDP, 2021 to 2022" },
-    { "value": "r = −0.08", "label": "Link between clean power and the 2022 shock: electricity alone didn't shield" },
-    { "value": "86%", "label": "Of fossil-fuel air-pollution deaths occur in net fuel importers" },
-    { "value": "18% vs 3%", "label": "Median solar + wind share of power, high- vs low-income countries" }
+    {
+      "value": "4.5% → 7.4%",
+      "label": "Median importer's fuel bill as a share of GDP, 2021 to 2022"
+    },
+    {
+      "value": "r = −0.08",
+      "label": "Link between clean power and the 2022 shock: electricity alone didn't shield"
+    },
+    {
+      "value": "86%",
+      "label": "Of fossil-fuel air-pollution deaths occur in net fuel importers"
+    },
+    {
+      "value": "18% vs 3%",
+      "label": "Median solar + wind share of power, high- vs low-income countries"
+    }
   ]
 }

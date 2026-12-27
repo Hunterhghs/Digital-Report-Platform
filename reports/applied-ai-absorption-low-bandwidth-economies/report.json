@@ -20,11 +20,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
   "themeColor": "#3730a3",
   "topics": [
-    "Technology Absorption",
-    "Applied AI",
-    "Digital Infrastructure",
-    "Public Services",
-    "Emerging Markets"
+    "Technology & AI Economics",
+    "Digital Economy & Infrastructure",
+    "Global Development & Emerging Markets"
   ],
   "keywords": [
     "Applied AI Absorption",
@@ -37,22 +35,63 @@
     "vernacular education",
     "SME Small AI",
     "Hunter Hughes",
-    "H Heuristics"
+    "H Heuristics",
+    "Technology Absorption",
+    "Applied AI",
+    "Digital Infrastructure",
+    "Public Services",
+    "Emerging Markets"
   ],
   "sections": [
-    { "id": "abstract", "label": "Abstract" },
-    { "id": "constraint", "label": "1. Bandwidth Reality" },
-    { "id": "open-weight", "label": "2. Open-Weight Edge" },
-    { "id": "domains", "label": "3. Four Domains" },
-    { "id": "evidence", "label": "4. Field Evidence" },
-    { "id": "simulator", "label": "5. Simulator" },
-    { "id": "blueprint", "label": "6. Policy Stack" },
-    { "id": "references", "label": "References" }
+    {
+      "id": "abstract",
+      "label": "Abstract"
+    },
+    {
+      "id": "constraint",
+      "label": "1. Bandwidth Reality"
+    },
+    {
+      "id": "open-weight",
+      "label": "2. Open-Weight Edge"
+    },
+    {
+      "id": "domains",
+      "label": "3. Four Domains"
+    },
+    {
+      "id": "evidence",
+      "label": "4. Field Evidence"
+    },
+    {
+      "id": "simulator",
+      "label": "5. Simulator"
+    },
+    {
+      "id": "blueprint",
+      "label": "6. Policy Stack"
+    },
+    {
+      "id": "references",
+      "label": "References"
+    }
   ],
   "highlights": [
-    { "value": "3.4B Offline", "label": "38% of humanity lives within mobile broadband coverage but cannot use it (GSMA 2026), making low-bandwidth AI essential" },
-    { "value": "100× Cost Cut", "label": "Digital Green’s Farmer.Chat cuts agricultural extension from $35 to $0.35/farmer; Jacaranda PROMPTS costs $0.74/mother" },
-    { "value": "2.7× Learning", "label": "World Bank’s Edo, Nigeria RCT delivered 2.7× faster learning in 6 weeks when AI tutoring paired with teacher workflow" },
-    { "value": "82%–91% Uptime", "label": "Local workflow and power adaptation more than doubles 5-year sustained utilization vs. 29%–44% for raw imports" }
+    {
+      "value": "3.4B Offline",
+      "label": "38% of humanity lives within mobile broadband coverage but cannot use it (GSMA 2026), making low-bandwidth AI essential"
+    },
+    {
+      "value": "100× Cost Cut",
+      "label": "Digital Green’s Farmer.Chat cuts agricultural extension from $35 to $0.35/farmer; Jacaranda PROMPTS costs $0.74/mother"
+    },
+    {
+      "value": "2.7× Learning",
+      "label": "World Bank’s Edo, Nigeria RCT delivered 2.7× faster learning in 6 weeks when AI tutoring paired with teacher workflow"
+    },
+    {
+      "value": "82%–91% Uptime",
+      "label": "Local workflow and power adaptation more than doubles 5-year sustained utilization vs. 29%–44% for raw imports"
+    }
   ]
 }

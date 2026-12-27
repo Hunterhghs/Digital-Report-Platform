@@ -21,10 +21,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Kanit:wght@500;600;700&family=Martel:wght@400;700&family=Encode+Sans+Condensed:wght@400;500;600;700&display=swap",
   "themeColor": "#1c1512",
   "topics": [
-    "Climate Adaptation",
-    "Systemic Risk",
-    "Public Health",
-    "Water Security"
+    "Climate & Environmental Economics",
+    "Water, Food & Agriculture",
+    "Human Capital & Public Health"
   ],
   "keywords": [
     "compound hazards",
@@ -39,27 +38,82 @@
     "CRU TS",
     "CMIP6",
     "SSP scenarios",
-    "dashboard"
+    "dashboard",
+    "Climate Adaptation",
+    "Systemic Risk",
+    "Public Health",
+    "Water Security"
   ],
   "sections": [
-    { "id": "overview", "label": "Overview" },
-    { "id": "merger", "label": "1. Droughts Have Turned Hot" },
-    { "id": "coupling", "label": "2. Why Heat and Drought Travel Together" },
-    { "id": "map", "label": "3. The Compound Map" },
-    { "id": "where", "label": "4. Where Droughts Turned Hot" },
-    { "id": "whiplash", "label": "5. Wet After Dry" },
-    { "id": "pollution", "label": "6. Smoke, Dust and Smog" },
-    { "id": "century", "label": "7. The Century Ahead" },
-    { "id": "atlas", "label": "8. The Atlas" },
-    { "id": "simulator", "label": "9. Compound Odds Simulator" },
-    { "id": "solutions", "label": "10. Managing Hazards as Systems" },
-    { "id": "method", "label": "11. Method" },
-    { "id": "references", "label": "Sources" }
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "merger",
+      "label": "1. Droughts Have Turned Hot"
+    },
+    {
+      "id": "coupling",
+      "label": "2. Why Heat and Drought Travel Together"
+    },
+    {
+      "id": "map",
+      "label": "3. The Compound Map"
+    },
+    {
+      "id": "where",
+      "label": "4. Where Droughts Turned Hot"
+    },
+    {
+      "id": "whiplash",
+      "label": "5. Wet After Dry"
+    },
+    {
+      "id": "pollution",
+      "label": "6. Smoke, Dust and Smog"
+    },
+    {
+      "id": "century",
+      "label": "7. The Century Ahead"
+    },
+    {
+      "id": "atlas",
+      "label": "8. The Atlas"
+    },
+    {
+      "id": "simulator",
+      "label": "9. Compound Odds Simulator"
+    },
+    {
+      "id": "solutions",
+      "label": "10. Managing Hazards as Systems"
+    },
+    {
+      "id": "method",
+      "label": "11. Method"
+    },
+    {
+      "id": "references",
+      "label": "Sources"
+    }
   ],
   "highlights": [
-    { "value": "31% → 52%", "label": "Warm-season drought months that were also extremely hot, 1951–80 vs 1995–2024" },
-    { "value": "2.8×", "label": "How much more often heat and drought coincided than chance, 1951–80" },
-    { "value": "+30%", "label": "Rise in dry-to-wet whiplash months since 1951–80" },
-    { "value": "0.34 vs 5.2 bn", "label": "People with 2+ compound hazards in the 2090s, low vs high emissions" }
+    {
+      "value": "31% → 52%",
+      "label": "Warm-season drought months that were also extremely hot, 1951–80 vs 1995–2024"
+    },
+    {
+      "value": "2.8×",
+      "label": "How much more often heat and drought coincided than chance, 1951–80"
+    },
+    {
+      "value": "+30%",
+      "label": "Rise in dry-to-wet whiplash months since 1951–80"
+    },
+    {
+      "value": "0.34 vs 5.2 bn",
+      "label": "People with 2+ compound hazards in the 2090s, low vs high emissions"
+    }
   ]
 }

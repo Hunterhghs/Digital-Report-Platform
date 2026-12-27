@@ -20,11 +20,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
   "themeColor": "#14532d",
   "topics": [
-    "Clean Finance Economics",
-    "Sustainable Finance",
-    "Green Bonds",
-    "Financial Frictions",
-    "Clean Economic Convergence"
+    "Clean Economic Convergence",
+    "Development Finance & Capital",
+    "Climate & Environmental Economics"
   ],
   "keywords": [
     "Clean Finance Economics",
@@ -36,22 +34,60 @@
     "NGFS climate scenarios",
     "capital reallocation",
     "Hunter Hughes",
-    "H Heuristics"
+    "H Heuristics",
+    "Sustainable Finance",
+    "Financial Frictions"
   ],
   "sections": [
-    { "id": "abstract", "label": "Abstract" },
-    { "id": "idea", "label": "1. Core Idea" },
-    { "id": "mechanisms", "label": "2. Five Mechanisms" },
-    { "id": "markets", "label": "3. $15T Market" },
-    { "id": "frictions", "label": "4. Credit & Risk" },
-    { "id": "simulator", "label": "5. Simulator" },
-    { "id": "architecture", "label": "6. H Heuristics Fit" },
-    { "id": "references", "label": "References" }
+    {
+      "id": "abstract",
+      "label": "Abstract"
+    },
+    {
+      "id": "idea",
+      "label": "1. Core Idea"
+    },
+    {
+      "id": "mechanisms",
+      "label": "2. Five Mechanisms"
+    },
+    {
+      "id": "markets",
+      "label": "3. $15T Market"
+    },
+    {
+      "id": "frictions",
+      "label": "4. Credit & Risk"
+    },
+    {
+      "id": "simulator",
+      "label": "5. Simulator"
+    },
+    {
+      "id": "architecture",
+      "label": "6. H Heuristics Fit"
+    },
+    {
+      "id": "references",
+      "label": "References"
+    }
   ],
   "highlights": [
-    { "value": "$7T GSS+ / $4T", "label": "Aligned GSS+ debt surpassed $7T and cumulative green bonds passed $4T by mid-2026 ($653.5B in 2025, CBI)" },
-    { "value": "q_C > q_D Trap", "label": "Lanteri & Rampini (2025) prove larger clean down payments induce constrained firms to hold older, dirtier capital" },
-    { "value": "$25B+ Banks", "label": "Coalition for Green Capital’s 40+ green banks mobilized over $25B in public-private clean capital since 2011" },
-    { "value": "NGFS Scenarios", "label": "Central banks price transition vs. physical risk across Orderly, Disorderly, Hot House, and Too Little Too Late paths" }
+    {
+      "value": "$7T GSS+ / $4T",
+      "label": "Aligned GSS+ debt surpassed $7T and cumulative green bonds passed $4T by mid-2026 ($653.5B in 2025, CBI)"
+    },
+    {
+      "value": "q_C > q_D Trap",
+      "label": "Lanteri & Rampini (2025) prove larger clean down payments induce constrained firms to hold older, dirtier capital"
+    },
+    {
+      "value": "$25B+ Banks",
+      "label": "Coalition for Green Capital’s 40+ green banks mobilized over $25B in public-private clean capital since 2011"
+    },
+    {
+      "value": "NGFS Scenarios",
+      "label": "Central banks price transition vs. physical risk across Orderly, Disorderly, Hot House, and Too Little Too Late paths"
+    }
   ]
 }

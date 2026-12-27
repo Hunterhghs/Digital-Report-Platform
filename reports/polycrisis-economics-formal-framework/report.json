@@ -20,11 +20,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
   "themeColor": "#991b1b",
   "topics": [
-    "Polycrisis Economics",
-    "Systemic Risk",
-    "Macroeconomics",
-    "Preventive Development",
-    "Resilience"
+    "Systemic Risk & Resilience",
+    "Global Development & Emerging Markets",
+    "Climate & Environmental Economics"
   ],
   "keywords": [
     "Polycrisis Economics",
@@ -36,22 +34,62 @@
     "Three-Vulnerability Test",
     "Polycrisis Resilience",
     "Preventive Development Economics",
-    "Human Survivability Dividend"
+    "Human Survivability Dividend",
+    "Systemic Risk",
+    "Macroeconomics",
+    "Preventive Development",
+    "Resilience"
   ],
   "sections": [
-    { "id": "abstract", "label": "Abstract" },
-    { "id": "establishment", "label": "1. Establishment" },
-    { "id": "axioms", "label": "2. Five Axioms" },
-    { "id": "record", "label": "3. Canon Record" },
-    { "id": "benchmarks", "label": "4. Multipliers" },
-    { "id": "model", "label": "5. Simulator" },
-    { "id": "optimization", "label": "6. Optimization" },
-    { "id": "references", "label": "References" }
+    {
+      "id": "abstract",
+      "label": "Abstract"
+    },
+    {
+      "id": "establishment",
+      "label": "1. Establishment"
+    },
+    {
+      "id": "axioms",
+      "label": "2. Five Axioms"
+    },
+    {
+      "id": "record",
+      "label": "3. Canon Record"
+    },
+    {
+      "id": "benchmarks",
+      "label": "4. Multipliers"
+    },
+    {
+      "id": "model",
+      "label": "5. Simulator"
+    },
+    {
+      "id": "optimization",
+      "label": "6. Optimization"
+    },
+    {
+      "id": "references",
+      "label": "References"
+    }
   ],
   "highlights": [
-    { "value": "Nov 2026", "label": "Formally proposed by Hunter Hughes at H Heuristics across permanent Zenodo-archived monographs" },
-    { "value": "1.58x–1.85x", "label": "Compounding shock pairs amplify economic losses 1.58x–1.85x above linear siloed estimates (Report No. 111)" },
-    { "value": "7.8x Return", "label": "$12.0T NPV preventive portfolio yields $93.6T NPV Human Survivability Dividend & cuts fiscal shock burdens 72%" },
-    { "value": "12x Shortfall", "label": "Developing nations face up to $387B/yr adaptation needs by 2030 vs. $32.4B received in 2022 (UN data)" }
+    {
+      "value": "Nov 2026",
+      "label": "Formally proposed by Hunter Hughes at H Heuristics across permanent Zenodo-archived monographs"
+    },
+    {
+      "value": "1.58x–1.85x",
+      "label": "Compounding shock pairs amplify economic losses 1.58x–1.85x above linear siloed estimates (Report No. 111)"
+    },
+    {
+      "value": "7.8x Return",
+      "label": "$12.0T NPV preventive portfolio yields $93.6T NPV Human Survivability Dividend & cuts fiscal shock burdens 72%"
+    },
+    {
+      "value": "12x Shortfall",
+      "label": "Developing nations face up to $387B/yr adaptation needs by 2030 vs. $32.4B received in 2022 (UN data)"
+    }
   ]
 }

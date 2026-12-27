@@ -20,11 +20,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
   "themeColor": "#4f46e5",
   "topics": [
-    "Global Innovation Diffusion",
-    "AI & Automation",
-    "Advanced Manufacturing",
-    "Financial Technology",
-    "Economic Convergence"
+    "Technology & AI Economics",
+    "Industrialization & Trade",
+    "Clean Economic Convergence"
   ],
   "keywords": [
     "Global Innovation Diffusion",
@@ -37,22 +35,61 @@
     "fintech diffusion",
     "Robots-as-a-Service",
     "Hunter Hughes",
-    "H Heuristics"
+    "H Heuristics",
+    "AI & Automation",
+    "Financial Technology",
+    "Economic Convergence"
   ],
   "sections": [
-    { "id": "abstract", "label": "Abstract" },
-    { "id": "objective", "label": "1. Objective" },
-    { "id": "sectors", "label": "2. Four Waves" },
-    { "id": "aipi", "label": "3. Readiness Gap" },
-    { "id": "robotics", "label": "4. Factories & AI" },
-    { "id": "simulator", "label": "5. Simulator" },
-    { "id": "policy", "label": "6. Accelerators" },
-    { "id": "references", "label": "References" }
+    {
+      "id": "abstract",
+      "label": "Abstract"
+    },
+    {
+      "id": "objective",
+      "label": "1. Objective"
+    },
+    {
+      "id": "sectors",
+      "label": "2. Four Waves"
+    },
+    {
+      "id": "aipi",
+      "label": "3. Readiness Gap"
+    },
+    {
+      "id": "robotics",
+      "label": "4. Factories & AI"
+    },
+    {
+      "id": "simulator",
+      "label": "5. Simulator"
+    },
+    {
+      "id": "policy",
+      "label": "6. Accelerators"
+    },
+    {
+      "id": "references",
+      "label": "References"
+    }
   ],
   "highlights": [
-    { "value": "5M Robots", "label": "Global operational industrial robots hit 5M in 2025 with 603,000 new installs; Asia captured 76% (China 59%) (IFR 2026)" },
-    { "value": "0.72 vs. 0.32", "label": "IMF AI Preparedness Index spans 0.72 in G7 and 0.60 in ASEAN-5 down to 0.46 in EMDEs and 0.32 in low-income nations" },
-    { "value": "238 Lighthouses", "label": "WEF’s 238 4IR factories embed GenAI in 23% of top solutions, lifting output/person-hour +43% and cutting defects 35%" },
-    { "value": "27% India CAGR", "label": "Emerging hubs are accelerating: India’s robot installs grew 27%/yr (2020–2025) and Brazil jumped +38% in 2025" }
+    {
+      "value": "5M Robots",
+      "label": "Global operational industrial robots hit 5M in 2025 with 603,000 new installs; Asia captured 76% (China 59%) (IFR 2026)"
+    },
+    {
+      "value": "0.72 vs. 0.32",
+      "label": "IMF AI Preparedness Index spans 0.72 in G7 and 0.60 in ASEAN-5 down to 0.46 in EMDEs and 0.32 in low-income nations"
+    },
+    {
+      "value": "238 Lighthouses",
+      "label": "WEF’s 238 4IR factories embed GenAI in 23% of top solutions, lifting output/person-hour +43% and cutting defects 35%"
+    },
+    {
+      "value": "27% India CAGR",
+      "label": "Emerging hubs are accelerating: India’s robot installs grew 27%/yr (2020–2025) and Brazil jumped +38% in 2025"
+    }
   ]
 }

@@ -20,11 +20,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
   "themeColor": "#0f4c5c",
   "topics": [
-    "Climate Adaptation Economics",
-    "Climate Adaptation",
-    "Development Finance",
-    "Polycrisis Resilience",
-    "Infrastructure"
+    "Climate & Environmental Economics",
+    "Systemic Risk & Resilience",
+    "Development Finance & Capital"
   ],
   "keywords": [
     "Climate Adaptation Economics",
@@ -36,22 +34,62 @@
     "benefit-cost ratio",
     "resilient infrastructure",
     "Hunter Hughes",
-    "H Heuristics"
+    "H Heuristics",
+    "Climate Adaptation",
+    "Development Finance",
+    "Polycrisis Resilience",
+    "Infrastructure"
   ],
   "sections": [
-    { "id": "abstract", "label": "Abstract" },
-    { "id": "definition", "label": "1. Core Scope" },
-    { "id": "dimensions", "label": "2. Six Dimensions" },
-    { "id": "finance-gap", "label": "3. Finance Gap" },
-    { "id": "dividends", "label": "4. Triple Dividend" },
-    { "id": "simulator", "label": "5. Simulator" },
-    { "id": "architecture", "label": "6. H Heuristics Fit" },
-    { "id": "references", "label": "References" }
+    {
+      "id": "abstract",
+      "label": "Abstract"
+    },
+    {
+      "id": "definition",
+      "label": "1. Core Scope"
+    },
+    {
+      "id": "dimensions",
+      "label": "2. Six Dimensions"
+    },
+    {
+      "id": "finance-gap",
+      "label": "3. Finance Gap"
+    },
+    {
+      "id": "dividends",
+      "label": "4. Triple Dividend"
+    },
+    {
+      "id": "simulator",
+      "label": "5. Simulator"
+    },
+    {
+      "id": "architecture",
+      "label": "6. H Heuristics Fit"
+    },
+    {
+      "id": "references",
+      "label": "References"
+    }
   ],
   "highlights": [
-    { "value": "$10.50 / $1", "label": "WRI’s 320-project study ($133B across 12 countries) finds >$10.50 in 10-yr benefits per $1 invested (20%–27% returns)" },
-    { "value": "$305B / yr", "label": "UNEP Adaptation Gap Report 2026 estimates $305B/yr in developing-country needs by 2035 vs. $28.2B–$31.7B in 2024 flows" },
-    { "value": ">78% Health", "label": "Health-sector climate adaptation delivers >78% returns by averting heat stress, malaria, and dengue losses (WRI 2025)" },
-    { "value": "Triple Dividend", "label": "Captures avoided damages, induced economic growth, and social/environmental co-benefits while guarding against maladaptation" }
+    {
+      "value": "$10.50 / $1",
+      "label": "WRI’s 320-project study ($133B across 12 countries) finds >$10.50 in 10-yr benefits per $1 invested (20%–27% returns)"
+    },
+    {
+      "value": "$305B / yr",
+      "label": "UNEP Adaptation Gap Report 2026 estimates $305B/yr in developing-country needs by 2035 vs. $28.2B–$31.7B in 2024 flows"
+    },
+    {
+      "value": ">78% Health",
+      "label": "Health-sector climate adaptation delivers >78% returns by averting heat stress, malaria, and dengue losses (WRI 2025)"
+    },
+    {
+      "value": "Triple Dividend",
+      "label": "Captures avoided damages, induced economic growth, and social/environmental co-benefits while guarding against maladaptation"
+    }
   ]
 }

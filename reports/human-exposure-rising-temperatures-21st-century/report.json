@@ -23,12 +23,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
   "themeColor": "#b84a14",
   "topics": [
-    "Human Capital",
-    "Climate Adaptation",
-    "Emerging Markets",
-    "Energy Transition",
-    "Systemic Risk",
-    "Infrastructure"
+    "Climate & Environmental Economics",
+    "Human Capital & Public Health",
+    "Systemic Risk & Resilience"
   ],
   "keywords": [
     "human exposure to rising temperatures",
@@ -42,25 +39,73 @@
     "clean electrification",
     "development convergence",
     "H Heuristics",
-    "Hunter Hughes"
+    "Hunter Hughes",
+    "Human Capital",
+    "Climate Adaptation",
+    "Emerging Markets",
+    "Energy Transition",
+    "Systemic Risk",
+    "Infrastructure"
   ],
   "sections": [
-    { "id": "overview", "label": "Overview" },
-    { "id": "framework", "label": "1. Three-Way Framework" },
-    { "id": "exposure", "label": "2. Century Exposure" },
-    { "id": "inequality", "label": "3. Cooling Divide" },
-    { "id": "toll", "label": "4. Human & GDP Toll" },
-    { "id": "regions", "label": "5. Regional Matrix" },
-    { "id": "simulator", "label": "6. Decoupling Sim" },
-    { "id": "convergence", "label": "7. Convergence Agenda" },
-    { "id": "faq", "label": "Key Questions" },
-    { "id": "references", "label": "Sources" }
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "framework",
+      "label": "1. Three-Way Framework"
+    },
+    {
+      "id": "exposure",
+      "label": "2. Century Exposure"
+    },
+    {
+      "id": "inequality",
+      "label": "3. Cooling Divide"
+    },
+    {
+      "id": "toll",
+      "label": "4. Human & GDP Toll"
+    },
+    {
+      "id": "regions",
+      "label": "5. Regional Matrix"
+    },
+    {
+      "id": "simulator",
+      "label": "6. Decoupling Sim"
+    },
+    {
+      "id": "convergence",
+      "label": "7. Convergence Agenda"
+    },
+    {
+      "id": "faq",
+      "label": "Key Questions"
+    },
+    {
+      "id": "references",
+      "label": "Sources"
+    }
   ],
   "highlights": [
-    { "value": "639 bn hrs", "label": "Record potential labor hours lost to heat exposure in 2024 — $1.09 trillion (~1% of global GDP) (Lancet Countdown 2025)" },
-    { "value": "1.05 bn", "label": "People forecast to remain at high risk from lack of cooling access in 2030 under BAU (SEforALL 2025)" },
-    { "value": "8% vs 90%", "label": "Air-conditioning ownership in the world's hottest regions compared with the United States and Japan (IEA)" },
-    { "value": "2.0–3.7 bn", "label": "People projected outside the historical human climate niche (MAT > 29 °C) by 2080–2100 at 2.7 °C warming" }
+    {
+      "value": "639 bn hrs",
+      "label": "Record potential labor hours lost to heat exposure in 2024 — $1.09 trillion (~1% of global GDP) (Lancet Countdown 2025)"
+    },
+    {
+      "value": "1.05 bn",
+      "label": "People forecast to remain at high risk from lack of cooling access in 2030 under BAU (SEforALL 2025)"
+    },
+    {
+      "value": "8% vs 90%",
+      "label": "Air-conditioning ownership in the world's hottest regions compared with the United States and Japan (IEA)"
+    },
+    {
+      "value": "2.0–3.7 bn",
+      "label": "People projected outside the historical human climate niche (MAT > 29 °C) by 2080–2100 at 2.7 °C warming"
+    }
   ],
   "faq": [
     {

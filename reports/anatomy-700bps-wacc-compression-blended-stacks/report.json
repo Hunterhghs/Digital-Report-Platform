@@ -20,11 +20,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
   "themeColor": "#1e3a5f",
   "topics": [
-    "700-bps WACC Compression",
-    "Blended Finance Term Sheets",
-    "FX Hedging & First-Loss",
-    "EMDE Clean Infrastructure",
-    "Project Finance"
+    "Development Finance & Capital",
+    "Clean Economic Convergence",
+    "Clean Energy & Electrification"
   ],
   "keywords": [
     "700 basis point WACC compression",
@@ -37,21 +35,58 @@
     "solar storage transmission green industrial parks",
     "Clean Development Finance",
     "Hunter Hughes",
-    "H Heuristics"
+    "H Heuristics",
+    "700-bps WACC Compression",
+    "FX Hedging & First-Loss",
+    "EMDE Clean Infrastructure",
+    "Project Finance"
   ],
   "sections": [
-    { "id": "abstract", "label": "Abstract" },
-    { "id": "floor", "label": "1. Borrowing Floor" },
-    { "id": "waterfall", "label": "2. 700-bps Waterfall" },
-    { "id": "termsheets", "label": "3. Term Sheets" },
-    { "id": "simulator", "label": "4. WACC Simulator" },
-    { "id": "graduation", "label": "5. Standardization" },
-    { "id": "references", "label": "References" }
+    {
+      "id": "abstract",
+      "label": "Abstract"
+    },
+    {
+      "id": "floor",
+      "label": "1. Borrowing Floor"
+    },
+    {
+      "id": "waterfall",
+      "label": "2. 700-bps Waterfall"
+    },
+    {
+      "id": "termsheets",
+      "label": "3. Term Sheets"
+    },
+    {
+      "id": "simulator",
+      "label": "4. WACC Simulator"
+    },
+    {
+      "id": "graduation",
+      "label": "5. Standardization"
+    },
+    {
+      "id": "references",
+      "label": "References"
+    }
   ],
   "highlights": [
-    { "value": "$150B / 100 bps", "label": "Narrowing the EMDE–OECD cost-of-capital gap by just 100 bps cuts EMDE clean-energy financing costs by $150B/yr (IEA)" },
-    { "value": "$5.33 : $1", "label": "Convergence State of Blended Finance 2026 reports a record $5.33 in commercial capital ($2.57 private) mobilized per $1 concessional in 2025" },
-    { "value": "13.5% → 6.5%", "label": "Standardizing first-loss guarantees (-210 bps), FX pools (-240 bps), concessional mezz (-170 bps), and PPA shields (-80 bps) compresses WACC by 700 bps" },
-    { "value": "3 Term Sheets", "label": "Replicable capital-stack blueprints sized for Solar+Storage, HV Transmission, and Green Industrial Parks" }
+    {
+      "value": "$150B / 100 bps",
+      "label": "Narrowing the EMDE–OECD cost-of-capital gap by just 100 bps cuts EMDE clean-energy financing costs by $150B/yr (IEA)"
+    },
+    {
+      "value": "$5.33 : $1",
+      "label": "Convergence State of Blended Finance 2026 reports a record $5.33 in commercial capital ($2.57 private) mobilized per $1 concessional in 2025"
+    },
+    {
+      "value": "13.5% → 6.5%",
+      "label": "Standardizing first-loss guarantees (-210 bps), FX pools (-240 bps), concessional mezz (-170 bps), and PPA shields (-80 bps) compresses WACC by 700 bps"
+    },
+    {
+      "value": "3 Term Sheets",
+      "label": "Replicable capital-stack blueprints sized for Solar+Storage, HV Transmission, and Green Industrial Parks"
+    }
   ]
 }

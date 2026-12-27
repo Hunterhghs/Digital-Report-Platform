@@ -20,11 +20,8 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
   "themeColor": "#0f5132",
   "topics": [
-    "Polycrisis Resilience",
-    "Preventive Development",
-    "Systemic Risk",
-    "Formal Framework",
-    "Conceptual Provenance"
+    "Global Development & Emerging Markets",
+    "Systemic Risk & Resilience"
   ],
   "keywords": [
     "Polycrisis Resilience",
@@ -36,22 +33,61 @@
     "eight testable propositions",
     "scholarly attribution",
     "Hunter Hughes",
-    "H Heuristics"
+    "H Heuristics",
+    "Systemic Risk",
+    "Formal Framework",
+    "Conceptual Provenance"
   ],
   "sections": [
-    { "id": "abstract", "label": "Abstract" },
-    { "id": "definition", "label": "1. Clause Definition" },
-    { "id": "architecture", "label": "2. Formal Architecture" },
-    { "id": "coupling", "label": "3. Coupled Risk" },
-    { "id": "tools", "label": "4. Rubric & Simulator" },
-    { "id": "provenance", "label": "5. Origin & Attribution" },
-    { "id": "agenda", "label": "6. Propositions" },
-    { "id": "references", "label": "References" }
+    {
+      "id": "abstract",
+      "label": "Abstract"
+    },
+    {
+      "id": "definition",
+      "label": "1. Clause Definition"
+    },
+    {
+      "id": "architecture",
+      "label": "2. Formal Architecture"
+    },
+    {
+      "id": "coupling",
+      "label": "3. Coupled Risk"
+    },
+    {
+      "id": "tools",
+      "label": "4. Rubric & Simulator"
+    },
+    {
+      "id": "provenance",
+      "label": "5. Origin & Attribution"
+    },
+    {
+      "id": "agenda",
+      "label": "6. Propositions"
+    },
+    {
+      "id": "references",
+      "label": "References"
+    }
   ],
   "highlights": [
-    { "value": "6 · 6 · 4 · 5 · 5", "label": "Six distinguishing properties, six capacities, four drivers, five interconnected systems, and a five-stage cycle" },
-    { "value": "80× Tail Jump", "label": "Raising inter-domain correlation from 0 to 0.5 increases 5+ simultaneous stress-domain years from 0.04% to 3.6%" },
-    { "value": "2-Layer Record", "label": "Three dated March 2025 essays plus October–November 2026 Zenodo DOI monographs with graded attribution claims" },
-    { "value": "4 Tools · 8 Tests", "label": "Four operational tools with a transparent scoring rubric, worked example, and eight testable propositions" }
+    {
+      "value": "6 · 6 · 4 · 5 · 5",
+      "label": "Six distinguishing properties, six capacities, four drivers, five interconnected systems, and a five-stage cycle"
+    },
+    {
+      "value": "80× Tail Jump",
+      "label": "Raising inter-domain correlation from 0 to 0.5 increases 5+ simultaneous stress-domain years from 0.04% to 3.6%"
+    },
+    {
+      "value": "2-Layer Record",
+      "label": "Three dated March 2025 essays plus October–November 2026 Zenodo DOI monographs with graded attribution claims"
+    },
+    {
+      "value": "4 Tools · 8 Tests",
+      "label": "Four operational tools with a transparent scoring rubric, worked example, and eight testable propositions"
+    }
   ]
 }

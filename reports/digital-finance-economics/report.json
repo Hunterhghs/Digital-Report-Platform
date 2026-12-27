@@ -20,11 +20,8 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
   "themeColor": "#0369a1",
   "topics": [
-    "Digital Finance Economics",
-    "Financial Inclusion",
-    "Fast Payment Systems",
-    "Mobile Money",
-    "Digital Public Infrastructure"
+    "Digital Finance & FinTech",
+    "Digital Economy & Infrastructure"
   ],
   "keywords": [
     "Digital Finance Economics",
@@ -37,22 +34,59 @@
     "stablecoins",
     "financial inclusion",
     "Hunter Hughes",
-    "H Heuristics"
+    "H Heuristics",
+    "Digital Public Infrastructure"
   ],
   "sections": [
-    { "id": "abstract", "label": "Abstract" },
-    { "id": "premise", "label": "1. Core Premise" },
-    { "id": "mechanisms", "label": "2. Five Pillars" },
-    { "id": "costs", "label": "3. Payment Costs" },
-    { "id": "scale", "label": "4. Scale & Risks" },
-    { "id": "simulator", "label": "5. Simulator" },
-    { "id": "architecture", "label": "6. H Heuristics Fit" },
-    { "id": "references", "label": "References" }
+    {
+      "id": "abstract",
+      "label": "Abstract"
+    },
+    {
+      "id": "premise",
+      "label": "1. Core Premise"
+    },
+    {
+      "id": "mechanisms",
+      "label": "2. Five Pillars"
+    },
+    {
+      "id": "costs",
+      "label": "3. Payment Costs"
+    },
+    {
+      "id": "scale",
+      "label": "4. Scale & Risks"
+    },
+    {
+      "id": "simulator",
+      "label": "5. Simulator"
+    },
+    {
+      "id": "architecture",
+      "label": "6. H Heuristics Fit"
+    },
+    {
+      "id": "references",
+      "label": "References"
+    }
   ],
   "highlights": [
-    { "value": "79% / $2T", "label": "79% of global adults hold an account (Findex 2025) and mobile money crossed $2T in 2025 volume across 2.3B accounts (GSMA)" },
-    { "value": "14.99% → 3.54%", "label": "Traditional bank remittances average 14.99% vs. 3.54% for digital-only MTOs against the 3.0% SDG target (World Bank RPW)" },
-    { "value": "20B / Month", "label": "Over 100 jurisdictions operate Fast Payment Systems, with India’s UPI nearing 20B monthly transactions (IMF / BIS)" },
-    { "value": "1.3B Unbanked", "label": "Despite digital gains, 1.3B adults remain unbanked, 300M accounts sit idle, and 30-day mobile money activity is 25.7%" }
+    {
+      "value": "79% / $2T",
+      "label": "79% of global adults hold an account (Findex 2025) and mobile money crossed $2T in 2025 volume across 2.3B accounts (GSMA)"
+    },
+    {
+      "value": "14.99% → 3.54%",
+      "label": "Traditional bank remittances average 14.99% vs. 3.54% for digital-only MTOs against the 3.0% SDG target (World Bank RPW)"
+    },
+    {
+      "value": "20B / Month",
+      "label": "Over 100 jurisdictions operate Fast Payment Systems, with India’s UPI nearing 20B monthly transactions (IMF / BIS)"
+    },
+    {
+      "value": "1.3B Unbanked",
+      "label": "Despite digital gains, 1.3B adults remain unbanked, 300M accounts sit idle, and 30-day mobile money activity is 25.7%"
+    }
   ]
 }

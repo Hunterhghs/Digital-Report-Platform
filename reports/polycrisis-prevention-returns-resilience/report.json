@@ -20,25 +20,89 @@
   "charts": true,
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Unna:ital,wght@0,400;0,700;1,400&family=Gudea:ital,wght@0,400;0,700;1,400&family=Krub:wght@400;600;700&display=swap",
   "themeColor": "#17212b",
-  "topics": ["Polycrisis", "Resilience", "Disasters", "Cost-Benefit"],
-  "keywords": ["polycrisis prevention", "returns to resilience", "benefit-cost ratio", "early warning", "disaster losses", "EM-DAT", "cost per life saved", "lumpy returns", "targeting", "value of a statistical life", "dashboard"],
+  "topics": [
+    "Systemic Risk & Resilience",
+    "Development Finance & Capital"
+  ],
+  "keywords": [
+    "polycrisis prevention",
+    "returns to resilience",
+    "benefit-cost ratio",
+    "early warning",
+    "disaster losses",
+    "EM-DAT",
+    "cost per life saved",
+    "lumpy returns",
+    "targeting",
+    "value of a statistical life",
+    "dashboard",
+    "Polycrisis",
+    "Resilience",
+    "Disasters",
+    "Cost-Benefit"
+  ],
   "sections": [
-    {"id": "overview", "label": "Overview"},
-    {"id": "record", "label": "1. The Loss Record"},
-    {"id": "expected", "label": "2. Expected Returns"},
-    {"id": "lumpy", "label": "3. Lumpy Returns"},
-    {"id": "aim", "label": "4. Aim"},
-    {"id": "beyond", "label": "5. Beyond Disasters"},
-    {"id": "calculator", "label": "6. Calculator"},
-    {"id": "atlas", "label": "7. The Atlas"},
-    {"id": "agenda", "label": "8. Agenda"},
-    {"id": "method", "label": "9. Method"},
-    {"id": "references", "label": "Sources"}
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "record",
+      "label": "1. The Loss Record"
+    },
+    {
+      "id": "expected",
+      "label": "2. Expected Returns"
+    },
+    {
+      "id": "lumpy",
+      "label": "3. Lumpy Returns"
+    },
+    {
+      "id": "aim",
+      "label": "4. Aim"
+    },
+    {
+      "id": "beyond",
+      "label": "5. Beyond Disasters"
+    },
+    {
+      "id": "calculator",
+      "label": "6. Calculator"
+    },
+    {
+      "id": "atlas",
+      "label": "7. The Atlas"
+    },
+    {
+      "id": "agenda",
+      "label": "8. Agenda"
+    },
+    {
+      "id": "method",
+      "label": "9. Method"
+    },
+    {
+      "id": "references",
+      "label": "Sources"
+    }
   ],
   "highlights": [
-    {"value": "58% · 76%", "label": "Share of recorded disaster damage and deaths in the worst 1% of country-years"},
-    {"value": "51 → 0.5", "label": "Asset return per $1 of early warning, high-income against low-income countries"},
-    {"value": "69%", "label": "Ten-year windows in which a 4:1 investment actually recovers its cost"},
-    {"value": "$404k → $178k", "label": "Cost per life saved, uniform against aimed at the riskiest tenth by past deaths"}
+    {
+      "value": "58% · 76%",
+      "label": "Share of recorded disaster damage and deaths in the worst 1% of country-years"
+    },
+    {
+      "value": "51 → 0.5",
+      "label": "Asset return per $1 of early warning, high-income against low-income countries"
+    },
+    {
+      "value": "69%",
+      "label": "Ten-year windows in which a 4:1 investment actually recovers its cost"
+    },
+    {
+      "value": "$404k → $178k",
+      "label": "Cost per life saved, uniform against aimed at the riskiest tenth by past deaths"
+    }
   ]
 }

@@ -20,11 +20,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
   "themeColor": "#15803d",
   "topics": [
-    "Human Capital Dividend",
-    "Clean Household Infrastructure",
-    "E-Cooking & Solar WASH",
-    "DALY-to-GDP Model",
-    "Biological & Cognitive Capital"
+    "Clean Energy & Electrification",
+    "Human Capital & Public Health",
+    "Macroeconomics & Fiscal Policy"
   ],
   "keywords": [
     "Human Capital Dividend",
@@ -37,20 +35,53 @@
     "Biological and Cognitive Capital Economics",
     "childhood stunting lifetime earnings",
     "Hunter Hughes",
-    "H Heuristics"
+    "H Heuristics",
+    "E-Cooking & Solar WASH",
+    "DALY-to-GDP Model",
+    "Biological & Cognitive Capital"
   ],
   "sections": [
-    { "id": "abstract", "label": "Abstract" },
-    { "id": "burden", "label": "1. Biological Tax" },
-    { "id": "channels", "label": "2. 2nd & 3rd Order" },
-    { "id": "model", "label": "3. DALY-to-GDP Model" },
-    { "id": "finance", "label": "4. Subsidy Architecture" },
-    { "id": "references", "label": "References" }
+    {
+      "id": "abstract",
+      "label": "Abstract"
+    },
+    {
+      "id": "burden",
+      "label": "1. Biological Tax"
+    },
+    {
+      "id": "channels",
+      "label": "2. 2nd & 3rd Order"
+    },
+    {
+      "id": "model",
+      "label": "3. DALY-to-GDP Model"
+    },
+    {
+      "id": "finance",
+      "label": "4. Subsidy Architecture"
+    },
+    {
+      "id": "references",
+      "label": "References"
+    }
   ],
   "highlights": [
-    { "value": "169M DALYs / yr", "label": "Household air pollution (95M DALYs, WHO Dec 2025) and unsafe WASH (74M DALYs, 37M in under-5s) destroy 169M healthy life-years annually" },
-    { "value": "$2.4T / yr Loss", "label": "World Bank ESMAP / MECS estimates lack of clean cooking costs $2.4T/yr ($1.4T health, $0.8T women’s lost productivity, $0.2T climate)" },
-    { "value": "7% GDP Penalty", "label": "Childhood stunting driven by enteric disease and early-life pollution imposes an average 7% per capita income penalty (World Bank WPS 8536)" },
-    { "value": "4.3:1 to 15:1 BCR", "label": "Safe water/sanitation returns $4.30–$7.00 per $1 invested (WHO), while early-life biological-capital packages reach 15:1 benefit-cost ratios" }
+    {
+      "value": "169M DALYs / yr",
+      "label": "Household air pollution (95M DALYs, WHO Dec 2025) and unsafe WASH (74M DALYs, 37M in under-5s) destroy 169M healthy life-years annually"
+    },
+    {
+      "value": "$2.4T / yr Loss",
+      "label": "World Bank ESMAP / MECS estimates lack of clean cooking costs $2.4T/yr ($1.4T health, $0.8T women’s lost productivity, $0.2T climate)"
+    },
+    {
+      "value": "7% GDP Penalty",
+      "label": "Childhood stunting driven by enteric disease and early-life pollution imposes an average 7% per capita income penalty (World Bank WPS 8536)"
+    },
+    {
+      "value": "4.3:1 to 15:1 BCR",
+      "label": "Safe water/sanitation returns $4.30–$7.00 per $1 invested (WHO), while early-life biological-capital packages reach 15:1 benefit-cost ratios"
+    }
   ]
 }

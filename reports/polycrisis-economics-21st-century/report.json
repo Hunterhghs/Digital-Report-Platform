@@ -20,11 +20,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
   "themeColor": "#881337",
   "topics": [
-    "Polycrisis Economics",
-    "Systemic Risk",
-    "Macroeconomic Policy",
-    "Preventive Finance",
-    "Climate Resilience"
+    "Climate & Environmental Economics",
+    "Systemic Risk & Resilience",
+    "Global Development & Emerging Markets"
   ],
   "keywords": [
     "Polycrisis Economics in the 21st Century",
@@ -36,22 +34,62 @@
     "Hunter Hughes",
     "H Heuristics",
     "preventive resilience returns",
-    "central bank stress testing"
+    "central bank stress testing",
+    "Systemic Risk",
+    "Macroeconomic Policy",
+    "Preventive Finance",
+    "Climate Resilience"
   ],
   "sections": [
-    { "id": "abstract", "label": "Abstract" },
-    { "id": "regime", "label": "1. 21st-Century Regime" },
-    { "id": "superadditive", "label": "2. Super-Additive Shocks" },
-    { "id": "methodology", "label": "3. Five-Stage Playbook" },
-    { "id": "multipliers", "label": "4. Shocks vs. Returns" },
-    { "id": "model", "label": "5. Buffer Simulator" },
-    { "id": "convergence", "label": "6. Convergence & CRDCs" },
-    { "id": "references", "label": "References" }
+    {
+      "id": "abstract",
+      "label": "Abstract"
+    },
+    {
+      "id": "regime",
+      "label": "1. 21st-Century Regime"
+    },
+    {
+      "id": "superadditive",
+      "label": "2. Super-Additive Shocks"
+    },
+    {
+      "id": "methodology",
+      "label": "3. Five-Stage Playbook"
+    },
+    {
+      "id": "multipliers",
+      "label": "4. Shocks vs. Returns"
+    },
+    {
+      "id": "model",
+      "label": "5. Buffer Simulator"
+    },
+    {
+      "id": "convergence",
+      "label": "6. Convergence & CRDCs"
+    },
+    {
+      "id": "references",
+      "label": "References"
+    }
   ],
   "highlights": [
-    { "value": "1.58x–1.85x", "label": "Compounding shock pairs amplify total economic losses by 1.58x to 1.85x above linear single-shock textbook estimates" },
-    { "value": "3.6x–6.4x ROI", "label": "Ex-ante preventive resilience investments outperform reactive emergency spending across public budgets and asset classes" },
-    { "value": "57% Stormy", "label": "WEF Global Risks Report 2026: 50% expect a turbulent 2-year outlook, rising to 57% over 10 years (just 1% expect calm)" },
-    { "value": "3-Risk Test", "label": "Five-Stage Applied Methodology prioritizes investments neutralizing at least three linked risk vectors simultaneously" }
+    {
+      "value": "1.58x–1.85x",
+      "label": "Compounding shock pairs amplify total economic losses by 1.58x to 1.85x above linear single-shock textbook estimates"
+    },
+    {
+      "value": "3.6x–6.4x ROI",
+      "label": "Ex-ante preventive resilience investments outperform reactive emergency spending across public budgets and asset classes"
+    },
+    {
+      "value": "57% Stormy",
+      "label": "WEF Global Risks Report 2026: 50% expect a turbulent 2-year outlook, rising to 57% over 10 years (just 1% expect calm)"
+    },
+    {
+      "value": "3-Risk Test",
+      "label": "Five-Stage Applied Methodology prioritizes investments neutralizing at least three linked risk vectors simultaneously"
+    }
   ]
 }

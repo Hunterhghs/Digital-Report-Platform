@@ -20,11 +20,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
   "themeColor": "#1e3a5f",
   "topics": [
-    "Infrastructure",
-    "Emerging Markets",
-    "Energy Transition",
-    "Climate Adaptation",
-    "Institutions & Governance"
+    "Clean Energy & Electrification",
+    "Global Development & Emerging Markets",
+    "Institutions, Governance & Policy"
   ],
   "keywords": [
     "inter-regional freight corridors",
@@ -37,22 +35,63 @@
     "post-harvest food loss",
     "Africa South Asia trade",
     "H Heuristics",
-    "Hunter Hughes"
+    "Hunter Hughes",
+    "Infrastructure",
+    "Emerging Markets",
+    "Energy Transition",
+    "Climate Adaptation",
+    "Institutions & Governance"
   ],
   "sections": [
-    { "id": "abstract", "label": "Abstract" },
-    { "id": "fragmentation", "label": "1. Fragmentation" },
-    { "id": "accelerators", "label": "2. Four Levers" },
-    { "id": "matrix", "label": "3. Economics" },
-    { "id": "benchmarks", "label": "4. Benchmarks" },
-    { "id": "model", "label": "5. Simulator" },
-    { "id": "policy", "label": "6. Blueprint" },
-    { "id": "references", "label": "References" }
+    {
+      "id": "abstract",
+      "label": "Abstract"
+    },
+    {
+      "id": "fragmentation",
+      "label": "1. Fragmentation"
+    },
+    {
+      "id": "accelerators",
+      "label": "2. Four Levers"
+    },
+    {
+      "id": "matrix",
+      "label": "3. Economics"
+    },
+    {
+      "id": "benchmarks",
+      "label": "4. Benchmarks"
+    },
+    {
+      "id": "model",
+      "label": "5. Simulator"
+    },
+    {
+      "id": "policy",
+      "label": "6. Blueprint"
+    },
+    {
+      "id": "references",
+      "label": "References"
+    }
   ],
   "highlights": [
-    { "value": "$292B / $450B", "label": "65% of AfCFTA’s $450B income gain comes from customs harmonization & red-tape reduction, not tariffs (World Bank)" },
-    { "value": "15% vs. 58%", "label": "Intra-African trade sits near 15% vs. 58% in Asia and >70% in Europe—with +81% upside under AfCFTA" },
-    { "value": "-60% Transit", "label": "India’s electrified Western DFC Trucks-on-Trains cut 636 km freight transit from ~30 hrs by road to 12 hrs" },
-    { "value": "96% Upstream", "label": "96% of Sub-Saharan African food loss occurs post-harvest; 526M tonnes globally are lost to missing refrigeration (FAO)" }
+    {
+      "value": "$292B / $450B",
+      "label": "65% of AfCFTA’s $450B income gain comes from customs harmonization & red-tape reduction, not tariffs (World Bank)"
+    },
+    {
+      "value": "15% vs. 58%",
+      "label": "Intra-African trade sits near 15% vs. 58% in Asia and >70% in Europe—with +81% upside under AfCFTA"
+    },
+    {
+      "value": "-60% Transit",
+      "label": "India’s electrified Western DFC Trucks-on-Trains cut 636 km freight transit from ~30 hrs by road to 12 hrs"
+    },
+    {
+      "value": "96% Upstream",
+      "label": "96% of Sub-Saharan African food loss occurs post-harvest; 526M tonnes globally are lost to missing refrigeration (FAO)"
+    }
   ]
 }

@@ -21,10 +21,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Fjalla+One&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Saira+Semi+Condensed:wght@400;500;600;700&display=swap",
   "themeColor": "#221a17",
   "topics": [
-    "Climate Adaptation",
-    "Demography",
-    "Public Health",
-    "Inequality"
+    "Climate & Environmental Economics",
+    "Global Development & Emerging Markets",
+    "Human Capital & Public Health"
   ],
   "keywords": [
     "survivability",
@@ -39,27 +38,82 @@
     "CMIP6",
     "shared socioeconomic pathways",
     "polycrisis",
-    "dashboard"
+    "dashboard",
+    "Climate Adaptation",
+    "Demography",
+    "Public Health",
+    "Inequality"
   ],
   "sections": [
-    { "id": "overview", "label": "Overview" },
-    { "id": "shift", "label": "1. The Shift" },
-    { "id": "median", "label": "2. The Median Human Gets Hotter" },
-    { "id": "niche", "label": "3. Leaving the Human Climate Niche" },
-    { "id": "heat", "label": "4. Months of Dangerous Heat" },
-    { "id": "air", "label": "5. The Air They Breathe" },
-    { "id": "worst", "label": "6. The Worst-Off Quarter" },
-    { "id": "centuries", "label": "7. Centuries, Not Decades" },
-    { "id": "explorer", "label": "8. Where Would You Stand?" },
-    { "id": "atlas", "label": "9. The Atlas" },
-    { "id": "agenda", "label": "10. A Humanitarian Agenda" },
-    { "id": "method", "label": "11. Method" },
-    { "id": "references", "label": "Sources" }
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "shift",
+      "label": "1. The Shift"
+    },
+    {
+      "id": "median",
+      "label": "2. The Median Human Gets Hotter"
+    },
+    {
+      "id": "niche",
+      "label": "3. Leaving the Human Climate Niche"
+    },
+    {
+      "id": "heat",
+      "label": "4. Months of Dangerous Heat"
+    },
+    {
+      "id": "air",
+      "label": "5. The Air They Breathe"
+    },
+    {
+      "id": "worst",
+      "label": "6. The Worst-Off Quarter"
+    },
+    {
+      "id": "centuries",
+      "label": "7. Centuries, Not Decades"
+    },
+    {
+      "id": "explorer",
+      "label": "8. Where Would You Stand?"
+    },
+    {
+      "id": "atlas",
+      "label": "9. The Atlas"
+    },
+    {
+      "id": "agenda",
+      "label": "10. A Humanitarian Agenda"
+    },
+    {
+      "id": "method",
+      "label": "11. Method"
+    },
+    {
+      "id": "references",
+      "label": "Sources"
+    }
   ],
   "highlights": [
-    { "value": "2087", "label": "Year from which most people live in sub-Saharan Africa or South Asia (UN medium)" },
-    { "value": "21.9 → 26.1 °C", "label": "Mean annual temperature where the median person lives, today vs 2090s (SSP2-4.5)" },
-    { "value": "1.4% → 18–32%", "label": "Share of humanity in unprecedented heat, today vs 2090s (SSP2-4.5 to SSP3-7.0)" },
-    { "value": "0.6 vs 3.8 bn", "label": "People in unprecedented heat by the 2090s, low vs high emissions" }
+    {
+      "value": "2087",
+      "label": "Year from which most people live in sub-Saharan Africa or South Asia (UN medium)"
+    },
+    {
+      "value": "21.9 → 26.1 °C",
+      "label": "Mean annual temperature where the median person lives, today vs 2090s (SSP2-4.5)"
+    },
+    {
+      "value": "1.4% → 18–32%",
+      "label": "Share of humanity in unprecedented heat, today vs 2090s (SSP2-4.5 to SSP3-7.0)"
+    },
+    {
+      "value": "0.6 vs 3.8 bn",
+      "label": "People in unprecedented heat by the 2090s, low vs high emissions"
+    }
   ]
 }

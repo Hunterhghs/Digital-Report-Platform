@@ -20,11 +20,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
   "themeColor": "#4c1d95",
   "topics": [
-    "Polycrisis Economics",
-    "Preventive Investment Yield",
-    "Sovereign Risk",
-    "Systemic Vulnerability",
-    "Clean Convergence"
+    "Development Finance & Capital",
+    "Systemic Risk & Resilience",
+    "Clean Economic Convergence"
   ],
   "keywords": [
     "Polycrisis Economics",
@@ -36,22 +34,61 @@
     "stagflationary policy trilemma",
     "sovereign WACC stress",
     "Hunter Hughes",
-    "H Heuristics"
+    "H Heuristics",
+    "Sovereign Risk",
+    "Systemic Vulnerability",
+    "Clean Convergence"
   ],
   "sections": [
-    { "id": "abstract", "label": "Abstract" },
-    { "id": "foundations", "label": "1. Five Axioms" },
-    { "id": "pillars", "label": "2. Six Constructs" },
-    { "id": "sovereign", "label": "3. WACC & Quintiles" },
-    { "id": "yield", "label": "4. PIY Benchmarks" },
-    { "id": "model", "label": "5. PSVI Simulator" },
-    { "id": "ledger", "label": "6. 2026–2040 Ledger" },
-    { "id": "references", "label": "References" }
+    {
+      "id": "abstract",
+      "label": "Abstract"
+    },
+    {
+      "id": "foundations",
+      "label": "1. Five Axioms"
+    },
+    {
+      "id": "pillars",
+      "label": "2. Six Constructs"
+    },
+    {
+      "id": "sovereign",
+      "label": "3. WACC & Quintiles"
+    },
+    {
+      "id": "yield",
+      "label": "4. PIY Benchmarks"
+    },
+    {
+      "id": "model",
+      "label": "5. PSVI Simulator"
+    },
+    {
+      "id": "ledger",
+      "label": "6. 2026–2040 Ledger"
+    },
+    {
+      "id": "references",
+      "label": "References"
+    }
   ],
   "highlights": [
-    { "value": "$4.8–$6.8 PIY", "label": "Report No. 107 formalizes Preventive Investment Yield of $4.8–$6.8 in avoided losses per $1 invested vs. $0.85 for reactive relief" },
-    { "value": "6-Pillar PSVI", "label": "Polycrisis Systemic Vulnerability Index diagnoses coupled physical, energy, food, fiscal, financial, and institutional fragility" },
-    { "value": "5 Axioms", "label": "Formal Super-Additive Loss Function explains why overlapping shocks depress potential output for years rather than mean-reverting" },
-    { "value": "Report No. 107", "label": "24-page foundational monograph (Dec 1, 2026; CC BY 4.0) permanently archived on Zenodo under DOI 10.5281/zenodo.24733314" }
+    {
+      "value": "$4.8–$6.8 PIY",
+      "label": "Report No. 107 formalizes Preventive Investment Yield of $4.8–$6.8 in avoided losses per $1 invested vs. $0.85 for reactive relief"
+    },
+    {
+      "value": "6-Pillar PSVI",
+      "label": "Polycrisis Systemic Vulnerability Index diagnoses coupled physical, energy, food, fiscal, financial, and institutional fragility"
+    },
+    {
+      "value": "5 Axioms",
+      "label": "Formal Super-Additive Loss Function explains why overlapping shocks depress potential output for years rather than mean-reverting"
+    },
+    {
+      "value": "Report No. 107",
+      "label": "24-page foundational monograph (Dec 1, 2026; CC BY 4.0) permanently archived on Zenodo under DOI 10.5281/zenodo.24733314"
+    }
   ]
 }

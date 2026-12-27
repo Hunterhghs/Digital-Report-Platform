@@ -20,11 +20,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
   "themeColor": "#065f46",
   "topics": [
-    "Clean Transition Economics",
-    "Energy Transition",
     "Clean Economic Convergence",
-    "Industrial Modernization",
-    "Development Economics"
+    "Clean Energy & Electrification",
+    "Development Finance & Capital"
   ],
   "keywords": [
     "Clean Transition Economics",
@@ -36,22 +34,61 @@
     "Clean Economic Convergence",
     "electrification economics",
     "Hunter Hughes",
-    "H Heuristics"
+    "H Heuristics",
+    "Energy Transition",
+    "Industrial Modernization",
+    "Development Economics"
   ],
   "sections": [
-    { "id": "abstract", "label": "Abstract" },
-    { "id": "definition", "label": "1. Definition" },
-    { "id": "pillars", "label": "2. Six Mechanisms" },
-    { "id": "evidence", "label": "3. Capital & Costs" },
-    { "id": "efficiency", "label": "4. Useful Energy" },
-    { "id": "simulator", "label": "5. Simulator" },
-    { "id": "agenda", "label": "6. Research Agenda" },
-    { "id": "references", "label": "References" }
+    {
+      "id": "abstract",
+      "label": "Abstract"
+    },
+    {
+      "id": "definition",
+      "label": "1. Definition"
+    },
+    {
+      "id": "pillars",
+      "label": "2. Six Mechanisms"
+    },
+    {
+      "id": "evidence",
+      "label": "3. Capital & Costs"
+    },
+    {
+      "id": "efficiency",
+      "label": "4. Useful Energy"
+    },
+    {
+      "id": "simulator",
+      "label": "5. Simulator"
+    },
+    {
+      "id": "agenda",
+      "label": "6. Research Agenda"
+    },
+    {
+      "id": "references",
+      "label": "References"
+    }
   ],
   "highlights": [
-    { "value": "$2.2T Clean", "label": "Clean energy investment reaches $2.2T in 2026—nearly double fossil-fuel supply spending (IEA World Energy Investment 2026)" },
-    { "value": "$480B Saved", "label": "Renewables avoided ~$480B in fossil-fuel costs and 8.4 Gt CO₂ in 2025, with >90% of new projects beating fossil power (IRENA)" },
-    { "value": "670 → 275 EJ", "label": "Over half of global primary energy is lost before becoming useful work; electrification (EVs 2–4× more efficient) cuts that waste" },
-    { "value": "8-Sector Scope", "label": "Extends beyond power to energy, industry, transport, agriculture, construction, digital infrastructure, resources, and innovation" }
+    {
+      "value": "$2.2T Clean",
+      "label": "Clean energy investment reaches $2.2T in 2026—nearly double fossil-fuel supply spending (IEA World Energy Investment 2026)"
+    },
+    {
+      "value": "$480B Saved",
+      "label": "Renewables avoided ~$480B in fossil-fuel costs and 8.4 Gt CO₂ in 2025, with >90% of new projects beating fossil power (IRENA)"
+    },
+    {
+      "value": "670 → 275 EJ",
+      "label": "Over half of global primary energy is lost before becoming useful work; electrification (EVs 2–4× more efficient) cuts that waste"
+    },
+    {
+      "value": "8-Sector Scope",
+      "label": "Extends beyond power to energy, industry, transport, agriculture, construction, digital infrastructure, resources, and innovation"
+    }
   ]
 }

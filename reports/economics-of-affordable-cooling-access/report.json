@@ -20,11 +20,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
   "themeColor": "#0284c7",
   "topics": [
-    "Affordable Cooling Access",
-    "Productive Infrastructure",
-    "Passive-First Cooling",
-    "Workplace Heat & Productivity",
-    "Cooling-as-a-Service (CaaS)"
+    "Climate & Environmental Economics",
+    "Technology & AI Economics",
+    "Global Development & Emerging Markets"
   ],
   "keywords": [
     "Economics of Affordable Cooling Access",
@@ -36,22 +34,63 @@
     "Cooling-as-a-Service",
     "cold chains",
     "Hunter Hughes",
-    "H Heuristics"
+    "H Heuristics",
+    "Affordable Cooling Access",
+    "Productive Infrastructure",
+    "Passive-First Cooling",
+    "Workplace Heat & Productivity",
+    "Cooling-as-a-Service (CaaS)"
   ],
   "sections": [
-    { "id": "abstract", "label": "Abstract" },
-    { "id": "objective", "label": "1. Objective" },
-    { "id": "channels", "label": "2. Five Channels" },
-    { "id": "watch", "label": "3. Passive-First" },
-    { "id": "labor", "label": "4. Heat & Finance" },
-    { "id": "simulator", "label": "5. Simulator" },
-    { "id": "policy", "label": "6. Policy" },
-    { "id": "references", "label": "References" }
+    {
+      "id": "abstract",
+      "label": "Abstract"
+    },
+    {
+      "id": "objective",
+      "label": "1. Objective"
+    },
+    {
+      "id": "channels",
+      "label": "2. Five Channels"
+    },
+    {
+      "id": "watch",
+      "label": "3. Passive-First"
+    },
+    {
+      "id": "labor",
+      "label": "4. Heat & Finance"
+    },
+    {
+      "id": "simulator",
+      "label": "5. Simulator"
+    },
+    {
+      "id": "policy",
+      "label": "6. Policy"
+    },
+    {
+      "id": "references",
+      "label": "References"
+    }
   ],
   "highlights": [
-    { "value": "$17T Savings", "label": "UNEP Global Cooling Watch 2025 shows passive-first sustainable cooling saves 110,000 TWh ($17T) by 2050 and cuts emissions up to 97%" },
-    { "value": "2.41B Workers", "label": "71% of the global workforce faces excessive heat (90% outside official heatwaves), risking 80M full-time jobs by 2030 (ILO 2026)" },
-    { "value": "$600B/yr / $8T", "label": "Developing-world cooling demand doubles to $600B/yr by 2050 (7x in Africa, 4x in South Asia); sustainable cooling saves $8T (IFC/UNEP)" },
-    { "value": "1.0B+ High-Risk", "label": "Over 1B people (309M rural + 695M urban poor) face high-risk cooling deficits alongside 2.83B at medium risk (SEforALL 2025)" }
+    {
+      "value": "$17T Savings",
+      "label": "UNEP Global Cooling Watch 2025 shows passive-first sustainable cooling saves 110,000 TWh ($17T) by 2050 and cuts emissions up to 97%"
+    },
+    {
+      "value": "2.41B Workers",
+      "label": "71% of the global workforce faces excessive heat (90% outside official heatwaves), risking 80M full-time jobs by 2030 (ILO 2026)"
+    },
+    {
+      "value": "$600B/yr / $8T",
+      "label": "Developing-world cooling demand doubles to $600B/yr by 2050 (7x in Africa, 4x in South Asia); sustainable cooling saves $8T (IFC/UNEP)"
+    },
+    {
+      "value": "1.0B+ High-Risk",
+      "label": "Over 1B people (309M rural + 695M urban poor) face high-risk cooling deficits alongside 2.83B at medium risk (SEforALL 2025)"
+    }
   ]
 }

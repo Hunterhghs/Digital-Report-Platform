@@ -20,11 +20,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
   "themeColor": "#4338ca",
   "topics": [
-    "Technology",
-    "Human Capital",
-    "Emerging Markets",
-    "Institutions & Governance",
-    "Infrastructure"
+    "Institutions, Governance & Policy",
+    "Human Capital & Public Health",
+    "Technology & AI Economics"
   ],
   "keywords": [
     "technology absorption economics",
@@ -36,21 +34,58 @@
     "total factor productivity",
     "clean economic convergence",
     "H Heuristics",
-    "Hunter Hughes"
+    "Hunter Hughes",
+    "Technology",
+    "Emerging Markets",
+    "Institutions & Governance",
+    "Infrastructure"
   ],
   "sections": [
-    { "id": "abstract", "label": "Abstract" },
-    { "id": "foundations", "label": "1. Funnel" },
-    { "id": "conditions", "label": "2. Eight Conditions" },
-    { "id": "adaptation", "label": "3. Local Adaptation" },
-    { "id": "model", "label": "4. Absorption Model" },
-    { "id": "policy", "label": "5. Policy" },
-    { "id": "references", "label": "References" }
+    {
+      "id": "abstract",
+      "label": "Abstract"
+    },
+    {
+      "id": "foundations",
+      "label": "1. Funnel"
+    },
+    {
+      "id": "conditions",
+      "label": "2. Eight Conditions"
+    },
+    {
+      "id": "adaptation",
+      "label": "3. Local Adaptation"
+    },
+    {
+      "id": "model",
+      "label": "4. Absorption Model"
+    },
+    {
+      "id": "policy",
+      "label": "5. Policy"
+    },
+    {
+      "id": "references",
+      "label": "References"
+    }
   ],
   "highlights": [
-    { "value": "4 Stages", "label": "Acquire, assimilate, adapt, and effectively utilize—the full funnel from technology availability to productivity" },
-    { "value": "8 Enablers", "label": "Human capital, education, technical expertise, institutions, infrastructure, finance, organization, knowledge transfer" },
-    { "value": "Intensive Gap", "label": "Explains why economies exposed to identical innovations achieve starkly different productivity and living standards" },
-    { "value": "Local Fit", "label": "Productive absorption requires adapting frontier tools to local factor prices, skills, and operating conditions" }
+    {
+      "value": "4 Stages",
+      "label": "Acquire, assimilate, adapt, and effectively utilize—the full funnel from technology availability to productivity"
+    },
+    {
+      "value": "8 Enablers",
+      "label": "Human capital, education, technical expertise, institutions, infrastructure, finance, organization, knowledge transfer"
+    },
+    {
+      "value": "Intensive Gap",
+      "label": "Explains why economies exposed to identical innovations achieve starkly different productivity and living standards"
+    },
+    {
+      "value": "Local Fit",
+      "label": "Productive absorption requires adapting frontier tools to local factor prices, skills, and operating conditions"
+    }
   ]
 }

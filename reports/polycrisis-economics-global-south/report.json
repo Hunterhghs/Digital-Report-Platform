@@ -20,11 +20,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
   "themeColor": "#881337",
   "topics": [
-    "Systemic Risk",
-    "Emerging Markets",
-    "Development Finance",
-    "Climate Adaptation",
-    "Infrastructure"
+    "Global Development & Emerging Markets",
+    "Systemic Risk & Resilience",
+    "Climate & Environmental Economics"
   ],
   "keywords": [
     "polycrisis economics",
@@ -36,21 +34,59 @@
     "technological diffusion",
     "clean economic convergence",
     "H Heuristics",
-    "Hunter Hughes"
+    "Hunter Hughes",
+    "Systemic Risk",
+    "Emerging Markets",
+    "Development Finance",
+    "Climate Adaptation",
+    "Infrastructure"
   ],
   "sections": [
-    { "id": "abstract", "label": "Abstract" },
-    { "id": "paradox", "label": "1. Exposure Paradox" },
-    { "id": "synthesis", "label": "2. Six Pillars" },
-    { "id": "channels", "label": "3. Fiscal Traps" },
-    { "id": "model", "label": "4. Simulator" },
-    { "id": "convergence", "label": "5. Strategy" },
-    { "id": "references", "label": "References" }
+    {
+      "id": "abstract",
+      "label": "Abstract"
+    },
+    {
+      "id": "paradox",
+      "label": "1. Exposure Paradox"
+    },
+    {
+      "id": "synthesis",
+      "label": "2. Six Pillars"
+    },
+    {
+      "id": "channels",
+      "label": "3. Fiscal Traps"
+    },
+    {
+      "id": "model",
+      "label": "4. Simulator"
+    },
+    {
+      "id": "convergence",
+      "label": "5. Strategy"
+    },
+    {
+      "id": "references",
+      "label": "References"
+    }
   ],
   "highlights": [
-    { "value": "6 Disciplines", "label": "Unites development, climate, poverty reduction, tech diffusion, economic convergence, and systemic resilience" },
-    { "value": "Asymmetry", "label": "Global South economies face the sharpest overlapping hazard exposure alongside the tightest fiscal buffers" },
-    { "value": "Debt–Climate Loop", "label": "Repeated climate and import shocks raise borrowing costs, crowding out the very capital needed for resilience" },
-    { "value": "Dual-Benefit Path", "label": "Decentralized clean energy, digital rails, and poverty reduction cut compound risk while accelerating convergence" }
+    {
+      "value": "6 Disciplines",
+      "label": "Unites development, climate, poverty reduction, tech diffusion, economic convergence, and systemic resilience"
+    },
+    {
+      "value": "Asymmetry",
+      "label": "Global South economies face the sharpest overlapping hazard exposure alongside the tightest fiscal buffers"
+    },
+    {
+      "value": "Debt–Climate Loop",
+      "label": "Repeated climate and import shocks raise borrowing costs, crowding out the very capital needed for resilience"
+    },
+    {
+      "value": "Dual-Benefit Path",
+      "label": "Decentralized clean energy, digital rails, and poverty reduction cut compound risk while accelerating convergence"
+    }
   ]
 }

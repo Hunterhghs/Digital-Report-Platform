@@ -21,10 +21,8 @@
   "themeColor": "#3f6212",
   "topics": [
     "Clean Economic Convergence",
-    "Conceptual Glossary",
-    "Development Economics",
-    "Clean Industrialization",
-    "Measurement & Metrics"
+    "Industrialization & Trade",
+    "Global Development & Emerging Markets"
   ],
   "keywords": [
     "Clean Economic Convergence Glossary",
@@ -36,22 +34,62 @@
     "clean structural transformation",
     "clean technology leapfrogging",
     "Convergence-Decarbonization Elasticity",
-    "Clean Economic Convergence Index"
+    "Clean Economic Convergence Index",
+    "Conceptual Glossary",
+    "Development Economics",
+    "Clean Industrialization",
+    "Measurement & Metrics"
   ],
   "sections": [
-    { "id": "abstract", "label": "Abstract" },
-    { "id": "thesis", "label": "1. Core Thesis" },
-    { "id": "domains", "label": "2. Six Domains (43 Terms)" },
-    { "id": "dimensions", "label": "3. Eight Dimensions" },
-    { "id": "distribution", "label": "4. Lexicon Structure" },
-    { "id": "model", "label": "5. CDE & CECI Simulator" },
-    { "id": "governance", "label": "6. Formalization Roadmap" },
-    { "id": "references", "label": "References" }
+    {
+      "id": "abstract",
+      "label": "Abstract"
+    },
+    {
+      "id": "thesis",
+      "label": "1. Core Thesis"
+    },
+    {
+      "id": "domains",
+      "label": "2. Six Domains (43 Terms)"
+    },
+    {
+      "id": "dimensions",
+      "label": "3. Eight Dimensions"
+    },
+    {
+      "id": "distribution",
+      "label": "4. Lexicon Structure"
+    },
+    {
+      "id": "model",
+      "label": "5. CDE & CECI Simulator"
+    },
+    {
+      "id": "governance",
+      "label": "6. Formalization Roadmap"
+    },
+    {
+      "id": "references",
+      "label": "References"
+    }
   ],
   "highlights": [
-    { "value": "43 Concepts", "label": "Structured across six analytical domains separating inputs, causal mechanisms, development multipliers, and measurable outcomes" },
-    { "value": "8 Dimensions", "label": "Expands convergence evaluation beyond GDP per capita across productivity, tech, infrastructure, human development, GHG, & environment" },
-    { "value": "CDE ≤ 0.00", "label": "Convergence–Decarbonization Elasticity classifies transitional (≤0.40) vs. absolute clean convergence (≤0.00 at ≥3.5% GDP/cap growth)" },
-    { "value": "15-Term Roadmap", "label": "Three-phase formalization sequence paired with a four-step literature validation and taxonomy governance protocol" }
+    {
+      "value": "43 Concepts",
+      "label": "Structured across six analytical domains separating inputs, causal mechanisms, development multipliers, and measurable outcomes"
+    },
+    {
+      "value": "8 Dimensions",
+      "label": "Expands convergence evaluation beyond GDP per capita across productivity, tech, infrastructure, human development, GHG, & environment"
+    },
+    {
+      "value": "CDE ≤ 0.00",
+      "label": "Convergence–Decarbonization Elasticity classifies transitional (≤0.40) vs. absolute clean convergence (≤0.00 at ≥3.5% GDP/cap growth)"
+    },
+    {
+      "value": "15-Term Roadmap",
+      "label": "Three-phase formalization sequence paired with a four-step literature validation and taxonomy governance protocol"
+    }
   ]
 }

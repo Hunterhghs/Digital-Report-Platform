@@ -21,10 +21,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Prata&family=Mona+Sans:wght@400;500;600&family=Syne+Mono&display=swap",
   "themeColor": "#1b1813",
   "topics": [
-    "Systemic Risk",
-    "Climate Adaptation",
-    "Human Capital",
-    "Public Health"
+    "Climate & Environmental Economics",
+    "Human Capital & Public Health",
+    "Systemic Risk & Resilience"
   ],
   "keywords": [
     "survivability",
@@ -39,25 +38,73 @@
     "polycrisis",
     "exposure",
     "systemic risk",
-    "dashboard"
+    "dashboard",
+    "Climate Adaptation",
+    "Human Capital",
+    "Public Health"
   ],
   "sections": [
-    { "id": "overview", "label": "Overview" },
-    { "id": "record", "label": "1. A Century of Survival" },
-    { "id": "capacity", "label": "2. What Capacity Buys" },
-    { "id": "threat", "label": "3. The Rising Threat" },
-    { "id": "race", "label": "4. The Race to 2100" },
-    { "id": "regions", "label": "5. Where the Race Is Lost" },
-    { "id": "atlas", "label": "6. Survivability Atlas" },
-    { "id": "systemic", "label": "7. Beyond Disasters" },
-    { "id": "keep", "label": "8. Keeping Capacity Ahead" },
-    { "id": "method", "label": "9. Method" },
-    { "id": "references", "label": "Sources" }
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "record",
+      "label": "1. A Century of Survival"
+    },
+    {
+      "id": "capacity",
+      "label": "2. What Capacity Buys"
+    },
+    {
+      "id": "threat",
+      "label": "3. The Rising Threat"
+    },
+    {
+      "id": "race",
+      "label": "4. The Race to 2100"
+    },
+    {
+      "id": "regions",
+      "label": "5. Where the Race Is Lost"
+    },
+    {
+      "id": "atlas",
+      "label": "6. Survivability Atlas"
+    },
+    {
+      "id": "systemic",
+      "label": "7. Beyond Disasters"
+    },
+    {
+      "id": "keep",
+      "label": "8. Keeping Capacity Ahead"
+    },
+    {
+      "id": "method",
+      "label": "9. Method"
+    },
+    {
+      "id": "references",
+      "label": "Sources"
+    }
   ],
   "highlights": [
-    { "value": "99 → 6", "label": "Disaster deaths per million people a year, 1960s vs 2010s" },
-    { "value": "−32%", "label": "Deaths per 1,000 people affected for each extra year of adult schooling, within countries" },
-    { "value": "×4.1 / ×9.4", "label": "Frequency of a former 1-in-10-year heat extreme at 1.5 °C and 4 °C of warming" },
-    { "value": "107 of 157", "label": "Countries where expected disaster deaths rise by 2100 in a fragmented SSP3 world" }
+    {
+      "value": "99 → 6",
+      "label": "Disaster deaths per million people a year, 1960s vs 2010s"
+    },
+    {
+      "value": "−32%",
+      "label": "Deaths per 1,000 people affected for each extra year of adult schooling, within countries"
+    },
+    {
+      "value": "×4.1 / ×9.4",
+      "label": "Frequency of a former 1-in-10-year heat extreme at 1.5 °C and 4 °C of warming"
+    },
+    {
+      "value": "107 of 157",
+      "label": "Countries where expected disaster deaths rise by 2100 in a fragmented SSP3 world"
+    }
   ]
 }

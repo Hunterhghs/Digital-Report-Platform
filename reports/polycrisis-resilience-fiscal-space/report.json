@@ -20,24 +20,86 @@
   "charts": true,
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Rufina:wght@400;700&family=Neuton:ital,wght@0,300;0,400;0,700;1,400&family=Chivo:wght@400;600;700&display=swap",
   "themeColor": "#10252e",
-  "topics": ["Polycrisis", "Debt", "Fiscal Policy", "Resilience"],
-  "keywords": ["polycrisis resilience", "fiscal space", "debt service", "interest burden", "health spending", "adaptation finance", "INFORM risk", "debt relief", "revenue mobilisation", "developing countries", "dashboard"],
+  "topics": [
+    "Macroeconomics & Fiscal Policy",
+    "Systemic Risk & Resilience",
+    "Human Capital & Public Health"
+  ],
+  "keywords": [
+    "polycrisis resilience",
+    "fiscal space",
+    "debt service",
+    "interest burden",
+    "health spending",
+    "adaptation finance",
+    "INFORM risk",
+    "debt relief",
+    "revenue mobilisation",
+    "developing countries",
+    "dashboard",
+    "Polycrisis",
+    "Debt",
+    "Fiscal Policy",
+    "Resilience"
+  ],
   "sections": [
-    {"id": "overview", "label": "Overview"},
-    {"id": "squeeze", "label": "1. The Squeeze"},
-    {"id": "trend", "label": "2. How It Got Here"},
-    {"id": "test", "label": "3. Does It Cost Resilience?"},
-    {"id": "risk", "label": "4. Squeeze Meets Risk"},
-    {"id": "calculator", "label": "5. Resilience Budget"},
-    {"id": "atlas", "label": "6. The Atlas"},
-    {"id": "agenda", "label": "7. Agenda"},
-    {"id": "method", "label": "8. Method"},
-    {"id": "references", "label": "Sources"}
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "squeeze",
+      "label": "1. The Squeeze"
+    },
+    {
+      "id": "trend",
+      "label": "2. How It Got Here"
+    },
+    {
+      "id": "test",
+      "label": "3. Does It Cost Resilience?"
+    },
+    {
+      "id": "risk",
+      "label": "4. Squeeze Meets Risk"
+    },
+    {
+      "id": "calculator",
+      "label": "5. Resilience Budget"
+    },
+    {
+      "id": "atlas",
+      "label": "6. The Atlas"
+    },
+    {
+      "id": "agenda",
+      "label": "7. Agenda"
+    },
+    {
+      "id": "method",
+      "label": "8. Method"
+    },
+    {
+      "id": "references",
+      "label": "Sources"
+    }
   ],
   "highlights": [
-    {"value": "34 · 2.7 bn", "label": "Countries, and people in them, where interest on public debt exceeds government health spending"},
-    {"value": "0.5% → 1.9%", "label": "Median low-income country's interest bill, % of GDP, 2010–12 to 2022–24, as health spending slipped to 0.9%"},
-    {"value": "17 of 36", "label": "High-risk countries (INFORM 5 or more) that spend more on interest than on health"},
-    {"value": "24%", "label": "Share of the squeezed countries' interest bill that would fund a resilience programme worth 1% of GDP"}
+    {
+      "value": "34 · 2.7 bn",
+      "label": "Countries, and people in them, where interest on public debt exceeds government health spending"
+    },
+    {
+      "value": "0.5% → 1.9%",
+      "label": "Median low-income country's interest bill, % of GDP, 2010–12 to 2022–24, as health spending slipped to 0.9%"
+    },
+    {
+      "value": "17 of 36",
+      "label": "High-risk countries (INFORM 5 or more) that spend more on interest than on health"
+    },
+    {
+      "value": "24%",
+      "label": "Share of the squeezed countries' interest bill that would fund a resilience programme worth 1% of GDP"
+    }
   ]
 }

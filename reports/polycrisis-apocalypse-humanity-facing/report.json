@@ -21,10 +21,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Cormorant+SC:wght@400;500;600;700&family=Cardo:ital,wght@0,400;0,700;1,400&family=Smooch+Sans:wght@400;500;600;700&display=swap",
   "themeColor": "#1b1714",
   "topics": [
-    "Polycrisis",
-    "Climate Risk",
-    "Demography",
-    "Conflict & Security"
+    "Climate & Environmental Economics",
+    "Systemic Risk & Resilience",
+    "Global Development & Emerging Markets"
   ],
   "keywords": [
     "polycrisis",
@@ -41,28 +40,85 @@
     "Haiti",
     "state collapse",
     "long-term future",
-    "dashboard"
+    "dashboard",
+    "Climate Risk",
+    "Demography",
+    "Conflict & Security"
   ],
   "sections": [
-    { "id": "overview", "label": "Overview" },
-    { "id": "concept", "label": "1. A Process, Not an Event" },
-    { "id": "map", "label": "2. The Measured Map" },
-    { "id": "count", "label": "3. How Many People" },
-    { "id": "where", "label": "4. Where, and Who" },
-    { "id": "median", "label": "5. The Median Human" },
-    { "id": "weapons", "label": "6. Weapons" },
-    { "id": "turmoil", "label": "7. Turmoil" },
-    { "id": "haiti", "label": "8. Haiti" },
-    { "id": "tail", "label": "9. The Long Tail" },
-    { "id": "atlas", "label": "10. The Atlas" },
-    { "id": "offramps", "label": "11. Off-Ramps" },
-    { "id": "method", "label": "12. Method" },
-    { "id": "references", "label": "Sources" }
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "concept",
+      "label": "1. A Process, Not an Event"
+    },
+    {
+      "id": "map",
+      "label": "2. The Measured Map"
+    },
+    {
+      "id": "count",
+      "label": "3. How Many People"
+    },
+    {
+      "id": "where",
+      "label": "4. Where, and Who"
+    },
+    {
+      "id": "median",
+      "label": "5. The Median Human"
+    },
+    {
+      "id": "weapons",
+      "label": "6. Weapons"
+    },
+    {
+      "id": "turmoil",
+      "label": "7. Turmoil"
+    },
+    {
+      "id": "haiti",
+      "label": "8. Haiti"
+    },
+    {
+      "id": "tail",
+      "label": "9. The Long Tail"
+    },
+    {
+      "id": "atlas",
+      "label": "10. The Atlas"
+    },
+    {
+      "id": "offramps",
+      "label": "11. Off-Ramps"
+    },
+    {
+      "id": "method",
+      "label": "12. Method"
+    },
+    {
+      "id": "references",
+      "label": "Sources"
+    }
   ],
   "highlights": [
-    { "value": "1.2 bn", "label": "People in measured Survivability Risk Regions today (moderate definition; 0.7–3.5 bn across definitions)" },
-    { "value": "2.8 → 4.5 bn", "label": "In measured SRRs by the 2090s, SSP2-4.5 and SSP3-7.0, with today's institutions" },
-    { "value": "65", "label": "State-based armed conflicts in 2025, the most since 1946" },
-    { "value": "4.3 trn", "label": "Person-years in SRRs by 3000 CE on the unsafe-stabilisation path, more than all human life to date" }
+    {
+      "value": "1.2 bn",
+      "label": "People in measured Survivability Risk Regions today (moderate definition; 0.7–3.5 bn across definitions)"
+    },
+    {
+      "value": "2.8 → 4.5 bn",
+      "label": "In measured SRRs by the 2090s, SSP2-4.5 and SSP3-7.0, with today's institutions"
+    },
+    {
+      "value": "65",
+      "label": "State-based armed conflicts in 2025, the most since 1946"
+    },
+    {
+      "value": "4.3 trn",
+      "label": "Person-years in SRRs by 3000 CE on the unsafe-stabilisation path, more than all human life to date"
+    }
   ]
 }

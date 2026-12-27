@@ -20,11 +20,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
   "themeColor": "#059669",
   "topics": [
-    "Energy Transition",
-    "Emerging Markets",
-    "Development Finance",
-    "Infrastructure",
-    "Technology"
+    "Global Development & Emerging Markets",
+    "Clean Energy & Electrification",
+    "Clean Economic Convergence"
   ],
   "keywords": [
     "clean economic convergence",
@@ -35,21 +33,59 @@
     "renewable energy",
     "industrialization",
     "H Heuristics",
-    "Hunter Hughes"
+    "Hunter Hughes",
+    "Energy Transition",
+    "Emerging Markets",
+    "Development Finance",
+    "Infrastructure",
+    "Technology"
   ],
   "sections": [
-    { "id": "abstract", "label": "Abstract" },
-    { "id": "foundations", "label": "1. Thesis" },
-    { "id": "trajectory", "label": "2. Trajectory" },
-    { "id": "drivers", "label": "3. Productivity" },
-    { "id": "model", "label": "4. Pathways Model" },
-    { "id": "agenda", "label": "5. Enabling Agenda" },
-    { "id": "references", "label": "References" }
+    {
+      "id": "abstract",
+      "label": "Abstract"
+    },
+    {
+      "id": "foundations",
+      "label": "1. Thesis"
+    },
+    {
+      "id": "trajectory",
+      "label": "2. Trajectory"
+    },
+    {
+      "id": "drivers",
+      "label": "3. Productivity"
+    },
+    {
+      "id": "model",
+      "label": "4. Pathways Model"
+    },
+    {
+      "id": "agenda",
+      "label": "5. Enabling Agenda"
+    },
+    {
+      "id": "references",
+      "label": "References"
+    }
   ],
   "highlights": [
-    { "value": "4 Gaps", "label": "Narrowing economic, technological, infrastructural, and institutional gaps while shifting to clean systems" },
-    { "value": "Growth Driver", "label": "Positions the clean transition as an engine of productivity and energy security—not a constraint on development" },
-    { "value": "DOI Record", "label": "Originated by Hunter Hughes at H Heuristics (Research Report No. 69, DOI: 10.5281/zenodo.24705304)" },
-    { "value": "Dual Goal", "label": "Converging in income, technological sophistication, and living standards within environmental limits" }
+    {
+      "value": "4 Gaps",
+      "label": "Narrowing economic, technological, infrastructural, and institutional gaps while shifting to clean systems"
+    },
+    {
+      "value": "Growth Driver",
+      "label": "Positions the clean transition as an engine of productivity and energy security—not a constraint on development"
+    },
+    {
+      "value": "DOI Record",
+      "label": "Originated by Hunter Hughes at H Heuristics (Research Report No. 69, DOI: 10.5281/zenodo.24705304)"
+    },
+    {
+      "value": "Dual Goal",
+      "label": "Converging in income, technological sophistication, and living standards within environmental limits"
+    }
   ]
 }

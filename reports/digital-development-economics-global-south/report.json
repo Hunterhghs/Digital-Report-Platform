@@ -20,11 +20,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
   "themeColor": "#1d4ed8",
   "topics": [
-    "Emerging Markets",
-    "Digital Infrastructure",
-    "Technology",
-    "Economic Development",
-    "Innovation Diffusion"
+    "Digital Economy & Infrastructure",
+    "Global Development & Emerging Markets",
+    "Technology & AI Economics"
   ],
   "keywords": [
     "digital development economics",
@@ -36,21 +34,59 @@
     "frugal AI",
     "structural transformation",
     "H Heuristics",
-    "Hunter Hughes"
+    "Hunter Hughes",
+    "Emerging Markets",
+    "Digital Infrastructure",
+    "Technology",
+    "Economic Development",
+    "Innovation Diffusion"
   ],
   "sections": [
-    { "id": "abstract", "label": "Abstract" },
-    { "id": "imperative", "label": "1. Imperative" },
-    { "id": "channels", "label": "2. Leapfrogs" },
-    { "id": "gap", "label": "3. Usage Gap" },
-    { "id": "model", "label": "4. Simulator" },
-    { "id": "policy", "label": "5. Priorities" },
-    { "id": "references", "label": "References" }
+    {
+      "id": "abstract",
+      "label": "Abstract"
+    },
+    {
+      "id": "imperative",
+      "label": "1. Imperative"
+    },
+    {
+      "id": "channels",
+      "label": "2. Leapfrogs"
+    },
+    {
+      "id": "gap",
+      "label": "3. Usage Gap"
+    },
+    {
+      "id": "model",
+      "label": "4. Simulator"
+    },
+    {
+      "id": "policy",
+      "label": "5. Priorities"
+    },
+    {
+      "id": "references",
+      "label": "References"
+    }
   ],
   "highlights": [
-    { "value": "5 Channels", "label": "DPI & fast payments, mobile connectivity & frugal AI, digital services, agritech logistics, and e-governance" },
-    { "value": "3.1B Usage Gap", "label": "People living within mobile broadband coverage who remain offline due to affordability and skills barriers (GSMA 2024)" },
-    { "value": "DPI Multiplier", "label": "Open digital identity and interoperable payments cut transaction costs and formalize informal SMEs at national scale" },
-    { "value": "Absorption Key", "label": "Connectivity alone stalls; pairing infrastructure with skills, power, and local firms drives durable convergence" }
+    {
+      "value": "5 Channels",
+      "label": "DPI & fast payments, mobile connectivity & frugal AI, digital services, agritech logistics, and e-governance"
+    },
+    {
+      "value": "3.1B Usage Gap",
+      "label": "People living within mobile broadband coverage who remain offline due to affordability and skills barriers (GSMA 2024)"
+    },
+    {
+      "value": "DPI Multiplier",
+      "label": "Open digital identity and interoperable payments cut transaction costs and formalize informal SMEs at national scale"
+    },
+    {
+      "value": "Absorption Key",
+      "label": "Connectivity alone stalls; pairing infrastructure with skills, power, and local firms drives durable convergence"
+    }
   ]
 }

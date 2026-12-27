@@ -20,11 +20,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
   "themeColor": "#0f766e",
   "topics": [
-    "Climate & Adaptation",
-    "Infrastructure",
-    "Energy Transition",
-    "Public Health",
-    "Emerging Markets"
+    "Clean Energy & Electrification",
+    "Climate & Environmental Economics",
+    "Global Development & Emerging Markets"
   ],
   "keywords": [
     "cooling access economics",
@@ -36,21 +34,59 @@
     "clean cooling",
     "21st century infrastructure",
     "H Heuristics",
-    "Hunter Hughes"
+    "Hunter Hughes",
+    "Climate & Adaptation",
+    "Infrastructure",
+    "Energy Transition",
+    "Public Health",
+    "Emerging Markets"
   ],
   "sections": [
-    { "id": "abstract", "label": "Abstract" },
-    { "id": "operational", "label": "1. Imperative" },
-    { "id": "applications", "label": "2. Applications" },
-    { "id": "divide", "label": "3. Efficiency" },
-    { "id": "model", "label": "4. Simulator" },
-    { "id": "policy", "label": "5. Execution" },
-    { "id": "references", "label": "References" }
+    {
+      "id": "abstract",
+      "label": "Abstract"
+    },
+    {
+      "id": "operational",
+      "label": "1. Imperative"
+    },
+    {
+      "id": "applications",
+      "label": "2. Applications"
+    },
+    {
+      "id": "divide",
+      "label": "3. Efficiency"
+    },
+    {
+      "id": "model",
+      "label": "4. Simulator"
+    },
+    {
+      "id": "policy",
+      "label": "5. Execution"
+    },
+    {
+      "id": "references",
+      "label": "References"
+    }
   ],
   "highlights": [
-    { "value": "1.1B+ At Risk", "label": "People worldwide currently lacking adequate cooling access amid rising heat exposure (SEforALL 2024)" },
-    { "value": "5 Domains", "label": "Passive urban cooling, solar farm cold chains, clinic refrigeration, efficient space cooling, and district cooling" },
-    { "value": "60%+ Load Cut", "label": "Combining passive design with super-efficient inverter units slashes peak grid demand relative to legacy AC" },
-    { "value": "CaaS & PAYGO", "label": "Pay-per-crate solar cold rooms and Cooling-as-a-Service remove upfront capex barriers for farmers and SMEs" }
+    {
+      "value": "1.1B+ At Risk",
+      "label": "People worldwide currently lacking adequate cooling access amid rising heat exposure (SEforALL 2024)"
+    },
+    {
+      "value": "5 Domains",
+      "label": "Passive urban cooling, solar farm cold chains, clinic refrigeration, efficient space cooling, and district cooling"
+    },
+    {
+      "value": "60%+ Load Cut",
+      "label": "Combining passive design with super-efficient inverter units slashes peak grid demand relative to legacy AC"
+    },
+    {
+      "value": "CaaS & PAYGO",
+      "label": "Pay-per-crate solar cold rooms and Cooling-as-a-Service remove upfront capex barriers for farmers and SMEs"
+    }
   ]
 }

@@ -20,11 +20,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
   "themeColor": "#0e7490",
   "topics": [
-    "Innovation & Technology",
-    "Emerging Markets",
-    "Clean Energy",
-    "Global Health",
-    "Institutions & Governance"
+    "Global Development & Emerging Markets",
+    "Institutions, Governance & Policy",
+    "Clean Energy & Electrification"
   ],
   "keywords": [
     "open-source hardware",
@@ -37,22 +35,63 @@
     "innovation diffusion economics",
     "clean economic convergence",
     "H Heuristics",
-    "Hunter Hughes"
+    "Hunter Hughes",
+    "Innovation & Technology",
+    "Emerging Markets",
+    "Clean Energy",
+    "Global Health",
+    "Institutions & Governance"
   ],
   "sections": [
-    { "id": "abstract", "label": "Abstract" },
-    { "id": "thickets", "label": "1. IP Bottleneck" },
-    { "id": "mechanisms", "label": "2. Pools & AMCs" },
-    { "id": "architecture", "label": "3. Transfer Stack" },
-    { "id": "benchmarks", "label": "4. Benchmarks" },
-    { "id": "model", "label": "5. Simulator" },
-    { "id": "policy", "label": "6. Blueprint" },
-    { "id": "references", "label": "References" }
+    {
+      "id": "abstract",
+      "label": "Abstract"
+    },
+    {
+      "id": "thickets",
+      "label": "1. IP Bottleneck"
+    },
+    {
+      "id": "mechanisms",
+      "label": "2. Pools & AMCs"
+    },
+    {
+      "id": "architecture",
+      "label": "3. Transfer Stack"
+    },
+    {
+      "id": "benchmarks",
+      "label": "4. Benchmarks"
+    },
+    {
+      "id": "model",
+      "label": "5. Simulator"
+    },
+    {
+      "id": "policy",
+      "label": "6. Blueprint"
+    },
+    {
+      "id": "references",
+      "label": "References"
+    }
   ],
   "highlights": [
-    { "value": "~90% Top 5", "label": "Roughly 90% of global green-technology patent filings originate from just five economies (WIPO 2026)" },
-    { "value": "62.14B Doses", "label": "Medicines Patent Pool licensees supplied 62.14B doses to 148 LMICs, saving $2.6B directly (MPP 2026)" },
-    { "value": "15 Yr → 0 Yr", "label": "Gavi's $1.5B Pneumococcal AMC erased the historical 15-year vaccine lag, reaching 49% Gavi coverage" },
-    { "value": "CERN-OHL v2", "label": "Three SPDX-standard open-hardware tiers (S, W, P) cut local manufacturing licensing friction to near zero" }
+    {
+      "value": "~90% Top 5",
+      "label": "Roughly 90% of global green-technology patent filings originate from just five economies (WIPO 2026)"
+    },
+    {
+      "value": "62.14B Doses",
+      "label": "Medicines Patent Pool licensees supplied 62.14B doses to 148 LMICs, saving $2.6B directly (MPP 2026)"
+    },
+    {
+      "value": "15 Yr → 0 Yr",
+      "label": "Gavi's $1.5B Pneumococcal AMC erased the historical 15-year vaccine lag, reaching 49% Gavi coverage"
+    },
+    {
+      "value": "CERN-OHL v2",
+      "label": "Three SPDX-standard open-hardware tiers (S, W, P) cut local manufacturing licensing friction to near zero"
+    }
   ]
 }

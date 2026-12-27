@@ -21,10 +21,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;600;700&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,400&family=Kode+Mono:wght@400;500;600&display=swap",
   "themeColor": "#1b1f33",
   "topics": [
-    "Infrastructure",
-    "Energy Transition",
-    "Public Health",
-    "Technology"
+    "Clean Energy & Electrification",
+    "Human Capital & Public Health",
+    "Digital Economy & Infrastructure"
   ],
   "keywords": [
     "Global South",
@@ -40,24 +39,70 @@
     "SDG 6",
     "SDG 3.8",
     "2050",
-    "dashboard"
+    "dashboard",
+    "Infrastructure",
+    "Energy Transition",
+    "Public Health",
+    "Technology"
   ],
   "sections": [
-    { "id": "overview", "label": "Overview" },
-    { "id": "stack", "label": "1. The Stack" },
-    { "id": "ceiling", "label": "2. The Energy Ceiling" },
-    { "id": "order", "label": "3. The Order of Arrival" },
-    { "id": "speeds", "label": "4. Four Speeds to 2050" },
-    { "id": "facility", "label": "5. Where the Stack Meets" },
-    { "id": "sequencer", "label": "6. The Sequencer" },
-    { "id": "rule", "label": "7. A Sequencing Rule" },
-    { "id": "method", "label": "8. Method" },
-    { "id": "references", "label": "Sources" }
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "stack",
+      "label": "1. The Stack"
+    },
+    {
+      "id": "ceiling",
+      "label": "2. The Energy Ceiling"
+    },
+    {
+      "id": "order",
+      "label": "3. The Order of Arrival"
+    },
+    {
+      "id": "speeds",
+      "label": "4. Four Speeds to 2050"
+    },
+    {
+      "id": "facility",
+      "label": "5. Where the Stack Meets"
+    },
+    {
+      "id": "sequencer",
+      "label": "6. The Sequencer"
+    },
+    {
+      "id": "rule",
+      "label": "7. A Sequencing Rule"
+    },
+    {
+      "id": "method",
+      "label": "8. Method"
+    },
+    {
+      "id": "references",
+      "label": "Sources"
+    }
   ],
   "highlights": [
-    { "value": "10 of 3,072", "label": "Country-years in which internet use exceeded electricity access by more than five points: power is the stack's ceiling" },
-    { "value": "0.26 vs 3.3", "label": "Median gain a year in health coverage against internet use, in index and percentage points: health is the slowest layer" },
-    { "value": "91", "label": "Countries, with 3.2 billion people in 2050, that do not reach a health coverage index of 80 by 2050 on current trends" },
-    { "value": "28 of 129", "label": "Low- and middle-income countries that reach universal energy, water, health and digital access by 2050 on trend" }
+    {
+      "value": "10 of 3,072",
+      "label": "Country-years in which internet use exceeded electricity access by more than five points: power is the stack's ceiling"
+    },
+    {
+      "value": "0.26 vs 3.3",
+      "label": "Median gain a year in health coverage against internet use, in index and percentage points: health is the slowest layer"
+    },
+    {
+      "value": "91",
+      "label": "Countries, with 3.2 billion people in 2050, that do not reach a health coverage index of 80 by 2050 on current trends"
+    },
+    {
+      "value": "28 of 129",
+      "label": "Low- and middle-income countries that reach universal energy, water, health and digital access by 2050 on trend"
+    }
   ]
 }

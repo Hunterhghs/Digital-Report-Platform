@@ -21,10 +21,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Sorts+Mill+Goudy:ital@0;1&family=Gentium+Book+Plus:ital,wght@0,400;0,700;1,400&family=Tomorrow:wght@400;500;600;700&display=swap",
   "themeColor": "#1c2340",
   "topics": [
-    "Energy Transition",
-    "Development",
-    "Climate Risk",
-    "Public Health"
+    "Clean Energy & Electrification",
+    "Climate & Environmental Economics",
+    "Human Capital & Public Health"
   ],
   "keywords": [
     "clean energy transition",
@@ -40,29 +39,90 @@
     "cost of capital",
     "economic convergence",
     "polycrisis",
-    "dashboard"
+    "dashboard",
+    "Energy Transition",
+    "Development",
+    "Climate Risk",
+    "Public Health"
   ],
   "sections": [
-    { "id": "overview", "label": "Overview" },
-    { "id": "transformations", "label": "1. Seven Transformations" },
-    { "id": "status", "label": "2. Where It Stands" },
-    { "id": "cost", "label": "3. The Cost Revolution" },
-    { "id": "development", "label": "4. Development Trajectory" },
-    { "id": "ledger", "label": "5. The Exposure Ledger" },
-    { "id": "heat", "label": "6. Heat" },
-    { "id": "air", "label": "7. Air" },
-    { "id": "access", "label": "8. Access" },
-    { "id": "bills", "label": "9. Fuel Bills" },
-    { "id": "simulator", "label": "10. Build a Pathway" },
-    { "id": "atlas", "label": "11. The Atlas" },
-    { "id": "solutions", "label": "12. Barriers and Solutions" },
-    { "id": "method", "label": "13. Method" },
-    { "id": "references", "label": "Sources" }
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "transformations",
+      "label": "1. Seven Transformations"
+    },
+    {
+      "id": "status",
+      "label": "2. Where It Stands"
+    },
+    {
+      "id": "cost",
+      "label": "3. The Cost Revolution"
+    },
+    {
+      "id": "development",
+      "label": "4. Development Trajectory"
+    },
+    {
+      "id": "ledger",
+      "label": "5. The Exposure Ledger"
+    },
+    {
+      "id": "heat",
+      "label": "6. Heat"
+    },
+    {
+      "id": "air",
+      "label": "7. Air"
+    },
+    {
+      "id": "access",
+      "label": "8. Access"
+    },
+    {
+      "id": "bills",
+      "label": "9. Fuel Bills"
+    },
+    {
+      "id": "simulator",
+      "label": "10. Build a Pathway"
+    },
+    {
+      "id": "atlas",
+      "label": "11. The Atlas"
+    },
+    {
+      "id": "solutions",
+      "label": "12. Barriers and Solutions"
+    },
+    {
+      "id": "method",
+      "label": "13. Method"
+    },
+    {
+      "id": "references",
+      "label": "Sources"
+    }
   ],
   "highlights": [
-    { "value": "42.6%", "label": "Clean share of world electricity, 2025; fossil generation fell as demand grew" },
-    { "value": "106 bn", "label": "Person-years of hazardous heat avoided by 2100, 1.5 °C vs stalled" },
-    { "value": "54 m", "label": "Fossil-fuel air-pollution deaths avoided by 2100, 1.5 °C vs stalled" },
-    { "value": "1.96 bn", "label": "People in countries using under 1 MWh of electricity a person a year" }
+    {
+      "value": "42.6%",
+      "label": "Clean share of world electricity, 2025; fossil generation fell as demand grew"
+    },
+    {
+      "value": "106 bn",
+      "label": "Person-years of hazardous heat avoided by 2100, 1.5 °C vs stalled"
+    },
+    {
+      "value": "54 m",
+      "label": "Fossil-fuel air-pollution deaths avoided by 2100, 1.5 °C vs stalled"
+    },
+    {
+      "value": "1.96 bn",
+      "label": "People in countries using under 1 MWh of electricity a person a year"
+    }
   ]
 }

@@ -20,11 +20,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
   "themeColor": "#1d4ed8",
   "topics": [
-    "Digital Public Infrastructure",
-    "Clean Finance Rails",
-    "PAYGo & E-Cooking",
-    "Utility-Bill Financing",
-    "Smart-Meter dMRV"
+    "Digital Economy & Infrastructure",
+    "Digital Finance & FinTech",
+    "Development Finance & Capital"
   ],
   "keywords": [
     "Open-Protocol Digital Public Infrastructure",
@@ -37,21 +35,59 @@
     "traditional microfinance vs utility-bill financing",
     "Digital Finance Economics",
     "Hunter Hughes",
-    "H Heuristics"
+    "H Heuristics",
+    "Digital Public Infrastructure",
+    "Clean Finance Rails",
+    "PAYGo & E-Cooking",
+    "Utility-Bill Financing",
+    "Smart-Meter dMRV"
   ],
   "sections": [
-    { "id": "abstract", "label": "Abstract" },
-    { "id": "rail", "label": "1. The DPI Rail" },
-    { "id": "telemetry", "label": "2. Telemetry & dMRV" },
-    { "id": "economics", "label": "3. Unit Economics" },
-    { "id": "simulator", "label": "4. Rail Simulator" },
-    { "id": "blueprint", "label": "5. Open Stack" },
-    { "id": "references", "label": "References" }
+    {
+      "id": "abstract",
+      "label": "Abstract"
+    },
+    {
+      "id": "rail",
+      "label": "1. The DPI Rail"
+    },
+    {
+      "id": "telemetry",
+      "label": "2. Telemetry & dMRV"
+    },
+    {
+      "id": "economics",
+      "label": "3. Unit Economics"
+    },
+    {
+      "id": "simulator",
+      "label": "4. Rail Simulator"
+    },
+    {
+      "id": "blueprint",
+      "label": "5. Open Stack"
+    },
+    {
+      "id": "references",
+      "label": "References"
+    }
   ],
   "highlights": [
-    { "value": "+48% PAYGo Surge", "label": "GOGLA 2026 reports record 10.2M off-grid solar kits in 2025, with PAYGo jumping 48% to 5.11M units while cash sales fell 12%" },
-    { "value": "18.3B Txns / 0.22%", "label": "India’s UPI (18.3B txns/mo, $286B) and Brazil’s Pix (0.22% fee) prove open-protocol payments collapse micro-repayment friction" },
-    { "value": "-81% Servicing Cost", "label": "Routing a $300 clean-tech lease over DPI + utility on-bill rails cuts lifecycle servicing friction from ~$126 (traditional MFI) to ~$24" },
-    { "value": "5× Account Scale", "label": "Rwanda’s Mojaloop-based eKash switch expanded from 2.03M to 10.3M active accounts in one year, creating instant clean-finance rails" }
+    {
+      "value": "+48% PAYGo Surge",
+      "label": "GOGLA 2026 reports record 10.2M off-grid solar kits in 2025, with PAYGo jumping 48% to 5.11M units while cash sales fell 12%"
+    },
+    {
+      "value": "18.3B Txns / 0.22%",
+      "label": "India’s UPI (18.3B txns/mo, $286B) and Brazil’s Pix (0.22% fee) prove open-protocol payments collapse micro-repayment friction"
+    },
+    {
+      "value": "-81% Servicing Cost",
+      "label": "Routing a $300 clean-tech lease over DPI + utility on-bill rails cuts lifecycle servicing friction from ~$126 (traditional MFI) to ~$24"
+    },
+    {
+      "value": "5× Account Scale",
+      "label": "Rwanda’s Mojaloop-based eKash switch expanded from 2.03M to 10.3M active accounts in one year, creating instant clean-finance rails"
+    }
   ]
 }

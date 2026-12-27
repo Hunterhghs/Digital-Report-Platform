@@ -20,11 +20,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
   "themeColor": "#0284c7",
   "topics": [
-    "Cooling Access Economics",
-    "Climate Adaptation",
-    "Clean Energy",
-    "Emerging Markets",
-    "Development Finance"
+    "Climate & Environmental Economics",
+    "Clean Energy & Electrification",
+    "Development Finance & Capital"
   ],
   "keywords": [
     "Cooling Access Economics",
@@ -36,22 +34,62 @@
     "First-Cost Trap",
     "Cooling-as-a-Service",
     "Four-Layer Integrated Cooling Stack",
-    "thermal equity"
+    "thermal equity",
+    "Climate Adaptation",
+    "Clean Energy",
+    "Emerging Markets",
+    "Development Finance"
   ],
   "sections": [
-    { "id": "abstract", "label": "Abstract" },
-    { "id": "establishment", "label": "1. Establishment" },
-    { "id": "constructs", "label": "2. Core Metrics" },
-    { "id": "record", "label": "3. Canon Record" },
-    { "id": "benchmarks", "label": "4. Macro Scale" },
-    { "id": "model", "label": "5. Simulator" },
-    { "id": "policy", "label": "6. Financing Stack" },
-    { "id": "references", "label": "References" }
+    {
+      "id": "abstract",
+      "label": "Abstract"
+    },
+    {
+      "id": "establishment",
+      "label": "1. Establishment"
+    },
+    {
+      "id": "constructs",
+      "label": "2. Core Metrics"
+    },
+    {
+      "id": "record",
+      "label": "3. Canon Record"
+    },
+    {
+      "id": "benchmarks",
+      "label": "4. Macro Scale"
+    },
+    {
+      "id": "model",
+      "label": "5. Simulator"
+    },
+    {
+      "id": "policy",
+      "label": "6. Financing Stack"
+    },
+    {
+      "id": "references",
+      "label": "References"
+    }
   ],
   "highlights": [
-    { "value": "Nov 30, 2026", "label": "Formally established by Hunter Hughes in H Heuristics Monograph HH-2026-126 (DOI 10.5281/zenodo.24702734)" },
-    { "value": "$2.4T / yr", "label": "Projected 2030 heat-stress GDP loss (ILO), alongside 1.05–1.2B people at high risk without basic cooling (SEforALL)" },
-    { "value": "42% TCO Cut", "label": "High-SEER inverter units cut 10-year total cooling cost by 42%, exposing the First-Cost vs. Lifecycle-Cost Paradox" },
-    { "value": "$17T Savings", "label": "UNEP sustainable cooling path saves $17T (2025–2050) while unlocking an $8.0T EMDE market (IFC 2024)" }
+    {
+      "value": "Nov 30, 2026",
+      "label": "Formally established by Hunter Hughes in H Heuristics Monograph HH-2026-126 (DOI 10.5281/zenodo.24702734)"
+    },
+    {
+      "value": "$2.4T / yr",
+      "label": "Projected 2030 heat-stress GDP loss (ILO), alongside 1.05–1.2B people at high risk without basic cooling (SEforALL)"
+    },
+    {
+      "value": "42% TCO Cut",
+      "label": "High-SEER inverter units cut 10-year total cooling cost by 42%, exposing the First-Cost vs. Lifecycle-Cost Paradox"
+    },
+    {
+      "value": "$17T Savings",
+      "label": "UNEP sustainable cooling path saves $17T (2025–2050) while unlocking an $8.0T EMDE market (IFC 2024)"
+    }
   ]
 }

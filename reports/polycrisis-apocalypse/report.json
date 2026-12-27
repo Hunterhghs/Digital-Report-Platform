@@ -21,9 +21,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Cutive+Mono&display=swap",
   "themeColor": "#1c1712",
   "topics": [
-    "Systemic Risk",
-    "Institutions & Governance",
-    "Environment & Biodiversity"
+    "Systemic Risk & Resilience",
+    "Climate & Environmental Economics",
+    "Institutions, Governance & Policy"
   ],
   "keywords": [
     "Polycrisis Apocalypse",
@@ -39,23 +39,64 @@
     "tipping points",
     "critical slowing down",
     "simulation",
-    "dashboard"
+    "dashboard",
+    "Institutions & Governance",
+    "Environment & Biodiversity"
   ],
   "sections": [
-    { "id": "overview", "label": "Overview" },
-    { "id": "definition", "label": "1. Definition" },
-    { "id": "history", "label": "2. The Historical Record" },
-    { "id": "model", "label": "3. The Spiral Model" },
-    { "id": "ledger", "label": "4. The Present Ledger" },
-    { "id": "warnings", "label": "5. Early Warnings" },
-    { "id": "offramps", "label": "6. Off-Ramps" },
-    { "id": "method", "label": "7. Method" },
-    { "id": "references", "label": "Sources" }
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "definition",
+      "label": "1. Definition"
+    },
+    {
+      "id": "history",
+      "label": "2. The Historical Record"
+    },
+    {
+      "id": "model",
+      "label": "3. The Spiral Model"
+    },
+    {
+      "id": "ledger",
+      "label": "4. The Present Ledger"
+    },
+    {
+      "id": "warnings",
+      "label": "5. Early Warnings"
+    },
+    {
+      "id": "offramps",
+      "label": "6. Off-Ramps"
+    },
+    {
+      "id": "method",
+      "label": "7. Method"
+    },
+    {
+      "id": "references",
+      "label": "Sources"
+    }
   ],
   "highlights": [
-    { "value": "7 of 9", "label": "Planetary boundaries breached in 2025, against 3 in the first assessment in 2009" },
-    { "value": "500+ yrs", "label": "Before Roman-era lead pollution in Greenland ice returned to its 2nd-century level" },
-    { "value": "91% → 27%", "label": "Model runs collapsing within 1,000 years when repair capacity rises by a sixth (illustrative)" },
-    { "value": "−23.1%", "label": "Official development assistance in 2025, the largest annual fall on record" }
+    {
+      "value": "7 of 9",
+      "label": "Planetary boundaries breached in 2025, against 3 in the first assessment in 2009"
+    },
+    {
+      "value": "500+ yrs",
+      "label": "Before Roman-era lead pollution in Greenland ice returned to its 2nd-century level"
+    },
+    {
+      "value": "91% → 27%",
+      "label": "Model runs collapsing within 1,000 years when repair capacity rises by a sixth (illustrative)"
+    },
+    {
+      "value": "−23.1%",
+      "label": "Official development assistance in 2025, the largest annual fall on record"
+    }
   ]
 }

@@ -21,10 +21,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Parkinsans:wght@500;700&family=Reddit+Sans:wght@400;500;600&family=Cascadia+Mono:wght@400;700&display=swap",
   "themeColor": "#1c1a24",
   "topics": [
-    "Systemic Risk",
-    "Public Health",
-    "Climate Adaptation",
-    "Energy Transition"
+    "Climate & Environmental Economics",
+    "Clean Energy & Electrification",
+    "Human Capital & Public Health"
   ],
   "keywords": [
     "climate risk",
@@ -39,22 +38,62 @@
     "methane",
     "clean cooking",
     "INFORM",
-    "dashboard"
+    "dashboard",
+    "Systemic Risk",
+    "Public Health",
+    "Climate Adaptation",
+    "Energy Transition"
   ],
   "sections": [
-    { "id": "overview", "label": "Overview" },
-    { "id": "hotspots", "label": "1. Where Risks Overlap" },
-    { "id": "pathways", "label": "2. Exposure Pathways" },
-    { "id": "atlas", "label": "3. The Atlas" },
-    { "id": "unequal", "label": "4. Who Emits, Who Breathes" },
-    { "id": "opportunity", "label": "5. Priority Opportunities" },
-    { "id": "method", "label": "6. Method" },
-    { "id": "references", "label": "Sources" }
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "hotspots",
+      "label": "1. Where Risks Overlap"
+    },
+    {
+      "id": "pathways",
+      "label": "2. Exposure Pathways"
+    },
+    {
+      "id": "atlas",
+      "label": "3. The Atlas"
+    },
+    {
+      "id": "unequal",
+      "label": "4. Who Emits, Who Breathes"
+    },
+    {
+      "id": "opportunity",
+      "label": "5. Priority Opportunities"
+    },
+    {
+      "id": "method",
+      "label": "6. Method"
+    },
+    {
+      "id": "references",
+      "label": "Sources"
+    }
   ],
   "highlights": [
-    { "value": "36", "label": "Countries, home to 3.0 billion people, in the top third of combined climate–pollution risk" },
-    { "value": "74%", "label": "Share of the world's coal CO₂ emitted by countries breathing 25 µg/m³ or more" },
-    { "value": "2.0 bn", "label": "People cooking with polluting fuels — 1.45 billion of them in high-hazard countries" },
-    { "value": "+8 days", "label": "Rise in days a year above a 35 °C heat index, population-weighted, 1981–2010 to 2015–24" }
+    {
+      "value": "36",
+      "label": "Countries, home to 3.0 billion people, in the top third of combined climate–pollution risk"
+    },
+    {
+      "value": "74%",
+      "label": "Share of the world's coal CO₂ emitted by countries breathing 25 µg/m³ or more"
+    },
+    {
+      "value": "2.0 bn",
+      "label": "People cooking with polluting fuels — 1.45 billion of them in high-hazard countries"
+    },
+    {
+      "value": "+8 days",
+      "label": "Rise in days a year above a 35 °C heat index, population-weighted, 1981–2010 to 2015–24"
+    }
   ]
 }

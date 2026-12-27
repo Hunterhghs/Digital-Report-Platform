@@ -20,11 +20,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
   "themeColor": "#1e3a5f",
   "topics": [
-    "Clean Development Finance",
-    "Blended Finance",
-    "Climate Finance",
-    "Development Finance",
-    "Clean Economic Convergence"
+    "Clean Economic Convergence",
+    "Development Finance & Capital",
+    "Climate & Environmental Economics"
   ],
   "keywords": [
     "Clean Development Finance",
@@ -37,22 +35,60 @@
     "parametric insurance",
     "PACE financing",
     "Hunter Hughes",
-    "H Heuristics"
+    "H Heuristics",
+    "Climate Finance",
+    "Development Finance"
   ],
   "sections": [
-    { "id": "abstract", "label": "Abstract" },
-    { "id": "premise", "label": "1. Core Premise" },
-    { "id": "instruments", "label": "2. Four Tools" },
-    { "id": "landscape", "label": "3. $2T Landscape" },
-    { "id": "leverage", "label": "4. CTF & WACC" },
-    { "id": "simulator", "label": "5. Simulator" },
-    { "id": "architecture", "label": "6. H Heuristics Fit" },
-    { "id": "references", "label": "References" }
+    {
+      "id": "abstract",
+      "label": "Abstract"
+    },
+    {
+      "id": "premise",
+      "label": "1. Core Premise"
+    },
+    {
+      "id": "instruments",
+      "label": "2. Four Tools"
+    },
+    {
+      "id": "landscape",
+      "label": "3. $2T Landscape"
+    },
+    {
+      "id": "leverage",
+      "label": "4. CTF & WACC"
+    },
+    {
+      "id": "simulator",
+      "label": "5. Simulator"
+    },
+    {
+      "id": "architecture",
+      "label": "6. H Heuristics Fit"
+    },
+    {
+      "id": "references",
+      "label": "References"
+    }
   ],
   "highlights": [
-    { "value": "$2.1T Flows", "label": "Global climate finance crossed $2.0T in 2024 (~$2.1T in 2025), but ~80% still goes to advanced economies and China (CPI 2026)" },
-    { "value": "1 : 13 Ratio", "label": "CIF’s Clean Technology Fund mobilized $6.9B at a 1:13 co-financing ratio, unlocking $30.2B private + $26.3B MDB capital" },
-    { "value": "$300B → $1.3T", "label": "2035 developing-country finance benchmarks span the $300B NCQG core goal to the $1.3T Baku-to-Belém public–private roadmap" },
-    { "value": "25% EMDE CAGR", "label": "EMDEs excluding China and LDCs are now the fastest-growing climate finance group at 25% CAGR (2022–2024, CPI)" }
+    {
+      "value": "$2.1T Flows",
+      "label": "Global climate finance crossed $2.0T in 2024 (~$2.1T in 2025), but ~80% still goes to advanced economies and China (CPI 2026)"
+    },
+    {
+      "value": "1 : 13 Ratio",
+      "label": "CIF’s Clean Technology Fund mobilized $6.9B at a 1:13 co-financing ratio, unlocking $30.2B private + $26.3B MDB capital"
+    },
+    {
+      "value": "$300B → $1.3T",
+      "label": "2035 developing-country finance benchmarks span the $300B NCQG core goal to the $1.3T Baku-to-Belém public–private roadmap"
+    },
+    {
+      "value": "25% EMDE CAGR",
+      "label": "EMDEs excluding China and LDCs are now the fastest-growing climate finance group at 25% CAGR (2022–2024, CPI)"
+    }
   ]
 }

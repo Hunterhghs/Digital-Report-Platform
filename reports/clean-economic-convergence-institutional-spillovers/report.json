@@ -21,10 +21,8 @@
   "themeColor": "#9f1239",
   "topics": [
     "Clean Economic Convergence",
-    "Institutional Advancement",
-    "Sectoral Spillovers",
-    "Energy Security",
-    "Emerging Markets"
+    "Systemic Risk & Resilience",
+    "Clean Energy & Electrification"
   ],
   "keywords": [
     "Clean Economic Convergence",
@@ -36,22 +34,61 @@
     "Hunter Hughes",
     "H Heuristics",
     "World Bank WDI 28 economies",
-    "solar agriculture and cold chains"
+    "solar agriculture and cold chains",
+    "Sectoral Spillovers",
+    "Energy Security",
+    "Emerging Markets"
   ],
   "sections": [
-    { "id": "abstract", "label": "Abstract" },
-    { "id": "baseline", "label": "1. 28-Economy Baseline" },
-    { "id": "channels", "label": "2. Three Channels" },
-    { "id": "fiscal", "label": "3. Fiscal Asymmetry" },
-    { "id": "exposure", "label": "4. Fuel-Import Penalty" },
-    { "id": "model", "label": "5. 2040 Simulator" },
-    { "id": "roadmap", "label": "6. Implementation" },
-    { "id": "references", "label": "References" }
+    {
+      "id": "abstract",
+      "label": "Abstract"
+    },
+    {
+      "id": "baseline",
+      "label": "1. 28-Economy Baseline"
+    },
+    {
+      "id": "channels",
+      "label": "2. Three Channels"
+    },
+    {
+      "id": "fiscal",
+      "label": "3. Fiscal Asymmetry"
+    },
+    {
+      "id": "exposure",
+      "label": "4. Fuel-Import Penalty"
+    },
+    {
+      "id": "model",
+      "label": "5. 2040 Simulator"
+    },
+    {
+      "id": "roadmap",
+      "label": "6. Implementation"
+    },
+    {
+      "id": "references",
+      "label": "References"
+    }
   ],
   "highlights": [
-    { "value": "56x / 33x", "label": "Live 28-economy World Bank WDI panel (6,203 rows) exposes 56-fold agricultural and 33-fold industrial productivity divides" },
-    { "value": "21%–33% Fuel", "label": "5-fold fossil fuel-import penalty across developing importers (vs. 6%–7% in Poland, Turkey, Germany, and the United States)" },
-    { "value": "162 vs. 134", "label": "Integrated Clean Economic Convergence lifts 2040 developing labor productivity by +28 index points over fossil BAU" },
-    { "value": "22% → 7%", "label": "2025–2040 shock-resilience simulations cut developing-economy fuel-import exposure by more than two-thirds" }
+    {
+      "value": "56x / 33x",
+      "label": "Live 28-economy World Bank WDI panel (6,203 rows) exposes 56-fold agricultural and 33-fold industrial productivity divides"
+    },
+    {
+      "value": "21%–33% Fuel",
+      "label": "5-fold fossil fuel-import penalty across developing importers (vs. 6%–7% in Poland, Turkey, Germany, and the United States)"
+    },
+    {
+      "value": "162 vs. 134",
+      "label": "Integrated Clean Economic Convergence lifts 2040 developing labor productivity by +28 index points over fossil BAU"
+    },
+    {
+      "value": "22% → 7%",
+      "label": "2025–2040 shock-resilience simulations cut developing-economy fuel-import exposure by more than two-thirds"
+    }
   ]
 }

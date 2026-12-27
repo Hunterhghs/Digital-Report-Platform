@@ -21,10 +21,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Karla:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Overpass+Mono:wght@400;500;600&display=swap",
   "themeColor": "#146b63",
   "topics": [
-    "Energy Transition",
-    "Climate Adaptation",
-    "Emerging Markets",
-    "Infrastructure"
+    "Climate & Environmental Economics",
+    "Clean Energy & Electrification",
+    "Global Development & Emerging Markets"
   ],
   "keywords": [
     "adaptation",
@@ -40,24 +39,70 @@
     "cost of capital",
     "adaptation finance gap",
     "maladaptation",
-    "infrastructure appraisal"
+    "infrastructure appraisal",
+    "Energy Transition",
+    "Climate Adaptation",
+    "Emerging Markets",
+    "Infrastructure"
   ],
   "sections": [
-    { "id": "executive-summary", "label": "Executive Summary" },
-    { "id": "two-budget-lines", "label": "1. Two Budget Lines" },
-    { "id": "adaptation-runs-on-power", "label": "2. Protection Runs on Power" },
-    { "id": "power-runs-on-adaptation", "label": "3. Power Runs on Protection" },
-    { "id": "three-regimes", "label": "4. Joint, Enabling, Rival" },
-    { "id": "convergence-window", "label": "5. The Build Window" },
-    { "id": "cases", "label": "6. Case Evidence" },
-    { "id": "recommendations", "label": "7. Recommendations" },
-    { "id": "conclusions", "label": "8. Conclusions" },
-    { "id": "references", "label": "References" }
+    {
+      "id": "executive-summary",
+      "label": "Executive Summary"
+    },
+    {
+      "id": "two-budget-lines",
+      "label": "1. Two Budget Lines"
+    },
+    {
+      "id": "adaptation-runs-on-power",
+      "label": "2. Protection Runs on Power"
+    },
+    {
+      "id": "power-runs-on-adaptation",
+      "label": "3. Power Runs on Protection"
+    },
+    {
+      "id": "three-regimes",
+      "label": "4. Joint, Enabling, Rival"
+    },
+    {
+      "id": "convergence-window",
+      "label": "5. The Build Window"
+    },
+    {
+      "id": "cases",
+      "label": "6. Case Evidence"
+    },
+    {
+      "id": "recommendations",
+      "label": "7. Recommendations"
+    },
+    {
+      "id": "conclusions",
+      "label": "8. Conclusions"
+    },
+    {
+      "id": "references",
+      "label": "References"
+    }
   ],
   "highlights": [
-    { "value": "3%", "label": "Share of tracked climate finance counted as dual-benefit in 2023" },
-    { "value": "12–14×", "label": "Adaptation needs against current international public flows" },
-    { "value": "8%", "label": "Lake Kariba's live storage in 2024, when Zambia halted its largest plant" },
-    { "value": "−13%", "label": "Gas plant capacity at 40 °C against 20 °C — heat derates supply as cooling load peaks" }
+    {
+      "value": "3%",
+      "label": "Share of tracked climate finance counted as dual-benefit in 2023"
+    },
+    {
+      "value": "12–14×",
+      "label": "Adaptation needs against current international public flows"
+    },
+    {
+      "value": "8%",
+      "label": "Lake Kariba's live storage in 2024, when Zambia halted its largest plant"
+    },
+    {
+      "value": "−13%",
+      "label": "Gas plant capacity at 40 °C against 20 °C — heat derates supply as cooling load peaks"
+    }
   ]
 }

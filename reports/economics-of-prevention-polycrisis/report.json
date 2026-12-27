@@ -21,10 +21,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Barlow:wght@300;400;500;600&family=DM+Mono:wght@400;500&display=swap",
   "themeColor": "#0a0a0a",
   "topics": [
-    "Systemic Risk",
-    "Development Finance",
-    "Institutions & Governance",
-    "Infrastructure"
+    "Development Finance & Capital",
+    "Systemic Risk & Resilience",
+    "Institutions, Governance & Policy"
   ],
   "keywords": [
     "disaster risk reduction",
@@ -40,24 +39,70 @@
     "climate-resilient debt clauses",
     "early warning systems",
     "sovereign debt",
-    "reconstruction"
+    "reconstruction",
+    "Systemic Risk",
+    "Development Finance",
+    "Institutions & Governance",
+    "Infrastructure"
   ],
   "sections": [
-    { "id": "executive-summary", "label": "Executive Summary" },
-    { "id": "wrong-comparison", "label": "1. The Comparison Never Made" },
-    { "id": "response-premium", "label": "2. The Response Premium" },
-    { "id": "polycrisis-breaks-it", "label": "3. Why Polycrisis Breaks It" },
-    { "id": "pakistan", "label": "4. Pakistan 2022" },
-    { "id": "what-prevention-returns", "label": "5. What Prevention Buys" },
-    { "id": "why-losing", "label": "6. Why the Worse Option Wins" },
-    { "id": "instruments", "label": "7. The Instruments Exist" },
-    { "id": "agenda", "label": "8. Making Prevention Buyable" },
-    { "id": "references", "label": "References" }
+    {
+      "id": "executive-summary",
+      "label": "Executive Summary"
+    },
+    {
+      "id": "wrong-comparison",
+      "label": "1. The Comparison Never Made"
+    },
+    {
+      "id": "response-premium",
+      "label": "2. The Response Premium"
+    },
+    {
+      "id": "polycrisis-breaks-it",
+      "label": "3. Why Polycrisis Breaks It"
+    },
+    {
+      "id": "pakistan",
+      "label": "4. Pakistan 2022"
+    },
+    {
+      "id": "what-prevention-returns",
+      "label": "5. What Prevention Buys"
+    },
+    {
+      "id": "why-losing",
+      "label": "6. Why the Worse Option Wins"
+    },
+    {
+      "id": "instruments",
+      "label": "7. The Instruments Exist"
+    },
+    {
+      "id": "agenda",
+      "label": "8. Making Prevention Buyable"
+    },
+    {
+      "id": "references",
+      "label": "References"
+    }
   ],
   "highlights": [
-    { "value": "3–5%", "label": "Added cost of resilience at design stage, against 50–100% of value avoided" },
-    { "value": "~4 events", "label": "Where prevention overtakes repeated response on cumulative cost" },
-    { "value": "$30bn", "label": "Pakistan's 2022 floods, plus $16bn of reconstruction needs" },
-    { "value": "119 of 193", "label": "Countries with a multi-hazard early-warning system" }
+    {
+      "value": "3–5%",
+      "label": "Added cost of resilience at design stage, against 50–100% of value avoided"
+    },
+    {
+      "value": "~4 events",
+      "label": "Where prevention overtakes repeated response on cumulative cost"
+    },
+    {
+      "value": "$30bn",
+      "label": "Pakistan's 2022 floods, plus $16bn of reconstruction needs"
+    },
+    {
+      "value": "119 of 193",
+      "label": "Countries with a multi-hazard early-warning system"
+    }
   ]
 }

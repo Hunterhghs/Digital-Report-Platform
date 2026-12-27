@@ -21,10 +21,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,700;1,6..72,500&family=Commissioner:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap",
   "themeColor": "#22313f",
   "topics": [
-    "Climate Change",
-    "Public Health",
-    "Systemic Risk",
-    "Ecosystems"
+    "Climate & Environmental Economics",
+    "Human Capital & Public Health",
+    "Systemic Risk & Resilience"
   ],
   "keywords": [
     "air pollution",
@@ -40,24 +39,70 @@
     "co-benefits",
     "IPCC AR6",
     "feedback loops",
-    "dashboard"
+    "dashboard",
+    "Climate Change",
+    "Public Health",
+    "Systemic Risk",
+    "Ecosystems"
   ],
   "sections": [
-    { "id": "overview", "label": "Overview" },
-    { "id": "ledger", "label": "1. One Ledger" },
-    { "id": "mask", "label": "2. The Mask" },
-    { "id": "loops", "label": "3. The Loops" },
-    { "id": "health", "label": "4. Exposure & Health" },
-    { "id": "eco", "label": "5. Ecosystems" },
-    { "id": "futures", "label": "6. Futures" },
-    { "id": "levers", "label": "7. Coupled Levers" },
-    { "id": "method", "label": "8. Method" },
-    { "id": "references", "label": "Sources" }
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "ledger",
+      "label": "1. One Ledger"
+    },
+    {
+      "id": "mask",
+      "label": "2. The Mask"
+    },
+    {
+      "id": "loops",
+      "label": "3. The Loops"
+    },
+    {
+      "id": "health",
+      "label": "4. Exposure & Health"
+    },
+    {
+      "id": "eco",
+      "label": "5. Ecosystems"
+    },
+    {
+      "id": "futures",
+      "label": "6. Futures"
+    },
+    {
+      "id": "levers",
+      "label": "7. Coupled Levers"
+    },
+    {
+      "id": "method",
+      "label": "8. Method"
+    },
+    {
+      "id": "references",
+      "label": "Sources"
+    }
   ],
   "highlights": [
-    { "value": "−0.43°C", "label": "Warming offset by sulphur dioxide emissions, 1750–2019, in the IPCC's attribution by emitted substance" },
-    { "value": "0.61°C", "label": "Warming from methane emissions, about a quarter of it through the ozone they create" },
-    { "value": "+0.26 vs +0.02°C", "label": "Short-lived-forcer warming by 2050 from clean air alone vs clean air with methane cuts (SSP3-7.0 variants)" },
-    { "value": "7.9 m", "label": "Deaths linked to air pollution in 2023, including 470,000 from ozone" }
+    {
+      "value": "−0.43°C",
+      "label": "Warming offset by sulphur dioxide emissions, 1750–2019, in the IPCC's attribution by emitted substance"
+    },
+    {
+      "value": "0.61°C",
+      "label": "Warming from methane emissions, about a quarter of it through the ozone they create"
+    },
+    {
+      "value": "+0.26 vs +0.02°C",
+      "label": "Short-lived-forcer warming by 2050 from clean air alone vs clean air with methane cuts (SSP3-7.0 variants)"
+    },
+    {
+      "value": "7.9 m",
+      "label": "Deaths linked to air pollution in 2023, including 470,000 from ozone"
+    }
   ]
 }

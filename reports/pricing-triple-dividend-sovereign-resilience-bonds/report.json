@@ -20,11 +20,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
   "themeColor": "#881337",
   "topics": [
-    "Triple Dividend of Resilience",
-    "Ex-Ante Resilience Bonds",
-    "Sovereign Budget Scoring",
-    "IMF/MDB Fiscal Space",
-    "Debt-for-Adaptation Swaps"
+    "Development Finance & Capital",
+    "Climate & Environmental Economics",
+    "Macroeconomics & Fiscal Policy"
   ],
   "keywords": [
     "Pricing the Triple Dividend",
@@ -37,21 +35,57 @@
     "Climate-Resilient Debt Clauses CRDC",
     "debt-for-adaptation swaps",
     "Hunter Hughes",
-    "H Heuristics"
+    "H Heuristics",
+    "Triple Dividend of Resilience",
+    "Sovereign Budget Scoring",
+    "IMF/MDB Fiscal Space"
   ],
   "sections": [
-    { "id": "abstract", "label": "Abstract" },
-    { "id": "dividend", "label": "1. Triple Dividend" },
-    { "id": "scoring", "label": "2. Budget Scoring" },
-    { "id": "instruments", "label": "3. Bonds & Swaps" },
-    { "id": "simulator", "label": "4. Debt Simulator" },
-    { "id": "imf", "label": "5. IMF/MDB Guide" },
-    { "id": "references", "label": "References" }
+    {
+      "id": "abstract",
+      "label": "Abstract"
+    },
+    {
+      "id": "dividend",
+      "label": "1. Triple Dividend"
+    },
+    {
+      "id": "scoring",
+      "label": "2. Budget Scoring"
+    },
+    {
+      "id": "instruments",
+      "label": "3. Bonds & Swaps"
+    },
+    {
+      "id": "simulator",
+      "label": "4. Debt Simulator"
+    },
+    {
+      "id": "imf",
+      "label": "5. IMF/MDB Guide"
+    },
+    {
+      "id": "references",
+      "label": "References"
+    }
   ],
   "highlights": [
-    { "value": "$10.50 : $1", "label": "WRI’s 320-project analysis ($133B across 12 countries) confirms every $1 in adaptation returns $10.50 over 10 years (27% avg ROI; 78% health)" },
-    { "value": "$200M Parametric", "label": "World Bank priced an oversubscribed $200M Jamaica hurricane cat bond in May 2026—upsized immediately after a full $150M payout in Oct 2025" },
-    { "value": "4:1 to 11:1 PIY", "label": "Operationalizing Preventive Investment Yields inside national treasury accrual & contingent-liability scoring eliminates the cash-deficit bias" },
-    { "value": "CRDC + RSF + Swaps", "label": "Integrating Climate-Resilient Debt Clauses, IMF RSF/C-PIMA, and debt-for-adaptation swaps replaces punitive ex-post disaster borrowing" }
+    {
+      "value": "$10.50 : $1",
+      "label": "WRI’s 320-project analysis ($133B across 12 countries) confirms every $1 in adaptation returns $10.50 over 10 years (27% avg ROI; 78% health)"
+    },
+    {
+      "value": "$200M Parametric",
+      "label": "World Bank priced an oversubscribed $200M Jamaica hurricane cat bond in May 2026—upsized immediately after a full $150M payout in Oct 2025"
+    },
+    {
+      "value": "4:1 to 11:1 PIY",
+      "label": "Operationalizing Preventive Investment Yields inside national treasury accrual & contingent-liability scoring eliminates the cash-deficit bias"
+    },
+    {
+      "value": "CRDC + RSF + Swaps",
+      "label": "Integrating Climate-Resilient Debt Clauses, IMF RSF/C-PIMA, and debt-for-adaptation swaps replaces punitive ex-post disaster borrowing"
+    }
   ]
 }

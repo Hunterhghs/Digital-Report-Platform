@@ -20,11 +20,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
   "themeColor": "#0369a1",
   "topics": [
-    "Universal Cooling Access",
-    "Energy Infrastructure",
-    "Cold Chains",
-    "Climate Adaptation",
-    "Development Economics"
+    "Climate & Environmental Economics",
+    "Clean Energy & Electrification",
+    "Global Development & Emerging Markets"
   ],
   "keywords": [
     "The Economics of Universal Cooling Access",
@@ -36,22 +34,63 @@
     "passive-first cooling",
     "solar-DC cold chains",
     "Cooling-as-a-Service",
-    "Kigali Amendment"
+    "Kigali Amendment",
+    "Universal Cooling Access",
+    "Energy Infrastructure",
+    "Cold Chains",
+    "Climate Adaptation",
+    "Development Economics"
   ],
   "sections": [
-    { "id": "abstract", "label": "Abstract" },
-    { "id": "divide", "label": "1. 203-Fold Divide" },
-    { "id": "failures", "label": "2. Market Failures" },
-    { "id": "architecture", "label": "3. Passive-First Stack" },
-    { "id": "ledger", "label": "4. 25-Year Ledger" },
-    { "id": "model", "label": "5. 2035 Simulator" },
-    { "id": "roadmap", "label": "6. 2035 Roadmap" },
-    { "id": "references", "label": "References" }
+    {
+      "id": "abstract",
+      "label": "Abstract"
+    },
+    {
+      "id": "divide",
+      "label": "1. 203-Fold Divide"
+    },
+    {
+      "id": "failures",
+      "label": "2. Market Failures"
+    },
+    {
+      "id": "architecture",
+      "label": "3. Passive-First Stack"
+    },
+    {
+      "id": "ledger",
+      "label": "4. 25-Year Ledger"
+    },
+    {
+      "id": "model",
+      "label": "5. 2035 Simulator"
+    },
+    {
+      "id": "roadmap",
+      "label": "6. 2035 Roadmap"
+    },
+    {
+      "id": "references",
+      "label": "References"
+    }
   ],
   "highlights": [
-    { "value": "203x Divide", "label": "Per-capita electricity headroom spans 64 kWh in Niger and 141 kWh in Nigeria vs. 11,808 kWh in Saudi Arabia and 13,064 kWh in the U.S." },
-    { "value": "$400B → $7.4T", "label": "Upfront investment of $400B–$800B yields $7.4T in 25-year savings ($5.6T electricity bills + $1.8T avoided generation CapEx)" },
-    { "value": "−48% Peak Load", "label": "Passive-first, solar-coupled deployment cuts 2035 peak cooling grid loads by 48% and heat-induced working-hour losses by 58%" },
-    { "value": "$2.4T / 80M Jobs", "label": "Universal cooling access protects up to $2.4 trillion in annual output losses and 80 million full-time jobs by 2030" }
+    {
+      "value": "203x Divide",
+      "label": "Per-capita electricity headroom spans 64 kWh in Niger and 141 kWh in Nigeria vs. 11,808 kWh in Saudi Arabia and 13,064 kWh in the U.S."
+    },
+    {
+      "value": "$400B → $7.4T",
+      "label": "Upfront investment of $400B–$800B yields $7.4T in 25-year savings ($5.6T electricity bills + $1.8T avoided generation CapEx)"
+    },
+    {
+      "value": "−48% Peak Load",
+      "label": "Passive-first, solar-coupled deployment cuts 2035 peak cooling grid loads by 48% and heat-induced working-hour losses by 58%"
+    },
+    {
+      "value": "$2.4T / 80M Jobs",
+      "label": "Universal cooling access protects up to $2.4 trillion in annual output losses and 80 million full-time jobs by 2030"
+    }
   ]
 }

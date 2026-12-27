@@ -20,11 +20,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
   "themeColor": "#881337",
   "topics": [
-    "Knowledge Diffusion Economics",
-    "Innovation & Technology",
-    "Open Science",
-    "Absorptive Capacity",
-    "Economic Convergence"
+    "Technology & AI Economics",
+    "Clean Economic Convergence",
+    "Macroeconomics & Fiscal Policy"
   ],
   "keywords": [
     "Knowledge Diffusion Economics",
@@ -36,22 +34,61 @@
     "social returns to R&D",
     "open access",
     "Hunter Hughes",
-    "H Heuristics"
+    "H Heuristics",
+    "Innovation & Technology",
+    "Open Science",
+    "Economic Convergence"
   ],
   "sections": [
-    { "id": "abstract", "label": "Abstract" },
-    { "id": "premise", "label": "1. Core Premise" },
-    { "id": "properties", "label": "2. Five Frictions" },
-    { "id": "empirical", "label": "3. Spillovers & Returns" },
-    { "id": "tacit", "label": "4. Tacit & Open" },
-    { "id": "simulator", "label": "5. Simulator" },
-    { "id": "architecture", "label": "6. H Heuristics Fit" },
-    { "id": "references", "label": "References" }
+    {
+      "id": "abstract",
+      "label": "Abstract"
+    },
+    {
+      "id": "premise",
+      "label": "1. Core Premise"
+    },
+    {
+      "id": "properties",
+      "label": "2. Five Frictions"
+    },
+    {
+      "id": "empirical",
+      "label": "3. Spillovers & Returns"
+    },
+    {
+      "id": "tacit",
+      "label": "4. Tacit & Open"
+    },
+    {
+      "id": "simulator",
+      "label": "5. Simulator"
+    },
+    {
+      "id": "architecture",
+      "label": "6. H Heuristics Fit"
+    },
+    {
+      "id": "references",
+      "label": "References"
+    }
   ],
   "highlights": [
-    { "value": "$13.3 / $1", "label": "Baseline R&D yields $13.3 in social benefit per $1 (67% IRR), but a 20-year diffusion delay cuts IRR to 11% (Jones & Summers)" },
-    { "value": "Sticky Ideas", "label": "Patent-citation spillovers cluster tightly at the local metropolitan level and fade only slowly (Jaffe, Trajtenberg & Henderson)" },
-    { "value": "+0.6% Growth", "label": "A 10% rise in specialized incoming business travel raises destination industry growth by 0.6% via tacit know-how (Harvard Growth Lab)" },
-    { "value": "139 Economies", "label": "WIPO GII 2026 shows income-group leaders (Switzerland, China, India, Rwanda) leveraging digital knowledge ecosystems" }
+    {
+      "value": "$13.3 / $1",
+      "label": "Baseline R&D yields $13.3 in social benefit per $1 (67% IRR), but a 20-year diffusion delay cuts IRR to 11% (Jones & Summers)"
+    },
+    {
+      "value": "Sticky Ideas",
+      "label": "Patent-citation spillovers cluster tightly at the local metropolitan level and fade only slowly (Jaffe, Trajtenberg & Henderson)"
+    },
+    {
+      "value": "+0.6% Growth",
+      "label": "A 10% rise in specialized incoming business travel raises destination industry growth by 0.6% via tacit know-how (Harvard Growth Lab)"
+    },
+    {
+      "value": "139 Economies",
+      "label": "WIPO GII 2026 shows income-group leaders (Switzerland, China, India, Rwanda) leveraging digital knowledge ecosystems"
+    }
   ]
 }

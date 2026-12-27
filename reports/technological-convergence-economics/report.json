@@ -20,11 +20,9 @@
   "fontsUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
   "themeColor": "#0369a1",
   "topics": [
-    "Technology",
-    "Emerging Markets",
-    "Human Capital",
-    "Infrastructure",
-    "Institutions & Governance"
+    "Human Capital & Public Health",
+    "Clean Economic Convergence",
+    "Technology & AI Economics"
   ],
   "keywords": [
     "technological convergence economics",
@@ -36,21 +34,59 @@
     "distance to frontier",
     "clean economic convergence",
     "H Heuristics",
-    "Hunter Hughes"
+    "Hunter Hughes",
+    "Technology",
+    "Emerging Markets",
+    "Human Capital",
+    "Infrastructure",
+    "Institutions & Governance"
   ],
   "sections": [
-    { "id": "abstract", "label": "Abstract" },
-    { "id": "foundations", "label": "1. Frontier Theory" },
-    { "id": "areas", "label": "2. Eight Areas" },
-    { "id": "ladder", "label": "3. Catch-Up Ladder" },
-    { "id": "model", "label": "4. Parity Model" },
-    { "id": "disparities", "label": "5. Disparities" },
-    { "id": "references", "label": "References" }
+    {
+      "id": "abstract",
+      "label": "Abstract"
+    },
+    {
+      "id": "foundations",
+      "label": "1. Frontier Theory"
+    },
+    {
+      "id": "areas",
+      "label": "2. Eight Areas"
+    },
+    {
+      "id": "ladder",
+      "label": "3. Catch-Up Ladder"
+    },
+    {
+      "id": "model",
+      "label": "4. Parity Model"
+    },
+    {
+      "id": "disparities",
+      "label": "5. Disparities"
+    },
+    {
+      "id": "references",
+      "label": "References"
+    }
   ],
   "highlights": [
-    { "value": "8 Core Areas", "label": "Transfer, absorption, R&D, digital infra, industrial upgrading, human capital, ecosystems, and global disparities" },
-    { "value": "4 Stages", "label": "Capability progression from factor-driven importer to adapter, industrial upgrader, and frontier innovator" },
-    { "value": "Short-Cycle Tech", "label": "Modular clean-energy and digital platforms create fresh leapfrog windows for late-industrializing economies" },
-    { "value": "Parity Goal", "label": "Accelerating technological advancement and reducing global technological inequalities" }
+    {
+      "value": "8 Core Areas",
+      "label": "Transfer, absorption, R&D, digital infra, industrial upgrading, human capital, ecosystems, and global disparities"
+    },
+    {
+      "value": "4 Stages",
+      "label": "Capability progression from factor-driven importer to adapter, industrial upgrader, and frontier innovator"
+    },
+    {
+      "value": "Short-Cycle Tech",
+      "label": "Modular clean-energy and digital platforms create fresh leapfrog windows for late-industrializing economies"
+    },
+    {
+      "value": "Parity Goal",
+      "label": "Accelerating technological advancement and reducing global technological inequalities"
+    }
   ]
 }

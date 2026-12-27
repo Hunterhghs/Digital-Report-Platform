@@ -20,24 +20,85 @@
   "charts": true,
   "fontsUrl": "https://fonts.googleapis.com/css2?family=DM+Serif+Text:ital@0;1&family=STIX+Two+Text:ital,wght@0,400;0,600;0,700;1,400&family=Signika:wght@400;500;600;700&display=swap",
   "themeColor": "#0b3a33",
-  "topics": ["Sustainable Convergence", "Development", "Climate", "Convergence"],
-  "keywords": ["sustainable convergence", "H Heuristics", "Hunter Hughes", "economic convergence", "sustainable development", "clean energy transition", "decoupling", "access", "proven pace", "Global South", "dashboard"],
+  "topics": [
+    "Clean Economic Convergence",
+    "Climate & Environmental Economics",
+    "Clean Energy & Electrification"
+  ],
+  "keywords": [
+    "sustainable convergence",
+    "H Heuristics",
+    "Hunter Hughes",
+    "economic convergence",
+    "sustainable development",
+    "clean energy transition",
+    "decoupling",
+    "access",
+    "proven pace",
+    "Global South",
+    "dashboard",
+    "Development",
+    "Climate",
+    "Convergence"
+  ],
   "sections": [
-    {"id": "overview", "label": "Overview"},
-    {"id": "concept", "label": "1. Concept"},
-    {"id": "record", "label": "2. The Record"},
-    {"id": "access", "label": "3. Access"},
-    {"id": "clean", "label": "4. Clean?"},
-    {"id": "scorecard", "label": "5. Scorecard"},
-    {"id": "flywheel", "label": "6. Intersections"},
-    {"id": "pathways", "label": "7. Pathways"},
-    {"id": "action", "label": "8. Action"},
-    {"id": "references", "label": "Sources"}
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "concept",
+      "label": "1. Concept"
+    },
+    {
+      "id": "record",
+      "label": "2. The Record"
+    },
+    {
+      "id": "access",
+      "label": "3. Access"
+    },
+    {
+      "id": "clean",
+      "label": "4. Clean?"
+    },
+    {
+      "id": "scorecard",
+      "label": "5. Scorecard"
+    },
+    {
+      "id": "flywheel",
+      "label": "6. Intersections"
+    },
+    {
+      "id": "pathways",
+      "label": "7. Pathways"
+    },
+    {
+      "id": "action",
+      "label": "8. Action"
+    },
+    {
+      "id": "references",
+      "label": "Sources"
+    }
   ],
   "highlights": [
-    {"value": "13% → 23%", "label": "Global South income as a share of the high-income level, 2000 to 2024 (18% to 20% without China and India)"},
-    {"value": "+624 m", "label": "More people online by 2035 if laggards matched the proven pace instead of their own trend"},
-    {"value": "78%", "label": "Share of people in developing economies who converged on a carbon-intensive path, 2000–2022"},
-    {"value": "819 vs 3,084 Gt", "label": "World CO2 to 2100 on a clean versus a fossil catch-up path with identical income gains (2°C budget about 1,050 Gt)"}
+    {
+      "value": "13% → 23%",
+      "label": "Global South income as a share of the high-income level, 2000 to 2024 (18% to 20% without China and India)"
+    },
+    {
+      "value": "+624 m",
+      "label": "More people online by 2035 if laggards matched the proven pace instead of their own trend"
+    },
+    {
+      "value": "78%",
+      "label": "Share of people in developing economies who converged on a carbon-intensive path, 2000–2022"
+    },
+    {
+      "value": "819 vs 3,084 Gt",
+      "label": "World CO2 to 2100 on a clean versus a fossil catch-up path with identical income gains (2°C budget about 1,050 Gt)"
+    }
   ]
 }
