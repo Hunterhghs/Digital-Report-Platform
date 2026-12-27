@@ -1,0 +1,98 @@
+{
+  "title": "Digital Access Economics: Infrastructure and Market Structure",
+  "subtitle": "Pricing, penetration, and policy in the digital age",
+  "dek": "Economic analysis of digital infrastructure investment, market concentration, and consumer access patterns across regions.",
+  "abstract": [
+    "The digital divide persists despite expanding global connectivity, with significant disparities in broadband access quality and affordability across income groups and geographies. This report examines the economic determinants of infrastructure investment decisions and regulatory frameworks shaping market entry.",
+    "Policy interventions, including universal service funds and spectrum allocation, play critical roles in determining market outcomes, with evidence suggesting targeted subsidies can effectively bridge access gaps in underserved regions when designed with market dynamics in mind."
+  ],
+  "highlights": [
+    {
+      "kicker": "Growth",
+      "value": "12.5",
+      "unit": "%",
+      "label": "Average annual broadband speed improvement across OECD economies (2018-2023)"
+    },
+    {
+      "kicker": "Penetration",
+      "value": "89",
+      "unit": "%",
+      "label": "Household broadband adoption rate in high-income countries, contrasting with 42% in low-income economies"
+    },
+    {
+      "kicker": "Investment",
+      "value": "$1.2",
+      "unit": "Tn",
+      "label": "Cumulative global telecom infrastructure investment projected through 2028 under current policy trajectories"
+    },
+    {
+      "kicker": "Pricing",
+      "value": "2.3",
+      "unit": "USD",
+      "label": "Monthly broadband price as percentage of monthly GNI per capita in least developed countries"
+    }
+  ],
+  "jel": [
+    "O33",
+    "L96",
+    "L14"
+  ],
+  "method": "Difference-in-differences econometric analysis of regulatory policy changes on broadband adoption rates across 47 countries.",
+  "readingTime": 12,
+  "topics": [
+    "Digital Infrastructure",
+    "Market Structure",
+    "Regulatory Economics"
+  ],
+  "keywords": [
+    "broadband",
+    "market concentration",
+    "infrastructure investment",
+    "digital divide",
+    "regulatory policy",
+    "affordability",
+    "telecom economics"
+  ],
+  "sections": [
+    {
+      "id": "section-1-introduction",
+      "label": "Digital Access Economics: Scope and Conceptual Framework"
+    },
+    {
+      "id": "section-2-device-affordability-and-financing",
+      "label": "Device Affordability and Pay-As-You-Go Financing"
+    },
+    {
+      "id": "section-3-data-pricing-and-usage-gaps",
+      "label": "Data Pricing as a Share of Income and the Usage Gap"
+    },
+    {
+      "id": "section-4-gender-rural-urban-divides",
+      "label": "Gender and Rural-Urban Access Divides"
+    },
+    {
+      "id": "section-5-digital-literacy-and-local-content",
+      "label": "Digital Literacy, Local-Language Content, and Returns to Use"
+    },
+    {
+      "id": "section-6-welfare-productivity-and-policy-implications",
+      "label": "Welfare Gains, Productivity Effects, and Policy Implications"
+    }
+  ],
+  "number": "2026-802",
+  "themeColor": "#3B2F63",
+  "published": "2026-12-27",
+  "updated": "2026-12-27",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "charts": [
+    {
+      "id": "chart-1",
+      "title": "Broadband Speed Growth by Region"
+    },
+    {
+      "id": "chart-2",
+      "title": "Broadband Adoption Trajectory"
+    }
+  ]
+}

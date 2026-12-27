@@ -1,0 +1,98 @@
+{
+  "title": "Digital Network Economics: Platforms and Network Effects",
+  "subtitle": "Market dynamics, competition, and value creation in two-sided markets",
+  "dek": "Economic analysis of platform markets, network externalities, and competitive dynamics in digital ecosystem development.",
+  "abstract": [
+    "Digital platforms exhibit strong network effects where user value increases with participant count, creating natural monopolies or oligopolies in many service categories. This report analyzes the economic implications of two-sided market dynamics, pricing strategies, and competitive dynamics in platform industries ranging from social media to e-commerce.",
+    "Mergers and acquisitions activity has intensified as firms seek to acquire critical mass and technological capabilities, raising antitrust concerns regarding market concentration and the sustainability of competitive dynamics in increasingly consolidated digital ecosystems."
+  ],
+  "highlights": [
+    {
+      "kicker": "Network",
+      "value": "3.5",
+      "unit": "x",
+      "label": "Average multiplier effect of each additional user on total platform value in social media markets"
+    },
+    {
+      "kicker": "Market",
+      "value": "72",
+      "unit": "%",
+      "label": "Share of global digital ad revenue held by top four platform firms"
+    },
+    {
+      "kicker": "M&A",
+      "value": "$540",
+      "unit": "Bn",
+      "label": "Total value of global platform mergers and acquisitions in 2023"
+    },
+    {
+      "kicker": "Platform",
+      "value": "4.2",
+      "unit": "Bn",
+      "label": "Average valuation of unicorn platform firms at IPO (2020-2023)"
+    }
+  ],
+  "jel": [
+    "O33",
+    "L96",
+    "L14"
+  ],
+  "method": "Structural econometric estimation of network effects using panel data on platform usage and pricing across 23 major digital platforms.",
+  "readingTime": 14,
+  "topics": [
+    "Platform Economics",
+    "Network Effects",
+    "Industrial Organization"
+  ],
+  "keywords": [
+    "network effects",
+    "two-sided markets",
+    "platform competition",
+    "digital advertising",
+    "market concentration",
+    "mergers",
+    "unicorns"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "label": "Foundations of Digital Network Economics"
+    },
+    {
+      "id": "section-2",
+      "label": "Network Effects: Metcalfe, Reed, and Empirical Structure"
+    },
+    {
+      "id": "section-3",
+      "label": "Multi-Sided Platforms and Interconnection Economics"
+    },
+    {
+      "id": "section-4",
+      "label": "Infrastructure Competition: Natural Monopoly, Fiber, Towers, and Spectrum"
+    },
+    {
+      "id": "section-5",
+      "label": "Antitrust, Welfare, and Cross-Economy Implications"
+    },
+    {
+      "id": "section-6",
+      "label": "Synthesis and Research Priorities"
+    }
+  ],
+  "number": "2026-803",
+  "themeColor": "#7C2D12",
+  "published": "2026-12-27",
+  "updated": "2026-12-27",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "charts": [
+    {
+      "id": "chart-1",
+      "title": "Platform Revenue Concentration"
+    },
+    {
+      "id": "chart-2",
+      "title": "Platform Valuation Over Time"
+    }
+  ]
+}

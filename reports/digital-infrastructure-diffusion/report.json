@@ -1,0 +1,94 @@
+{
+  "title": "Digital Infrastructure Diffusion Across Economies",
+  "subtitle": "Adoption rates and gaps between advanced and developing regions",
+  "dek": "Infrastructure penetration varies significantly across income groups and geographic regions.",
+  "abstract": [
+    "Fixed broadband penetration reached 35% globally, yet substantial divides persist between high-income and low-income economies. Mobile network coverage approaches universal levels, but quality and speed metrics reveal persistent disparities affecting digital inclusion."
+  ],
+  "highlights": [
+    {
+      "kicker": "Broadband",
+      "value": "35",
+      "unit": "%",
+      "label": "Global fixed broadband penetration rate in 2023."
+    },
+    {
+      "kicker": "Urban-rural",
+      "value": "45",
+      "unit": "pp",
+      "label": "Difference in broadband speeds between urban and rural areas."
+    },
+    {
+      "kicker": "Income gap",
+      "value": "2.5",
+      "unit": "x",
+      "label": "Ratio of high-income to low-income fixed broadband subscriptions per capita."
+    },
+    {
+      "kicker": "5G coverage",
+      "value": "72",
+      "unit": "%",
+      "label": "Population covered by 5G networks in upper-middle income countries."
+    }
+  ],
+  "jel": [
+    "O33",
+    "L96",
+    "H54"
+  ],
+  "method": "Cross-country panel analysis of infrastructure stock and adoption metrics controlling for income and geography.",
+  "readingTime": 14,
+  "topics": [
+    "Digital Economics",
+    "Technology Adoption",
+    "Development"
+  ],
+  "keywords": [
+    "broadband penetration",
+    "digital divide",
+    "5G",
+    "infrastructure diffusion"
+  ],
+  "sections": [
+    {
+      "id": "section-introduction",
+      "label": "Introduction: Digital Infrastructure as a General Purpose Technology"
+    },
+    {
+      "id": "section-diffusion-mechanics",
+      "label": "S-Curve Adoption Dynamics and Wright's Law Deflation"
+    },
+    {
+      "id": "section-sharing-models",
+      "label": "Infrastructure Sharing and Open-Access Deployment"
+    },
+    {
+      "id": "section-regulatory-bottlenecks",
+      "label": "Regulatory Bottlenecks and Deployment Friction"
+    },
+    {
+      "id": "section-comparative-evidence",
+      "label": "Comparative Diffusion Across Advanced and Emerging Economies"
+    },
+    {
+      "id": "section-conclusion",
+      "label": "Clean Economic Convergence and Global Living Standards"
+    }
+  ],
+  "number": "2026-800",
+  "themeColor": "#0F4C5C",
+  "published": "2026-12-27",
+  "updated": "2026-12-27",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "charts": [
+    {
+      "id": "chart-1",
+      "title": "Fixed Broadband Penetration by Income Group"
+    },
+    {
+      "id": "chart-2",
+      "title": "Regional Broadband & 5G Adoption Rates"
+    }
+  ]
+}
