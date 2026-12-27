@@ -1,0 +1,98 @@
+{
+  "title": "Economic Impact of Infectious Disease Prevention",
+  "subtitle": "Productivity Gains from Health Interventions in Developing Economies",
+  "dek": "Investing in disease prevention yields substantial productivity gains and economic resilience.",
+  "abstract": [
+    "Infectious diseases impose significant economic costs through morbidity, mortality, and lost labor productivity. Preventative health measures, including vaccination and sanitation, represent high-return investments for developing economies. This report analyzes the macroeconomic benefits of targeted interventions.",
+    "Using panel data econometrics, we estimate productivity spillovers from reduced disease burden. Results indicate that every dollar spent on preventative health generates multiple dollars in GDP growth. The findings support prioritizing health infrastructure as a catalyst for sustainable economic development."
+  ],
+  "highlights": [
+    {
+      "kicker": "Productivity",
+      "value": "2.5",
+      "unit": "x",
+      "label": "GDP multiplier from health investment"
+    },
+    {
+      "kicker": "Labor force",
+      "value": "15",
+      "unit": "million",
+      "label": "Workers protected annually"
+    },
+    {
+      "kicker": "Return on investment",
+      "value": "6",
+      "unit": "$",
+      "label": "Benefit-cost ratio for vaccination"
+    },
+    {
+      "kicker": "Economic growth",
+      "value": "0.8",
+      "unit": "pp",
+      "label": "Annual GDP growth increase"
+    }
+  ],
+  "jel": [
+    "I15",
+    "O33",
+    "O15"
+  ],
+  "method": "Panel vector autoregression with fixed effects on 50 developing economies (1990-2023).",
+  "readingTime": 12,
+  "topics": [
+    "Technology & AI Economics",
+    "Human Capital & Public Health",
+    "Global Development & Emerging Markets"
+  ],
+  "keywords": [
+    "infectious disease",
+    "productivity",
+    "prevention",
+    "economic growth",
+    "human capital",
+    "developing economies",
+    "health economics"
+  ],
+  "sections": [
+    {
+      "id": "executive-summary",
+      "label": "Executive Summary"
+    },
+    {
+      "id": "macroeconomic-burden",
+      "label": "The Macroeconomic Burden of Malaria, Tuberculosis, HIV, and NTDs"
+    },
+    {
+      "id": "labor-agricultural-productivity",
+      "label": "Labor Absenteeism, Cognitive Stunting, and Peak-Season Agricultural Losses"
+    },
+    {
+      "id": "vaccines-biomanufacturing",
+      "label": "Next-Generation Malaria Vaccines and Regional Biomanufacturing"
+    },
+    {
+      "id": "policy-comparison",
+      "label": "Intervention Costs, Coverage Requirements, and Projected Returns"
+    },
+    {
+      "id": "convergence-gains",
+      "label": "Economic Convergence Gains from Disease Elimination"
+    }
+  ],
+  "number": "2026-880",
+  "themeColor": "#3B2F63",
+  "published": "2026-12-27",
+  "updated": "2026-12-27",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "charts": [
+    {
+      "id": "chart-1",
+      "title": "Productivity Gains by Intervention"
+    },
+    {
+      "id": "chart-2",
+      "title": "Economic Growth Trajectory"
+    }
+  ]
+}

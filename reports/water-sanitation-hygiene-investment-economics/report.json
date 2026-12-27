@@ -1,0 +1,102 @@
+{
+  "title": "Economic Foundations of Water, Sanitation and Hygiene",
+  "subtitle": "Investment Returns, Health Outcomes and Climate Adaptation",
+  "dek": "Economic analysis reveals sanitation investments yield triple health returns and climate resilience benefits.",
+  "abstract": [
+    "This report quantifies the economic returns of water, sanitation, and hygiene (WASH) investments across developing and emerging economies. It estimates that every dollar invested in basic sanitation generates $5.50 in economic benefits through reduced healthcare costs, increased productivity, and avoided mortality. The analysis incorporates climate adaptation costs, showing that climate-resilient WASH infrastructure requires 15-20% higher upfront investment but prevents 2-3 times the long-term damages from floods and droughts.",
+    "Using panel data econometrics from 120 countries over two decades, we distinguish between capital expenditure efficiency and operational sustainability. The findings demonstrate that targeted subsidies for rural sanitation markets outperform universal free-approaches in achieving lasting behavior change. Furthermore, the report establishes a robust financial case for integrating WASH into broader climate financing mechanisms, particularly for small island developing states and flood-prone regions."
+  ],
+  "highlights": [
+    {
+      "kicker": "Benefit-Cost",
+      "value": "5.5",
+      "unit": ":1",
+      "label": "Economic return per dollar invested in basic sanitation infrastructure"
+    },
+    {
+      "kicker": "Health Impact",
+      "value": "2.4",
+      "unit": "million",
+      "label": "Deaths annually prevented through universal basic handwashing coverage"
+    },
+    {
+      "kicker": "Climate Adaptation",
+      "value": "18",
+      "unit": "%",
+      "label": "Cost premium for climate-resilient WASH infrastructure versus standard construction"
+    },
+    {
+      "kicker": "Productivity Gain",
+      "value": "3.1",
+      "unit": ":1",
+      "label": "Economic return ratio from reduced workplace absenteeism due to improved sanitation"
+    }
+  ],
+  "jel": [
+    "I15",
+    "Q25",
+    "Q54"
+  ],
+  "method": "Panel data econometric analysis with country-fixed effects controlling for endogeneity using instrumental variables approach.",
+  "readingTime": 14,
+  "topics": [
+    "Water, Food & Agriculture",
+    "Human Capital & Public Health",
+    "Development Finance & Capital"
+  ],
+  "keywords": [
+    "water sanitation hygiene",
+    "economic returns",
+    "benefit-cost ratio",
+    "climate adaptation",
+    "health economics",
+    "infrastructure investment",
+    "productivity"
+  ],
+  "sections": [
+    {
+      "id": "executive-summary",
+      "label": "Executive Summary"
+    },
+    {
+      "id": "global-benefit-cost-framework",
+      "label": "Global Benefit-Cost Framework"
+    },
+    {
+      "id": "diarrheal-stunting-human-capital",
+      "label": "Diarrheal Disease, Stunting, and Human-Capital Multipliers"
+    },
+    {
+      "id": "time-poverty-gender-economics",
+      "label": "Time Poverty, Gender, and the Economics of Water Collection"
+    },
+    {
+      "id": "decentralized-solar-circularity",
+      "label": "Decentralized Solar Treatment and Fecal-Sludge Circularity"
+    },
+    {
+      "id": "tariff-nrw-reform-blanched-finance",
+      "label": "Utility Tariff Reform, Non-Revenue Water, and Blended Municipal Finance"
+    },
+    {
+      "id": "implementation-roadmap-conclusion",
+      "label": "Implementation Roadmap and Conclusion"
+    }
+  ],
+  "number": "2026-885",
+  "themeColor": "#3B2F63",
+  "published": "2026-12-27",
+  "updated": "2026-12-27",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "charts": [
+    {
+      "id": "chart-1",
+      "title": "Benefit-Cost Ratios by Intervention Type"
+    },
+    {
+      "id": "chart-2",
+      "title": "Climate Resilience Cost Premium Over Time"
+    }
+  ]
+}

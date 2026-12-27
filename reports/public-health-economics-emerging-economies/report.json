@@ -1,0 +1,98 @@
+{
+  "title": "Fiscal Space and Health Outcomes in Emerging Economies",
+  "subtitle": "Investment Strategies for Sustainable Development",
+  "dek": "Assessing the economic returns of health spending across diverse developing regions.",
+  "abstract": [
+    "This report analyzes the fiscal elasticity of health expenditures in emerging markets, examining how strategic investment can bridge critical service gaps. It employs panel data econometrics to estimate the impact of public health financing on key outcome indicators, controlling for governance quality and income levels.",
+    "Findings reveal a non-linear relationship between spending and outcomes, suggesting that efficiency gains are as crucial as resource mobilization. The analysis provides a framework for prioritizing interventions that deliver the highest return on investment in resource-constrained settings."
+  ],
+  "highlights": [
+    {
+      "kicker": "GDP Ratio",
+      "value": "5.2",
+      "unit": "%",
+      "label": "Health spending as share of GDP in focus economies"
+    },
+    {
+      "kicker": "Efficiency Gain",
+      "value": "35",
+      "unit": "%",
+      "label": "Potential outcome improvement from efficiency reforms"
+    },
+    {
+      "kicker": "Mortality Drop",
+      "value": "22",
+      "unit": "per 1000",
+      "label": "Under-5 mortality reduction linked to spending increases"
+    },
+    {
+      "kicker": "Fiscal Multiplier",
+      "value": "1.8",
+      "unit": "x",
+      "label": "GDP impact per dollar health invested"
+    }
+  ],
+  "jel": [
+    "I15",
+    "I18",
+    "O15"
+  ],
+  "method": "Panel vector error correction model with country fixed effects.",
+  "readingTime": 16,
+  "topics": [
+    "Global Development & Emerging Markets",
+    "Human Capital & Public Health",
+    "Macroeconomics & Fiscal Policy"
+  ],
+  "keywords": [
+    "fiscal space",
+    "health efficiency",
+    "emerging markets",
+    "human capital",
+    "econometrics",
+    "public financing",
+    "development outcomes"
+  ],
+  "sections": [
+    {
+      "id": "section-1-macroeconomic-foundations",
+      "label": "Macroeconomic Foundations of Public Health Investment"
+    },
+    {
+      "id": "section-2-health-economic-valuation",
+      "label": "DALY and QALY Valuation in Emerging Economies"
+    },
+    {
+      "id": "section-3-catastrophic-expenditure",
+      "label": "Catastrophic Out-of-Pocket Expenditure and Poverty Traps"
+    },
+    {
+      "id": "section-4-epidemiological-transition",
+      "label": "Epidemiological Transition and the Dual Disease Burden"
+    },
+    {
+      "id": "section-5-uhc-financing",
+      "label": "Universal Health Coverage Financing Mechanisms"
+    },
+    {
+      "id": "section-6-health-worker-productivity-convergence",
+      "label": "Health-Worker Productivity and Clean Economic Convergence"
+    }
+  ],
+  "number": "2026-877",
+  "themeColor": "#1E3A5F",
+  "published": "2026-12-27",
+  "updated": "2026-12-27",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "charts": [
+    {
+      "id": "chart-1",
+      "title": "Health Spending Efficiency"
+    },
+    {
+      "id": "chart-2",
+      "title": "Mortality Trends vs Investment"
+    }
+  ]
+}
