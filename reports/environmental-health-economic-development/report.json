@@ -1,0 +1,90 @@
+{
+  "title": "Environmental Health and Economic Development",
+  "subtitle": "The economic burden of environmental risk factors and the development co-benefits of pollution control and clean technology adoption",
+  "dek": "Quantification of the welfare costs of air pollution, water contamination, and toxic exposure across income groups, with modeling of abatement pathways and health co-benefits",
+  "abstract": [
+    "Ambient air pollution attributable to 4.2 million premature deaths annually, representing 6.7% of global mortality and an estimated 4.2% of global GDP lost to morbidity and mortality.",
+    "Household air pollution from solid fuels disproportionately affects low-income populations, contributing to 2.3 million premature deaths and significant productivity losses among women and children.",
+    "Lead exposure in childhood is associated with IQ reductions of 5-10 points, translating to lifetime earnings losses estimated at 2-4% of individual potential income.",
+    "Improved water, sanitation, and hygiene (WASH) interventions yield a benefit-cost ratio of 4:1 through reduced diarrhea, improved child growth, and increased school attendance.",
+    "Industrial pollution control and clean technology adoption generate substantial co-benefits including improved worker productivity, reduced healthcare costs, and climate mitigation."
+  ],
+  "highlights": [
+    {
+      "kicker": "Economic Burden",
+      "value": "4.2",
+      "unit": "% of GDP",
+      "label": "Global GDP Lost to Air Pollution"
+    },
+    {
+      "kicker": "Premature Deaths",
+      "value": "4.2",
+      "unit": "Million",
+      "label": "Annual Deaths from Ambient Air Pollution"
+    },
+    {
+      "kicker": "Benefit-Cost Ratio",
+      "value": "4",
+      "unit": ":1",
+      "label": "WASH Interventions"
+    },
+    {
+      "kicker": "IQ Reduction",
+      "value": "5-10",
+      "unit": "Points",
+      "label": "Childhood Lead Exposure"
+    }
+  ],
+  "jel": [
+    "Q53",
+    "I18",
+    "Q25"
+  ],
+  "method": "Integrated assessment modeling combining GBD 2023 risk factor estimates with macro-economic production functions, calibrated to 190 countries, 2000-2022",
+  "topics": [
+    "Environmental Health",
+    "Pollution Economics",
+    "Development Co-benefits"
+  ],
+  "keywords": [
+    "air pollution",
+    "water sanitation",
+    "lead exposure",
+    "industrial degradation",
+    "co-benefits",
+    "economic burden"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "ambient-household-air-pollution",
+      "label": "Ambient and Household Air Pollution"
+    },
+    {
+      "id": "water-sanitation-lead-toxics",
+      "label": "Water, Sanitation, Lead and Toxics"
+    },
+    {
+      "id": "industrial-soil-ecosystem-degradation",
+      "label": "Industrial Soil Ecosystem Degradation"
+    },
+    {
+      "id": "clean-tech-abatement-co-benefits",
+      "label": "Clean-Tech Abatement and Co-benefits"
+    },
+    {
+      "id": "environmental-health-outlook-2050",
+      "label": "Environmental Health Outlook 2050"
+    }
+  ],
+  "number": "2026-778",
+  "themeColor": "#0F4C5C",
+  "published": "2026-12-27",
+  "updated": "2026-12-27",
+  "author": "Hunter Hughes, Founder, H Heuristics",
+  "institution": "H Heuristics",
+  "charts": true
+}
