@@ -1,0 +1,98 @@
+{
+  "title": "Digital Capital Formation and Productivity Dynamics",
+  "subtitle": "Investment Trends, Allocation Efficiency, and Long-Run Growth Effects",
+  "dek": "Digital investment drives productivity spillovers, reallocates capital across sectors, and reshapes long-run economic growth trajectories.",
+  "abstract": [
+    "This report examines the macroeconomic implications of digital capital formation, analyzing how ICT investment, software capital, and data infrastructure contribute to total factor productivity growth. It explores the role of digital capital in facilitating structural transformation, enhancing firm-level efficiency, and generating spillover effects across the broader economy.",
+    "Using firm-level and macro panel data, the analysis quantifies the elasticity of output with respect to different digital capital stocks, assesses the importance of complementarities with organizational capital, and discusses policy frameworks that can maximize the growth benefits of digital investment while mitigating potential distributional consequences."
+  ],
+  "highlights": [
+    {
+      "kicker": "ICT Stock",
+      "value": "28.5",
+      "unit": "%",
+      "label": "ICT capital contribution to multifactor productivity growth in advanced economies since 2000"
+    },
+    {
+      "kicker": "Software Capital",
+      "value": "15.2",
+      "unit": "%",
+      "label": "Software capital's share in total capital stock growth across OECD countries 2010-2022"
+    },
+    {
+      "kicker": "Data Infrastructure",
+      "value": "4.8",
+      "unit": "%",
+      "label": "Average annual growth rate of cloud data center capacity in major economies 2018-2023"
+    },
+    {
+      "kicker": "Capital Elasticity",
+      "value": "0.37",
+      "unit": "",
+      "label": "Estimated output elasticity with respect to total digital capital stock in manufacturing sector"
+    }
+  ],
+  "jel": [
+    "G21",
+    "E22",
+    "O33"
+  ],
+  "method": "System-GMM dynamic panel estimation with firm-level data on ICT, software, and capital stocks across 20 OECD countries, 2000-2022.",
+  "readingTime": 18,
+  "topics": [
+    "Digital Finance",
+    "Productivity Economics",
+    "ICT Investment"
+  ],
+  "keywords": [
+    "digital capital",
+    "productivity",
+    "ICT investment",
+    "software capital",
+    "data infrastructure",
+    "economic growth",
+    "capital formation"
+  ],
+  "sections": [
+    {
+      "id": "section-1-foundations-of-digital-capital-formation",
+      "label": "Foundations of Digital Capital Formation"
+    },
+    {
+      "id": "section-2-measurement-channels-and-empirical-frameworks",
+      "label": "Measurement Channels and Empirical Frameworks"
+    },
+    {
+      "id": "section-3-digital-financial-rails-and-treasury-programmability",
+      "label": "Digital Financial Rails and Treasury Programmability"
+    },
+    {
+      "id": "section-4-tokenized-debt-green-infrastructure-and-collateral-registries",
+      "label": "Tokenized Debt, Green Infrastructure, and Collateral Registries"
+    },
+    {
+      "id": "section-5-comparative-evidence-and-policy-implications",
+      "label": "Comparative Evidence and Policy Implications"
+    },
+    {
+      "id": "section-6-conclusion-and-forward-looking-assessment",
+      "label": "Conclusion and Forward-Looking Assessment"
+    }
+  ],
+  "number": "2026-811",
+  "themeColor": "#2D6A4F",
+  "published": "2026-12-27",
+  "updated": "2026-12-27",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "charts": [
+    {
+      "id": "chart-1",
+      "title": "ICT Capital Contribution to Productivity Growth"
+    },
+    {
+      "id": "chart-2",
+      "title": "Digital Capital Stock Accumulation"
+    }
+  ]
+}

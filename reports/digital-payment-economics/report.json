@@ -1,0 +1,96 @@
+{
+  "title": "Digital Payment Economics in Emerging Markets",
+  "subtitle": "Transaction Flows, Cost Structures, and Adoption Dynamics",
+  "dek": "Digital payments reshape transaction costs and financial inclusion across developing economies.",
+  "abstract": [
+    "The rapid digitization of payment systems in emerging markets has fundamentally altered economic transaction patterns. Mobile money and digital wallets have leapfrogged traditional banking infrastructure, enabling broader financial access for unbanked populations. This shift creates new opportunities for economic participation but also presents challenges regarding consumer protection and regulatory frameworks.",
+    "Cross-border digital payment flows are experiencing unprecedented growth, driven by remittance digitization and e-commerce expansion. The efficiency gains from reduced cash usage are counterbalanced by risks of financial exclusion for marginalized groups. Policy interventions must balance innovation promotion with stability safeguards to ensure inclusive digital financial ecosystems."
+  ],
+  "highlights": [
+    {
+      "kicker": "Transaction",
+      "value": "45",
+      "unit": "Bn",
+      "label": "Total digital payment transaction value annually"
+    },
+    {
+      "kicker": "Adoption",
+      "value": "62",
+      "unit": "%",
+      "label": "Mobile money adoption rate in key emerging regions"
+    },
+    {
+      "kicker": "Cost reduction",
+      "value": "85",
+      "unit": "%",
+      "label": "Cost per transaction vs. cash-based alternatives"
+    },
+    {
+      "kicker": "Financial",
+      "value": "1.2",
+      "unit": "Mn",
+      "label": "New digitally included users per year"
+    }
+  ],
+  "jel": [
+    "E42",
+    "G21",
+    "O33"
+  ],
+  "method": "Difference-in-differences econometric analysis of transaction-level panel data across 45 emerging economies.",
+  "readingTime": 17,
+  "topics": [
+    "Digital Finance",
+    "Payment Systems",
+    "Financial Inclusion"
+  ],
+  "keywords": [
+    "digital payments",
+    "emerging markets",
+    "financial inclusion",
+    "mobile money",
+    "transaction costs"
+  ],
+  "sections": [
+    {
+      "id": "executive-summary",
+      "label": "Executive Summary"
+    },
+    {
+      "id": "interchange-fee-compression-and-cost-structure",
+      "label": "Interchange Fee Compression and Cost Structure"
+    },
+    {
+      "id": "cash-handling-cost-savings-and-gdp-impact",
+      "label": "Cash-Handling Cost Savings and GDP Impact"
+    },
+    {
+      "id": "merchant-formalization-and-tax-base-expansion",
+      "label": "Merchant Formalization and Tax-Base Expansion"
+    },
+    {
+      "id": "cross-border-remittance-cost-reduction-and-settlement-finality",
+      "label": "Cross-Border Remittance Cost Reduction and Settlement Finality"
+    },
+    {
+      "id": "interoperability-economics-and-clean-economic-convergence",
+      "label": "Interoperability Economics and Clean Economic Convergence"
+    }
+  ],
+  "number": "2026-813",
+  "themeColor": "#7C2D12",
+  "published": "2026-12-27",
+  "updated": "2026-12-27",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "charts": [
+    {
+      "id": "chart-1",
+      "title": "Digital Payment Transaction Values"
+    },
+    {
+      "id": "chart-2",
+      "title": "Cross-Border Payment Growth"
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "title": "Digital Banking Economics and Financial Inclusion",
+  "subtitle": "Business Models, Risk Dynamics, and Access to Finance",
+  "dek": "Digital banking transforms financial access, disintermediates traditional models, and reshapes risk profiles in the financial sector.",
+  "abstract": [
+    "This report analyzes the economic dynamics of digital banking, focusing on business model evolution, risk transmission mechanisms, and implications for financial inclusion. It examines how fintech adoption, mobile banking penetration, and platform-based services are reshaping the provision of financial services, particularly in underserved markets. The analysis covers the trade-offs between cost efficiency and risk exposure in digital-only banking models.",
+    "Using transaction-level data and bank-fintech partnership datasets, the study quantifies the impact of digitalization on banking profitability, credit allocation, and customer acquisition costs. It also evaluates regulatory responses to emerging risks such as cyber threats and data privacy concerns, while assessing the potential of digital banking to expand access to finance for marginalized populations."
+  ],
+  "highlights": [
+    {
+      "kicker": "Mobile Penetration",
+      "value": "82",
+      "unit": "%",
+      "label": "Share of adults using mobile money accounts in Sub-Saharan Africa, 2023"
+    },
+    {
+      "kicker": "Cost-to-Income",
+      "value": "45",
+      "unit": "%",
+      "label": "Average cost-to-income ratio for digital-only banks versus 62% for traditional banks"
+    },
+    {
+      "kicker": "Credit Disbursement",
+      "value": "35",
+      "unit": "Bn USD",
+      "label": "Total digital platform credit disbursed to SMEs in emerging markets 2022"
+    },
+    {
+      "kicker": "Fintech Adoption",
+      "value": "67",
+      "unit": "%",
+      "label": "Percentage of banks reporting fintech partnerships or collaborations in major economies"
+    }
+  ],
+  "jel": [
+    "G21",
+    "E51",
+    "L11"
+  ],
+  "method": "Panel data regression of bank financial performance on digital adoption metrics using bank-level data from 150 institutions across developed and developing markets, 2015-2023.",
+  "readingTime": 13,
+  "topics": [
+    "Digital Finance",
+    "Financial Inclusion",
+    "Fintech Regulation"
+  ],
+  "keywords": [
+    "digital banking",
+    "fintech",
+    "financial inclusion",
+    "mobile money",
+    "credit allocation",
+    "risk management",
+    "bank profitability"
+  ],
+  "sections": [
+    {
+      "id": "section-1-introduction",
+      "label": "Digital Banking Economics: Scope and Conceptual Framework"
+    },
+    {
+      "id": "section-2-cost-structure-and-customer-acquisition",
+      "label": "Cost Structures, Customer Acquisition, and Servicing Ratios"
+    },
+    {
+      "id": "section-3-deposit-beta-dynamics-and-liquidity-run-speed",
+      "label": "Deposit Beta Dynamics and Liquidity Run Speed in Branchless Banking"
+    },
+    {
+      "id": "section-4-net-interest-margin-compression-and-funding-cost-transmission",
+      "label": "Net Interest Margin Compression and Funding Cost Transmission"
+    },
+    {
+      "id": "section-5-prudential-regulation-and-productivity-gains",
+      "label": "Prudential Regulation and Banking-Sector Productivity Gains"
+    },
+    {
+      "id": "section-6-conclusion-and-policy-implications",
+      "label": "Conclusion: Industrial Organization and the Future of Digital Banking Economics"
+    }
+  ],
+  "number": "2026-812",
+  "themeColor": "#3B2F63",
+  "published": "2026-12-27",
+  "updated": "2026-12-27",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "charts": [
+    {
+      "id": "chart-1",
+      "title": "Mobile Money Account Penetration"
+    },
+    {
+      "id": "chart-2",
+      "title": "Digital Bank Cost Efficiency"
+    }
+  ]
+}
