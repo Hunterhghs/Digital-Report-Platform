@@ -1,0 +1,100 @@
+{
+  "title": "Digital Economic Convergence",
+  "subtitle": "Cross-Region Digital Infrastructure and Growth Trajectories",
+  "dek": "Analysis of digital service exports, remote trade patterns, and productivity multipliers across OECD and EMDE economies from 2010 to 2100.",
+  "abstract": [
+    "Digital service exports have grown at an annual rate of 8.2% since 2010, outpacing traditional goods trade.",
+    "Leapfrogging via mobile infrastructure enables EMDE economies to bypass fixed-line development stages.",
+    "DPI (Digital Public Infrastructure) productivity multipliers show a non-linear relationship with GDP per capita growth.",
+    "Divergence risks emerge where absorptive capacity lagging behind infrastructure investment creates digital divides.",
+    "Projected convergence scenarios suggest partial alignment by 2100 but persistent gaps in high-value digital services."
+  ],
+  "highlights": [
+    {
+      "kicker": "Export Growth",
+      "value": "8.2",
+      "unit": "% CAGR",
+      "label": "Digital service exports (2010-2023)"
+    },
+    {
+      "kicker": "Leapfrogging Rate",
+      "value": "63",
+      "unit": "%",
+      "label": "EMDE mobile-broadband adoption skipping fixed-line stages"
+    },
+    {
+      "kicker": "Productivity Multiplier",
+      "value": "1.7",
+      "unit": "x",
+      "label": "GDP impact per 1% DPI investment"
+    },
+    {
+      "kicker": "Convergence Gap",
+      "value": "42",
+      "unit": "pp",
+      "label": "Digital service export disparity between top and bottom quartile economies"
+    }
+  ],
+  "jel": [
+    {
+      "code": "L86",
+      "label": "Industrial Organization; Competition; Antitrust; Monopoly"
+    },
+    {
+      "code": "O33",
+      "label": "Production; Costs; Inputs; Location; Choice; Business Strategies"
+    },
+    {
+      "code": "O38",
+      "label": "International Trade; International Factor Movements; International Finance"
+    }
+  ],
+  "method": "Panel regression of DPI metrics against GDP per capita growth, complemented by scenario-based microsimulation of digital adoption pathways.",
+  "readingTime": 13,
+  "topics": [
+    "Digital Infrastructure",
+    "Economic Convergence",
+    "Productivity Multipliers"
+  ],
+  "keywords": [
+    "digital service exports",
+    "leapfrogging",
+    "DPI productivity",
+    "absorptive capacity",
+    "convergence scenarios",
+    "digital divide"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "digital-leapfrogging-mechanisms",
+      "label": "Digital Leapfrogging Mechanisms"
+    },
+    {
+      "id": "services-exports-remote-trade",
+      "label": "Services Exports and Remote Trade"
+    },
+    {
+      "id": "dpi-productivity-multipliers",
+      "label": "DPI Productivity Multipliers"
+    },
+    {
+      "id": "divergence-risks-absorptive-capacity",
+      "label": "Divergence Risks and Absorptive Capacity"
+    },
+    {
+      "id": "digital-convergence-outlook-2100",
+      "label": "Digital Convergence Outlook 2100"
+    }
+  ],
+  "number": "2026-791",
+  "themeColor": "#1E3A5F",
+  "published": "2026-12-27",
+  "updated": "2026-12-27",
+  "author": "Hunter Hughes, Founder, H Heuristics",
+  "institution": "H Heuristics",
+  "charts": true
+}
