@@ -1,0 +1,98 @@
+{
+  "title": "Rural Transport Connectivity and Agricultural Development",
+  "subtitle": "Bridging Infrastructure Gaps to Enhance Market Access and Incomes",
+  "dek": "Evaluating how transport infrastructure investments translate into agricultural productivity gains and rural poverty reduction.",
+  "abstract": [
+    "This report investigates the critical link between rural transport connectivity and agricultural development, focusing on how improved roads, bridges, and market access pathways impact farmer incomes and productivity. We analyze case studies from across developing regions where targeted infrastructure interventions have reshaped agricultural value chains and reduced post-harvest losses.",
+    "Using household and firm-level data, we quantify the returns to transport investments, finding significant spillover effects on input adoption, crop diversification, and access to services. The findings highlight the importance of integrated transport-agriculture policies in achieving rural development objectives and food security goals."
+  ],
+  "highlights": [
+    {
+      "kicker": "Travel Time",
+      "value": "45",
+      "unit": "min",
+      "label": "Average reduction in farmer travel time to nearest all-weather road after infrastructure upgrade"
+    },
+    {
+      "kicker": "Price Premium",
+      "value": "12",
+      "unit": "%",
+      "label": "Average price premium fetched by farmers with year-round road access to urban markets"
+    },
+    {
+      "kicker": "Post-Harvest Loss",
+      "value": "22",
+      "unit": "%",
+      "label": "Reduction in post-harvest losses for perishable crops due to improved transport connectivity"
+    },
+    {
+      "kicker": "Income Impact",
+      "value": "18",
+      "unit": "%",
+      "label": "Increase in average household agricultural income associated with improved rural transport connectivity"
+    }
+  ],
+  "jel": [
+    "R41",
+    "O18",
+    "Q1"
+  ],
+  "method": "Panel data fixed-effects regression exploiting exogenous variation in road network expansion across rural districts.",
+  "readingTime": 17,
+  "topics": [
+    "Urbanization & Physical Infrastructure",
+    "Water, Food & Agriculture",
+    "Digital Economy & Infrastructure"
+  ],
+  "keywords": [
+    "rural roads",
+    "agricultural markets",
+    "farm gate access",
+    "post-harvest losses",
+    "rural connectivity",
+    "infrastructure productivity",
+    "rural poverty"
+  ],
+  "sections": [
+    {
+      "id": "executive-summary",
+      "label": "Executive Summary"
+    },
+    {
+      "id": "literature-review",
+      "label": "Literature Review and Conceptual Framework"
+    },
+    {
+      "id": "data-and-methodology",
+      "label": "Data Sources and Estimation Strategy"
+    },
+    {
+      "id": "results",
+      "label": "Headline Results: Connectivity, Input Adoption, and Spoilage Reduction"
+    },
+    {
+      "id": "policy-simulation",
+      "label": "Policy Simulation and Investment Scenarios"
+    },
+    {
+      "id": "conclusion-and-recommendations",
+      "label": "Conclusion and Recommendations"
+    }
+  ],
+  "number": "2026-873",
+  "themeColor": "#0F4C5C",
+  "published": "2026-12-27",
+  "updated": "2026-12-27",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "charts": [
+    {
+      "id": "chart-1",
+      "title": "Impact of Road Access on Crop Yields"
+    },
+    {
+      "id": "chart-2",
+      "title": "Rural Road Density and Income Trajectory"
+    }
+  ]
+}
