@@ -1,0 +1,109 @@
+{
+  "title": "Digital Inclusion Economics",
+  "subtitle": "",
+  "dek": "",
+  "abstract": [
+    "Bridging the digital divide is essential for equitable economic growth.",
+    "Device affordability and data costs remain primary barriers to usage.",
+    "Gender and rural divides persist across multiple dimensions of access.",
+    "Digital literacy is a prerequisite for productive use of technology.",
+    "Universal service funds and LEO satellite constellations are expanding reach."
+  ],
+  "highlights": [
+    {
+      "kicker": "Coverage Gap",
+      "value": 22,
+      "unit": "%",
+      "label": "Population without basic internet coverage"
+    },
+    {
+      "kicker": "Usage Gap",
+      "value": 45,
+      "unit": "%",
+      "label": "Population not using internet despite coverage"
+    },
+    {
+      "kicker": "Affordability",
+      "value": 3.8,
+      "unit": "% of Monthly GNI per capita",
+      "label": "Cost of basic mobile data basket"
+    },
+    {
+      "kicker": "Literacy Rate",
+      "value": 62,
+      "unit": "%",
+      "label": "Adults with basic digital skills"
+    }
+  ],
+  "jel": [
+    {
+      "code": "O3",
+      "label": "Production Technology"
+    },
+    {
+      "code": "L8",
+      "label": "Financial Markets and Institutions"
+    },
+    {
+      "code": "L1",
+      "label": "Business Dynamics"
+    }
+  ],
+  "method": "Household survey analysis combined with macroeconomic modeling of digital externalities.",
+  "readingTime": 11,
+  "topics": [
+    "digital-divide",
+    "affordability",
+    "digital-literacy"
+  ],
+  "keywords": [
+    "digital-inclusion",
+    "affordability",
+    "gender-divide",
+    "rural-access",
+    "digital-literacy",
+    "universal-service"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "label": "Overview: Closing the Coverage Gap vs. the Usage Gap"
+    },
+    {
+      "id": "device-data-affordability",
+      "label": "Smartphone Affordability, Data Pricing, and Last-Mile Economics"
+    },
+    {
+      "id": "gender-rural-digital-divides",
+      "label": "Closing Gender, Rural, and Linguistic Digital Divides"
+    },
+    {
+      "id": "digital-literacy-productive-use",
+      "label": "Digital Literacy, Productive Usage, and Household Income Gains"
+    },
+    {
+      "id": "universal-service-funds-leo",
+      "label": "Universal Service Funds, Spectrum Policy, and Low-Earth-Orbit Satellites"
+    },
+    {
+      "id": "digital-inclusion-outlook-2040",
+      "label": "Universal Meaningful Connectivity Through 2040"
+    }
+  ],
+  "number": "2026-796",
+  "themeColor": "#1E3A5F",
+  "published": "2026-12-27",
+  "updated": "2026-12-27",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "charts": [
+    {
+      "id": "coverage-vs-usage-gap",
+      "title": "Coverage Gap vs Usage Gap by Region"
+    },
+    {
+      "id": "data-affordability-gni",
+      "title": "Data Affordability Trend (2018‑2030)"
+    }
+  ]
+}

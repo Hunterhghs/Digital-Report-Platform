@@ -1,0 +1,110 @@
+{
+  "title": "Digital Competitiveness Economics",
+  "subtitle": "How digital infrastructure and talent shape national economic advantage",
+  "dek": "The convergence of compute capacity, talent pipelines, and open digital trade defines the new frontier of global competitiveness.",
+  "abstract": [
+    "Digital infrastructure investment correlates with higher productivity growth across OECD economies.",
+    "Talent shortages in emerging tech roles create bottlenecks for innovation-led sectors.",
+    "Restrictive digital trade policies reduce cross-border data flows by up to 40 percent.",
+    "Compute capacity disparities widen the gap between frontier and follower economies.",
+    "Regulatory agility in digital markets outperforms rigid frameworks in attracting FDI."
+  ],
+  "highlights": [
+    {
+      "kicker": "Developer Ecosystem",
+      "value": 28.4,
+      "unit": "Millions",
+      "label": "Global developer population growth 2020-2030"
+    },
+    {
+      "kicker": "Trade Restrictiveness",
+      "value": 18.7,
+      "unit": "Percent",
+      "label": "Average tariff equivalent on digital services"
+    },
+    {
+      "kicker": "Data Flow Barriers",
+      "value": 32,
+      "unit": "Percent",
+      "label": "Reduction in cross-border data transfers under restrictive regimes"
+    },
+    {
+      "kicker": "Compute Concentration",
+      "value": 63,
+      "unit": "Percent",
+      "label": "Share of global compute capacity held by top 5 economies"
+    }
+  ],
+  "jel": [
+    {
+      "code": "O33",
+      "label": "Skills and Technology"
+    },
+    {
+      "code": "F1",
+      "label": "International Trade"
+    },
+    {
+      "code": "O3",
+      "label": "Industrial Organization"
+    }
+  ],
+  "method": "Structural econometric analysis using World Bank, OECD, and GitHub datasets; panel regression with country-fixed effects.",
+  "readingTime": 13,
+  "topics": [
+    "Digital Economy",
+    "Competitiveness",
+    "Trade Policy",
+    "Human Capital"
+  ],
+  "keywords": [
+    "digital infrastructure",
+    "talent pipeline",
+    "data sovereignty",
+    "compute capacity",
+    "regulatory framework",
+    "innovation ecosystem"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "label": "Overview: Digital Capabilities as the New Axis of National Competitiveness"
+    },
+    {
+      "id": "talent-software-ecosystems",
+      "label": "Engineering Talent, Developer Ecosystems, and Venture Capital Depth"
+    },
+    {
+      "id": "data-flows-digital-trade",
+      "label": "Cross-Border Data Flows, Digital Trade Agreements, and Market Scale"
+    },
+    {
+      "id": "compute-cloud-semiconductors",
+      "label": "Compute Capacity, Cloud Hubs, and Clean-Powered Data Centers"
+    },
+    {
+      "id": "regulatory-agility-competition",
+      "label": "Antitrust, Data Governance, and Regulatory Agility in Digital Markets"
+    },
+    {
+      "id": "competitiveness-outlook-2045",
+      "label": "Building Durable Digital Competitiveness Through 2045"
+    }
+  ],
+  "number": "2026-797",
+  "themeColor": "#0F4C5C",
+  "published": "2026-12-27",
+  "updated": "2026-12-27",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "charts": [
+    {
+      "id": "developer-ecosystem-growth",
+      "title": "Developer Ecosystem Growth (2020-2030)"
+    },
+    {
+      "id": "digital-trade-restrictiveness",
+      "title": "Digital Trade Restrictiveness Index"
+    }
+  ]
+}

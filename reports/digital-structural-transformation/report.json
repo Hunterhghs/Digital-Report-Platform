@@ -1,0 +1,106 @@
+{
+  "title": "Digital Structural Transformation",
+  "subtitle": "How digitalization reshapes sectoral composition and labor markets",
+  "dek": "Digital technologies are redefining the relationship between productivity, sectoral employment, and urban-rural labor dynamics.",
+  "abstract": [
+    "Digital adoption accelerates the shift from manufacturing to services employment across developing economies.",
+    "Premature deindustrialization is mitigated when digital tools enable service-sector productivity gains.",
+    "Agricultural informality declines as digital retail platforms formalize smallholder supply chains.",
+    "Labor reallocation from low-to-high skill sectors increases with complementary digital infrastructure.",
+    "Human-capital and physical-capital complementarity drives structural upgrading in middle-income countries."
+  ],
+  "highlights": [
+    {
+      "kicker": "Sector GDP Share",
+      "value": 22.4,
+      "unit": "Percent",
+      "label": "Agriculture's declining share of total GDP 2000-2050"
+    },
+    {
+      "kicker": "Digital Productivity Index",
+      "value": 100,
+      "unit": "Index (2020=100)",
+      "label": "Baseline productivity for manufacturing sector"
+    },
+    {
+      "kicker": "Urban Labor Absorption",
+      "value": 38,
+      "unit": "Percent",
+      "label": "New urban jobs absorbed by digital-enabled services 2020-2035"
+    },
+    {
+      "kicker": "Capital-Labor Ratio",
+      "value": 2.8,
+      "unit": "Ratio",
+      "label": "Complementary physical-capital per effective worker unit"
+    }
+  ],
+  "jel": [
+    {
+      "code": "O1",
+      "label": "General Production Theory"
+    },
+    {
+      "code": "O4",
+      "label": "Market Structure and Real Competition"
+    },
+    {
+      "code": "J3",
+      "label": "Wages, Compensation, and Labor Costs"
+    }
+  ],
+  "method": "Dynamic computable general equilibrium (CGE) modeling with sectoral disaggregation; calibrated to ILO and World Bank household survey data.",
+  "readingTime": 17,
+  "topics": [
+    "Structural Change",
+    "Digital Productivity",
+    "Labor Reallocation",
+    "Capital Formation"
+  ],
+  "keywords": [
+    "structural transformation",
+    "digitalization",
+    "agricultural formalization",
+    "labor reallocation",
+    "human-capital complementarity",
+    "sectoral productivity"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "label": "Overview: Beyond the Lewis Model—Digital Services-Led Structural Change"
+    },
+    {
+      "id": "premature-deindustrialization-services",
+      "label": "Premature Deindustrialization and High-Productivity Tradable Digital Services"
+    },
+    {
+      "id": "agri-retail-informal-formalization",
+      "label": "Digitizing Agriculture, Logistics, and Informal Retail Value Chains"
+    },
+    {
+      "id": "labor-reallocation-urban-jobs",
+      "label": "Labor Reallocation, Platform Work, and Mid-Skill Service Absorption"
+    },
+    {
+      "id": "complementary-human-physical-capital",
+      "label": "Complementary Foundations: Education, Clean Energy, and Regulatory Reform"
+    }
+  ],
+  "number": "2026-798",
+  "themeColor": "#2D6A4F",
+  "published": "2026-12-27",
+  "updated": "2026-12-27",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "charts": [
+    {
+      "id": "sector-gdp-shares-shift",
+      "title": "Sector GDP Shares Shift (2000-2050)"
+    },
+    {
+      "id": "digital-services-productivity",
+      "title": "Digital Services Productivity Index"
+    }
+  ]
+}
