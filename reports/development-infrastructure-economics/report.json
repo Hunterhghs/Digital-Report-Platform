@@ -1,0 +1,98 @@
+{
+  "title": "Infrastructure and Development Outcomes",
+  "subtitle": "Public Investment, Private Returns, and Growth Spillovers",
+  "dek": "Assessment of infrastructure spending efficiency and its impact on economic development across emerging markets.",
+  "abstract": [
+    "This report analyzes the relationship between public infrastructure investment and economic development outcomes in 45 emerging market economies. Employing system GMM estimation, we find that quality-adjusted infrastructure stock has a significant positive effect on total factor productivity and private investment. The study quantifies spillover effects, demonstrating that transportation and energy infrastructure generate substantial multiplier effects on adjacent sectors and regional development.",
+    "Furthermore, the analysis examines the fiscal sustainability of infrastructure spending, finding that optimal investment levels vary by country income status and debt dynamics. We develop a framework for prioritizing projects based on expected returns, distributional impacts, and climate resilience considerations. Results suggest that well-targeted infrastructure can accelerate development trajectories while maintaining macroeconomic stability."
+  ],
+  "highlights": [
+    {
+      "kicker": "Infrastructure Stock",
+      "value": "2.3",
+      "unit": "USD k",
+      "label": "Average infrastructure capital stock per capita in emerging market economies"
+    },
+    {
+      "kicker": "Productivity Effect",
+      "value": "0.15",
+      "unit": "TFP",
+      "label": "Elasticity of total factor productivity with respect to quality-adjusted infrastructure stock"
+    },
+    {
+      "kicker": "Investment Efficiency",
+      "value": "2.8",
+      "unit": "ratio",
+      "label": "Benefit-cost ratio for top-quartile infrastructure projects across sampled economies"
+    },
+    {
+      "kicker": "Fiscal Space",
+      "value": "12",
+      "unit": "GDP%",
+      "label": "Average public investment-to-GDP ratio sustainable for middle-income developing economies"
+    }
+  ],
+  "jel": [
+    "O47",
+    "H54",
+    "O11"
+  ],
+  "method": "System GMM estimation with dynamic panel specification, incorporating country-specific fixed effects and Arellano-Bond dynamic consistency tests.",
+  "readingTime": 16,
+  "topics": [
+    "Global Development & Emerging Markets",
+    "Clean Economic Convergence",
+    "Development Finance & Capital"
+  ],
+  "keywords": [
+    "infrastructure",
+    "development",
+    "emerging markets",
+    "public investment",
+    "productivity",
+    "fiscal policy",
+    "spillover effects"
+  ],
+  "sections": [
+    {
+      "id": "infrastructure-economics-overview",
+      "label": "Development Infrastructure Economics: Scope and Conceptual Framework"
+    },
+    {
+      "id": "intersectoral-synergies-and-dig-once",
+      "label": "Intersectoral Synergies and Co-Deployment Economics"
+    },
+    {
+      "id": "universal-basic-infrastructure-thresholds",
+      "label": "Universal Basic Infrastructure Thresholds and Poverty Trap Dynamics"
+    },
+    {
+      "id": "blended-sovereign-finance-and-clean-convergence",
+      "label": "Blended Sovereign Finance and Clean Economic Convergence"
+    },
+    {
+      "id": "institutional-governance-and-implementation",
+      "label": "Institutional Governance and Implementation Arrangements"
+    },
+    {
+      "id": "conclusion-and-policy-implications",
+      "label": "Conclusion: Policy Implications for Development Infrastructure Economics"
+    }
+  ],
+  "number": "2026-893",
+  "themeColor": "#0F4C5C",
+  "published": "2026-12-27",
+  "updated": "2026-12-27",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "charts": [
+    {
+      "id": "chart-1",
+      "title": "Infrastructure Investment Efficiency"
+    },
+    {
+      "id": "chart-2",
+      "title": "Infrastructure Stock Growth"
+    }
+  ]
+}

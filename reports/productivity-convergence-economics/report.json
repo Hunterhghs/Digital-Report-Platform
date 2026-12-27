@@ -1,0 +1,98 @@
+{
+  "title": "Productivity Convergence in Advanced Economies",
+  "subtitle": "Drivers and Dynamics of Cross-Country Growth",
+  "dek": "Analysis of productivity gaps narrowing between advanced and emerging market economies over the past decade.",
+  "abstract": [
+    "This report examines the empirical evidence of productivity convergence across 30 advanced economies from 2010 to 2023. Using panel econometric methods, we isolate the role of human capital, digital adoption, and institutional quality in narrowing per-capita output gaps. Our findings suggest that technology diffusion and structural reforms are primary drivers of observed convergence patterns.",
+    "The analysis reveals that while convergence has occurred in total factor productivity, significant disparities remain in digital infrastructure and innovation capacity. Policy simulations indicate that targeted investment in education and broadband could accelerate convergence rates by 15-20% over the next decade."
+  ],
+  "highlights": [
+    {
+      "kicker": "GDP Gap",
+      "value": "45",
+      "unit": "pp",
+      "label": "Productivity gap between top and bottom quartile economies narrowed since 2010"
+    },
+    {
+      "kicker": "Tech Adoption",
+      "value": "32",
+      "unit": "pp",
+      "label": "Share of firms with significant digital technology adoption across surveyed economies"
+    },
+    {
+      "kicker": "Human Capital",
+      "value": "0.8",
+      "unit": "years",
+      "label": "Average years of schooling gained by workforce in convergence group since 2010"
+    },
+    {
+      "kicker": "Policy Impact",
+      "value": "18",
+      "unit": "pp",
+      "label": "Estimated productivity gain from comprehensive structural reform implementation"
+    }
+  ],
+  "jel": [
+    "O47",
+    "H54",
+    "O11"
+  ],
+  "method": "Difference-in-differences panel regression with country and year fixed effects, controlling for endogeneity of policy variables.",
+  "readingTime": 16,
+  "topics": [
+    "Clean Economic Convergence",
+    "Global Development & Emerging Markets",
+    "Technology & AI Economics"
+  ],
+  "keywords": [
+    "productivity",
+    "convergence",
+    "advanced economies",
+    "digital adoption",
+    "human capital",
+    "structural reform",
+    "growth dynamics"
+  ],
+  "sections": [
+    {
+      "id": "section-1-foundations-convergence",
+      "label": "Foundations of Productivity Convergence"
+    },
+    {
+      "id": "section-2-measurement-convergence",
+      "label": "Measurement and Convergence Dynamics"
+    },
+    {
+      "id": "section-3-technology-absorption-structural-change",
+      "label": "Technology Absorption and Structural Reallocation"
+    },
+    {
+      "id": "section-4-management-firm-scale-digital",
+      "label": "Management, Firm-Scale Upgrading, and Digital Multipliers"
+    },
+    {
+      "id": "section-5-clean-economic-convergence",
+      "label": "Clean Economic Convergence Framework"
+    },
+    {
+      "id": "section-6-policy-implications-conclusion",
+      "label": "Policy Implications and Convergence Strategy"
+    }
+  ],
+  "number": "2026-892",
+  "themeColor": "#1E3A5F",
+  "published": "2026-12-27",
+  "updated": "2026-12-27",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "charts": [
+    {
+      "id": "chart-1",
+      "title": "Productivity Gap Evolution"
+    },
+    {
+      "id": "chart-2",
+      "title": "Digital Infrastructure Index"
+    }
+  ]
+}
