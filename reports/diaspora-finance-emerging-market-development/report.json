@@ -1,0 +1,96 @@
+{
+  "title": "Diaspora Finance and Emerging Market Development",
+  "subtitle": "Remittances, Investment Flows, and Structural Transformation",
+  "dek": "Diaspora capital drives financial deepening and inclusive growth in emerging economies.",
+  "abstract": [
+    "Diaspora communities represent a critical yet underexploited source of external financing for emerging markets. This report examines the developmental impact of remittances and diaspora investment, analyzing how these flows complement foreign direct investment and official development assistance. We assess the role of formal and informal channels in promoting financial inclusion and reducing poverty vulnerability.",
+    "Using panel data econometrics across 45 emerging economies from 2000-2022, we estimate the causal effect of diaspora inflows on GDP per capita growth and human capital formation. Our findings indicate that targeted policy frameworks enhancing remittance formalization and diaspora bond issuance can significantly amplify developmental outcomes."
+  ],
+  "highlights": [
+    {
+      "kicker": "Remittances",
+      "value": "833",
+      "unit": "bn",
+      "label": "Annual global diaspora remittance flows to developing countries"
+    },
+    {
+      "kicker": "Diaspora",
+      "value": "1.2",
+      "unit": "bn",
+      "label": "Estimated annual diaspora bond market potential for emerging economies"
+    },
+    {
+      "kicker": "Financial",
+      "value": "35",
+      "unit": "%",
+      "label": "Proportion of remittance recipients reporting increased bank account ownership"
+    },
+    {
+      "kicker": "Poverty",
+      "value": "11",
+      "unit": "%",
+      "label": "Estimated reduction in poverty rates attributable to remittance income"
+    }
+  ],
+  "jel": [
+    "F24",
+    "Q54",
+    "J11"
+  ],
+  "method": "Fixed effects panel regression with country and year dummies, addressing endogeneity through system GMM estimation.",
+  "readingTime": 15,
+  "topics": [
+    "Demography & Population",
+    "Climate & Environmental Economics",
+    "Development Finance & Capital"
+  ],
+  "keywords": [
+    "diaspora",
+    "remittances",
+    "emerging markets",
+    "development finance",
+    "capital flows"
+  ],
+  "sections": [
+    {
+      "id": "section-introduction",
+      "label": "Introduction: The Evolving Architecture of Diaspora Finance"
+    },
+    {
+      "id": "section-diaspora-sovereign-bonds",
+      "label": "Diaspora Sovereign Bonds: Mechanics, Issuance History, and Market Performance"
+    },
+    {
+      "id": "section-diaspora-equity-venture",
+      "label": "Diaspora Equity, Angel Syndicates, and Home-Country Venture Funds"
+    },
+    {
+      "id": "section-digital-platforms-currency-risk",
+      "label": "Cross-Border Digital Investment Platforms and Currency-Risk Mitigation"
+    },
+    {
+      "id": "section-patriotic-discount-data",
+      "label": "The Patriotic Discount: Empirical Evidence and Borrowing-Cost Implications"
+    },
+    {
+      "id": "section-clean-convergence",
+      "label": "Diaspora Capital and Clean Economic Convergence"
+    }
+  ],
+  "number": "2026-845",
+  "themeColor": "#3B2F63",
+  "published": "2026-12-27",
+  "updated": "2026-12-27",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "charts": [
+    {
+      "id": "chart-1",
+      "title": "Remittance Flows by Region"
+    },
+    {
+      "id": "chart-2",
+      "title": "Diaspora Impact on GDP Growth"
+    }
+  ]
+}
