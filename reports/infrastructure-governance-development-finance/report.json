@@ -1,0 +1,98 @@
+{
+  "title": "Infrastructure Governance and Development Finance",
+  "subtitle": "Bridging the Global Infrastructure Gap",
+  "dek": "Assessing the role of institutions in mobilizing capital for sustainable infrastructure across emerging economies.",
+  "abstract": [
+    "This report examines the critical nexus between institutional quality and infrastructure investment flows in the Global South. It analyzes how governance reforms and policy frameworks influence the efficiency and scale of development finance. Using cross-country panel data, we quantify the impact of regulatory quality on project delivery timelines and fiscal sustainability.",
+    "Findings reveal that strengthening institutions unlocks significant private capital, reducing reliance on concessional financing and accelerating infrastructure-led growth in developing regions."
+  ],
+  "highlights": [
+    {
+      "kicker": "GDP impact",
+      "value": "2.3",
+      "unit": "pp",
+      "label": "Institutional quality effect on infrastructure investment efficiency"
+    },
+    {
+      "kicker": "Finance gap",
+      "value": "$1.1",
+      "unit": "trn",
+      "label": "Annual infrastructure investment gap in emerging economies"
+    },
+    {
+      "kicker": "Private capital",
+      "value": "68",
+      "unit": "%",
+      "label": "Share of infrastructure finance from private sources with governance improvements"
+    },
+    {
+      "kicker": "Time savings",
+      "value": "35",
+      "unit": "%",
+      "label": "Reduction in project approval time from governance reforms"
+    }
+  ],
+  "jel": [
+    "H54",
+    "O43",
+    "O11"
+  ],
+  "method": "Difference-in-differences estimation using World Bank governance indicators and project-level infrastructure data.",
+  "readingTime": 14,
+  "topics": [
+    "Development Finance & Capital",
+    "Institutions, Governance & Policy",
+    "Global Development & Emerging Markets"
+  ],
+  "keywords": [
+    "infrastructure",
+    "governance",
+    "development finance",
+    "Global South",
+    "institutions",
+    "capital mobilization",
+    "regulatory quality"
+  ],
+  "sections": [
+    {
+      "id": "executive-summary",
+      "label": "Executive Summary"
+    },
+    {
+      "id": "public-investment-management-and-project-appraisal",
+      "label": "Public-Investment Management and Project Appraisal"
+    },
+    {
+      "id": "competitive-ppp-procurement-and-contract-design",
+      "label": "Competitive PPP Procurement and Contract Design"
+    },
+    {
+      "id": "lifecycle-maintenance-budgeting-and-asset-stewardship",
+      "label": "Lifecycle Maintenance Budgeting and Asset Stewardship"
+    },
+    {
+      "id": "anti-corruption-oversight-and-sovereign-guarantee-governance",
+      "label": "Anti-Corruption Oversight and Sovereign Guarantee Governance"
+    },
+    {
+      "id": "synthesis-and-policy-implications",
+      "label": "Synthesis and Policy Implications"
+    }
+  ],
+  "number": "2026-825",
+  "themeColor": "#2D6A4F",
+  "published": "2026-12-27",
+  "updated": "2026-12-27",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "charts": [
+    {
+      "id": "chart-1",
+      "title": "Institutional Quality and Investment Efficiency"
+    },
+    {
+      "id": "chart-2",
+      "title": "Finance Gap Over Time"
+    }
+  ]
+}

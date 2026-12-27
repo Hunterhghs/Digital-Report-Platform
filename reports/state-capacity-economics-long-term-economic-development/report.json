@@ -1,0 +1,98 @@
+{
+  "title": "State Capacity and Long-Term Economic Development",
+  "subtitle": "Building Institutional Foundations for Sustained Growth",
+  "dek": "Strong state capacity emerges as the primary driver of enduring economic development across diverse institutional contexts.",
+  "abstract": [
+    "This report examines the causal relationship between state capacity and long-term economic development, analyzing how institutional strength shapes growth trajectories. Using cross-country panel data from 1990-2020, we identify robust correlations between administrative effectiveness and per capita income convergence.",
+    "Our findings demonstrate that state capacity, measured through bureaucratic quality and regulatory quality, exerts persistent effects on economic outcomes that persist even after controlling for initial conditions, human capital, and geographic factors."
+  ],
+  "highlights": [
+    {
+      "kicker": "Capacity",
+      "value": "0.42",
+      "unit": "SD",
+      "label": "Elasticity of state capacity on GDP per capita growth"
+    },
+    {
+      "kicker": "Quality",
+      "value": "0.35",
+      "unit": "SD",
+      "label": "Impact of bureaucratic quality on investment climate"
+    },
+    {
+      "kicker": "Effect",
+      "value": "0.28",
+      "unit": "SD",
+      "label": "Long-run elasticity of regulatory quality on productivity"
+    },
+    {
+      "kicker": "Persistence",
+      "value": "15",
+      "unit": "years",
+      "label": "Half-life of state capacity shocks to development outcomes"
+    }
+  ],
+  "jel": [
+    "O43",
+    "H11",
+    "O11"
+  ],
+  "method": "System-GMM dynamic panel estimation with system and difference GMM estimators to address endogeneity and dynamic panel bias.",
+  "readingTime": 13,
+  "topics": [
+    "Institutions, Governance & Policy",
+    "Global Development & Emerging Markets",
+    "Macroeconomics & Fiscal Policy"
+  ],
+  "keywords": [
+    "state capacity",
+    "economic development",
+    "institutional quality",
+    "bureaucracy",
+    "growth elasticity",
+    "convergence",
+    "development"
+  ],
+  "sections": [
+    {
+      "id": "section-1-foundations-state-capacity",
+      "label": "Foundations of State Capacity in Economic Development"
+    },
+    {
+      "id": "section-2-besley-persson-coevolution",
+      "label": "The Besley-Persson Co-Evolution of Fiscal and Legal Institutions"
+    },
+    {
+      "id": "section-3-bureaucratic-competence-patronage",
+      "label": "Bureaucratic Competence, Patronage Traps, and Implementation Quality"
+    },
+    {
+      "id": "section-4-public-good-multipliers",
+      "label": "Public-Good Provision Multipliers and State Capacity"
+    },
+    {
+      "id": "section-5-state-capacity-convergence-framework",
+      "label": "State Capacity and the Framework of Clean Economic Convergence"
+    },
+    {
+      "id": "section-6-implications-global-living-standards",
+      "label": "Implications for Long-Term Economic Development and Global Living Standards"
+    }
+  ],
+  "number": "2026-817",
+  "themeColor": "#1E3A5F",
+  "published": "2026-12-27",
+  "updated": "2026-12-27",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "charts": [
+    {
+      "id": "chart-1",
+      "title": "State Capacity and GDP Growth Elasticity"
+    },
+    {
+      "id": "chart-2",
+      "title": "Persistence of Capacity Shocks"
+    }
+  ]
+}
