@@ -1,0 +1,101 @@
+{
+  "title": "Renewable Electrification Economics",
+  "subtitle": "",
+  "dek": "",
+  "abstract": [
+    "The economics of renewable electrification are driven by the declining cost of generation technologies, particularly solar and wind, which are now competitive with fossil fuels in most markets.",
+    "The complementarity of solar, wind, and hydro resources is critical for balancing supply and reducing the need for costly storage solutions.",
+    "Integration of storage and flexible loads is the primary mechanism for managing the variability of variable renewable energy (VRE) and lowering system-level costs.",
+    "System-level integration costs, including grid upgrades and market redesign, represent a significant but declining share of the total LCOE as penetration increases.",
+    "Market design reforms, including capacity remuneration and ancillary service markets, are necessary to ensure resource adequacy as traditional baseload retires."
+  ],
+  "highlights": [
+    {
+      "kicker": "LCOE Parity",
+      "value": "$25",
+      "unit": "USD/MWh",
+      "label": "New solar PV and onshore wind cost advantage vs. gas"
+    },
+    {
+      "kicker": "Storage Cost",
+      "value": "$120",
+      "unit": "USD/kWh",
+      "label": "Current lithium-ion battery pack cost trajectory"
+    },
+    {
+      "kicker": "VRE Share",
+      "value": "80",
+      "unit": "%",
+      "label": "System-wide renewable penetration target for deep decarbonization"
+    },
+    {
+      "kicker": "Integration Cost",
+      "value": "5",
+      "unit": "%",
+      "label": "Additional system cost as share of LCOE at 80% VRE"
+    }
+  ],
+  "jel": [
+    {
+      "code": "Q4",
+      "label": "Macroeconomics: Aggregates and Fluctuations"
+    },
+    {
+      "code": "L1",
+      "label": "Industrial Organization: Market Structure"
+    },
+    {
+      "code": "O3",
+      "label": "Industrial Organization: Non-market Strategy"
+    }
+  ],
+  "method": "System cost modeling using production cost simulation and learning curve analysis for technology cost trajectories.",
+  "readingTime": 13,
+  "topics": [
+    "Variable Renewable Energy",
+    "System Integration",
+    "Storage Technologies",
+    "Market Design"
+  ],
+  "keywords": [
+    "renewables",
+    "LCOE",
+    "integration",
+    "storage",
+    "market design",
+    "capacity remuneration"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "solar-wind-hydro-complementarity",
+      "label": "Solar, Wind, and Hydro Complementarity"
+    },
+    {
+      "id": "storage-flexible-loads",
+      "label": "Storage and Flexible Loads"
+    },
+    {
+      "id": "system-integration-costs",
+      "label": "System Integration Costs"
+    },
+    {
+      "id": "market-design-capacity-remuneration",
+      "label": "Market Design and Capacity Remuneration"
+    },
+    {
+      "id": "renewable-electrification-2050",
+      "label": "Renewable Electrification to 2050"
+    }
+  ],
+  "number": "2026-788",
+  "themeColor": "#0F4C5C",
+  "published": "2026-12-27",
+  "updated": "2026-12-27",
+  "author": "Hunter Hughes, Founder, H Heuristics",
+  "institution": "H Heuristics",
+  "charts": true
+}

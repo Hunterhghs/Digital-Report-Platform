@@ -1,0 +1,101 @@
+{
+  "title": "Household Electrification Economics",
+  "subtitle": "",
+  "dek": "",
+  "abstract": [
+    "Household electrification reduces reliance on fossil fuel-based cooking and heating, improving indoor air quality and health outcomes.",
+    "Electric cooking appliances offer efficiency gains over traditional gas or resistive methods, especially when paired with smart controls.",
+    "Diffusion rates of efficient appliances vary significantly by income level and existing infrastructure, creating equity challenges.",
+    "Fuel cost savings from electrification can offset initial capital expenditures over a 10-15 year appliance lifecycle.",
+    "Dynamic tariff structures are critical for managing peak demand and enabling cost-effective load shifting across households."
+  ],
+  "highlights": [
+    {
+      "kicker": "Efficiency Gain",
+      "value": "45",
+      "unit": "%",
+      "label": "Electric vs. gas cooking efficiency improvement"
+    },
+    {
+      "kicker": "Annual Savings",
+      "value": "$1,200",
+      "unit": "USD",
+      "label": "Average household fuel cost reduction"
+    },
+    {
+      "kicker": "Adoption Gap",
+      "value": "35",
+      "unit": "pp",
+      "label": "Urban-rural appliance penetration difference"
+    },
+    {
+      "kicker": "Peak Load Shift",
+      "value": "20",
+      "unit": "%",
+      "label": "Achievable demand response through smart tariffs"
+    }
+  ],
+  "jel": [
+    {
+      "code": "Q2",
+      "label": "Microeconomics: Firm Behavior and Organization"
+    },
+    {
+      "code": "Q4",
+      "label": "Macroeconomics: Aggregates and Fluctuations"
+    },
+    {
+      "code": "D1",
+      "label": "Microeconomics: Household Behavior"
+    }
+  ],
+  "method": "Comprehensive systems dynamics modeling integrating appliance stock turnover, tariff design, and behavioral adoption curves.",
+  "readingTime": 13,
+  "topics": [
+    "Residential Energy Demand",
+    "Appliance Efficiency",
+    "Tariff Design",
+    "Household Budget Impacts"
+  ],
+  "keywords": [
+    "electrification",
+    "household budget",
+    "appliance adoption",
+    "fuel switching",
+    "demand response",
+    "tariff design"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "ecooking-thermal-appliances",
+      "label": "Electric Cooking Thermal Appliances"
+    },
+    {
+      "id": "appliance-diffusion-efficiency",
+      "label": "Appliance Diffusion and Efficiency"
+    },
+    {
+      "id": "household-budget-fuel-savings",
+      "label": "Household Budget and Fuel Savings"
+    },
+    {
+      "id": "tariff-design-appliance-finance",
+      "label": "Tariff Design and Appliance Finance"
+    },
+    {
+      "id": "household-electrification-2050",
+      "label": "Household Electrification to 2050"
+    }
+  ],
+  "number": "2026-786",
+  "themeColor": "#2D6A4F",
+  "published": "2026-12-27",
+  "updated": "2026-12-27",
+  "author": "Hunter Hughes, Founder, H Heuristics",
+  "institution": "H Heuristics",
+  "charts": true
+}
