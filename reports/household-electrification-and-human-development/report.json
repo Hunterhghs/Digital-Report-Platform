@@ -1,0 +1,100 @@
+{
+  "title": "Household Electrification and Human Development",
+  "subtitle": "How electricity access shapes education, health, gender equity, and economic outcomes in low-income households",
+  "dek": "This report links household electrification to measurable gains in human development across multiple dimensions.",
+  "abstract": [
+    "Household electrification is widely associated with improved living standards, but the causal pathways to human development outcomes require careful measurement. This report examines how electricity access influences education, health, labor, and gender dynamics.",
+    "Using panel data and quasi-experimental evidence, we estimate the returns to electrification for women's time use, children's study hours, and small enterprise productivity. The analysis highlights distributional effects and complementary investments needed to maximize welfare gains."
+  ],
+  "highlights": [
+    {
+      "kicker": "Households without electricity access",
+      "value": "760",
+      "unit": "million",
+      "label": "globally, primarily in Sub-Saharan Africa and South Asia"
+    },
+    {
+      "kicker": "Increase in children's study hours",
+      "value": "1.4",
+      "unit": "hours/day",
+      "label": "associated with reliable lighting"
+    },
+    {
+      "kicker": "Women's time saved on energy tasks",
+      "value": "2.1",
+      "unit": "hours/day",
+      "label": "with electric appliances and lighting"
+    },
+    {
+      "kicker": "Household income gain from electrification",
+      "value": "12",
+      "unit": "%",
+      "label": "average across study regions"
+    }
+  ],
+  "jel": [
+    "I15",
+    "O13",
+    "J16"
+  ],
+  "method": "Difference-in-differences estimation using household panel surveys and satellite night-light electrification data.",
+  "readingTime": 11,
+  "topics": [
+    "Clean Energy & Electrification",
+    "Human Capital & Public Health",
+    "Global Development & Emerging Markets"
+  ],
+  "keywords": [
+    "household electrification",
+    "human development",
+    "gender equity",
+    "energy access",
+    "welfare gains"
+  ],
+  "sections": [
+    {
+      "id": "executive-summary",
+      "label": "Executive Summary"
+    },
+    {
+      "id": "measurement-framework",
+      "label": "Measurement Framework and the Multi-Tier Approach"
+    },
+    {
+      "id": "education-health",
+      "label": "Education, Health, and the Appliance Ladder"
+    },
+    {
+      "id": "labor-gender-income",
+      "label": "Labor Markets, Gender, and Income Effects"
+    },
+    {
+      "id": "cooling-sleep-appliances",
+      "label": "Cooling, Sleep Quality, and Appliance Adoption"
+    },
+    {
+      "id": "policy-implications",
+      "label": "Policy Implications and Reliability Targets"
+    },
+    {
+      "id": "conclusion",
+      "label": "Conclusion"
+    }
+  ],
+  "number": "2026-1097",
+  "themeColor": "#1D3557",
+  "published": "2026-12-27",
+  "updated": "2026-12-27",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "charts": [
+    {
+      "id": "chart-1",
+      "title": "Electrification and Human Development Index"
+    },
+    {
+      "id": "chart-2",
+      "title": "Time Use Gains by Activity"
+    }
+  ]
+}

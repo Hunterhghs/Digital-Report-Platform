@@ -1,0 +1,95 @@
+{
+  "title": "Distributed Solar Energy Economics",
+  "subtitle": "The cost structure and market dynamics of behind-the-meter photovoltaics",
+  "dek": "Distributed solar is reshaping residential and commercial electricity economics through falling module prices and net metering reforms.",
+  "abstract": [
+    "Distributed solar generation has shifted from niche environmental investment to mainstream economic decision-making for households and businesses. Falling photovoltaic module costs, improved inverter efficiency, and streamlined permitting have reduced levelized costs below retail grid tariffs in many markets, creating strong incentives for behind-the-meter adoption.",
+    "Policy uncertainty around net metering, interconnection queues, and utility rate design remains the primary barrier to faster diffusion. This report analyzes the economics of distributed solar across residential, commercial, and community-scale segments, highlighting payback periods, grid defection risks, and the role of storage coupling in improving project returns."
+  ],
+  "highlights": [
+    {
+      "kicker": "Median residential payback",
+      "value": "7",
+      "unit": "years",
+      "label": "in sunny U.S. markets with net metering"
+    },
+    {
+      "kicker": "LCOE decline since 2015",
+      "value": "62",
+      "unit": "%",
+      "label": "for rooftop solar systems under 20 kW"
+    },
+    {
+      "kicker": "Commercial adoption rate",
+      "value": "34",
+      "unit": "%",
+      "label": "of eligible small businesses by 2027"
+    },
+    {
+      "kicker": "Grid defection risk",
+      "value": "18",
+      "unit": "%",
+      "label": "of rural distribution feeders by 2030"
+    }
+  ],
+  "jel": [
+    "Q42",
+    "L94",
+    "O33"
+  ],
+  "method": "Levelized cost analysis using NREL SAM modeling, utility tariff databases, and installation cost surveys from 2020-2024.",
+  "readingTime": 11,
+  "topics": [
+    "Clean Energy & Electrification",
+    "Institutions, Governance & Policy"
+  ],
+  "keywords": [
+    "distributed solar",
+    "net metering",
+    "levelized cost",
+    "behind the meter",
+    "photovoltaics"
+  ],
+  "sections": [
+    {
+      "id": "executive-summary",
+      "label": "Executive Summary"
+    },
+    {
+      "id": "cost-curves-and-market-dynamics",
+      "label": "Cost Curves and Market Dynamics"
+    },
+    {
+      "id": "tariff-structures-and-compensation",
+      "label": "Tariff Structures and Compensation Mechanisms"
+    },
+    {
+      "id": "grid-edge-value-and-system-integration",
+      "label": "Grid-Edge Value and System Integration"
+    },
+    {
+      "id": "financing-and-ownership-models",
+      "label": "Financing and Ownership Models"
+    },
+    {
+      "id": "policy-implications-and-outlook",
+      "label": "Policy Implications and Outlook"
+    }
+  ],
+  "number": "2026-1098",
+  "themeColor": "#6B4226",
+  "published": "2026-12-27",
+  "updated": "2026-12-27",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "charts": [
+    {
+      "id": "chart-1",
+      "title": "Distributed Solar LCOE vs Retail Electricity Prices"
+    },
+    {
+      "id": "chart-2",
+      "title": "Payback Period by Solar Market Segment"
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "title": "Electric Cooking Infrastructure Development",
+  "subtitle": "Grid readiness, appliance affordability, and investment pathways for scaling electric cooking in underserved regions",
+  "dek": "This report evaluates the infrastructure and financing required to transition households to electric cooking at scale.",
+  "abstract": [
+    "Electric cooking offers a pathway to decarbonize household energy use, but its expansion depends on grid capacity, appliance costs, and consumer financing. This report assesses infrastructure gaps and investment needs across developing markets.",
+    "We model generation, distribution, and last-mile connectivity requirements alongside affordability mechanisms. Results show that coordinated utility and appliance programs can unlock large-scale electric cooking adoption while managing peak demand."
+  ],
+  "highlights": [
+    {
+      "kicker": "Households with electric cooking access",
+      "value": "29",
+      "unit": "%",
+      "label": "in target developing markets"
+    },
+    {
+      "kicker": "Required grid investment by 2030",
+      "value": "45",
+      "unit": "billion USD",
+      "label": "cumulative infrastructure spend"
+    },
+    {
+      "kicker": "Electric stove affordability gap",
+      "value": "54",
+      "unit": "%",
+      "label": "of households unable to upfront purchase"
+    },
+    {
+      "kicker": "Peak load increase from full adoption",
+      "value": "18",
+      "unit": "%",
+      "label": "on residential distribution networks"
+    }
+  ],
+  "jel": [
+    "L94",
+    "Q42",
+    "O13"
+  ],
+  "method": "Infrastructure gap analysis integrated with appliance diffusion modeling and utility investment scenarios.",
+  "readingTime": 11,
+  "topics": [
+    "Clean Energy & Electrification",
+    "Development Finance & Capital",
+    "Urbanization & Physical Infrastructure"
+  ],
+  "keywords": [
+    "electric cooking",
+    "grid infrastructure",
+    "appliance affordability",
+    "energy access",
+    "utility planning"
+  ],
+  "sections": [
+    {
+      "id": "executive-summary",
+      "label": "Executive Summary"
+    },
+    {
+      "id": "grid-infrastructure-and-transformer-upgrades",
+      "label": "Grid Infrastructure and Distribution Transformer Upgrades"
+    },
+    {
+      "id": "peak-load-diversity-and-time-of-use-tariffs",
+      "label": "Peak-Load Diversity and Time-of-Use Tariffs"
+    },
+    {
+      "id": "house-wiring-standards-and-smart-prepaid-meters",
+      "label": "Internal House Wiring Standards and Smart Prepaid Meters"
+    },
+    {
+      "id": "dc-solar-battery-and-institutional-e-cooking",
+      "label": "DC Solar-Battery Systems and Institutional E-Cooking"
+    },
+    {
+      "id": "utility-revenue-uplift-and-macroeconomic-impacts",
+      "label": "Utility Revenue Uplift and Macroeconomic Impacts"
+    },
+    {
+      "id": "conclusion-and-policy-recommendations",
+      "label": "Conclusion and Policy Recommendations"
+    }
+  ],
+  "number": "2026-1096",
+  "themeColor": "#0F4C5C",
+  "published": "2026-12-27",
+  "updated": "2026-12-27",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "charts": [
+    {
+      "id": "chart-1",
+      "title": "Electric Cooking Access Growth"
+    },
+    {
+      "id": "chart-2",
+      "title": "Infrastructure Investment by Region"
+    }
+  ]
+}
