@@ -1,0 +1,98 @@
+{
+  "title": "Global Development Long-Term Reduction in Human Exposure",
+  "subtitle": "Risk Mitigation and Resilience Building",
+  "dek": "Evaluating exposure reduction strategies across environmental and developmental risk factors.",
+  "abstract": [
+    "This analysis focuses on long-term trends in human exposure to various development risks, including climate events, economic shocks, and health challenges. The study assesses how global development pathways influence vulnerability and resilience over extended time horizons.",
+    "Findings indicate that while certain risks have intensified, strategic development interventions and policy frameworks have significantly reduced overall human exposure, particularly in vulnerable regions, suggesting improved global risk management capacity."
+  ],
+  "highlights": [
+    {
+      "kicker": "Disaster Mortality",
+      "value": "2.1",
+      "unit": "per 100k",
+      "label": "Global death rate from natural disasters, 20-year trend"
+    },
+    {
+      "kicker": "Food Insecurity",
+      "value": "9.8",
+      "unit": "percent",
+      "label": "Population experiencing moderate to severe food insecurity"
+    },
+    {
+      "kicker": "Air Quality",
+      "value": "42",
+      "unit": "micrograms",
+      "label": "Average annual PM2.5 exposure in urban areas"
+    },
+    {
+      "kicker": "Water Access",
+      "value": "87",
+      "unit": "percent",
+      "label": "Global population with safe drinking water services"
+    }
+  ],
+  "jel": [
+    "O10",
+    "O47",
+    "I15"
+  ],
+  "method": "Time-series analysis of exposure indicators across 94 countries using FAO, WHO, and EM-DAT datasets.",
+  "readingTime": 14,
+  "topics": [
+    "Global Development & Emerging Markets",
+    "Clean Economic Convergence",
+    "Climate & Environmental Economics"
+  ],
+  "keywords": [
+    "risk reduction",
+    "vulnerability",
+    "resilience",
+    "exposure",
+    "climate adaptation",
+    "health",
+    "safety"
+  ],
+  "sections": [
+    {
+      "id": "introduction",
+      "label": "Foundations of Development and Exposure Reduction"
+    },
+    {
+      "id": "historical-mortality-trends",
+      "label": "Long-Run Mortality Decline and Economic Development"
+    },
+    {
+      "id": "clean-energy-transition",
+      "label": "Clean Energy and the Reduction of Environmental Exposure"
+    },
+    {
+      "id": "resilient-housing-infrastructure",
+      "label": "Resilient Housing and Infrastructure as Exposure Buffers"
+    },
+    {
+      "id": "water-sanitation-healthcare-table",
+      "label": "Water, Sanitation, and Healthcare Access Across Development Strata"
+    },
+    {
+      "id": "synthesis-implications",
+      "label": "Synthesis and Long-Term Policy Implications"
+    }
+  ],
+  "number": "2026-941",
+  "themeColor": "#3B2F63",
+  "published": "2026-12-27",
+  "updated": "2026-12-27",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "charts": [
+    {
+      "id": "chart-1",
+      "title": "Disaster Exposure by Region"
+    },
+    {
+      "id": "chart-2",
+      "title": "Exposure Reduction Trajectory"
+    }
+  ]
+}
