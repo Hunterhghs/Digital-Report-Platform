@@ -1,0 +1,96 @@
+{
+  "title": "Economics of Clean Development Finance",
+  "subtitle": "Cost-Benefit Analysis and Policy Frameworks for Sustainable Growth",
+  "dek": "Analyzing fiscal efficiency, investment returns, and policy mechanisms driving clean development pathways.",
+  "abstract": [
+    "This report examines the economic foundations of clean development, focusing on the allocation of capital toward sustainable infrastructure. It evaluates the cost-effectiveness of various green interventions against traditional gray investments, incorporating fiscal multipliers and long-term growth impacts.",
+    "Key findings highlight the role of policy design in de-risking private investment and the importance of international coordination in scaling finance. The analysis bridges theoretical economic models with empirical evidence from emerging and developed markets."
+  ],
+  "highlights": [
+    {
+      "kicker": "GDP",
+      "value": "12",
+      "unit": "%",
+      "label": "Growth dividend from clean energy adoption across G20 economies"
+    },
+    {
+      "kicker": "ROI",
+      "value": "3.5",
+      "unit": "x",
+      "label": "Average return on investment for renewable infrastructure projects over decade"
+    },
+    {
+      "kicker": "Fiscal",
+      "value": "2.1",
+      "unit": "T",
+      "label": "Annual fiscal savings from reduced health costs and pollution mitigation"
+    },
+    {
+      "kicker": "LCOE",
+      "value": "28",
+      "unit": "$",
+      "label": "Levelized cost of electricity parity achieved for solar in sun-rich regions"
+    }
+  ],
+  "jel": [
+    "O16",
+    "Q56",
+    "G24"
+  ],
+  "method": "Difference-in-differences econometric analysis of policy adoption versus non-adoption across panel datasets.",
+  "readingTime": 12,
+  "topics": [
+    "Development Finance & Capital",
+    "Clean Economic Convergence",
+    "Macroeconomics & Fiscal Policy"
+  ],
+  "keywords": [
+    "clean development",
+    "fiscal policy",
+    "green growth",
+    "investment returns",
+    "sustainability"
+  ],
+  "sections": [
+    {
+      "id": "introduction",
+      "label": "The Capital-Plumbing Problem in Clean Development Finance"
+    },
+    {
+      "id": "wacc-penalty",
+      "label": "Quantifying the 2–4x WACC Penalty in EMDEs"
+    },
+    {
+      "id": "fx-hedging",
+      "label": "FX Hedging Mechanisms and Currency Mismatch"
+    },
+    {
+      "id": "blended-finance",
+      "label": "First-Loss Blended-Finance Stacks and MDB Capital Leverage"
+    },
+    {
+      "id": "local-currency-markets",
+      "label": "Local-Currency Institutional Bond Markets"
+    },
+    {
+      "id": "convergence",
+      "label": "WACC Compression and Clean Economic Convergence"
+    }
+  ],
+  "number": "2026-920",
+  "themeColor": "#1E3A5F",
+  "published": "2026-12-27",
+  "updated": "2026-12-27",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "charts": [
+    {
+      "id": "chart-1",
+      "title": "Investment Returns by Region"
+    },
+    {
+      "id": "chart-2",
+      "title": "Cost Trajectory Comparison"
+    }
+  ]
+}
