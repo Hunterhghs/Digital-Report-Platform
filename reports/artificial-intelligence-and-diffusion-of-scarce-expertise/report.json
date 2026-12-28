@@ -1,0 +1,100 @@
+{
+  "title": "Artificial Intelligence and the Diffusion of Scarce Expertise",
+  "subtitle": "How AI redistributes specialized knowledge across firms and regions",
+  "dek": "This report examines how artificial intelligence technologies enable the diffusion of scarce expertise across organizations and geographic boundaries.",
+  "abstract": [
+    "Artificial intelligence is transforming how specialized knowledge is accessed and utilized within organizations. By automating routine analytical tasks and providing decision support, AI systems can effectively distribute expertise that was previously concentrated among a small number of highly skilled professionals. This diffusion has significant implications for productivity, wage inequality, and organizational structure.",
+    "The study analyzes firm-level adoption patterns across multiple sectors to understand how AI-mediated expertise diffusion affects operational efficiency and skill requirements. Findings suggest that while AI can democratize access to specialized knowledge, it also creates new dependencies on technical infrastructure and data quality. Policy implications include the need for updated workforce training programs and regulatory frameworks that address algorithmic transparency."
+  ],
+  "highlights": [
+    {
+      "kicker": "Adoption Rate",
+      "value": "38",
+      "unit": "%",
+      "label": "Firms using AI for expertise tasks"
+    },
+    {
+      "kicker": "Productivity Gain",
+      "value": "15",
+      "unit": "%",
+      "label": "Increase in output per worker"
+    },
+    {
+      "kicker": "Skill Shift",
+      "value": "22",
+      "unit": "%",
+      "label": "Reduction in demand for rare specialists"
+    },
+    {
+      "kicker": "Implementation Cost",
+      "value": "45",
+      "unit": "%",
+      "label": "Decrease since 2020"
+    }
+  ],
+  "jel": [
+    "O33",
+    "I15",
+    "O19"
+  ],
+  "method": "The study employs a difference-in-differences methodology using firm-level panel data to isolate the causal impact of AI adoption on expertise diffusion.",
+  "readingTime": 12,
+  "topics": [
+    "Institutions, Governance & Policy",
+    "Technology & AI Economics",
+    "Human Capital & Public Health"
+  ],
+  "keywords": [
+    "artificial intelligence",
+    "expertise diffusion",
+    "productivity",
+    "labor market",
+    "firm adoption"
+  ],
+  "sections": [
+    {
+      "id": "executive-summary",
+      "label": "Executive Summary"
+    },
+    {
+      "id": "economic-framework",
+      "label": "The Economics of Scarce Expertise and AI Diffusion"
+    },
+    {
+      "id": "domain-analysis",
+      "label": "Sectoral Applications: Relaxing Bottlenecks in Five Domains"
+    },
+    {
+      "id": "technical-architecture",
+      "label": "Technical Architectures for Frugal and Offline-First Diffusion"
+    },
+    {
+      "id": "evidence-table",
+      "label": "Empirical Evidence and Implementation Considerations"
+    },
+    {
+      "id": "policy-implications",
+      "label": "Policy Implications and Governance Recommendations"
+    },
+    {
+      "id": "conclusion",
+      "label": "Concluding Synthesis"
+    }
+  ],
+  "number": "2026-968",
+  "themeColor": "#0F4C5C",
+  "published": "2026-12-27",
+  "updated": "2026-12-27",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "charts": [
+    {
+      "id": "chart-1",
+      "title": "AI Adoption and Expertise Diffusion Trends"
+    },
+    {
+      "id": "chart-2",
+      "title": "Sectoral Distribution of AI Expertise Tools"
+    }
+  ]
+}

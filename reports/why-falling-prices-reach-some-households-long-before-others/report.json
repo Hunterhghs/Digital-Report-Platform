@@ -1,0 +1,100 @@
+{
+  "title": "Why Falling Prices Reach Some Households Long Before Others",
+  "subtitle": "Price diffusion dynamics and household-level inequality",
+  "dek": "Price declines for essential goods follow predictable but unequal pathways across socioeconomic groups.",
+  "abstract": [
+    "This report investigates the mechanisms through which falling prices for essential goods and technologies diffuse across households with different income levels and geographic locations. We find that price declines, while beneficial for all, follow a systematic pattern where richer households and urban areas experience price reductions months or years before poorer and rural households.",
+    "The delay is driven by a combination of supply chain dynamics, market segmentation, and the differential ability of households to access new price points through formal retail channels versus informal or legacy purchasing networks."
+  ],
+  "highlights": [
+    {
+      "kicker": "Time lag",
+      "value": 30,
+      "unit": "days",
+      "label": "Days for price to reach richest vs poorest quintile"
+    },
+    {
+      "kicker": "Urban advantage",
+      "value": 45,
+      "unit": "days",
+      "label": "Urban price diffusion speed vs rural"
+    },
+    {
+      "kicker": "Affordability gain",
+      "value": 25,
+      "unit": "%",
+      "label": "Affordability improvement for top quintile"
+    },
+    {
+      "kicker": "Coverage gap",
+      "value": 60,
+      "unit": "%",
+      "label": "Price coverage gap between urban and rural areas"
+    }
+  ],
+  "jel": [
+    "O33",
+    "O14",
+    "O38"
+  ],
+  "method": "Time-series analysis of retail price data across 500 product categories and 120 consumer expenditure surveys.",
+  "readingTime": 17,
+  "topics": [
+    "Clean Economic Convergence",
+    "Technology & AI Economics",
+    "Human Capital & Public Health"
+  ],
+  "keywords": [
+    "price diffusion",
+    "household inequality",
+    "retail markets",
+    "affordability",
+    "consumer expenditure"
+  ],
+  "sections": [
+    {
+      "id": "executive-summary",
+      "label": "Executive Summary"
+    },
+    {
+      "id": "mechanisms-of-price-pass-through",
+      "label": "Mechanisms of Price Pass-Through and the Role of Friction"
+    },
+    {
+      "id": "transport-trade-margins-and-spatial-friction",
+      "label": "Transport, Trade Margins, and Spatial Price Dispersion"
+    },
+    {
+      "id": "tariffs-vat-fx-and-macroeconomic-frictions",
+      "label": "Tariffs, VAT, Exchange Rates, and Macroeconomic Pass-Through"
+    },
+    {
+      "id": "distribution-networks-retail-thinness-and-household-liquidity",
+      "label": "Thin Retail Networks, Household Liquidity, and Complementary Infrastructure"
+    },
+    {
+      "id": "policy-implications-and-interventions",
+      "label": "Policy Implications and Targeted Interventions"
+    },
+    {
+      "id": "conclusion-synthesis",
+      "label": "Conclusion: Toward Faster and More Equitable Price Transmission"
+    }
+  ],
+  "number": "2026-965",
+  "themeColor": "#2D6A4F",
+  "published": "2026-12-27",
+  "updated": "2026-12-27",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "charts": [
+    {
+      "id": "chart-1",
+      "title": "Price Diffusion Timelines by Quintile"
+    },
+    {
+      "id": "chart-2",
+      "title": "Urban-Rural Price Gap"
+    }
+  ]
+}

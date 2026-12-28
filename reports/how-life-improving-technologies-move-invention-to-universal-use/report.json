@@ -1,0 +1,96 @@
+{
+  "title": "How Life Improving Technologies Move From Invention to Universal Use",
+  "subtitle": "The diffusion dynamics of transformative innovations across income groups",
+  "dek": "Technologies spread unevenly, with high-income economies adopting faster than emerging markets.",
+  "abstract": [
+    "This report examines the pathways through which life-improving technologies transition from niche inventions to widespread societal adoption. Using a dataset of 40 major innovations over the past half-century, we trace the temporal patterns of diffusion across high-income and emerging market economies.",
+    "We find that while technological breakthroughs often promise broad benefits, the rate of adoption is strongly correlated with initial income levels, institutional capacity, and targeted policy interventions designed to bridge the access divide."
+  ],
+  "highlights": [
+    {
+      "kicker": "Time-to-90",
+      "value": 45,
+      "unit": "yrs",
+      "label": "Years for high-income economies to reach 90% adoption"
+    },
+    {
+      "kicker": "Adoption lag",
+      "value": 35,
+      "unit": "yrs",
+      "label": "Median delay for EMDEs vs high-income peers"
+    },
+    {
+      "kicker": "Policy impact",
+      "value": 25,
+      "unit": "%",
+      "label": "Adoption boost from targeted subsidy programs"
+    },
+    {
+      "kicker": "Global coverage",
+      "value": 58,
+      "unit": "%",
+      "label": "EMDE average adoption rate by 2025"
+    }
+  ],
+  "jel": [
+    "O33",
+    "O14",
+    "O38"
+  ],
+  "method": "Panel regression of technology adoption rates against income growth and policy variables using Comin & Mestieri dataset.",
+  "readingTime": 10,
+  "topics": [
+    "Clean Economic Convergence",
+    "Technology & AI Economics",
+    "Macroeconomics & Fiscal Policy"
+  ],
+  "keywords": [
+    "technology diffusion",
+    "adoption gaps",
+    "innovation spread",
+    "economic convergence",
+    "policy effectiveness"
+  ],
+  "sections": [
+    {
+      "id": "executive-summary",
+      "label": "Executive Summary"
+    },
+    {
+      "id": "theoretical-foundations",
+      "label": "The Economics of Technology Diffusion"
+    },
+    {
+      "id": "cost-deflation-and-wrights-law",
+      "label": "Hardware Cost Deflation and Wright's Law"
+    },
+    {
+      "id": "last-mile-infrastructure-and-absorptive-capacity",
+      "label": "Last-Mile Infrastructure and Absorptive Capacity"
+    },
+    {
+      "id": "policy-implications",
+      "label": "Policy Implications for Accelerating Diffusion"
+    },
+    {
+      "id": "conclusion-synthesis",
+      "label": "Conclusion: Diffusion and Humanity's Outlook"
+    }
+  ],
+  "number": "2026-963",
+  "themeColor": "#0F4C5C",
+  "published": "2026-12-27",
+  "updated": "2026-12-27",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "charts": [
+    {
+      "id": "chart-1",
+      "title": "Technology Adoption Curves by Income Group"
+    },
+    {
+      "id": "chart-2",
+      "title": "Policy Levers and Adoption Acceleration"
+    }
+  ]
+}
