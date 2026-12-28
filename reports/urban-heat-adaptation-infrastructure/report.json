@@ -1,0 +1,100 @@
+{
+  "title": "Urban Heat Adaptation Infrastructure",
+  "subtitle": "Building climate-resilient systems for hotter cities",
+  "dek": "Infrastructure must be redesigned to withstand chronic extreme heat.",
+  "abstract": [
+    "Extreme heat is emerging as a defining infrastructure risk, degrading roads, rails, power lines, and water systems while endangering urban populations. Adaptation requires retrofitting existing assets and embedding heat resilience into new construction standards.",
+    "This report assesses the vulnerability of critical urban infrastructure to heat stress, estimates adaptation costs, and prioritizes interventions by risk reduction per dollar spent. It offers a framework for integrating heat adaptation into capital planning and asset management."
+  ],
+  "highlights": [
+    {
+      "kicker": "Infrastructure lifespan reduction",
+      "value": "25",
+      "unit": "%",
+      "label": "Average reduction in asset life under chronic heat exposure"
+    },
+    {
+      "kicker": "Annual adaptation cost",
+      "value": "87",
+      "unit": "billion",
+      "label": "Estimated yearly cost to climate-proof urban infrastructure in high-risk cities"
+    },
+    {
+      "kicker": "Heat-related rail delays",
+      "value": "40",
+      "unit": "%",
+      "label": "Increase in speed restrictions during extreme heat events"
+    },
+    {
+      "kicker": "Cool pavement coverage",
+      "value": "15",
+      "unit": "%",
+      "label": "Share of urban road network treated with heat-reflective materials"
+    }
+  ],
+  "jel": [
+    "R11",
+    "Q54",
+    "O18"
+  ],
+  "method": "Asset-level climate risk modeling using downscaled temperature projections and engineering failure functions for transport, energy, and water infrastructure.",
+  "readingTime": 10,
+  "topics": [
+    "Climate & Environmental Economics",
+    "Systemic Risk & Resilience",
+    "Development Finance & Capital"
+  ],
+  "keywords": [
+    "urban heat",
+    "infrastructure resilience",
+    "climate adaptation",
+    "asset management",
+    "extreme heat"
+  ],
+  "sections": [
+    {
+      "id": "executive-summary",
+      "label": "Executive Summary"
+    },
+    {
+      "id": "thermal-mapping-and-heat-island-assessment",
+      "label": "Thermal Mapping and Heat-Island Assessment"
+    },
+    {
+      "id": "green-and-gray-infrastructure-interventions",
+      "label": "Green and Gray Infrastructure Interventions"
+    },
+    {
+      "id": "cooling-centers-district-cooling-and-institutional-governance",
+      "label": "Cooling Centers, District Cooling, and Institutional Governance"
+    },
+    {
+      "id": "economic-analysis-health-and-productivity-roi",
+      "label": "Economic Analysis: Health and Labor Productivity ROI"
+    },
+    {
+      "id": "implementation-framework-and-policy-recommendations",
+      "label": "Implementation Framework and Policy Recommendations"
+    },
+    {
+      "id": "conclusion-and-future-research-directions",
+      "label": "Conclusion and Future Research Directions"
+    }
+  ],
+  "number": "2026-1090",
+  "themeColor": "#8B1E2D",
+  "published": "2026-12-27",
+  "updated": "2026-12-27",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "charts": [
+    {
+      "id": "chart-1",
+      "title": "Projected Extreme Heat Days"
+    },
+    {
+      "id": "chart-2",
+      "title": "Adaptation Cost by Infrastructure Sector"
+    }
+  ]
+}

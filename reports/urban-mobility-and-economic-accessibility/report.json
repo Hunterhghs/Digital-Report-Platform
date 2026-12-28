@@ -1,0 +1,100 @@
+{
+  "title": "Urban Mobility and Economic Accessibility",
+  "subtitle": "How transit connectivity shapes labor market participation and wage growth",
+  "dek": "Improving public transit access expands economic opportunity by connecting underserved communities to jobs, education, and essential services.",
+  "abstract": [
+    "Urban mobility is a fundamental determinant of economic accessibility, influencing who can reach employment centers, educational institutions, and healthcare facilities. In many cities, inadequate transit infrastructure creates spatial mismatches between affordable housing and job clusters, disproportionately affecting low-income and minority populations. Strategic investments in public transportation can bridge these gaps, fostering inclusive economic growth and reducing transportation cost burdens."
+  ],
+  "highlights": [
+    {
+      "kicker": "Job Access Increase",
+      "value": "40",
+      "unit": "%",
+      "label": "Growth in reachable jobs within 45 minutes via improved transit"
+    },
+    {
+      "kicker": "Wage Impact",
+      "value": "12",
+      "unit": "%",
+      "label": "Average wage increase for workers with reliable transit access"
+    },
+    {
+      "kicker": "Transit Cost Share",
+      "value": "18",
+      "unit": "%",
+      "label": "Portion of low-income household budget spent on transportation"
+    },
+    {
+      "kicker": "Ridership Growth",
+      "value": "28",
+      "unit": "%",
+      "label": "Projected increase in public transit ridership by 2030"
+    }
+  ],
+  "jel": [
+    "R41",
+    "R48",
+    "J21",
+    "O18"
+  ],
+  "method": "Spatial econometric analysis using General Transit Feed Specification data, census tract employment statistics, and household travel surveys across fifteen metropolitan areas.",
+  "readingTime": 13,
+  "topics": [
+    "Urbanization & Physical Infrastructure",
+    "Demography & Population",
+    "Digital Economy & Infrastructure"
+  ],
+  "keywords": [
+    "transit access",
+    "economic mobility",
+    "urban planning",
+    "public transportation",
+    "spatial mismatch"
+  ],
+  "sections": [
+    {
+      "id": "executive-summary",
+      "label": "Executive Summary"
+    },
+    {
+      "id": "effective-labor-market-size",
+      "label": "Effective Labor Market Size and the Sixty-Minute Commute"
+    },
+    {
+      "id": "informal-paratransit-modernization",
+      "label": "Informal Paratransit Modernization and Electric Transition"
+    },
+    {
+      "id": "brt-corridors-and-case-studies",
+      "label": "BRT Corridors: Bogotá, Dar es Salaam, and Lessons for Economic Accessibility"
+    },
+    {
+      "id": "fare-integration-and-active-transport",
+      "label": "Fare Integration, Safe Walking, and Cycling Infrastructure"
+    },
+    {
+      "id": "land-use-transit-coordination",
+      "label": "Land-Use and Transit Coordination for Inclusive Growth"
+    },
+    {
+      "id": "conclusions-and-recommendations",
+      "label": "Conclusions and Policy Recommendations"
+    }
+  ],
+  "number": "2026-1092",
+  "themeColor": "#6B4226",
+  "published": "2026-12-27",
+  "updated": "2026-12-27",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "charts": [
+    {
+      "id": "chart-1",
+      "title": "Job Accessibility by Transit Quality"
+    },
+    {
+      "id": "chart-2",
+      "title": "Transportation Cost Burden by Income Quintile"
+    }
+  ]
+}

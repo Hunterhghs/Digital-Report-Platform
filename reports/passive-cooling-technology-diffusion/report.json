@@ -1,0 +1,96 @@
+{
+  "title": "Passive Cooling Technology Diffusion",
+  "subtitle": "Scaling low-energy cooling in heat-vulnerable cities",
+  "dek": "Passive cooling can cut indoor temperatures without straining electricity grids.",
+  "abstract": [
+    "Rising urban heat islands are driving a surge in air-conditioner adoption that threatens grid stability and undermines decarbonization goals. Passive cooling technologies—including cool roofs, reflective pavements, natural ventilation, and evaporative systems—offer a low-energy alternative for maintaining thermal comfort.",
+    "This report maps the diffusion curves of passive cooling across climate zones, estimates adoption barriers, and models the peak-load reduction achievable at scale. It concludes with policy levers to accelerate retrofitting in low-income housing and commercial stock."
+  ],
+  "highlights": [
+    {
+      "kicker": "Indoor temperature reduction",
+      "value": "6",
+      "unit": "°C",
+      "label": "Typical cooling from cool roofs and cross-ventilation retrofits"
+    },
+    {
+      "kicker": "Peak electricity demand reduction",
+      "value": "18",
+      "unit": "%",
+      "label": "Grid load avoided through widespread passive cooling adoption"
+    },
+    {
+      "kicker": "Retrofit payback period",
+      "value": "4",
+      "unit": "years",
+      "label": "Median simple payback for cool-roof installations in hot climates"
+    },
+    {
+      "kicker": "Technology adoption rate",
+      "value": "29",
+      "unit": "%",
+      "label": "Current penetration of passive cooling in heat-vulnerable urban housing"
+    }
+  ],
+  "jel": [
+    "Q54",
+    "O33",
+    "R11"
+  ],
+  "method": "Bass diffusion modeling calibrated to building-permit and energy-consumption data from 45 cities, supplemented by engineering simulations of thermal performance.",
+  "readingTime": 12,
+  "topics": [
+    "Climate & Environmental Economics",
+    "Technology & AI Economics",
+    "Urbanization & Physical Infrastructure"
+  ],
+  "keywords": [
+    "passive cooling",
+    "urban heat island",
+    "energy efficiency",
+    "building retrofits",
+    "technology diffusion"
+  ],
+  "sections": [
+    {
+      "id": "executive-summary",
+      "label": "Executive Summary"
+    },
+    {
+      "id": "technology-landscape",
+      "label": "Technology Landscape and Mechanisms"
+    },
+    {
+      "id": "diffusion-dynamics",
+      "label": "Diffusion Dynamics and Market Segmentation"
+    },
+    {
+      "id": "empirical-evidence",
+      "label": "Empirical Evidence and Adoption Metrics"
+    },
+    {
+      "id": "policy-frameworks",
+      "label": "Policy Frameworks and Institutional Levers"
+    },
+    {
+      "id": "conclusion",
+      "label": "Conclusion and Research Priorities"
+    }
+  ],
+  "number": "2026-1089",
+  "themeColor": "#0F4C5C",
+  "published": "2026-12-27",
+  "updated": "2026-12-27",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "charts": [
+    {
+      "id": "chart-1",
+      "title": "Passive Cooling Adoption Curve"
+    },
+    {
+      "id": "chart-2",
+      "title": "Peak Load Reduction by Technology"
+    }
+  ]
+}
