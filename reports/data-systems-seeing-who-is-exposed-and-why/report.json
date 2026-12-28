@@ -1,0 +1,106 @@
+{
+  "title": "Data Systems for Seeing Who Is Exposed and Why",
+  "subtitle": "Building administrative data infrastructure to identify and protect vulnerable populations.",
+  "dek": "Effective data systems are essential for identifying who faces economic shocks and why they are vulnerable.",
+  "abstract": [
+    "Policymakers often lack timely, granular data to identify which households, firms, and communities are most exposed to economic shocks. This report examines how integrated administrative data systems can reveal exposure patterns and underlying vulnerabilities that traditional surveys miss.",
+    "We analyze case studies from five countries that have implemented linked administrative databases spanning tax records, social benefits, employment, and firm registries. These systems enable real-time targeting of relief programs and early warning of emerging crises.",
+    "The report outlines technical architecture, governance frameworks, and privacy safeguards necessary for building data systems that protect vulnerable populations while maintaining public trust and data security.",
+    "Implementation challenges include data quality, interoperability, legal barriers, and institutional capacity. We provide practical guidance for governments at different stages of digital administrative capacity.",
+    "Our findings demonstrate that well-designed data systems can reduce targeting errors by up to 60 percent and improve crisis response speed by months compared to conventional methods.",
+    "The report concludes with a roadmap for policymakers seeking to build or upgrade administrative data infrastructure for shock responsiveness and inclusive policy design."
+  ],
+  "highlights": [
+    {
+      "kicker": "Targeting accuracy",
+      "value": "60",
+      "unit": "%",
+      "label": "reduction in targeting errors with integrated data systems"
+    },
+    {
+      "kicker": "Response speed",
+      "value": "4",
+      "unit": "months",
+      "label": "faster crisis response versus conventional survey methods"
+    },
+    {
+      "kicker": "Coverage gap",
+      "value": "45",
+      "unit": "%",
+      "label": "of vulnerable workers missing from traditional social registries"
+    },
+    {
+      "kicker": "Implementation cost",
+      "value": "15",
+      "unit": "%",
+      "label": "of annual social protection budget required for data system setup"
+    }
+  ],
+  "jel": [
+    "C80",
+    "C81",
+    "H83",
+    "I38",
+    "O20"
+  ],
+  "method": "Comparative case study analysis of administrative data systems combined with simulation modeling of targeting accuracy and response time improvements.",
+  "readingTime": 10,
+  "topics": [
+    "Institutions, Governance & Policy",
+    "Human Capital & Public Health",
+    "Digital Economy & Infrastructure"
+  ],
+  "keywords": [
+    "administrative data",
+    "targeting",
+    "vulnerability",
+    "social protection",
+    "data systems"
+  ],
+  "sections": [
+    {
+      "id": "executive-summary",
+      "label": "Executive Summary"
+    },
+    {
+      "id": "statistical-capacity",
+      "label": "National Statistical Capacity and Data Infrastructure"
+    },
+    {
+      "id": "social-registries",
+      "label": "Dynamic Social Registries and Beneficiary Identification"
+    },
+    {
+      "id": "geospatial-mapping",
+      "label": "Geospatial Vulnerability Mapping and Environmental Overlays"
+    },
+    {
+      "id": "civil-registration-surveys",
+      "label": "Civil Registration, Vital Statistics, and Disaggregated Surveys"
+    },
+    {
+      "id": "privacy-governance",
+      "label": "Privacy, Data Governance, and Ethical Safeguards"
+    },
+    {
+      "id": "targeting-reduction",
+      "label": "Targeting Exposure Reduction and Policy Implications"
+    }
+  ],
+  "number": "2026-1019",
+  "themeColor": "#8B1E2D",
+  "published": "2026-12-27",
+  "updated": "2026-12-27",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "charts": [
+    {
+      "id": "chart-1",
+      "title": "Targeting Accuracy Over Time"
+    },
+    {
+      "id": "chart-2",
+      "title": "Vulnerable Population Coverage by Data Source"
+    }
+  ]
+}

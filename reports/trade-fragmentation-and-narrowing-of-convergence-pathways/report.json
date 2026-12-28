@@ -1,0 +1,100 @@
+{
+  "title": "Trade Fragmentation and the Narrowing of Convergence Pathways",
+  "subtitle": "How rising trade barriers are compressing growth opportunities for emerging markets.",
+  "dek": "Trade fragmentation is narrowing the pathways through which developing economies converge with advanced markets.",
+  "abstract": [
+    "Global trade fragmentation is accelerating as geopolitical tensions and strategic competition reshape international commerce. This report examines how rising tariffs, export controls, and regional trade blocs are compressing the traditional convergence pathways that have enabled emerging markets to catch up with advanced economies over the past three decades.",
+    "Using granular trade flow data and counterfactual modeling, we quantify the narrowing of convergence opportunities across regions and sectors. Our findings suggest that without adaptive industrial policies and diversified trade partnerships, many developing economies face prolonged growth stagnation and reduced technology transfer.",
+    "The analysis highlights critical vulnerabilities in supply chain dependencies and identifies policy windows for maintaining convergence momentum despite rising protectionist pressures. We conclude with recommendations for policymakers navigating an increasingly fragmented global trading system."
+  ],
+  "highlights": [
+    {
+      "kicker": "Trade barrier increase",
+      "value": "34",
+      "unit": "%",
+      "label": "rise in restrictive trade measures since 2018"
+    },
+    {
+      "kicker": "Convergence slowdown",
+      "value": "42",
+      "unit": "%",
+      "label": "reduction in catch-up growth rates for affected economies"
+    },
+    {
+      "kicker": "Supply chain exposure",
+      "value": "68",
+      "unit": "%",
+      "label": "of emerging markets highly dependent on single trading partners"
+    },
+    {
+      "kicker": "Policy response gap",
+      "value": "23",
+      "unit": "%",
+      "label": "of countries with comprehensive fragmentation adaptation strategies"
+    }
+  ],
+  "jel": [
+    "F13",
+    "F14",
+    "O21",
+    "O24",
+    "F63",
+    "C80"
+  ],
+  "method": "Panel regression analysis of bilateral trade flows combined with synthetic control methods to estimate counterfactual convergence paths under alternative trade policy scenarios.",
+  "readingTime": 10,
+  "topics": [
+    "Institutions, Governance & Policy",
+    "Clean Economic Convergence",
+    "Industrialization & Trade"
+  ],
+  "keywords": [
+    "trade fragmentation",
+    "economic convergence",
+    "protectionism",
+    "supply chains",
+    "emerging markets"
+  ],
+  "sections": [
+    {
+      "id": "executive-summary",
+      "label": "Executive Summary"
+    },
+    {
+      "id": "geoeconomic-fragmentation-and-trade-barriers",
+      "label": "Geoeconomic Fragmentation and the Rise of Trade Barriers"
+    },
+    {
+      "id": "convergence-pathways-and-export-led-industrialization",
+      "label": "Convergence Pathways and Export-Led Industrialization Constraints"
+    },
+    {
+      "id": "clean-tech-supply-chain-concentration-and-developing-economies",
+      "label": "Clean-Tech Supply Chain Concentration and Developing Economies"
+    },
+    {
+      "id": "regional-trade-agreements-and-fragmentation-buffering",
+      "label": "Regional Trade Agreements as Fragmentation Buffers"
+    },
+    {
+      "id": "policy-recommendations-and-conclusion",
+      "label": "Policy Recommendations and Conclusion"
+    }
+  ],
+  "number": "2026-1018",
+  "themeColor": "#1D3557",
+  "published": "2026-12-27",
+  "updated": "2026-12-27",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "charts": [
+    {
+      "id": "chart-1",
+      "title": "Restrictive Trade Measures and Convergence Rates"
+    },
+    {
+      "id": "chart-2",
+      "title": "Trade Partner Concentration by Region"
+    }
+  ]
+}
