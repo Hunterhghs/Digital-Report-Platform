@@ -1,0 +1,96 @@
+{
+  "title": "Economics of Sustainable Development",
+  "subtitle": "Growth, Equity, and Planetary Boundaries",
+  "dek": "Balancing economic growth with environmental integrity and social inclusion.",
+  "abstract": [
+    "This report examines the macroeconomic frameworks required to achieve sustainable development goals while respecting planetary boundaries. It analyzes the trade-offs between short-term growth impulses and long-term ecological stability, emphasizing the role of green fiscal policy.",
+    "We employ integrated assessment models to quantify the economic costs of climate inaction and the benefits of decarbonization pathways. The findings underscore the necessity of coordinated international policy for inclusive prosperity."
+  ],
+  "highlights": [
+    {
+      "kicker": "GDP growth",
+      "value": "3.2",
+      "unit": "pp",
+      "label": "Average annual growth differential between green and brown economies"
+    },
+    {
+      "kicker": "Carbon price",
+      "value": "85",
+      "unit": "ton",
+      "label": "Social cost of carbon estimated in 2050 under current policy trajectories"
+    },
+    {
+      "kicker": "Renewable share",
+      "value": "45",
+      "unit": "%",
+      "label": "Projected share of renewables in global electricity mix by 2035"
+    },
+    {
+      "kicker": "Abatement cost",
+      "value": "1.5",
+      "unit": "%",
+      "label": "Estimated annual GDP reduction required to meet 1.5°C warming target"
+    }
+  ],
+  "jel": [
+    "Q01",
+    "O47",
+    "O11"
+  ],
+  "method": "Computable general equilibrium modeling with endogenous technological change.",
+  "readingTime": 17,
+  "topics": [
+    "Clean Economic Convergence",
+    "Global Development & Emerging Markets",
+    "Climate & Environmental Economics"
+  ],
+  "keywords": [
+    "sustainable development",
+    "green growth",
+    "climate economics",
+    "green fiscal policy",
+    "integrated assessment"
+  ],
+  "sections": [
+    {
+      "id": "introduction",
+      "label": "Introduction: The Economic Architecture of Sustainable Development"
+    },
+    {
+      "id": "inclusive-wealth-genuine-savings",
+      "label": "Inclusive Wealth Accounting and Genuine Savings Measurement"
+    },
+    {
+      "id": "decarbonization-wrights-law",
+      "label": "Decoupling GDP Growth from Carbon and PM2.5 Intensity"
+    },
+    {
+      "id": "intergenerational-welfare",
+      "label": "Intergenerational Welfare Economics and the Discounting of the Future"
+    },
+    {
+      "id": "institutional-foundations",
+      "label": "Institutional Foundations for Sustainable Economic Policy"
+    },
+    {
+      "id": "clean-convergence",
+      "label": "Clean Economic Convergence and Global Living Standards"
+    }
+  ],
+  "number": "2026-897",
+  "themeColor": "#2D6A4F",
+  "published": "2026-12-27",
+  "updated": "2026-12-27",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "charts": [
+    {
+      "id": "chart-1",
+      "title": "GDP Growth by Development Pathway"
+    },
+    {
+      "id": "chart-2",
+      "title": "Carbon Intensity Trajectory"
+    }
+  ]
+}

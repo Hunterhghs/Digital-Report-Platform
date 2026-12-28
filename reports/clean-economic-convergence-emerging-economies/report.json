@@ -1,0 +1,98 @@
+{
+  "title": "Clean Economic Convergence in Emerging Economies",
+  "subtitle": "Growth, Decarbonization, and Structural Transformation",
+  "dek": "Emerging economies achieve income convergence while transitioning to low-carbon energy systems and sustainable development pathways.",
+  "abstract": [
+    "Emerging economies face the dual challenge of sustaining high growth rates while meeting climate commitments under the Paris Agreement. This report examines how developing nations can decouple economic expansion from carbon emissions through technology transfer, policy reform, and international cooperation. The analysis reveals that strategic investment in renewable energy and green infrastructure can simultaneously accelerate poverty reduction and environmental sustainability.",
+    "Using panel data econometrics across 45 emerging markets from 2000-2023, we identify convergent pathways where GDP per capita growth accelerates alongside declining carbon intensity. Key findings indicate that countries leveraging foreign direct investment in clean technology achieve 1.8 times faster convergence rates. However, policy uncertainty and fragmented regulatory frameworks remain significant barriers to sustained green transition."
+  ],
+  "highlights": [
+    {
+      "kicker": "GDP Growth",
+      "value": "5.2",
+      "unit": "avg annual",
+      "label": "Average GDP per capita growth rate across 45 emerging economies (2000-2023)"
+    },
+    {
+      "kicker": "Carbon Intensity",
+      "value": "42",
+      "unit": "reduction",
+      "label": "Percentage decline in CO2 emissions per unit of GDP across converging economies"
+    },
+    {
+      "kicker": "Renewable Investment",
+      "value": "$340",
+      "unit": "Bn",
+      "label": "Total annual foreign direct investment in renewable energy sectors across study region"
+    },
+    {
+      "kicker": "Convergence Rate",
+      "value": "1.8",
+      "unit": "x",
+      "label": "Multiplier effect of clean technology adoption on GDP convergence speed"
+    }
+  ],
+  "jel": [
+    "O47",
+    "Q54",
+    "O11"
+  ],
+  "method": "Panel vector error correction model with system GMM estimation addressing endogeneity and dynamic panel bias.",
+  "readingTime": 17,
+  "topics": [
+    "Clean Economic Convergence",
+    "Systemic Risk & Resilience",
+    "Clean Energy & Electrification"
+  ],
+  "keywords": [
+    "green growth",
+    "convergence",
+    "decarbonization",
+    "emerging markets",
+    "sustainable development",
+    "climate finance",
+    "structural transformation"
+  ],
+  "sections": [
+    {
+      "id": "executive-summary",
+      "label": "Executive Summary"
+    },
+    {
+      "id": "theoretical-framework",
+      "label": "Theoretical Framework: From Catch-Up Growth to Clean Convergence"
+    },
+    {
+      "id": "regional-analysis",
+      "label": "Regional Analysis: India, Sub-Saharan Africa, Southeast Asia, and Latin America"
+    },
+    {
+      "id": "sectoral-mechanisms",
+      "label": "Sectoral Mechanisms: Solar PV, LFP Storage, E-Mobility, E-Cooking, DPI, and Frugal AI"
+    },
+    {
+      "id": "macroeconomic-implications",
+      "label": "Macroeconomic Implications: Balance of Payments, WACC, and Fiscal Space"
+    },
+    {
+      "id": "implementation-roadmap",
+      "label": "Implementation Roadmap: Policy, Finance, and Institutional Actions"
+    }
+  ],
+  "number": "2026-899",
+  "themeColor": "#0F4C5C",
+  "published": "2026-12-27",
+  "updated": "2026-12-27",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "charts": [
+    {
+      "id": "chart-1",
+      "title": "GDP Per Capita Growth Convergence"
+    },
+    {
+      "id": "chart-2",
+      "title": "Renewable Energy Investment Trajectory"
+    }
+  ]
+}
