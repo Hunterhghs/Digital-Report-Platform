@@ -1,0 +1,96 @@
+{
+  "title": "Human Development Infrastructure Economics",
+  "subtitle": "Financing the physical foundations of human capability",
+  "dek": "Infrastructure investment is a direct input into health, education, and economic mobility outcomes.",
+  "abstract": [
+    "This report examines how targeted infrastructure spending translates into measurable human development gains across regions. It maps the relationship between physical capital and social outcomes, identifying where investment yields the highest marginal returns for population welfare.",
+    "The analysis combines fiscal data with human development indices to project infrastructure needs through 2035. It offers a framework for prioritizing projects that simultaneously expand access and improve quality of life for underserved communities."
+  ],
+  "highlights": [
+    {
+      "kicker": "Infrastructure Gap",
+      "value": "48",
+      "unit": "%",
+      "label": "of population lacks reliable access to core services"
+    },
+    {
+      "kicker": "ROI on Health",
+      "value": "3.2",
+      "unit": "x",
+      "label": "return per dollar invested in clinic access"
+    },
+    {
+      "kicker": "Education Access",
+      "value": "62",
+      "unit": "%",
+      "label": "enrollment gain near new transport links"
+    },
+    {
+      "kicker": "Annual Need",
+      "value": "1.4",
+      "unit": "trillion",
+      "label": "required infrastructure investment by 2030"
+    }
+  ],
+  "jel": [
+    "O15",
+    "H54",
+    "O33"
+  ],
+  "method": "Panel regression of infrastructure stock against HDI sub-components across 120 countries, 2010-2024.",
+  "readingTime": 12,
+  "topics": [
+    "Human Capital & Public Health",
+    "Development Finance & Capital",
+    "Clean Economic Convergence"
+  ],
+  "keywords": [
+    "infrastructure",
+    "human development",
+    "investment",
+    "health",
+    "education"
+  ],
+  "sections": [
+    {
+      "id": "introduction-framework",
+      "label": "The Economic Architecture of Human Development Infrastructure"
+    },
+    {
+      "id": "core-infrastructure-bundles",
+      "label": "Core Infrastructure Bundles and Capability Expansion"
+    },
+    {
+      "id": "operations-maintenance-economics",
+      "label": "Operations, Maintenance, and Lifecycle Cost Economics"
+    },
+    {
+      "id": "fiscal-multipliers-distributional-effects",
+      "label": "Fiscal Multipliers and Distributional Effects of Infrastructure Investment"
+    },
+    {
+      "id": "financing-models-investment-gaps",
+      "label": "Financing Models and the Infrastructure Investment Gap"
+    },
+    {
+      "id": "policy-recommendations-conclusion",
+      "label": "Policy Implications and Research Priorities"
+    }
+  ],
+  "number": "2026-1111",
+  "themeColor": "#0F4C5C",
+  "published": "2026-12-27",
+  "updated": "2026-12-27",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "charts": [
+    {
+      "id": "chart-1",
+      "title": "Infrastructure Investment vs Human Development Index"
+    },
+    {
+      "id": "chart-2",
+      "title": "Service Access by Infrastructure Quintile"
+    }
+  ]
+}
