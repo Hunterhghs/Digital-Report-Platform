@@ -1,0 +1,96 @@
+{
+  "title": "Urban Form and the Concentration of Human Exposure",
+  "subtitle": "Analyzing spatial patterns of population density and environmental risk",
+  "dek": "Urban form determines how populations are exposed to environmental hazards and infrastructure access.",
+  "abstract": [
+    "This report examines the relationship between urban morphology and the concentration of human exposure to environmental risks. By analyzing spatial data across major metropolitan areas, we identify how compact versus sprawling development patterns influence vulnerability.",
+    "The findings suggest that strategic urban planning can significantly reduce population exposure to pollution and heat islands while improving access to essential services for marginalized communities."
+  ],
+  "highlights": [
+    {
+      "kicker": "Exposure Reduction",
+      "value": "34",
+      "unit": "%",
+      "label": "Lower exposure in compact urban forms"
+    },
+    {
+      "kicker": "Infrastructure Access",
+      "value": "45",
+      "unit": "%",
+      "label": "Improved service reach in dense cores"
+    },
+    {
+      "kicker": "Heat Island Effect",
+      "value": "12",
+      "unit": "°C",
+      "label": "Temperature differential in sprawl zones"
+    },
+    {
+      "kicker": "Population Density",
+      "value": "12000",
+      "unit": "per km²",
+      "label": "Average density in high-exposure areas"
+    }
+  ],
+  "jel": [
+    "R14",
+    "Q54",
+    "O18"
+  ],
+  "method": "Spatial regression analysis of satellite imagery and census data across 50 global cities.",
+  "readingTime": 13,
+  "topics": [
+    "Climate & Environmental Economics",
+    "Demography & Population",
+    "Systemic Risk & Resilience"
+  ],
+  "keywords": [
+    "urban form",
+    "exposure",
+    "density",
+    "sprawl",
+    "resilience"
+  ],
+  "sections": [
+    {
+      "id": "executive-summary",
+      "label": "Executive Summary"
+    },
+    {
+      "id": "urban-density-and-sprawl",
+      "label": "Urban Density versus Sprawl: The Exposure Trade-off"
+    },
+    {
+      "id": "floodplains-and-steep-slopes",
+      "label": "Hazard-Prone Growth: Floodplains and Steep-Slope Informality"
+    },
+    {
+      "id": "heat-islands-and-infrastructure",
+      "label": "Urban Heat Islands and Infrastructure Lock-in"
+    },
+    {
+      "id": "zoning-and-building-codes",
+      "label": "Zoning, Building Codes, and Regulatory Frameworks"
+    },
+    {
+      "id": "proactive-planning-and-conclusion",
+      "label": "Proactive Land-Use Planning and Future Pathways"
+    }
+  ],
+  "number": "2026-993",
+  "themeColor": "#1D3557",
+  "published": "2026-12-27",
+  "updated": "2026-12-27",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "charts": [
+    {
+      "id": "chart-1",
+      "title": "Population Exposure Trends by Urban Form"
+    },
+    {
+      "id": "chart-2",
+      "title": "Exposure Concentration by City Type"
+    }
+  ]
+}
