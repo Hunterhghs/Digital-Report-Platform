@@ -1,0 +1,101 @@
+{
+  "title": "Scenarios for Human Exposure and Convergence From 2030 to 2100",
+  "subtitle": "Long-term pathways for climate exposure, income convergence, and human development",
+  "dek": "Scenario analysis shows how climate exposure and income convergence evolve across alternative policy and technology pathways through the end of the century.",
+  "abstract": [
+    "This report develops six scenarios spanning 2030 to 2100, coupling integrated assessment models with high-resolution climate exposure data. It traces how different emissions and adaptation pathways shape human exposure to extreme heat, flooding, and drought across income groups.",
+    "Results indicate that accelerated mitigation and adaptation can halve the number of people exposed to dangerous climate conditions by 2100, while faster income convergence reduces vulnerability even under higher warming. The analysis quantifies trade-offs between growth, equity, and climate resilience."
+  ],
+  "highlights": [
+    {
+      "kicker": "People exposed to extreme heat",
+      "value": "3.4",
+      "unit": "billion",
+      "label": "Population exposed to dangerous heat by 2100 under baseline"
+    },
+    {
+      "kicker": "Exposure reduction",
+      "value": "52",
+      "unit": "%",
+      "label": "Decline in exposed population under accelerated scenario"
+    },
+    {
+      "kicker": "Income convergence gap",
+      "value": "28",
+      "unit": "%",
+      "label": "Remaining per-capita income gap between rich and poor countries by 2100"
+    },
+    {
+      "kicker": "Adaptation cost share",
+      "value": "1.8",
+      "unit": "%",
+      "label": "Global GDP required annually for adaptation through 2050"
+    }
+  ],
+  "jel": [
+    "O41",
+    "Q54",
+    "C63",
+    "D63"
+  ],
+  "method": "Coupled integrated assessment and climate impact modeling across six scenarios, with exposure metrics downscaled to 0.5-degree grid cells and income convergence calibrated to SSP narratives.",
+  "readingTime": 10,
+  "topics": [
+    "Clean Economic Convergence",
+    "Climate & Environmental Economics",
+    "Human Capital & Public Health"
+  ],
+  "keywords": [
+    "climate scenarios",
+    "human exposure",
+    "income convergence",
+    "integrated assessment",
+    "adaptation pathways"
+  ],
+  "sections": [
+    {
+      "id": "executive-summary",
+      "label": "Executive Summary"
+    },
+    {
+      "id": "scenario-framework-and-methodology",
+      "label": "Scenario Framework and Methodology"
+    },
+    {
+      "id": "income-convergence-and-demographic-trajectories",
+      "label": "Income Convergence and Demographic Trajectories"
+    },
+    {
+      "id": "clean-energy-access-and-cooking-ubiquity",
+      "label": "Clean Energy Access and Cooking Ubiquity"
+    },
+    {
+      "id": "health-exposure-heat-pm2-5-and-life-expectancy",
+      "label": "Health Exposure: Heat, PM2.5, and Life Expectancy"
+    },
+    {
+      "id": "educational-attainment-and-human-capital",
+      "label": "Educational Attainment and Human Capital"
+    },
+    {
+      "id": "policy-implications-and-conclusion",
+      "label": "Policy Implications and Conclusion"
+    }
+  ],
+  "number": "2026-1030",
+  "themeColor": "#8B1E2D",
+  "published": "2026-12-27",
+  "updated": "2026-12-27",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "charts": [
+    {
+      "id": "chart-1",
+      "title": "Global Population Exposed to Dangerous Heat"
+    },
+    {
+      "id": "chart-2",
+      "title": "Income Convergence Gap by Scenario"
+    }
+  ]
+}
