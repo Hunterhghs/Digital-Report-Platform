@@ -1,0 +1,100 @@
+{
+  "title": "Household Energy Transitions and Human Development",
+  "subtitle": "Health, Welfare, and Equity Impacts of Clean Cooking Adoption",
+  "dek": "Clean cooking adoption drives substantial improvements in health outcomes, time use, and gender equity across developing regions.",
+  "abstract": [
+    "The transition from traditional solid fuels to clean cooking solutions represents a critical intervention for improving global human development indicators. Household air pollution from traditional cooking methods remains a leading environmental risk factor, contributing to millions of premature deaths annually, primarily among women and children. This report synthesizes evidence on how clean cooking access reduces respiratory diseases, lowers healthcare costs, and frees up time for productive activities and education, particularly for marginalized populations.",
+    "Furthermore, the benefits extend beyond health to encompass broader socio-economic gains. Access to clean cooking fuels and technologies improves gender equity by reducing the time burden of fuel collection, predominantly shouldered by women and girls. It also enhances food security through improved cooking efficiency and supports climate goals by reducing short-lived climate pollutants. The analysis highlights that universal clean cooking access is not merely a health intervention but a foundational element for sustainable human development."
+  ],
+  "highlights": [
+    {
+      "kicker": "Deaths",
+      "value": 2.5,
+      "unit": "million",
+      "label": "Annual premature deaths from household air pollution"
+    },
+    {
+      "kicker": "Time saved",
+      "value": 1.8,
+      "unit": "hours",
+      "label": "Daily time saved for fuel collection per household"
+    },
+    {
+      "kicker": "Gender gap",
+      "value": "3",
+      "unit": "x",
+      "label": "Women disproportionately affected by indoor pollution exposure"
+    },
+    {
+      "kicker": "Health cost",
+      "value": 0.5,
+      "unit": "GDP%",
+      "label": "Estimated annual economic loss due to pollution-related morbidity"
+    }
+  ],
+  "jel": [
+    "Q42",
+    "I15",
+    "O15"
+  ],
+  "method": "Panel data econometric analysis of household survey data across 40+ developing countries from 2000-2023.",
+  "readingTime": 15,
+  "topics": [
+    "Clean Energy & Electrification",
+    "Human Capital & Public Health",
+    "Global Development & Emerging Markets"
+  ],
+  "keywords": [
+    "clean cooking",
+    "household air pollution",
+    "human development",
+    "gender equity",
+    "health outcomes"
+  ],
+  "sections": [
+    {
+      "id": "executive-summary",
+      "label": "Executive Summary"
+    },
+    {
+      "id": "the-energy-ladder-and-global-access",
+      "label": "The Household Energy Ladder and Global Access Patterns"
+    },
+    {
+      "id": "household-air-pollution-and-health",
+      "label": "Household Air Pollution and the Health Transition"
+    },
+    {
+      "id": "time-poverty-gender-and-human-capital",
+      "label": "Time Poverty, Gender, and Human Capital Accumulation"
+    },
+    {
+      "id": "electricity-refrigeration-cooling-and-development",
+      "label": "Electricity, Lighting, Refrigeration, and Cooling as Development Multipliers"
+    },
+    {
+      "id": "clean-economic-convergence-and-macroeconomic-returns",
+      "label": "Clean Economic Convergence and Macroeconomic Returns"
+    },
+    {
+      "id": "conclusion-and-policy-implications",
+      "label": "Conclusion and Policy Implications"
+    }
+  ],
+  "number": "2026-907",
+  "themeColor": "#3B2F63",
+  "published": "2026-12-27",
+  "updated": "2026-12-27",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "charts": [
+    {
+      "id": "chart-1",
+      "title": "Clean Cooking Adoption Rates"
+    },
+    {
+      "id": "chart-2",
+      "title": "Health Impact Trajectory"
+    }
+  ]
+}
