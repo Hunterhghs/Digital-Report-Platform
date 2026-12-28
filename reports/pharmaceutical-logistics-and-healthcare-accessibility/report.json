@@ -1,0 +1,100 @@
+{
+  "title": "Pharmaceutical Logistics and Healthcare Accessibility",
+  "subtitle": "Cold chain, last-mile distribution, and equity in medicine access",
+  "dek": "Reliable pharmaceutical logistics determine whether life-saving medicines reach patients in remote and underserved communities.",
+  "abstract": [
+    "Pharmaceutical supply chains require temperature-controlled transport, secure handling, and precise last-mile delivery to maintain efficacy.",
+    "This report analyzes cold chain infrastructure, distribution bottlenecks, and policy levers to improve healthcare accessibility in low- and middle-income countries."
+  ],
+  "highlights": [
+    {
+      "kicker": "Vaccines lost to cold chain breaks",
+      "value": "25",
+      "unit": "%",
+      "label": "Annually in developing regions"
+    },
+    {
+      "kicker": "Population without reliable medicine access",
+      "value": "2",
+      "unit": "billion",
+      "label": "Lack regular access to essential medicines"
+    },
+    {
+      "kicker": "Cold chain coverage in rural areas",
+      "value": "40",
+      "unit": "%",
+      "label": "Of health facilities have reliable refrigeration"
+    },
+    {
+      "kicker": "Last-mile delivery cost share",
+      "value": "60",
+      "unit": "%",
+      "label": "Of pharmaceutical logistics spend in remote zones"
+    }
+  ],
+  "jel": [
+    "I11",
+    "R41",
+    "O18"
+  ],
+  "method": "Review of WHO, UNICEF, and World Bank logistics data with field interviews in 8 countries.",
+  "readingTime": 12,
+  "topics": [
+    "Human Capital & Public Health",
+    "Industrialization & Trade",
+    "Urbanization & Physical Infrastructure"
+  ],
+  "keywords": [
+    "pharmaceutical logistics",
+    "cold chain",
+    "healthcare access",
+    "medicine distribution",
+    "supply chain"
+  ],
+  "sections": [
+    {
+      "id": "executive-summary",
+      "label": "Executive Summary"
+    },
+    {
+      "id": "essential-medicines-availability",
+      "label": "Essential Medicines Availability and Stock-Out Dynamics"
+    },
+    {
+      "id": "distribution-models-hub-spoke-direct",
+      "label": "Hub-and-Spoke versus Direct-to-Clinic Distribution"
+    },
+    {
+      "id": "expiry-wastage-reverse-logistics",
+      "label": "Expiry Tracking, Wastage Reduction, and Reverse Logistics"
+    },
+    {
+      "id": "cold-chain-drone-delivery",
+      "label": "Temperature Excursion Control and Autonomous Drone Delivery"
+    },
+    {
+      "id": "private-pharmacy-franchising-access",
+      "label": "Private Pharmacy Franchising and Healthcare Accessibility"
+    },
+    {
+      "id": "recommendations-conclusion",
+      "label": "Recommendations and Conclusion"
+    }
+  ],
+  "number": "2026-1067",
+  "themeColor": "#8B1E2D",
+  "published": "2026-12-27",
+  "updated": "2026-12-27",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "charts": [
+    {
+      "id": "chart-1",
+      "title": "Cold Chain Coverage Over Time"
+    },
+    {
+      "id": "chart-2",
+      "title": "Medicine Access by Region"
+    }
+  ]
+}

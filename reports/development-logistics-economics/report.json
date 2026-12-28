@@ -1,0 +1,97 @@
+{
+  "title": "Development Logistics Economics",
+  "subtitle": "Analyzing the cost structures and efficiency of logistics networks in emerging markets.",
+  "dek": "This report examines how logistics costs influence economic development trajectories in low- and middle-income countries.",
+  "abstract": [
+    "Logistics efficiency is a primary determinant of competitiveness for developing economies. High transport and handling costs often erode the comparative advantage of low-wage labor, limiting integration into global value chains. This report analyzes the relationship between logistics performance and GDP growth across various emerging markets.",
+    "By identifying bottlenecks in last-mile delivery and cross-border trade, the study provides a framework for policymakers to prioritize infrastructure investments. The findings suggest that targeted reductions in logistics costs can significantly accelerate industrialization and poverty reduction."
+  ],
+  "highlights": [
+    {
+      "kicker": "Logistics Cost Share",
+      "value": "18",
+      "unit": "%",
+      "label": "of GDP in developing economies"
+    },
+    {
+      "kicker": "Trade Delay Reduction",
+      "value": "24",
+      "unit": "%",
+      "label": "potential gain from digital customs"
+    },
+    {
+      "kicker": "Infrastructure Gap",
+      "value": "1.2",
+      "unit": "trillion",
+      "label": "annual investment required"
+    },
+    {
+      "kicker": "Supply Chain Efficiency",
+      "value": "35",
+      "unit": "%",
+      "label": "improvement via hub optimization"
+    }
+  ],
+  "jel": [
+    "R41",
+    "O18",
+    "F15",
+    "L91"
+  ],
+  "method": "A quantitative panel data analysis of World Bank Logistics Performance Index scores correlated with national GDP growth rates from 2010 to 2023.",
+  "readingTime": 10,
+  "topics": [
+    "Industrialization & Trade",
+    "Global Development & Emerging Markets",
+    "Urbanization & Physical Infrastructure"
+  ],
+  "keywords": [
+    "logistics",
+    "development",
+    "emerging markets",
+    "supply chain",
+    "infrastructure"
+  ],
+  "sections": [
+    {
+      "id": "executive-summary",
+      "label": "Executive Summary"
+    },
+    {
+      "id": "logistics-performance-and-cost-structure",
+      "label": "Logistics Performance and Cost Structure"
+    },
+    {
+      "id": "border-dwell-times-and-trade-facilitation",
+      "label": "Border Dwell Times and Trade Facilitation"
+    },
+    {
+      "id": "corridors-hinterland-connectivity-and-informal-freight",
+      "label": "Corridors, Hinterland Connectivity, and Informal Freight"
+    },
+    {
+      "id": "macroeconomic-productivity-gains",
+      "label": "Macroeconomic Productivity Gains from Reducing Trade and Transport Friction"
+    },
+    {
+      "id": "policy-recommendations-and-conclusion",
+      "label": "Policy Recommendations and Conclusion"
+    }
+  ],
+  "number": "2026-1063",
+  "themeColor": "#1D3557",
+  "published": "2026-12-27",
+  "updated": "2026-12-27",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "charts": [
+    {
+      "id": "chart-1",
+      "title": "Logistics Cost as Percentage of GDP"
+    },
+    {
+      "id": "chart-2",
+      "title": "Average Border Clearance Time by Region"
+    }
+  ]
+}

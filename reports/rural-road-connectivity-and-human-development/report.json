@@ -1,0 +1,99 @@
+{
+  "title": "Rural Road Connectivity and Human Development",
+  "subtitle": "Assessing the impact of rural infrastructure on socio-economic outcomes",
+  "dek": "Improved rural road access drives measurable gains in health, education, and income across developing regions.",
+  "abstract": [
+    "Rural road connectivity serves as a critical enabler of human development by linking isolated communities to essential markets, healthcare facilities, and educational institutions. This report analyzes the correlation between infrastructure investment and socio-economic indicators across multiple developing regions over a fifteen-year period.",
+    "Findings indicate that villages with all-weather road access experience significantly higher school enrollment rates and reduced maternal mortality. The analysis highlights the multiplier effect of transport infrastructure on agricultural productivity and non-farm employment opportunities in rural economies."
+  ],
+  "highlights": [
+    {
+      "kicker": "School Enrollment",
+      "value": "25",
+      "unit": "%",
+      "label": "increase in primary enrollment with road access"
+    },
+    {
+      "kicker": "Market Access",
+      "value": "40",
+      "unit": "%",
+      "label": "reduction in transport costs for farmers"
+    },
+    {
+      "kicker": "Healthcare Access",
+      "value": "30",
+      "unit": "%",
+      "label": "decrease in travel time to nearest clinic"
+    },
+    {
+      "kicker": "Rural Income",
+      "value": "18",
+      "unit": "%",
+      "label": "rise in average household income"
+    }
+  ],
+  "jel": [
+    "R42",
+    "O18",
+    "O55",
+    "I15",
+    "H51",
+    "Q12"
+  ],
+  "method": "Panel data regression analysis of household surveys and infrastructure records from 2010 to 2025 across 12 developing countries.",
+  "readingTime": 9,
+  "topics": [
+    "Global Development & Emerging Markets",
+    "Urbanization & Physical Infrastructure",
+    "Human Capital & Public Health"
+  ],
+  "keywords": [
+    "rural roads",
+    "infrastructure",
+    "human development",
+    "poverty reduction",
+    "connectivity"
+  ],
+  "sections": [
+    {
+      "id": "executive-summary",
+      "label": "Executive Summary"
+    },
+    {
+      "id": "labor-market-reallocation",
+      "label": "Labor Market Reallocation and Non-Farm Wages"
+    },
+    {
+      "id": "education-health-outcomes",
+      "label": "Education and Health Externalities"
+    },
+    {
+      "id": "market-access-price-transmission",
+      "label": "Market Access, Farm-Gate Prices, and Climate-Proofing"
+    },
+    {
+      "id": "maintenance-governance-asset-preservation",
+      "label": "Maintenance Governance and Asset Preservation"
+    },
+    {
+      "id": "conclusion-policy-recommendations",
+      "label": "Conclusion and Policy Recommendations"
+    }
+  ],
+  "number": "2026-1071",
+  "themeColor": "#2D6A4F",
+  "published": "2026-12-27",
+  "updated": "2026-12-27",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "charts": [
+    {
+      "id": "chart-1",
+      "title": "Rural Road Density vs Human Development Index"
+    },
+    {
+      "id": "chart-2",
+      "title": "Socio-Economic Impact by Connectivity Status"
+    }
+  ]
+}

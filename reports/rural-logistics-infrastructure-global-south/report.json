@@ -1,0 +1,97 @@
+{
+  "title": "Rural Logistics Infrastructure in the Global South",
+  "subtitle": "Bridging the connectivity gap between agricultural hubs and urban markets.",
+  "dek": "An assessment of rural road networks and last-mile delivery challenges across Africa, Asia, and Latin America.",
+  "abstract": [
+    "Rural communities in the Global South often face severe isolation due to inadequate transport infrastructure. This disconnect limits market access for smallholder farmers and increases the cost of essential goods. The report maps the current state of rural logistics infrastructure across key regions.",
+    "Investing in rural feeder roads and digital logistics platforms can unlock significant economic potential. The analysis highlights how improved connectivity reduces post-harvest losses and increases household incomes in remote areas."
+  ],
+  "highlights": [
+    {
+      "kicker": "Rural Road Density",
+      "value": "0.4",
+      "unit": "km/km²",
+      "label": "average in target regions"
+    },
+    {
+      "kicker": "Post-Harvest Loss",
+      "value": "30",
+      "unit": "%",
+      "label": "due to poor logistics"
+    },
+    {
+      "kicker": "Market Access",
+      "value": "65",
+      "unit": "%",
+      "label": "of rural farmers lack direct access"
+    },
+    {
+      "kicker": "Transport Cost Premium",
+      "value": "40",
+      "unit": "%",
+      "label": "higher costs in remote areas"
+    }
+  ],
+  "jel": [
+    "O18",
+    "R41",
+    "Q13",
+    "O55"
+  ],
+  "method": "Geospatial analysis of road networks combined with household survey data from 15 countries in the Global South.",
+  "readingTime": 15,
+  "topics": [
+    "Industrialization & Trade",
+    "Water, Food & Agriculture",
+    "Urbanization & Physical Infrastructure"
+  ],
+  "keywords": [
+    "rural logistics",
+    "infrastructure",
+    "global south",
+    "last mile",
+    "agriculture"
+  ],
+  "sections": [
+    {
+      "id": "executive-summary",
+      "label": "Executive Summary"
+    },
+    {
+      "id": "rural-access-index-and-spatial-disparities",
+      "label": "The Rural Access Index and Spatial Disparities"
+    },
+    {
+      "id": "feeder-roads-footbridges-and-rainy-season-isolation",
+      "label": "Feeder Roads, Footbridges, and Rainy-Season Isolation"
+    },
+    {
+      "id": "aggregation-depots-and-intermediate-transport",
+      "label": "Aggregation Depots and Intermediate Transport Modes"
+    },
+    {
+      "id": "economic-multipliers-income-health-schooling",
+      "label": "Economic Multipliers: Income, Health, and Schooling"
+    },
+    {
+      "id": "policy-recommendations-and-conclusion",
+      "label": "Policy Recommendations and Conclusion"
+    }
+  ],
+  "number": "2026-1064",
+  "themeColor": "#0F4C5C",
+  "published": "2026-12-27",
+  "updated": "2026-12-27",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "charts": [
+    {
+      "id": "chart-1",
+      "title": "Rural Road Expansion (km)"
+    },
+    {
+      "id": "chart-2",
+      "title": "Cost of Transporting Goods to Market"
+    }
+  ]
+}
