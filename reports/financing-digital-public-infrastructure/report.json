@@ -1,0 +1,98 @@
+{
+  "title": "Financing Digital Public Infrastructure",
+  "subtitle": "Resource Mobilization for Digital Public Goods",
+  "dek": "Innovative financing mechanisms are essential for scaling digital public infrastructure globally.",
+  "abstract": [
+    "This report explores the financing landscape for digital public infrastructure, analyzing the gap between current resource flows and the investment needed to achieve universal digital connectivity. We examine blended finance models, public-private partnerships, and innovative financing instruments that can bridge the funding gap while ensuring sustainability and equity.",
+    "Key findings indicate that traditional aid flows are insufficient to meet the scale of needs, requiring a multi-stakeholder approach involving development banks, private capital, and domestic resource mobilization to fund digital public goods that serve the public interest."
+  ],
+  "highlights": [
+    {
+      "kicker": "Financing gap",
+      "value": "$120",
+      "unit": "bn",
+      "label": "Annual investment needed for universal digital coverage"
+    },
+    {
+      "kicker": "Current flows",
+      "value": "$45",
+      "unit": "bn",
+      "label": "Current annual international financing"
+    },
+    {
+      "kicker": "Blended finance",
+      "value": "3.2",
+      "unit": "x",
+      "label": "Leverage ratio of public to private capital"
+    },
+    {
+      "kicker": "Cost efficiency",
+      "value": "40",
+      "unit": "%",
+      "label": "Savings from digital over physical infrastructure"
+    }
+  ],
+  "jel": [
+    "O33",
+    "H54",
+    "O47"
+  ],
+  "method": "Cost-benefit analysis of financing scenarios with stochastic modeling of capital flows.",
+  "readingTime": 14,
+  "topics": [
+    "Digital Economy & Infrastructure",
+    "Clean Economic Convergence",
+    "Development Finance & Capital"
+  ],
+  "keywords": [
+    "digital public infrastructure",
+    "financing",
+    "blended finance",
+    "public goods",
+    "resource mobilization",
+    "capital flows",
+    "investment gap"
+  ],
+  "sections": [
+    {
+      "id": "executive-summary",
+      "label": "Executive Summary"
+    },
+    {
+      "id": "dpi-architecture-and-financing-instruments",
+      "label": "DPI Architecture and Core Financing Instruments"
+    },
+    {
+      "id": "capex-opex-and-open-source-deployment",
+      "label": "CapEx versus OpEx: Open-Source Digital Public Goods and Cost Structures"
+    },
+    {
+      "id": "revenue-models-and-fiscal-leakage",
+      "label": "Revenue Models: Transaction Micro-Fees and Subsidy Leakage Savings"
+    },
+    {
+      "id": "governance-safeguards-and-institutional-arrangements",
+      "label": "Sovereign Governance Safeguards and Institutional Arrangements"
+    },
+    {
+      "id": "conclusion-and-policy-roadmap",
+      "label": "Conclusion and Policy Roadmap"
+    }
+  ],
+  "number": "2026-916",
+  "themeColor": "#0F4C5C",
+  "published": "2026-12-27",
+  "updated": "2026-12-27",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "charts": [
+    {
+      "id": "chart-1",
+      "title": "Financing Gap by Region"
+    },
+    {
+      "id": "chart-2",
+      "title": "Blended Finance Leverage Over Time"
+    }
+  ]
+}
