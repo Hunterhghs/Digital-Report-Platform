@@ -1,0 +1,96 @@
+{
+  "title": "Agricultural Artificial Intelligence Adoption",
+  "subtitle": "Machine learning, computer vision, and generative tools in farming",
+  "dek": "AI is moving from experimental pilots to commercial deployment in agriculture, yet data gaps, algorithmic bias, and trust deficits limit uptake among small and mid-scale producers.",
+  "abstract": [
+    "Agricultural artificial intelligence spans yield forecasting, pest and disease detection, autonomous machinery, and generative advisory chatbots. This report maps the current adoption landscape, evaluates technical and economic feasibility, and identifies governance challenges for responsible diffusion.",
+    "Adoption is concentrated in high-value crops and large operations in North America, Europe, and parts of Asia. Extending AI benefits to smallholders requires open data infrastructure, localized language models, and clear liability frameworks for algorithmic recommendations."
+  ],
+  "highlights": [
+    {
+      "kicker": "Market size",
+      "value": "6.2",
+      "unit": "billion USD",
+      "label": "global agricultural AI market value in 2024"
+    },
+    {
+      "kicker": "Forecast accuracy",
+      "value": "25",
+      "unit": "%",
+      "label": "improvement in yield forecast accuracy using AI versus traditional models"
+    },
+    {
+      "kicker": "Smallholder adoption",
+      "value": "6",
+      "unit": "%",
+      "label": "share of smallholder farms using AI-enabled tools in 2024"
+    },
+    {
+      "kicker": "Labor savings",
+      "value": "40",
+      "unit": "%",
+      "label": "reduction in scouting and monitoring labor through computer vision"
+    }
+  ],
+  "jel": [
+    "Q16",
+    "O33",
+    "O13"
+  ],
+  "method": "Scoping review of 300 peer-reviewed studies and industry deployments, supplemented by expert interviews.",
+  "readingTime": 14,
+  "topics": [
+    "Technology & AI Economics",
+    "Water, Food & Agriculture",
+    "Institutions, Governance & Policy"
+  ],
+  "keywords": [
+    "agricultural AI",
+    "machine learning",
+    "computer vision farming",
+    "algorithmic advisory",
+    "digital agriculture governance"
+  ],
+  "sections": [
+    {
+      "id": "executive-summary",
+      "label": "Executive Summary"
+    },
+    {
+      "id": "technology-landscape",
+      "label": "Technology Landscape and Core Applications"
+    },
+    {
+      "id": "adoption-evidence",
+      "label": "Adoption Patterns, Barriers, and Economic Impacts"
+    },
+    {
+      "id": "data-infrastructure",
+      "label": "Data Infrastructure, Localization, and Digital Public Goods"
+    },
+    {
+      "id": "policy-implications",
+      "label": "Policy Implications and Financing Mechanisms"
+    },
+    {
+      "id": "conclusion",
+      "label": "Outlook and Recommendations"
+    }
+  ],
+  "number": "2026-1082",
+  "themeColor": "#0F4C5C",
+  "published": "2026-12-27",
+  "updated": "2026-12-27",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "charts": [
+    {
+      "id": "chart-1",
+      "title": "Agricultural AI Market Growth and Adoption"
+    },
+    {
+      "id": "chart-2",
+      "title": "AI Use-Case Adoption by Application Area"
+    }
+  ]
+}
