@@ -1,0 +1,101 @@
+{
+  "title": "Agricultural Productivity and Nutrition Convergence",
+  "subtitle": "Exploring the link between farm yields and household dietary diversity",
+  "dek": "Increases in agricultural productivity do not automatically translate to better nutrition without targeted market and education interventions.",
+  "abstract": [
+    "This report investigates the convergence between agricultural output and nutritional status in rural households. It finds that while higher crop yields increase caloric availability, they often fail to improve micronutrient intake or dietary diversity.",
+    "The study argues for a shift from calorie-centric agricultural policies to nutrition-sensitive farming, emphasizing the production of diverse, nutrient-rich crops to bridge the gap between productivity and health."
+  ],
+  "highlights": [
+    {
+      "kicker": "Yield increase",
+      "value": "35",
+      "unit": "%",
+      "label": "Growth in staple crop productivity"
+    },
+    {
+      "kicker": "Dietary diversity",
+      "value": "12",
+      "unit": "%",
+      "label": "Improvement in household diet variety"
+    },
+    {
+      "kicker": "Income link",
+      "value": "0.4",
+      "unit": "corr",
+      "label": "Correlation between yield and nutrition"
+    },
+    {
+      "kicker": "Smallholder share",
+      "value": "80",
+      "unit": "%",
+      "label": "Food produced by smallholder farms"
+    }
+  ],
+  "jel": [
+    "Q18",
+    "O13",
+    "I15",
+    "Q12"
+  ],
+  "method": "Structural equation modeling linking agricultural yield data with household dietary diversity scores across 15 developing economies.",
+  "readingTime": 10,
+  "topics": [
+    "Human Capital & Public Health",
+    "Water, Food & Agriculture",
+    "Technology & AI Economics"
+  ],
+  "keywords": [
+    "agricultural productivity",
+    "dietary diversity",
+    "smallholder",
+    "nutrition-sensitive",
+    "food security"
+  ],
+  "sections": [
+    {
+      "id": "executive-summary",
+      "label": "Executive Summary"
+    },
+    {
+      "id": "yield-nutrition-divergence",
+      "label": "Yield Growth Without Nutrition Gains"
+    },
+    {
+      "id": "yield-gaps-nutrient-dense-crops",
+      "label": "Closing Yield Gaps in Nutrient-Dense Crops"
+    },
+    {
+      "id": "market-integration-income-elasticity",
+      "label": "Market Integration and the Income Elasticity of Dietary Quality"
+    },
+    {
+      "id": "agricultural-rd-reallocation",
+      "label": "Reallocating Agricultural R&amp;D Toward Nutrient Density"
+    },
+    {
+      "id": "healthy-diet-affordability-convergence",
+      "label": "Converging Toward Healthy-Diet Affordability"
+    },
+    {
+      "id": "policy-recommendations-conclusion",
+      "label": "Policy Recommendations and Conclusion"
+    }
+  ],
+  "number": "2026-1060",
+  "themeColor": "#0F4C5C",
+  "published": "2026-12-27",
+  "updated": "2026-12-27",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "charts": [
+    {
+      "id": "chart-1",
+      "title": "Yield vs Dietary Diversity"
+    },
+    {
+      "id": "chart-2",
+      "title": "Crop Production by Type"
+    }
+  ]
+}

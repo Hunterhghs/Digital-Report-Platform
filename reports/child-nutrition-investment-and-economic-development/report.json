@@ -1,0 +1,97 @@
+{
+  "title": "Child Nutrition Investment and Economic Development",
+  "subtitle": "Assessing the macroeconomic returns of early childhood nutrition programs",
+  "dek": "Targeted nutrition investments in early childhood generate substantial long-term economic growth and human capital gains.",
+  "abstract": [
+    "This report analyzes the relationship between public investment in child nutrition and subsequent economic development outcomes across emerging markets. It demonstrates that every dollar spent on reducing stunting and micronutrient deficiencies yields significant returns through increased productivity and reduced healthcare costs.",
+    "By synthesizing longitudinal health data with GDP growth metrics, the study provides a framework for policymakers to prioritize nutrition-specific interventions as a core driver of national economic resilience and workforce quality."
+  ],
+  "highlights": [
+    {
+      "kicker": "ROI per dollar",
+      "value": "16",
+      "unit": "x",
+      "label": "Economic return on nutrition investment"
+    },
+    {
+      "kicker": "GDP impact",
+      "value": "11",
+      "unit": "%",
+      "label": "Potential GDP loss from chronic malnutrition"
+    },
+    {
+      "kicker": "Cognitive gain",
+      "value": "0.4",
+      "unit": "SD",
+      "label": "Increase in schooling attainment"
+    },
+    {
+      "kicker": "Coverage gap",
+      "value": "45",
+      "unit": "%",
+      "label": "Children lacking essential micronutrients"
+    }
+  ],
+  "jel": [
+    "I15",
+    "O15",
+    "J24",
+    "H51"
+  ],
+  "method": "Panel regression analysis of nutrition intervention spending and GDP per capita growth across 45 countries from 2000 to 2023.",
+  "readingTime": 10,
+  "topics": [
+    "Human Capital & Public Health",
+    "Water, Food & Agriculture",
+    "Development Finance & Capital"
+  ],
+  "keywords": [
+    "child nutrition",
+    "economic growth",
+    "stunting",
+    "micronutrients",
+    "public investment"
+  ],
+  "sections": [
+    {
+      "id": "executive-summary",
+      "label": "Executive Summary"
+    },
+    {
+      "id": "the-first-1000-days-and-human-capital",
+      "label": "The First 1,000 Days and Human Capital Formation"
+    },
+    {
+      "id": "economic-penalties-of-stunting-and-wasting",
+      "label": "Economic Penalties of Stunting and Wasting"
+    },
+    {
+      "id": "micronutrient-supplementation-and-maternal-nutrition",
+      "label": "Micronutrient Supplementation and Maternal Nutrition"
+    },
+    {
+      "id": "intervention-cost-effectiveness-and-benefit-cost-ratios",
+      "label": "Intervention Cost-Effectiveness and Benefit-Cost Ratios"
+    },
+    {
+      "id": "long-run-evidence-and-policy-recommendations",
+      "label": "Long-Run Evidence and Policy Recommendations"
+    }
+  ],
+  "number": "2026-1058",
+  "themeColor": "#2D6A4F",
+  "published": "2026-12-27",
+  "updated": "2026-12-27",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "charts": [
+    {
+      "id": "chart-1",
+      "title": "Nutrition Investment vs GDP Growth"
+    },
+    {
+      "id": "chart-2",
+      "title": "Stunting Rates by Region"
+    }
+  ]
+}
