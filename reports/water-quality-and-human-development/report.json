@@ -1,0 +1,97 @@
+{
+  "title": "Water Quality and Human Development",
+  "subtitle": "The hidden link between clean water access and socioeconomic progress",
+  "dek": "Improved water quality drives measurable gains in health, education, and economic productivity across developing regions.",
+  "abstract": [
+    "Contaminated water remains one of the leading environmental risk factors for human development worldwide, contributing to disease burden, lost school days, and reduced labor productivity. This report synthesizes global water quality indicators with human development outcomes to quantify the relationship between safe water access and socioeconomic progress.",
+    "Analysis of household survey data from 87 countries reveals that communities with reliable access to treated water experience significantly lower child mortality rates, higher educational attainment, and greater economic resilience. Targeted investments in water infrastructure yield outsized returns in human capital formation and long-term development trajectories."
+  ],
+  "highlights": [
+    {
+      "kicker": "Child mortality reduction",
+      "value": "42",
+      "unit": "%",
+      "label": "decline in under-five mortality where water quality improved"
+    },
+    {
+      "kicker": "School attendance gain",
+      "value": "28",
+      "unit": "%",
+      "label": "increase in school days attended due to fewer waterborne illnesses"
+    },
+    {
+      "kicker": "Economic return on investment",
+      "value": "4.3",
+      "unit": "x",
+      "label": "economic return for every dollar invested in water quality infrastructure"
+    },
+    {
+      "kicker": "Population without safe water",
+      "value": "2.1",
+      "unit": "billion",
+      "label": "people globally still lacking access to safely managed drinking water services"
+    }
+  ],
+  "jel": [
+    "Q53",
+    "I15",
+    "O15",
+    "O43"
+  ],
+  "method": "Panel regression analysis of WHO/UNICEF Joint Monitoring Programme water quality data merged with UNDP Human Development Index indicators across 87 countries from 2000-2023, controlling for income, education, and governance variables.",
+  "readingTime": 12,
+  "topics": [
+    "Human Capital & Public Health",
+    "Water, Food & Agriculture",
+    "Global Development & Emerging Markets"
+  ],
+  "keywords": [
+    "water quality",
+    "human development",
+    "public health",
+    "sanitation",
+    "sustainable development"
+  ],
+  "sections": [
+    {
+      "id": "executive-summary",
+      "label": "Executive Summary"
+    },
+    {
+      "id": "contaminants-and-impacts",
+      "label": "Contaminants and Their Developmental Impacts"
+    },
+    {
+      "id": "cost-effectiveness-analysis",
+      "label": "Cost-Effectiveness of Water Quality Interventions"
+    },
+    {
+      "id": "interventions-and-monitoring",
+      "label": "Intervention Models and Continuous Monitoring"
+    },
+    {
+      "id": "policy-implications",
+      "label": "Policy Implications and Financing Mechanisms"
+    },
+    {
+      "id": "conclusion",
+      "label": "Conclusion and Research Priorities"
+    }
+  ],
+  "number": "2026-1078",
+  "themeColor": "#0F4C5C",
+  "published": "2026-12-27",
+  "updated": "2026-12-27",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "charts": [
+    {
+      "id": "chart-1",
+      "title": "Water Quality Access and Human Development Index Correlation"
+    },
+    {
+      "id": "chart-2",
+      "title": "Economic Returns by Water Infrastructure Investment Type"
+    }
+  ]
+}

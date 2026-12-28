@@ -1,0 +1,95 @@
+{
+  "title": "Solar Water Infrastructure Economics",
+  "subtitle": "The cost and viability of solar-powered water pumping and desalination systems",
+  "dek": "This report evaluates the levelized cost of water, capital requirements, and deployment pathways for solar-powered water infrastructure in off-grid and grid-constrained regions.",
+  "abstract": [
+    "Solar-powered water infrastructure is transforming access in off-grid communities by eliminating diesel fuel costs and reducing carbon emissions. Photovoltaic pumping systems and solar desalination units now offer competitive levelized costs of water in regions with high solar irradiance and unreliable grid connectivity.",
+    "The report analyzes capital expenditure, operational savings, and payback periods across system sizes and geographies. It identifies policy incentives, business models, and technology trends that can accelerate adoption of solar water solutions for agriculture, drinking water, and desalination."
+  ],
+  "highlights": [
+    {
+      "kicker": "Levelized cost of solar water pumping",
+      "value": "0.45",
+      "unit": "USD/m3",
+      "label": "average LCOW for solar-powered groundwater pumping"
+    },
+    {
+      "kicker": "Diesel cost savings",
+      "value": "70",
+      "unit": "%",
+      "label": "reduction in energy costs when switching from diesel to solar pumps"
+    },
+    {
+      "kicker": "Payback period for solar water systems",
+      "value": "3",
+      "unit": "years",
+      "label": "typical payback period for community-scale solar water projects"
+    },
+    {
+      "kicker": "Global solar water pumping market",
+      "value": "2.1",
+      "unit": "billion USD",
+      "label": "market size in 2024, projected to reach 5.8 billion by 2030"
+    }
+  ],
+  "jel": [
+    "Q25",
+    "Q42",
+    "O13"
+  ],
+  "method": "The analysis uses levelized cost of water modeling, solar irradiance data, and project cost data from 150 solar water installations across 30 countries to assess economics and viability.",
+  "readingTime": 11,
+  "topics": [
+    "Clean Energy & Electrification",
+    "Water, Food & Agriculture"
+  ],
+  "keywords": [
+    "solar water pumping",
+    "desalination",
+    "levelized cost of water",
+    "off-grid",
+    "renewable energy"
+  ],
+  "sections": [
+    {
+      "id": "executive-summary",
+      "label": "Executive Summary"
+    },
+    {
+      "id": "solar-powered-piped-water-systems",
+      "label": "Solar-Powered Piped Water Systems: Capital and Operational Economics"
+    },
+    {
+      "id": "storage-architecture-elevated-tanks-vs-batteries",
+      "label": "Storage Architecture: Elevated Tanks versus Battery Banks"
+    },
+    {
+      "id": "solar-irrigation-and-aquifer-safeguards",
+      "label": "Solar Irrigation Pumps and Aquifer Over-Extraction Safeguards"
+    },
+    {
+      "id": "solar-desalination-brackish-ro",
+      "label": "Solar Desalination and Brackish Reverse Osmosis Economics"
+    },
+    {
+      "id": "waas-paygo-kiosks-lifecycle-parity",
+      "label": "Water-as-a-Service, PAYGO Kiosks, and Lifecycle Cost Parity"
+    }
+  ],
+  "number": "2026-1075",
+  "themeColor": "#2D6A4F",
+  "published": "2026-12-27",
+  "updated": "2026-12-27",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "charts": [
+    {
+      "id": "chart-1",
+      "title": "Levelized Cost of Water by Energy Source"
+    },
+    {
+      "id": "chart-2",
+      "title": "Solar Water Pumping Market by Region"
+    }
+  ]
+}

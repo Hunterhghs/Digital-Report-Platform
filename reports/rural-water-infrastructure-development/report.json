@@ -1,0 +1,96 @@
+{
+  "title": "Rural Water Infrastructure Development",
+  "subtitle": "Building resilient water systems for remote and underserved communities",
+  "dek": "This report examines the technologies, financing mechanisms, and governance models required to deliver sustainable water infrastructure in rural areas.",
+  "abstract": [
+    "Rural communities lag significantly behind urban areas in water access, with over 80 percent of the global unserved population living in rural settings. Decentralized systems, including boreholes, rainwater harvesting, and small-scale piped networks, offer cost-effective alternatives to centralized infrastructure.",
+    "The report assesses lifecycle costs, operation and maintenance challenges, and community management models that determine long-term sustainability. It provides a framework for governments and development partners to prioritize investments and ensure reliable service delivery in remote areas."
+  ],
+  "highlights": [
+    {
+      "kicker": "Rural share of unserved population",
+      "value": "80",
+      "unit": "%",
+      "label": "of people without basic water services live in rural areas"
+    },
+    {
+      "kicker": "Rural water access coverage",
+      "value": "72",
+      "unit": "%",
+      "label": "global coverage for safely managed drinking water in rural areas"
+    },
+    {
+      "kicker": "Systems failing within five years",
+      "value": "30",
+      "unit": "%",
+      "label": "of rural water schemes fail due to poor operation and maintenance"
+    },
+    {
+      "kicker": "Cost advantage of decentralized systems",
+      "value": "40",
+      "unit": "%",
+      "label": "lower per-capita cost versus centralized piped networks in low-density areas"
+    }
+  ],
+  "jel": [
+    "O18",
+    "Q25",
+    "H54"
+  ],
+  "method": "The report combines GIS-based accessibility modeling, service delivery cost data from 25 countries, and case studies of community-managed water systems to evaluate infrastructure options.",
+  "readingTime": 11,
+  "topics": [
+    "Water, Food & Agriculture",
+    "Urbanization & Physical Infrastructure",
+    "Institutions, Governance & Policy"
+  ],
+  "keywords": [
+    "rural water",
+    "decentralized infrastructure",
+    "community management",
+    "sustainability",
+    "water supply"
+  ],
+  "sections": [
+    {
+      "id": "executive-summary",
+      "label": "Executive Summary"
+    },
+    {
+      "id": "context-and-challenges",
+      "label": "Context and Challenges in Rural Water Infrastructure"
+    },
+    {
+      "id": "from-committees-to-professional-providers",
+      "label": "From Community Committees to Professionalized Service Providers"
+    },
+    {
+      "id": "technology-and-monitoring",
+      "label": "Technology, Monitoring, and Piped Rural Water Schemes"
+    },
+    {
+      "id": "tariffs-and-financing",
+      "label": "Sustainable Tariff Collection and Financing Models"
+    },
+    {
+      "id": "conclusion-and-policy-recommendations",
+      "label": "Conclusion and Policy Recommendations"
+    }
+  ],
+  "number": "2026-1074",
+  "themeColor": "#1D3557",
+  "published": "2026-12-27",
+  "updated": "2026-12-27",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "charts": [
+    {
+      "id": "chart-1",
+      "title": "Rural Water Access Trends"
+    },
+    {
+      "id": "chart-2",
+      "title": "Cost per Capita by System Type"
+    }
+  ]
+}
