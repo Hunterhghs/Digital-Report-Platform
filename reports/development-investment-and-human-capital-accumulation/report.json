@@ -1,0 +1,98 @@
+{
+  "title": "Development Investment and Human Capital Accumulation",
+  "subtitle": "Education, health, and infrastructure spending as drivers of long-term economic growth",
+  "dek": "Public investment in human capital and complementary infrastructure generates compounding returns that shape development trajectories over decades.",
+  "abstract": [
+    "Human capital accumulation through education and health investments is a central determinant of economic development, yet the efficiency of public spending varies dramatically across countries. This report analyzes the relationship between development investment in schooling, primary healthcare, and infrastructure and long-term growth outcomes using cross-country panel data from 1990 to 2024. We find that each additional year of average schooling is associated with a ten percent increase in per capita income, while reductions in child mortality and improvements in life expectancy independently raise growth rates by 0.3 to 0.7 percentage points annually.",
+    "Complementarity between human capital and physical infrastructure amplifies these effects: regions with both high education quality and reliable electricity, transport, and digital connectivity experience growth premiums of up to two percentage points per year. However, financing constraints, governance weaknesses, and demographic pressures limit investment in many low- and middle-income countries. We project that closing the human capital investment gap by 2040 could add five to eight trillion dollars to global GDP, contingent on improved public financial management and targeted international support."
+  ],
+  "highlights": [
+    {
+      "kicker": "Schooling return",
+      "value": "10",
+      "unit": "%",
+      "label": "increase in per capita income per additional year of average schooling"
+    },
+    {
+      "kicker": "Health impact",
+      "value": "0.5",
+      "unit": "pp",
+      "label": "annual growth premium associated with one-year gain in life expectancy"
+    },
+    {
+      "kicker": "Infrastructure complementarity",
+      "value": "2.0",
+      "unit": "pp",
+      "label": "additional annual growth where human capital and infrastructure investments coincide"
+    },
+    {
+      "kicker": "Investment gap",
+      "value": "5.2",
+      "unit": "trillion",
+      "label": "potential global GDP gain by 2040 from closing human capital investment shortfalls"
+    }
+  ],
+  "jel": [
+    "O33",
+    "J24",
+    "O15",
+    "I25",
+    "H52"
+  ],
+  "method": "Panel regression with country and year fixed effects, instrumental variables using colonial education patterns and disease environment as exogenous sources of variation in human capital investment.",
+  "readingTime": 9,
+  "topics": [
+    "Human Capital & Public Health",
+    "Development Finance & Capital",
+    "Macroeconomics & Fiscal Policy"
+  ],
+  "keywords": [
+    "human capital",
+    "development investment",
+    "education",
+    "health",
+    "economic growth"
+  ],
+  "sections": [
+    {
+      "id": "executive-summary",
+      "label": "Executive Summary"
+    },
+    {
+      "id": "conceptual-foundations",
+      "label": "Conceptual Foundations of Human Capital Accumulation"
+    },
+    {
+      "id": "empirical-evidence",
+      "label": "Empirical Evidence and Comparative Data"
+    },
+    {
+      "id": "fiscal-bias",
+      "label": "Fiscal Bias and the Political Economy of Investment"
+    },
+    {
+      "id": "outcomes-based-financing",
+      "label": "Social-Impact Bonds and Outcomes-Based Financing"
+    },
+    {
+      "id": "conclusions",
+      "label": "Conclusions and Policy Recommendations"
+    }
+  ],
+  "number": "2026-1110",
+  "themeColor": "#1D3557",
+  "published": "2026-12-27",
+  "updated": "2026-12-27",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "charts": [
+    {
+      "id": "chart-1",
+      "title": "Human Capital Investment and Per Capita Income Growth"
+    },
+    {
+      "id": "chart-2",
+      "title": "Composition of Development Investment by Income Group"
+    }
+  ]
+}

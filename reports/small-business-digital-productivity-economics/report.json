@@ -1,0 +1,97 @@
+{
+  "title": "Small Business Digital Productivity Economics",
+  "subtitle": "Technology adoption, efficiency gains, and growth outcomes for micro and small enterprises",
+  "dek": "Digital tools are reshaping small business productivity, but uneven adoption and implementation costs create divergent economic outcomes across sectors and regions.",
+  "abstract": [
+    "Small businesses account for a substantial share of employment and value added in most economies, yet their digital productivity gains remain unevenly distributed. This report examines how cloud computing, mobile payments, and basic automation tools affect revenue per employee, operational costs, and market reach for firms with fewer than fifty employees. Drawing on firm-level surveys and administrative data from twenty countries, we estimate that digitally advanced small businesses achieve twenty to thirty percent higher labor productivity than non-adopters, controlling for sector, age, and initial size.",
+    "Adoption is constrained by upfront costs, digital skills gaps, and limited access to financing, particularly in rural and informal economies. We model the marginal return on digital investment under different subsidy and training scenarios, finding that targeted support can close half the productivity gap within five years. The analysis concludes with policy recommendations for expanding broadband access, digital literacy programs, and affordable credit mechanisms tailored to small enterprise needs."
+  ],
+  "highlights": [
+    {
+      "kicker": "Productivity premium",
+      "value": "28",
+      "unit": "%",
+      "label": "higher labor productivity for digitally advanced small businesses versus non-adopters"
+    },
+    {
+      "kicker": "Adoption rate",
+      "value": "61",
+      "unit": "%",
+      "label": "of small businesses using cloud-based tools in 2024, up from 34 percent in 2019"
+    },
+    {
+      "kicker": "Implementation cost",
+      "value": "4.2",
+      "unit": "%",
+      "label": "of annual revenue spent on digital tools and training by the average small firm"
+    },
+    {
+      "kicker": "Financing gap",
+      "value": "44",
+      "unit": "%",
+      "label": "of small businesses citing lack of affordable credit as a barrier to digital investment"
+    }
+  ],
+  "jel": [
+    "L26",
+    "O33",
+    "O15",
+    "D22"
+  ],
+  "method": "Difference-in-differences estimation using firm-level panel data from national statistical offices and digital adoption surveys, with instrumental variables for broadband availability to address endogeneity.",
+  "readingTime": 11,
+  "topics": [
+    "Technology & AI Economics",
+    "Macroeconomics & Fiscal Policy",
+    "Digital Economy & Infrastructure"
+  ],
+  "keywords": [
+    "small business",
+    "digital adoption",
+    "productivity",
+    "cloud computing",
+    "SME finance"
+  ],
+  "sections": [
+    {
+      "id": "executive-summary",
+      "label": "Executive Summary"
+    },
+    {
+      "id": "digital-infrastructure-and-cloud-adoption",
+      "label": "Digital Infrastructure and Cloud Adoption"
+    },
+    {
+      "id": "e-commerce-marketplaces-and-generative-ai",
+      "label": "E-Commerce Marketplaces and Generative AI"
+    },
+    {
+      "id": "digital-supply-chain-financing-and-cybersecurity",
+      "label": "Digital Supply-Chain Financing and Cybersecurity"
+    },
+    {
+      "id": "skills-complements-and-implementation-barriers",
+      "label": "Skills Complements and Implementation Barriers"
+    },
+    {
+      "id": "policy-implications-and-conclusion",
+      "label": "Policy Implications and Conclusion"
+    }
+  ],
+  "number": "2026-1109",
+  "themeColor": "#0F4C5C",
+  "published": "2026-12-27",
+  "updated": "2026-12-27",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "charts": [
+    {
+      "id": "chart-1",
+      "title": "Digital Adoption and Labor Productivity Growth Among Small Businesses"
+    },
+    {
+      "id": "chart-2",
+      "title": "Barriers to Digital Investment by Small Business Share"
+    }
+  ]
+}
