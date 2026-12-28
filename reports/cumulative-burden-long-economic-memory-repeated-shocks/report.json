@@ -1,0 +1,96 @@
+{
+  "title": "Cumulative Economic Burden of Repeated Shocks",
+  "subtitle": "Long-Term Memory and Persistent Development Impacts",
+  "dek": "Repeated economic shocks embed lasting scars that hinder long-term growth trajectories.",
+  "abstract": [
+    "This report examines how repeated exposure to economic, environmental, and political shocks creates cumulative burdens that alter development pathways. Using panel data techniques, we estimate the persistence of shock impacts across generations of economic activity.",
+    "Findings reveal that economies experiencing frequent shocks develop lower potential growth rates and higher volatility, with effects compounding over time. The analysis demonstrates that early-life exposure to shocks has particularly durable consequences for human capital and productivity."
+  ],
+  "highlights": [
+    {
+      "kicker": "scars",
+      "value": "15",
+      "unit": "pp",
+      "label": "Average permanent GDP loss after repeated shocks"
+    },
+    {
+      "kicker": "compounding",
+      "value": "3.2",
+      "unit": "x",
+      "label": "Multiplier effect of consecutive shocks on growth volatility"
+    },
+    {
+      "kicker": "human capital",
+      "value": "22",
+      "unit": "%",
+      "label": "Reduction in human capital formation after early-life exposure"
+    },
+    {
+      "kicker": "recovery gap",
+      "value": "8",
+      "unit": "years",
+      "label": "Time needed to regain pre-shock growth trajectory"
+    }
+  ],
+  "jel": [
+    "O47",
+    "Q56",
+    "O11"
+  ],
+  "method": "Fixed-effects panel regression with shock intensity lags and dynamic treatment effects.",
+  "readingTime": 12,
+  "topics": [
+    "Clean Economic Convergence",
+    "Global Development & Emerging Markets",
+    "Macroeconomics & Fiscal Policy"
+  ],
+  "keywords": [
+    "repeated shocks",
+    "cumulative burden",
+    "economic memory",
+    "growth persistence",
+    "development traps"
+  ],
+  "sections": [
+    {
+      "id": "executive-summary",
+      "label": "Executive Summary"
+    },
+    {
+      "id": "conceptual-framework",
+      "label": "Conceptual Framework: Cumulative Burden and Economic Memory"
+    },
+    {
+      "id": "empirical-evidence",
+      "label": "Empirical Evidence from Sequential Shock Episodes"
+    },
+    {
+      "id": "sectoral-transmission",
+      "label": "Sectoral Transmission Channels and Threshold Effects"
+    },
+    {
+      "id": "policy-implications",
+      "label": "Policy Implications and Preventive Infrastructure"
+    },
+    {
+      "id": "conclusion",
+      "label": "Conclusion: The Long Economic Memory and the Case for Convergence"
+    }
+  ],
+  "number": "2026-948",
+  "themeColor": "#7C2D12",
+  "published": "2026-12-27",
+  "updated": "2026-12-27",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "charts": [
+    {
+      "id": "chart-1",
+      "title": "GDP Loss by Shock Frequency"
+    },
+    {
+      "id": "chart-2",
+      "title": "Growth Trajectory Divergence"
+    }
+  ]
+}

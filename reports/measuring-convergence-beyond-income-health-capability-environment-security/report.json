@@ -1,0 +1,94 @@
+{
+  "title": "Measuring Convergence Beyond Income: Health, Capability, Environment, and Security",
+  "subtitle": "A Multidimensional Framework for Assessing Global Progress",
+  "dek": "Moving beyond GDP to capture holistic convergence across critical human and ecological dimensions.",
+  "abstract": [
+    "Standard convergence analysis relies heavily on income metrics, overlooking critical dimensions of human wellbeing and environmental sustainability. This paper proposes a multidimensional convergence index incorporating health outcomes, capability freedom, environmental quality, and national security. We construct comparable indices for 150 countries spanning 1990-2020, revealing divergent patterns masked by income-only analysis. Our findings show that while income convergence has occurred, multidimensional convergence is significantly slower and more unequal.",
+    "We identify distinct convergence clubs across dimensions, with environmental security showing the least convergence and health capability demonstrating rapid but uneven progress. The framework exposes that policy prioritization and initial conditions critically shape convergence trajectories. Countries excelling in one dimension often lag in others, highlighting the need for integrated policy approaches. This index provides policymakers with a nuanced tool for targeting interventions and monitoring progress toward holistic sustainable development."
+  ],
+  "highlights": [
+    {
+      "kicker": "index",
+      "value": "5",
+      "unit": "",
+      "label": "dimensions of multidimensional convergence"
+    },
+    {
+      "kicker": "clubs",
+      "value": "3",
+      "unit": "",
+      "label": "convergence groups identified"
+    },
+    {
+      "kicker": "environment",
+      "value": "0.3",
+      "unit": "",
+      "label": "lowest convergence coefficient"
+    },
+    {
+      "kicker": "health",
+      "value": "0.8",
+      "unit": "",
+      "label": "highest convergence coefficient"
+    }
+  ],
+  "jel": [
+    "O47",
+    "O11",
+    "Q54"
+  ],
+  "method": "Principal component analysis and stochastic convergence testing across four multidimensional indices.",
+  "readingTime": 12,
+  "topics": [
+    "Clean Economic Convergence",
+    "Systemic Risk & Resilience",
+    "Human Capital & Public Health"
+  ],
+  "keywords": [
+    "multidimensional",
+    "convergence",
+    "health",
+    "capability",
+    "environment",
+    "security",
+    "index"
+  ],
+  "sections": [
+    {
+      "id": "introduction",
+      "label": "Introduction: Rethinking Convergence Beyond Income"
+    },
+    {
+      "id": "framework",
+      "label": "Conceptual Framework and Indicator Architecture"
+    },
+    {
+      "id": "data-methods",
+      "label": "Data Sources, Coverage, and Convergence Econometrics"
+    },
+    {
+      "id": "results",
+      "label": "Empirical Results: Convergence Speeds Across Dimensions"
+    },
+    {
+      "id": "statistical-appendix",
+      "label": "Statistical Appendix: Country-Level Indicators and Convergence Diagnostics"
+    }
+  ],
+  "number": "2026-944",
+  "themeColor": "#0F4C5C",
+  "published": "2026-12-27",
+  "updated": "2026-12-27",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "charts": [
+    {
+      "id": "chart-1",
+      "title": "Multidimensional Convergence Indices"
+    },
+    {
+      "id": "chart-2",
+      "title": "Convergence Club Membership Over Time"
+    }
+  ]
+}

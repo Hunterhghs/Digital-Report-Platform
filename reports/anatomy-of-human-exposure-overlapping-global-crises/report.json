@@ -1,0 +1,98 @@
+{
+  "title": "Anatomy of Human Exposure to Overlapping Global Crises",
+  "subtitle": "Intersections of Climate, Conflict, and Economic Shocks",
+  "dek": "Mapping the spatial and temporal overlap of multiple stressors on vulnerable populations.",
+  "abstract": [
+    "Contemporary global crises rarely occur in isolation, creating compounded exposure for vulnerable populations. This analysis maps the spatial and temporal overlap of climate extremes, armed conflict, and economic shocks across 120 developing countries. We develop an exposure index that quantifies simultaneous stressor events, revealing that 60% of the population in high-risk zones faces three or more concurrent crises. Our findings demonstrate that overlapping crises generate non-linear impacts on food security, displacement, and mortality that exceed simple additive effects.",
+    "The study identifies hotspots in Sub-Saharan Africa, the Middle East, and South Asia where climate-induced resource scarcity intersects with protracted conflict. We find that women and children are disproportionately affected, with exposure risks 30% higher than male counterparts. These findings underscore the urgent need for integrated risk management approaches that address the systemic nature of overlapping crises rather than treating them as isolated events. Policy responses must be spatially targeted and temporally coordinated to build resilient systems."
+  ],
+  "highlights": [
+    {
+      "kicker": "exposure",
+      "value": "60",
+      "unit": "%",
+      "label": "population facing 3+ concurrent crises"
+    },
+    {
+      "kicker": "hotspots",
+      "value": "3",
+      "unit": "",
+      "label": "regions with highest overlap"
+    },
+    {
+      "kicker": "vulnerability",
+      "value": "30",
+      "unit": "%",
+      "label": "increased risk for women and children"
+    },
+    {
+      "kicker": "impact",
+      "value": "2.5",
+      "unit": "",
+      "label": "non-linear multiplier effect"
+    }
+  ],
+  "jel": [
+    "O47",
+    "O11",
+    "Q54"
+  ],
+  "method": "Geospatial analysis combining conflict event data, climate hazard indices, and economic shock metrics.",
+  "readingTime": 17,
+  "topics": [
+    "Systemic Risk & Resilience",
+    "Clean Economic Convergence",
+    "Climate & Environmental Economics"
+  ],
+  "keywords": [
+    "overlapping crises",
+    "climate conflict",
+    "vulnerability",
+    "exposure",
+    "hotspots",
+    "resilience",
+    "systemic risk"
+  ],
+  "sections": [
+    {
+      "id": "section-1-conceptual-framework",
+      "label": "Conceptual Framework: Decomposing Human Exposure Economics"
+    },
+    {
+      "id": "section-2-hazard-geography",
+      "label": "Hazard Geography: Mapping the Spatial Boundaries of Exposure"
+    },
+    {
+      "id": "section-3-physical-asset-deficit",
+      "label": "Physical-Asset Deficit: The Infrastructure of Vulnerability"
+    },
+    {
+      "id": "section-4-sensitivity-and-interaction-multipliers",
+      "label": "Physiological and Economic Sensitivity: Nonlinear Interaction Multipliers"
+    },
+    {
+      "id": "section-5-institutional-response-latency",
+      "label": "Institutional Response Latency: The Timing of Public Intervention"
+    },
+    {
+      "id": "section-6-synthesis-and-policy-implications",
+      "label": "Synthesis: The Anatomy of Overlapping Exposure and Policy Implications"
+    }
+  ],
+  "number": "2026-945",
+  "themeColor": "#7C2D12",
+  "published": "2026-12-27",
+  "updated": "2026-12-27",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "charts": [
+    {
+      "id": "chart-1",
+      "title": "Population Exposure to Concurrent Crises"
+    },
+    {
+      "id": "chart-2",
+      "title": "Crises Overlap Index by Region"
+    }
+  ]
+}

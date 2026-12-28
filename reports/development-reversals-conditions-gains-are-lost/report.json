@@ -1,0 +1,96 @@
+{
+  "title": "Conditions Under Which Development Gains Are Lost",
+  "subtitle": "Triggers and Mechanisms of Reversal in Emerging Economies",
+  "dek": "Identifying the thresholds and triggers that cause development gains to erode or reverse.",
+  "abstract": [
+    "Development gains in emerging markets are vulnerable to sudden reversals driven by external shocks and policy failures. This study analyzes historical data to identify the specific conditions under which progress is lost, focusing on the interplay between financial crises, commodity price volatility, and governance weaknesses.",
+    "Using econometric models, we estimate the probability and magnitude of development reversals across different country groups. We find that gains are most likely to be lost when macroeconomic imbalances coincide with political instability, and we quantify the differential impact of various reversal triggers."
+  ],
+  "highlights": [
+    {
+      "kicker": "Trigger 1",
+      "value": "23",
+      "unit": "percent",
+      "label": "Share of gains lost during sudden stop events"
+    },
+    {
+      "kicker": "Threshold",
+      "value": "15",
+      "unit": "pp",
+      "label": "Current account deficit increase triggering reversal risk"
+    },
+    {
+      "kicker": "Duration",
+      "value": "4.2",
+      "unit": "years",
+      "label": "Average length of development reversal episodes"
+    },
+    {
+      "kicker": "Recovery",
+      "value": "68",
+      "unit": "percent",
+      "label": "Share of losses recovered within five years"
+    }
+  ],
+  "jel": [
+    "O10",
+    "O47",
+    "Q54"
+  ],
+  "method": "Panel vector error correction model with country fixed effects.",
+  "readingTime": 14,
+  "topics": [
+    "Global Development & Emerging Markets",
+    "Systemic Risk & Resilience",
+    "Institutions, Governance & Policy"
+  ],
+  "keywords": [
+    "development reversals",
+    "gains erosion",
+    "emerging markets",
+    "sudden stops",
+    "policy fragility"
+  ],
+  "sections": [
+    {
+      "id": "section-1-introduction",
+      "label": "Introduction: The Fragility of Development Gains"
+    },
+    {
+      "id": "section-2-defining-and-taxonomizing-reversals",
+      "label": "Defining Development Reversals and Empirical Taxonomy"
+    },
+    {
+      "id": "section-3-historical-and-modern-evidence",
+      "label": "Historical and Modern Evidence on Development Reversals"
+    },
+    {
+      "id": "section-4-trigger-mechanisms-and-transmission-channels",
+      "label": "Trigger Mechanisms and Transmission Channels"
+    },
+    {
+      "id": "section-5-early-warning-thresholds-and-structural-buffers",
+      "label": "Early-Warning Thresholds and Structural Buffers"
+    },
+    {
+      "id": "section-6-conclusion",
+      "label": "Conclusion: Toward Irreversible Development"
+    }
+  ],
+  "number": "2026-951",
+  "themeColor": "#1E3A5F",
+  "published": "2026-12-27",
+  "updated": "2026-12-27",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "charts": [
+    {
+      "id": "chart-1",
+      "title": "Gains Lost During Sudden Stops"
+    },
+    {
+      "id": "chart-2",
+      "title": "Reversal Duration Trajectory"
+    }
+  ]
+}

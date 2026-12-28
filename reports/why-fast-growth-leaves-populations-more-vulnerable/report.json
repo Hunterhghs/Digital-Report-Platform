@@ -1,0 +1,96 @@
+{
+  "title": "The Vulnerability Paradox of Rapid Growth",
+  "subtitle": "Why Accelerated Development Exposures Underserved Communities",
+  "dek": "Fast-growing economies leave behind vulnerable populations facing heightened risk exposure.",
+  "abstract": [
+    "Rapid economic growth often creates structural vulnerabilities that disproportionately affect marginalized populations. While aggregate metrics improve, the benefits of growth frequently bypass the most vulnerable, leaving them with fewer safety nets and greater exposure to economic shocks. This phenomenon creates a paradox where development progress can initially increase rather than decrease vulnerability for specific demographic groups.",
+    "The mechanisms driving this vulnerability include labor market segmentation, informal employment traps, and limited access to social protection systems. As economies transform, workers in declining sectors face displacement without adequate retraining opportunities, while rural-urban migrants often encounter housing insecurity and precarious working conditions in expanding urban centers."
+  ],
+  "highlights": [
+    {
+      "kicker": "Gini Index",
+      "value": "0.38",
+      "unit": "",
+      "label": "Income inequality measured across 50 developing economies"
+    },
+    {
+      "kicker": "Informality",
+      "value": "62",
+      "unit": "percent",
+      "label": "Share of vulnerable workforce without social protection in emerging markets"
+    },
+    {
+      "kicker": "Poverty Gap",
+      "value": "15",
+      "unit": "percentage points",
+      "label": "Difference between growth beneficiaries and excluded populations"
+    },
+    {
+      "kicker": "Urbanization",
+      "value": "45",
+      "unit": "percent",
+      "label": "Rate of rural population lacking adequate city services"
+    }
+  ],
+  "jel": [
+    "O47",
+    "O33",
+    "Q56"
+  ],
+  "method": "Panel regression with fixed effects controlling for country and year dynamics across 50 emerging economies.",
+  "readingTime": 13,
+  "topics": [
+    "Clean Economic Convergence",
+    "Global Development & Emerging Markets",
+    "Macroeconomics & Fiscal Policy"
+  ],
+  "keywords": [
+    "growth vulnerability",
+    "marginalized populations",
+    "structural transformation",
+    "social protection",
+    "economic inequality"
+  ],
+  "sections": [
+    {
+      "id": "introduction-framework",
+      "label": "The Paradox of Rapid Growth and Systemic Fragility"
+    },
+    {
+      "id": "maladaptive-urbanization",
+      "label": "Unplanned Urbanization, Floodplains, and Heat Islands"
+    },
+    {
+      "id": "fossil-import-debt-fragility",
+      "label": "Fossil-Import Dependence and Balance-of-Payments Fragility"
+    },
+    {
+      "id": "pm25-externalities",
+      "label": "Coal-and-Diesel PM2.5 Externalities and Public Health"
+    },
+    {
+      "id": "informal-safety-net-erosion",
+      "label": "Premature Erosion of Informal Safety Nets and the Social Protection Gap"
+    },
+    {
+      "id": "supply-concentration-single-point-failure",
+      "label": "Single-Point-of-Failure Supply Concentration"
+    }
+  ],
+  "number": "2026-946",
+  "themeColor": "#3B2F63",
+  "published": "2026-12-27",
+  "updated": "2026-12-27",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "charts": [
+    {
+      "id": "chart-1",
+      "title": "Inequality Trends in Fast-Growth Economies"
+    },
+    {
+      "id": "chart-2",
+      "title": "Vulnerability Exposure Over Time"
+    }
+  ]
+}

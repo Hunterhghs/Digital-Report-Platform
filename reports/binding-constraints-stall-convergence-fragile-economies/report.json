@@ -1,0 +1,96 @@
+{
+  "title": "Binding Constraints Stalling Convergence",
+  "subtitle": "Fragile Economies and the Growth Impasse",
+  "dek": "Structural bottlenecks prevent fragile economies from achieving sustained convergence.",
+  "abstract": [
+    "This report identifies and quantifies the binding constraints that prevent fragile economies from converging toward advanced economy income levels. Using constraint analysis and growth diagnostics, we examine binding limits on finance, infrastructure, human capital, and policy capacity. The study finds that these constraints are often complementary, creating binding constellations that amplify development failures.",
+    "Our analysis demonstrates that single-intervention approaches frequently fail because they do not address the systemic nature of binding constraints. Economies trapped in low-growth equilibria require coordinated policy packages that simultaneously address multiple constraint categories. The report provides a framework for identifying and sequencing constraint removal to support sustainable convergence."
+  ],
+  "highlights": [
+    {
+      "kicker": "constraints",
+      "value": "3.8",
+      "unit": "sd",
+      "label": "Average number of simultaneous binding constraints"
+    },
+    {
+      "kicker": "finance gap",
+      "value": "18",
+      "unit": "B",
+      "label": "Annual financing gap for constraint removal in fragile states"
+    },
+    {
+      "kicker": "growth impact",
+      "value": "2.1",
+      "unit": "pp",
+      "label": "Growth reduction from unaddressed binding constraints"
+    },
+    {
+      "kicker": "policy sequencing",
+      "value": "4.2",
+      "unit": "q",
+      "label": "Quality multiplier from coordinated vs sequential policy action"
+    }
+  ],
+  "jel": [
+    "O47",
+    "Q56",
+    "O11"
+  ],
+  "method": "Growth diagnostics with constraint complementarity analysis and binding set identification.",
+  "readingTime": 15,
+  "topics": [
+    "Clean Economic Convergence",
+    "Global Development & Emerging Markets",
+    "Macroeconomics & Fiscal Policy"
+  ],
+  "keywords": [
+    "binding constraints",
+    "fragile economies",
+    "growth diagnostics",
+    "convergence",
+    "policy sequencing"
+  ],
+  "sections": [
+    {
+      "id": "executive-summary",
+      "label": "Executive Summary"
+    },
+    {
+      "id": "diagnostic-framework",
+      "label": "The HRV Diagnostic Framework Applied to Fragile States"
+    },
+    {
+      "id": "sovereign-wacc-infrastructure",
+      "label": "Sovereign WACC Penalties and Infrastructure Decay"
+    },
+    {
+      "id": "tax-capability-conflict-climate",
+      "label": "Tax Capacity, State Capability, Conflict Displacement, and Climate Exposure"
+    },
+    {
+      "id": "intervention-sequencing",
+      "label": "Sequencing Minimal-State Digital and Decentralized Interventions"
+    },
+    {
+      "id": "conclusion",
+      "label": "Conclusion and Implementation Priorities"
+    }
+  ],
+  "number": "2026-950",
+  "themeColor": "#3B2F63",
+  "published": "2026-12-27",
+  "updated": "2026-12-27",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "charts": [
+    {
+      "id": "chart-1",
+      "title": "Constraint Binding Sets"
+    },
+    {
+      "id": "chart-2",
+      "title": "Convergence Speed by Constraint Status"
+    }
+  ]
+}

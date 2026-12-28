@@ -1,0 +1,95 @@
+{
+  "title": "Index of Exposure-Adjusted Development",
+  "subtitle": "Measuring Net Progress After Shocks",
+  "dek": "A composite index that adjusts development gains for exposure to reversal risks.",
+  "abstract": [
+    "Traditional development metrics often ignore the risk of gain erosion, leading to overoptimistic assessments. We propose a new index that adjusts development progress for exposure to macroeconomic and political shocks. This exposure-adjusted measure provides a more realistic picture of sustainable development across 100+ countries.",
+    "The index combines standard development indicators with a risk-weighting factor derived from volatility and crisis frequency. We demonstrate that the exposure-adjusted development score is significantly lower than raw metrics for commodity-dependent economies and highlights the importance of resilience building for long-term progress."
+  ],
+  "highlights": [
+    {
+      "kicker": "Index Gap",
+      "value": "12.5",
+      "unit": "points",
+      "label": "Average difference between raw and adjusted scores"
+    },
+    {
+      "kicker": "Risk Weight",
+      "value": "0.34",
+      "unit": "factor",
+      "label": "Impact of volatility on development score"
+    },
+    {
+      "kicker": "Top Quartile",
+      "value": "68",
+      "unit": "score",
+      "label": "Exposure-adjusted development score threshold"
+    },
+    {
+      "kicker": "Bottom Quartile",
+      "value": "32",
+      "unit": "score",
+      "label": "Exposure-adjusted development score floor"
+    }
+  ],
+  "jel": [
+    "O10",
+    "O47",
+    "Q54"
+  ],
+  "method": "Weighted composite index with volatility-adjusted risk factors.",
+  "readingTime": 13,
+  "topics": [
+    "Global Development & Emerging Markets",
+    "Systemic Risk & Resilience"
+  ],
+  "keywords": [
+    "exposure adjustment",
+    "development indexing",
+    "risk weighting",
+    "sustainable progress",
+    "volatility"
+  ],
+  "sections": [
+    {
+      "id": "introduction",
+      "label": "Introduction: Rethinking National Progress"
+    },
+    {
+      "id": "methodology",
+      "label": "Methodology: Constructing the Exposure-Adjusted Development Index"
+    },
+    {
+      "id": "exposure-adjustment",
+      "label": "Exposure Adjustment and Sensitivity Analysis"
+    },
+    {
+      "id": "rankings",
+      "label": "Illustrative Cross-Country Rankings Across Income Groups"
+    },
+    {
+      "id": "policy-applications",
+      "label": "Policy Applications for Capital Allocation"
+    },
+    {
+      "id": "conclusion",
+      "label": "Conclusion and Research Agenda"
+    }
+  ],
+  "number": "2026-952",
+  "themeColor": "#0F4C5C",
+  "published": "2026-12-27",
+  "updated": "2026-12-27",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "charts": [
+    {
+      "id": "chart-1",
+      "title": "Raw vs Adjusted Development Scores"
+    },
+    {
+      "id": "chart-2",
+      "title": "Index Trajectory Over Time"
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "title": "Environmental Improvement Timing in Early Development",
+  "subtitle": "Sequencing Growth and Sustainability Transitions",
+  "dek": "Early environmental gains can accelerate or distort development pathways depending on policy design.",
+  "abstract": [
+    "This analysis investigates the relationship between environmental quality improvements and early-stage economic development. We examine whether early environmental improvements support sustainable growth or create premature deindustrialization risks. The study uses cross-country panel data spanning 50 years of development and environmental indicators.",
+    "Results indicate that the timing of environmental improvements relative to structural transformation matters significantly. Early gains in environmental quality, if accompanied by appropriate policy frameworks, can enhance total factor productivity and human health, supporting longer-term development. However, untimed improvements without complementary industrial policies may constrain growth opportunities."
+  ],
+  "highlights": [
+    {
+      "kicker": "productivity",
+      "value": "8",
+      "unit": "pp",
+      "label": "TFP gain from early environmental quality improvements"
+    },
+    {
+      "kicker": "health impact",
+      "value": "15",
+      "unit": "m",
+      "label": "Millions of avoided DALYs in early improvement scenarios"
+    },
+    {
+      "kicker": "industrial shift",
+      "value": "12",
+      "unit": "months",
+      "label": "Delay in structural transformation without policy coordination"
+    },
+    {
+      "kicker": "welfare gain",
+      "value": "2.1",
+      "unit": "B",
+      "label": "Billion USD annual welfare improvement from optimal timing"
+    }
+  ],
+  "jel": [
+    "O47",
+    "Q56",
+    "O11"
+  ],
+  "method": "Dynamic panel GMM estimation with environmental quality indices and structural change indicators.",
+  "readingTime": 14,
+  "topics": [
+    "Clean Economic Convergence",
+    "Global Development & Emerging Markets",
+    "Climate & Environmental Economics"
+  ],
+  "keywords": [
+    "environmental timing",
+    "development sequencing",
+    "green growth",
+    "structural transformation",
+    "sustainability"
+  ],
+  "sections": [
+    {
+      "id": "section-1-introduction",
+      "label": "Introduction: Rethinking the Environmental Kuznets Curve"
+    },
+    {
+      "id": "section-2-theoretical-framework",
+      "label": "The Classical EKC and Its Theoretical Limitations"
+    },
+    {
+      "id": "section-3-empirical-evidence",
+      "label": "Empirical Evidence: Earlier Peaks in Pollution and Emissions Intensity"
+    },
+    {
+      "id": "section-4-technology-drivers",
+      "label": "Technology Drivers of Early Environmental Improvement"
+    },
+    {
+      "id": "section-5-sectoral-comparison",
+      "label": "Sectoral and Cross-Country Comparisons"
+    },
+    {
+      "id": "section-6-policy-implications",
+      "label": "Policy Implications and Conclusion"
+    }
+  ],
+  "number": "2026-949",
+  "themeColor": "#2D6A4F",
+  "published": "2026-12-27",
+  "updated": "2026-12-27",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "charts": [
+    {
+      "id": "chart-1",
+      "title": "TFP Gains by Improvement Timing"
+    },
+    {
+      "id": "chart-2",
+      "title": "Development Pathway Divergence"
+    }
+  ]
+}
