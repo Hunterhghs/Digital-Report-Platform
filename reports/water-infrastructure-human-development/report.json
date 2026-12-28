@@ -1,0 +1,98 @@
+{
+  "title": "Water Infrastructure and Human Development",
+  "subtitle": "Security, Health, and Economic Growth",
+  "dek": "Investing in water security drives human development and economic resilience.",
+  "abstract": [
+    "Access to safe water and sanitation is fundamental to human health and economic productivity. This report assesses the development impacts of water infrastructure investment. We analyze how improvements in water quality and availability reduce disease burden and enhance labor market participation, particularly in low-income regions.",
+    "Using panel data methods, we estimate the returns to water infrastructure spending. Our analysis reveals that water interventions yield high social returns through improved health outcomes and increased school attendance. The findings support scaling up water sector financing as a catalyst for broader development."
+  ],
+  "highlights": [
+    {
+      "kicker": "DISEASE",
+      "value": "1.5",
+      "unit": "million",
+      "label": "Annual diarrhea cases prevented through improved water access in target regions."
+    },
+    {
+      "kicker": "SCHOOL",
+      "value": "28",
+      "unit": "percent",
+      "label": "Increase in school attendance for girls with household water connection."
+    },
+    {
+      "kicker": "INVEST",
+      "value": "5.2",
+      "unit": "billion",
+      "label": "Annual investment required to achieve universal safe water access by 2030."
+    },
+    {
+      "kicker": "RETURN",
+      "value": "21",
+      "unit": "ratio",
+      "label": "Benefit-cost ratio of water infrastructure investments in achieving development goals."
+    }
+  ],
+  "jel": [
+    "Q53",
+    "I15",
+    "Q25"
+  ],
+  "method": "Panel vector autoregression estimating the impact of water access shocks on health and education indicators.",
+  "readingTime": 12,
+  "topics": [
+    "Human Capital & Public Health",
+    "Climate & Environmental Economics",
+    "Global Development & Emerging Markets"
+  ],
+  "keywords": [
+    "water infrastructure",
+    "human development",
+    "sanitation",
+    "health outcomes",
+    "economic returns",
+    "investment",
+    "access"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "label": "Executive Summary: Water Infrastructure as a Determinant of Human Development"
+    },
+    {
+      "id": "section-2",
+      "label": "Piped Clean Water and Decentralized Solar-Powered Treatment"
+    },
+    {
+      "id": "section-3",
+      "label": "Smart Leak Detection, Non-Revenue Water, and Stormwater Infrastructure"
+    },
+    {
+      "id": "section-4",
+      "label": "Human Capital Gains: Childhood Stunting, Diarrheal Disease, and Women's Time Poverty"
+    },
+    {
+      "id": "section-5",
+      "label": "Blended Municipal Water Finance and Cost Recovery"
+    },
+    {
+      "id": "section-6",
+      "label": "Clean Economic Convergence and Policy Implications"
+    }
+  ],
+  "number": "2026-927",
+  "themeColor": "#2D6A4F",
+  "published": "2026-12-27",
+  "updated": "2026-12-27",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "charts": [
+    {
+      "id": "chart-1",
+      "title": "School Attendance Impact"
+    },
+    {
+      "id": "chart-2",
+      "title": "Investment Trajectory"
+    }
+  ]
+}
