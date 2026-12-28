@@ -1,0 +1,96 @@
+{
+  "title": "Comparative Analysis of Clean Cooking Fuel Pathways",
+  "subtitle": "Evaluating Electric, Gas, Biogas, Ethanol, and Improved Biomass Options",
+  "dek": "Each clean cooking fuel pathway offers distinct trade-offs in cost, emissions, time savings, and scalability.",
+  "abstract": [
+    "The selection of optimal clean cooking fuels requires systematic comparison of multiple pathways including electricity, natural gas, biogas, ethanol, and improved biomass technologies. This analysis evaluates pathways across key dimensions such as upfront capital costs, operational expenses, greenhouse gas emissions, indoor air quality improvements, and time savings for users. Context-specific factors like energy infrastructure, agricultural residues availability, and household income levels significantly influence pathway viability and success rates.",
+    "Life-cycle assessment and cost-benefit analysis reveal that no single pathway dominates universally. Electric cooking offers superior health benefits and time savings but faces grid reliability and affordability challenges in remote areas. Biogas leverages local waste resources but requires significant institutional support. Ethanol and LPG provide transition options with existing distribution networks. Improved biomass remains relevant for last-mile connectivity while longer-term transitions develop."
+  ],
+  "highlights": [
+    {
+      "kicker": "Emissions reduction",
+      "value": "65",
+      "unit": "%",
+      "label": "Greenhouse gas emission reduction versus traditional biomass when using electric cooking"
+    },
+    {
+      "kicker": "Capital cost",
+      "value": "$150",
+      "unit": "USD",
+      "label": "Average upfront cost for improved cookstove adoption per household"
+    },
+    {
+      "kicker": "Operating cost",
+      "value": "$0.50",
+      "unit": "USD/day",
+      "label": "Daily fuel cost for LPG in moderate-use households"
+    },
+    {
+      "kicker": "Time savings",
+      "value": "40",
+      "unit": "%",
+      "label": "Time reduction for cooking tasks when comparing electric to solid fuel methods"
+    }
+  ],
+  "jel": [
+    "Q42",
+    "J16",
+    "O13"
+  ],
+  "method": "Multi-criteria decision analysis weighting emissions, cost, time, and scalability factors across diverse developing country contexts.",
+  "readingTime": 16,
+  "topics": [
+    "Clean Energy & Electrification",
+    "Human Capital & Public Health",
+    "Industrialization & Trade"
+  ],
+  "keywords": [
+    "fuel pathways",
+    "cost-benefit",
+    "emissions",
+    "scalability",
+    "energy access"
+  ],
+  "sections": [
+    {
+      "id": "executive-summary",
+      "label": "Executive Summary"
+    },
+    {
+      "id": "techno-economic-framework",
+      "label": "Techno-Economic Framework and Pathway Definitions"
+    },
+    {
+      "id": "electric-pathways",
+      "label": "Electric Cooking: EPCs, Induction, and Grid Dependencies"
+    },
+    {
+      "id": "gaseous-and-liquid-fuels",
+      "label": "LPG, Biogas, and Bioethanol: Supply Chains and Emissions Performance"
+    },
+    {
+      "id": "biomass-gasifiers",
+      "label": "Forced-Draft Biomass Gasifiers and Biochar Pellet Pathways"
+    },
+    {
+      "id": "comparative-analysis-portfolio",
+      "label": "Comparative Cost and Emissions Analysis"
+    }
+  ],
+  "number": "2026-957",
+  "themeColor": "#0F4C5C",
+  "published": "2026-12-27",
+  "updated": "2026-12-27",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "charts": [
+    {
+      "id": "chart-1",
+      "title": "Pathway Cost Comparison"
+    },
+    {
+      "id": "chart-2",
+      "title": "Emissions Trajectory by Pathway"
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "title": "Affordability Models for Clean Fuels Income Shocks",
+  "subtitle": "Economic resilience of households during financial crises",
+  "dek": "Income shocks significantly reduce clean fuel affordability, pushing households back to traditional, polluting energy sources.",
+  "abstract": [
+    "Economic volatility poses a critical threat to sustained clean cooking adoption. Income shocks, whether from agricultural failure, health emergencies, or macroeconomic downturns, dramatically reduce household purchasing power for clean fuels. Affordability models reveal that even modest income reductions can force a reversion to traditional biomass, undermining years of progress in clean cooking access. The analysis examines how different fuel price structures and household income levels interact during crisis periods.",
+    "Results indicate that households living near the affordability threshold are particularly vulnerable, with small income declines triggering disproportionate fuel switching behavior. Policy mechanisms such as targeted subsidies, price stabilization funds, and graduated cash transfers emerge as essential tools for maintaining clean cooking access during economic turbulence. The study provides quantitative evidence on the magnitude of income elasticity for clean fuel demand across diverse socioeconomic contexts."
+  ],
+  "highlights": [
+    {
+      "kicker": "affordability drop",
+      "value": "45",
+      "unit": "%",
+      "label": "Clean fuel affordability loss after income shock"
+    },
+    {
+      "kicker": "reversion rate",
+      "value": "30",
+      "unit": "%",
+      "label": "Households switching to traditional fuels"
+    },
+    {
+      "kicker": "price elasticity",
+      "value": "-0.8",
+      "unit": "",
+      "label": "Fuel demand response to price changes"
+    },
+    {
+      "kicker": "subsidy gap",
+      "value": "60",
+      "unit": "%",
+      "label": "Unmet subsidy needs for poorest households"
+    }
+  ],
+  "jel": [
+    "Q42",
+    "O13",
+    "I15"
+  ],
+  "method": "Microsimulation of household budget constraints under simulated income shock scenarios.",
+  "readingTime": 13,
+  "topics": [
+    "Clean Energy & Electrification",
+    "Human Capital & Public Health",
+    "Systemic Risk & Resilience"
+  ],
+  "keywords": [
+    "income shocks",
+    "fuel affordability",
+    "energy vulnerability",
+    "subsidy design",
+    "economic resilience"
+  ],
+  "sections": [
+    {
+      "id": "introduction-framework",
+      "label": "Conceptual Framework: Affordability as a Dynamic Constraint"
+    },
+    {
+      "id": "paygo-smart-metering",
+      "label": "PAYGO Pay-As-You-Cook Smart Metering and Liquidity Smoothing"
+    },
+    {
+      "id": "utility-lifeline-tariffs",
+      "label": "Utility Lifeline E-Cooking Tariffs and Induction Efficiency"
+    },
+    {
+      "id": "dpi-direct-benefit-vouchers",
+      "label": "Targeted DPI Direct-Benefit Fuel Vouchers: India DBTL and Ujjwala Lessons"
+    },
+    {
+      "id": "micro-cylinder-refills-and-fx-hedging",
+      "label": "Micro-Cylinder Refills and Hedging Imported-Fuel FX Volatility"
+    },
+    {
+      "id": "implementation-and-conclusion",
+      "label": "Implementation Architecture and Policy Conclusions"
+    }
+  ],
+  "number": "2026-959",
+  "themeColor": "#1E3A5F",
+  "published": "2026-12-27",
+  "updated": "2026-12-27",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "charts": [
+    {
+      "id": "chart-1",
+      "title": "Income Shock Impact"
+    },
+    {
+      "id": "chart-2",
+      "title": "Recovery Trajectory"
+    }
+  ]
+}

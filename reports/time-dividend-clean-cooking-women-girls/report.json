@@ -1,0 +1,96 @@
+{
+  "title": "Time Dividend Impacts of Clean Cooking Transitions",
+  "subtitle": "Gender, Energy Access, and Economic Opportunities",
+  "dek": "Clean cooking transitions reduce women's unpaid cooking time while improving health and economic outcomes.",
+  "abstract": [
+    "Transitioning from solid fuels to clean cooking solutions significantly reduces the time women and girls spend on daily food preparation. This time savings enables greater participation in education, income-generating activities, and community life. The health benefits from reduced indoor air pollution further enhance productivity and quality of life across developing regions.",
+    "Empirical evidence from longitudinal studies across Asia, Africa, and Latin America demonstrates that improved cookstoves and fuel switching can free up 1-5 hours weekly for women. However, adoption rates depend on affordability, cultural acceptance, and reliable fuel supply chains. Policy interventions targeting subsidies, training, and infrastructure are critical for maximizing time dividend benefits."
+  ],
+  "highlights": [
+    {
+      "kicker": "Time saved",
+      "value": "3.5",
+      "unit": "hrs/wk",
+      "label": "Time women gain weekly from clean cooking adoption in project areas"
+    },
+    {
+      "kicker": "Health impact",
+      "value": "2.4",
+      "unit": "Billion",
+      "label": "Annual disability-adjusted life years prevented through reduced indoor air pollution"
+    },
+    {
+      "kicker": "Economic gain",
+      "value": "$1,200",
+      "unit": "yrly",
+      "label": "Estimated annual household income increase from time reallocation to productive activities"
+    },
+    {
+      "kicker": "Adoption rate",
+      "value": "65",
+      "unit": "%",
+      "label": "Project clean cooking stove adoption rate by 2030 in target developing regions"
+    }
+  ],
+  "jel": [
+    "Q42",
+    "J16",
+    "O13"
+  ],
+  "method": "Fixed-effects regression on panel household data with instrumental variable analysis for fuel choice endogeneity.",
+  "readingTime": 12,
+  "topics": [
+    "Clean Energy & Electrification",
+    "Human Capital & Public Health",
+    "Climate & Environmental Economics"
+  ],
+  "keywords": [
+    "clean cooking",
+    "time use",
+    "gender equity",
+    "indoor air pollution",
+    "fuel adoption"
+  ],
+  "sections": [
+    {
+      "id": "executive-summary",
+      "label": "Executive Summary"
+    },
+    {
+      "id": "evidence-on-time-savings",
+      "label": "Evidence on Time Savings from Clean Cooking Transitions"
+    },
+    {
+      "id": "labor-force-and-microenterprise",
+      "label": "Conversion of Saved Time into Female Labor and Earnings"
+    },
+    {
+      "id": "girls-education-and-safety",
+      "label": "Girls’ Secondary-School Attendance, Study Hours, and Safety"
+    },
+    {
+      "id": "macroeconomic-gender-dividend",
+      "label": "Macroeconomic Gender Dividends and GDP-Level Effects"
+    },
+    {
+      "id": "country-scenarios-and-policy-implications",
+      "label": "Country-Level Scenarios and Policy Implications"
+    }
+  ],
+  "number": "2026-956",
+  "themeColor": "#1E3A5F",
+  "published": "2026-12-27",
+  "updated": "2026-12-27",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "charts": [
+    {
+      "id": "chart-1",
+      "title": "Weekly Cooking Time by Fuel Type"
+    },
+    {
+      "id": "chart-2",
+      "title": "Adoption Trajectory 2020-2050"
+    }
+  ]
+}
