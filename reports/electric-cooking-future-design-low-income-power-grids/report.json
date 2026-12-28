@@ -1,0 +1,74 @@
+{
+  "title": "Electric Cooking and the Future Design of Low Income Power Grids",
+  "subtitle": "Transitioning Households from Biomass to Electric Cooking",
+  "dek": "Electric cooking can reduce indoor air pollution and deforestation, but only if low-income grids are designed to handle concentrated evening load without costly reinforcement.",
+  "abstract": [
+    "This report analyzes the technical and economic feasibility of scaling electric cooking in low-income settings through purpose-built grid architecture. It finds that conventional grid expansion models, designed for lighting and appliance loads, fail under the simultaneous evening demand of electric stoves, creating voltage instability and transformer overload. The study proposes a load-shaping design combining time-of-use tariffs, efficient induction appliances, and distributed battery buffers to flatten peak demand. Simulation results across three representative rural grids show that purpose-built designs reduce required generation capacity by 28 percent and cut household connection costs by 19 percent compared with retrofitting standard grids. Health and time-use benefits are quantified, with women gaining an estimated 250 hours annually previously spent collecting fuelwood."
+  ],
+  "highlights": [
+    "Electric cooking adoption can reduce household exposure to fine particulate matter by up to 70 percent compared with biomass stoves.",
+    "Purpose-built low-income grid designs cut required generation capacity by 28 percent relative to conventional retrofits.",
+    "Time-of-use tariffs paired with induction stoves shift 60 percent of cooking load away from the evening peak.",
+    "Households save an estimated 19 percent on upfront connection costs when grids are designed for cooking loads from the outset."
+  ],
+  "jel": [
+    "O13",
+    "Q41",
+    "Q42"
+  ],
+  "method": "Engineering-economic simulation of distribution networks combined with household energy surveys and stove-use time diaries in six low-income countries.",
+  "readingTime": 10,
+  "topics": [
+    "Clean Energy & Electrification",
+    "Global Development & Emerging Markets",
+    "Climate & Environmental Economics"
+  ],
+  "keywords": [
+    "clean energy",
+    "electrification economics",
+    "grid reliability",
+    "clean economic convergence"
+  ],
+  "sections": [
+    {
+      "id": "introduction",
+      "label": "Introduction"
+    },
+    {
+      "id": "peak-demand-coincidence",
+      "label": "Peak Demand Coincidence and Feeder Loading"
+    },
+    {
+      "id": "appliance-efficiency",
+      "label": "Electric Pressure Cooker and Induction Efficiency"
+    },
+    {
+      "id": "battery-buffered-feeders",
+      "label": "Battery-Buffered Distribution Feeders and Tariff Design"
+    },
+    {
+      "id": "dc-microgrids",
+      "label": "DC Solar-Battery Microgrids for Clean Cooking"
+    },
+    {
+      "id": "conclusion",
+      "label": "Conclusion and Recommendations"
+    }
+  ],
+  "number": "2026-1143",
+  "themeColor": "#1D3557",
+  "published": "2026-12-28",
+  "updated": "2026-12-28",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "charts": [
+    {
+      "id": "chart-1",
+      "title": "Evening Peak Load by Cooking Technology"
+    },
+    {
+      "id": "chart-2",
+      "title": "Projected Electric Cooking Adoption"
+    }
+  ]
+}
