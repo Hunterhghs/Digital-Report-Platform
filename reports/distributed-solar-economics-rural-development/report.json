@@ -1,0 +1,100 @@
+{
+  "title": "Distributed Solar Economics and Rural Development",
+  "subtitle": "Empowering Communities Through Decentralized Energy Access",
+  "dek": "Distributed solar photovoltaics drive rural electrification, income generation, and energy independence across off-grid communities.",
+  "abstract": [
+    "This report examines the transformative impact of distributed solar photovoltaic systems on rural electrification and economic development in off-grid regions. By analyzing deployment patterns and household adoption rates, we assess how solar energy access influences productivity, income diversification, and quality of life metrics in underserved communities lacking grid connectivity.",
+    "Findings reveal that solar interventions generate significant socio-economic benefits including increased working hours, expanded micro-enterprise activity, and reduced energy expenditures. The study employs spatial econometric models to isolate causal effects, demonstrating that reliable electricity access serves as a catalyst for rural economic convergence and sustainable development outcomes."
+  ],
+  "highlights": [
+    {
+      "kicker": "Adoption",
+      "value": "45",
+      "unit": "%",
+      "label": "Rural household solar penetration rate across study regions"
+    },
+    {
+      "kicker": "Income",
+      "value": "28",
+      "unit": "%",
+      "label": "Average household income increase following solar system installation"
+    },
+    {
+      "kicker": "Productivity",
+      "value": "35",
+      "unit": "%",
+      "label": "Reported increase in productive hours enabled by reliable electricity access"
+    },
+    {
+      "kicker": "Savings",
+      "value": "620",
+      "unit": "$",
+      "label": "Annual household energy cost savings compared to alternative lighting sources"
+    }
+  ],
+  "jel": [
+    "Q42",
+    "O33",
+    "O47"
+  ],
+  "method": "Difference-in-differences econometric analysis with panel data from 120 rural villages across three developing regions.",
+  "readingTime": 15,
+  "topics": [
+    "Clean Energy & Electrification",
+    "Clean Economic Convergence",
+    "Technology & AI Economics"
+  ],
+  "keywords": [
+    "distributed solar",
+    "rural electrification",
+    "energy access",
+    "economic productivity",
+    "off-grid communities"
+  ],
+  "sections": [
+    {
+      "id": "executive-summary",
+      "label": "Executive Summary"
+    },
+    {
+      "id": "microeconomic-foundations",
+      "label": "Microeconomic Foundations of Distributed Solar-Battery Systems"
+    },
+    {
+      "id": "anchor-productive-loads",
+      "label": "Anchor Productive Loads and Demand Certainty"
+    },
+    {
+      "id": "grid-extension-deferral",
+      "label": "Grid-Extension Capital Expenditure Deferral and Avoided Cost"
+    },
+    {
+      "id": "rural-msme-income-gains",
+      "label": "Rural MSME Income Gains and Welfare Effects"
+    },
+    {
+      "id": "data-synthesis",
+      "label": "Data Synthesis and Comparative System Metrics"
+    },
+    {
+      "id": "policy-implications",
+      "label": "Policy Implications and Investment Pathways"
+    }
+  ],
+  "number": "2026-912",
+  "themeColor": "#3B2F63",
+  "published": "2026-12-27",
+  "updated": "2026-12-27",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "charts": [
+    {
+      "id": "chart-1",
+      "title": "Solar Adoption by Region"
+    },
+    {
+      "id": "chart-2",
+      "title": "Economic Impact Over Time"
+    }
+  ]
+}

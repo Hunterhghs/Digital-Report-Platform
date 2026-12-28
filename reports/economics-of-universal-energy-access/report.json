@@ -1,0 +1,98 @@
+{
+  "title": "The Economics of Universal Energy Access",
+  "subtitle": "Costs, Benefits, and Policy Pathways to 2030",
+  "dek": "Analyzing the macroeconomic impacts and financing requirements for achieving universal electricity coverage globally.",
+  "abstract": [
+    "Universal energy access remains a critical development goal, with over 700 million people still lacking electricity. This report examines the cost-benefit analysis of closing the energy access gap, emphasizing the role of renewable energy in sustainable development.",
+    "Using a comprehensive econometric framework, we estimate the macroeconomic gains from universal electrification, including productivity increases, health improvements, and enhanced educational outcomes across diverse income contexts."
+  ],
+  "highlights": [
+    {
+      "kicker": "GDP",
+      "value": "13",
+      "unit": "%",
+      "label": "GDP growth from universal energy access by 2030"
+    },
+    {
+      "kicker": "Health",
+      "value": "2.5",
+      "unit": "Mn",
+      "label": "Lives saved annually through reduced indoor air pollution"
+    },
+    {
+      "kicker": "Education",
+      "value": "15",
+      "unit": "Mn",
+      "label": "Additional school years completed with grid connection"
+    },
+    {
+      "kicker": "Investment",
+      "value": "$49",
+      "unit": "Bn",
+      "label": "Annual financing needed for universal electricity access"
+    }
+  ],
+  "jel": [
+    "Q42",
+    "Q48",
+    "O13"
+  ],
+  "method": "Difference-in-differences estimation using panel data on electrification rates and GDP growth across 100+ developing economies.",
+  "readingTime": 17,
+  "topics": [
+    "Clean Energy & Electrification",
+    "Development Finance & Capital",
+    "Institutions, Governance & Policy"
+  ],
+  "keywords": [
+    "energy access",
+    "economic growth",
+    "electrification",
+    "development finance",
+    "renewable energy",
+    "poverty reduction",
+    "sustainable development"
+  ],
+  "sections": [
+    {
+      "id": "executive-summary",
+      "label": "Executive Summary"
+    },
+    {
+      "id": "multi-tier-framework-and-economic-returns",
+      "label": "The Multi-Tier Framework and Economic Returns by Service Tier"
+    },
+    {
+      "id": "least-cost-geospatial-electrification",
+      "label": "Least-Cost Geospatial Electrification: Grid, Mini-Grid, and Standalone Solar"
+    },
+    {
+      "id": "household-welfare-firm-entry-and-clean-cooking",
+      "label": "Household Welfare, Firm-Entry Multipliers, and the Clean-Cooking Transition"
+    },
+    {
+      "id": "clean-economic-convergence-and-investment-framework",
+      "label": "Clean Economic Convergence and the Investment Framework"
+    },
+    {
+      "id": "data-table-policy-implications",
+      "label": "Policy Implications and Comparative Cost Summary"
+    }
+  ],
+  "number": "2026-909",
+  "themeColor": "#1E3A5F",
+  "published": "2026-12-27",
+  "updated": "2026-12-27",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "charts": [
+    {
+      "id": "chart-1",
+      "title": "Regional Electrification Progress"
+    },
+    {
+      "id": "chart-2",
+      "title": "Capital Flow Trends"
+    }
+  ]
+}

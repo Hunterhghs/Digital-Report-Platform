@@ -1,0 +1,96 @@
+{
+  "title": "Electrification and Economic Productivity",
+  "subtitle": "Linking Energy Access to Development Outcomes",
+  "dek": "Universal electricity access generates measurable gains in productivity, income, and human development across diverse economic contexts.",
+  "abstract": [
+    "This report synthesizes empirical evidence on the relationship between electricity access and economic productivity metrics in developing and emerging economies. Drawing from longitudinal household surveys and firm-level data, we analyze how grid extension and off-grid solutions impact labor productivity, business formation, and agricultural output. The study controls for endogeneity concerns using instrumental variable approaches and regional fixed effects.",
+    "Key findings demonstrate that electrification produces significant productivity dividends across sectors. Household surveys reveal increased time allocation to income-generating activities, while firm data shows improved operational efficiency and expanded production capacities. The analysis quantifies spillover effects, demonstrating that electricity access serves as a foundational input for broader economic transformation and structural upgrading processes."
+  ],
+  "highlights": [
+    {
+      "kicker": "Productivity",
+      "value": "15",
+      "unit": "%",
+      "label": "Average labor productivity increase following grid connection"
+    },
+    {
+      "kicker": "Businesses",
+      "value": "23",
+      "unit": "%",
+      "label": "New micro-enterprises established within two years of electrification"
+    },
+    {
+      "kicker": "Agriculture",
+      "value": "28",
+      "unit": "%",
+      "label": "Increase in crop yields enabled by irrigation pumping systems"
+    },
+    {
+      "kicker": "Working Hours",
+      "value": "31",
+      "unit": "%",
+      "label": "Extended daily working hours for household members"
+    }
+  ],
+  "jel": [
+    "Q42",
+    "O33",
+    "O47"
+  ],
+  "method": "Fixed-effects regression analysis with household panel data from 850 villages receiving electrification interventions.",
+  "readingTime": 17,
+  "topics": [
+    "Clean Energy & Electrification",
+    "Clean Economic Convergence",
+    "Technology & AI Economics"
+  ],
+  "keywords": [
+    "electrification",
+    "economic productivity",
+    "labor markets",
+    "agricultural efficiency",
+    "development outcomes"
+  ],
+  "sections": [
+    {
+      "id": "historical-foundations",
+      "label": "Historical Foundations: Electricity as a General Purpose Technology"
+    },
+    {
+      "id": "empirical-evidence",
+      "label": "Empirical Evidence on Electrification and Industrial Productivity"
+    },
+    {
+      "id": "organizational-dynamics",
+      "label": "Organizational Dynamics and Factory Floor Reorganization"
+    },
+    {
+      "id": "digital-complementarity",
+      "label": "Digital-AI Compute Complementarity and the Modern Electrified Economy"
+    },
+    {
+      "id": "convergence-framework",
+      "label": "Clean Economic Convergence: Electrification as a Development Equalizer"
+    },
+    {
+      "id": "policy-implications",
+      "label": "Policy Implications and Research Priorities"
+    }
+  ],
+  "number": "2026-914",
+  "themeColor": "#1E3A5F",
+  "published": "2026-12-27",
+  "updated": "2026-12-27",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "charts": [
+    {
+      "id": "chart-1",
+      "title": "Productivity Gains by Sector"
+    },
+    {
+      "id": "chart-2",
+      "title": "Hourly Work Expansion"
+    }
+  ]
+}
