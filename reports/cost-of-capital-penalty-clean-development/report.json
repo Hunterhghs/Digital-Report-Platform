@@ -1,0 +1,97 @@
+{
+  "title": "The Cost of Capital Penalty on Clean Development",
+  "subtitle": "Clean energy projects in emerging markets face significantly higher financing costs than fossil fuel alternatives.",
+  "dek": "A 'green penalty' in borrowing costs is slowing the transition to renewable energy in the regions where it is needed most.",
+  "abstract": [
+    "The transition to clean energy requires massive capital investment, yet emerging markets face a cost of capital penalty that makes renewable projects less competitive. This report quantifies the gap between financing costs for clean and dirty energy in developing economies.",
+    "By analyzing project-level finance data, the study reveals that perceived risk premiums inflate the cost of clean energy loans. It recommends de-risking instruments and credit enhancements to align financial incentives with climate goals."
+  ],
+  "highlights": [
+    {
+      "kicker": "Green Premium",
+      "value": "3.5",
+      "unit": "%",
+      "label": "Additional interest rate for clean energy projects in EMDEs"
+    },
+    {
+      "kicker": "LCOE Gap",
+      "value": "22",
+      "unit": "%",
+      "label": "Higher levelized cost of energy due to financing costs"
+    },
+    {
+      "kicker": "Investment Need",
+      "value": "1.1",
+      "unit": "trillion",
+      "label": "Annual clean energy investment required by 2030"
+    },
+    {
+      "kicker": "Risk Perception",
+      "value": "400",
+      "unit": "bps",
+      "label": "Average risk premium for frontier market renewables"
+    }
+  ],
+  "jel": [
+    "Q42",
+    "G21",
+    "O13",
+    "Q54"
+  ],
+  "method": "Stochastic frontier analysis of levelized cost of energy (LCOE) for solar and wind projects across 40 developing countries.",
+  "readingTime": 11,
+  "topics": [
+    "Clean Energy & Electrification",
+    "Development Finance & Capital",
+    "Climate & Environmental Economics"
+  ],
+  "keywords": [
+    "cost of capital",
+    "clean energy",
+    "green premium",
+    "emerging markets",
+    "climate finance"
+  ],
+  "sections": [
+    {
+      "id": "executive-summary",
+      "label": "Executive Summary"
+    },
+    {
+      "id": "empirical-evidence",
+      "label": "The Empirical Magnitude of the Capital Penalty"
+    },
+    {
+      "id": "drivers-of-wacc",
+      "label": "Decomposing the Drivers of EMDE WACCs"
+    },
+    {
+      "id": "policy-levers",
+      "label": "Policy Levers for WACC Compression"
+    },
+    {
+      "id": "conclusion",
+      "label": "Conclusion and Recommendations"
+    },
+    {
+      "id": "references",
+      "label": "References and Data Sources"
+    }
+  ],
+  "number": "2026-1005",
+  "themeColor": "#1D3557",
+  "published": "2026-12-27",
+  "updated": "2026-12-27",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "charts": [
+    {
+      "id": "chart-1",
+      "title": "Cost of Capital: Clean vs. Conventional Energy"
+    },
+    {
+      "id": "chart-2",
+      "title": "Financing Penalty by Region"
+    }
+  ]
+}

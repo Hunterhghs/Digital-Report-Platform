@@ -1,0 +1,96 @@
+{
+  "title": "Blended Finance and the Test of Real Additionality",
+  "subtitle": "Assessing whether public capital mobilizes private investment or merely substitutes for it.",
+  "dek": "This report evaluates the effectiveness of blended finance mechanisms in achieving genuine additionality in development projects.",
+  "abstract": [
+    "Blended finance combines public and philanthropic funds with private capital to de-risk investments in emerging markets. This report examines the structural conditions required to ensure that public capital catalyzes new investment rather than replacing private funds that would have flowed anyway.",
+    "Using a rigorous test of real additionality, we analyze transaction data across multiple sectors to determine the net impact of blended finance instruments on capital mobilization and development outcomes."
+  ],
+  "highlights": [
+    {
+      "kicker": "Mobilization Ratio",
+      "value": "1.8",
+      "unit": "x",
+      "label": "Private capital per public dollar"
+    },
+    {
+      "kicker": "Additionality Rate",
+      "value": "42",
+      "unit": "%",
+      "label": "Projects meeting real additionality test"
+    },
+    {
+      "kicker": "Substitution Risk",
+      "value": "31",
+      "unit": "%",
+      "label": "Estimated share of non-additional deals"
+    },
+    {
+      "kicker": "Cost Efficiency",
+      "value": "0.6",
+      "unit": "x",
+      "label": "Cost per ton of CO2 avoided"
+    }
+  ],
+  "jel": [
+    "G23",
+    "O16",
+    "Q42",
+    "H81"
+  ],
+  "method": "Difference-in-differences estimation comparing blended finance projects with matched non-blended counterparts.",
+  "readingTime": 12,
+  "topics": [
+    "Development Finance & Capital",
+    "Climate & Environmental Economics"
+  ],
+  "keywords": [
+    "blended finance",
+    "additionality",
+    "private capital",
+    "development",
+    "risk mitigation"
+  ],
+  "sections": [
+    {
+      "id": "executive-summary",
+      "label": "Executive Summary"
+    },
+    {
+      "id": "conceptual-framework",
+      "label": "Conceptual Framework: Financial versus Development Additionality"
+    },
+    {
+      "id": "empirical-evidence",
+      "label": "Empirical Evidence on Leverage Ratios and Subsidy Capture"
+    },
+    {
+      "id": "transparency-exit-discipline",
+      "label": "Transparency Standards and Exit-Discipline Benchmarks"
+    },
+    {
+      "id": "policy-recommendations",
+      "label": "Policy Recommendations for Practitioners and Policymakers"
+    },
+    {
+      "id": "conclusion",
+      "label": "Conclusion and Research Agenda"
+    }
+  ],
+  "number": "2026-1006",
+  "themeColor": "#2D6A4F",
+  "published": "2026-12-27",
+  "updated": "2026-12-27",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "charts": [
+    {
+      "id": "chart-1",
+      "title": "Private Capital Mobilization by Year"
+    },
+    {
+      "id": "chart-2",
+      "title": "Additionality by Sector"
+    }
+  ]
+}
