@@ -1,0 +1,96 @@
+{
+  "title": "Water Stress and the Ceiling on Sustainable Growth",
+  "subtitle": "Assessing hydrological constraints on long-term economic expansion",
+  "dek": "Rising water stress imposes a hard ceiling on sustainable growth trajectories.",
+  "abstract": [
+    "This report examines how increasing water stress limits sustainable economic growth across key regions. By analyzing current withdrawal rates and renewable supply, we identify critical thresholds where water scarcity begins to constrain industrial and agricultural output.",
+    "Our findings suggest that without significant efficiency gains and infrastructure investment, water stress will cap GDP growth in vulnerable economies by mid-century, necessitating immediate policy intervention."
+  ],
+  "highlights": [
+    {
+      "kicker": "Growth Cap",
+      "value": "34",
+      "unit": "%",
+      "label": "Potential GDP growth reduction in high-stress basins by 2050"
+    },
+    {
+      "kicker": "Water Demand",
+      "value": "55",
+      "unit": "%",
+      "label": "Increase in global water demand by 2050 under business-as-usual"
+    },
+    {
+      "kicker": "Stressed Basins",
+      "value": "25",
+      "unit": "%",
+      "label": "Share of global GDP produced in high water-stress areas"
+    },
+    {
+      "kicker": "Investment Gap",
+      "value": "1.2",
+      "unit": "trillion",
+      "label": "Annual investment needed to mitigate water-related growth risks"
+    }
+  ],
+  "jel": [
+    "Q25",
+    "Q15",
+    "O13"
+  ],
+  "method": "Panel regression of regional GDP growth against renewable water availability and withdrawal stress indices from 2000 to 2023.",
+  "readingTime": 12,
+  "topics": [
+    "Water, Food & Agriculture",
+    "Systemic Risk & Resilience",
+    "Climate & Environmental Economics"
+  ],
+  "keywords": [
+    "water stress",
+    "sustainable growth",
+    "hydrology",
+    "resource scarcity",
+    "economic resilience"
+  ],
+  "sections": [
+    {
+      "id": "executive-summary",
+      "label": "Executive Summary"
+    },
+    {
+      "id": "basin-scarcity-and-growth-ceilings",
+      "label": "Basin-Level Scarcity and the Economics of Growth Ceilings"
+    },
+    {
+      "id": "groundwater-depletion-and-intergenerational-equity",
+      "label": "Groundwater Depletion and Intergenerational Economic Transfers"
+    },
+    {
+      "id": "energy-water-nexus-and-industrial-constraints",
+      "label": "Energy-Water Nexus and Industrial Production Constraints"
+    },
+    {
+      "id": "water-pricing-utility-reform-and-adaptation-pathways",
+      "label": "Water Pricing, Utility Reform, and Adaptation Pathways"
+    },
+    {
+      "id": "conclusions-and-policy-recommendations",
+      "label": "Conclusions and Policy Recommendations"
+    }
+  ],
+  "number": "2026-986",
+  "themeColor": "#1D3557",
+  "published": "2026-12-27",
+  "updated": "2026-12-27",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "charts": [
+    {
+      "id": "chart-1",
+      "title": "Water Stress Index vs. GDP Growth Potential"
+    },
+    {
+      "id": "chart-2",
+      "title": "Share of GDP in High Water-Stress Basins"
+    }
+  ]
+}
