@@ -1,0 +1,95 @@
+{
+  "title": "Rural Healthcare Accessibility Economics",
+  "subtitle": "The cost of distance in public health delivery",
+  "dek": "Rising travel costs and clinic closures are pricing rural households out of timely care.",
+  "abstract": [
+    "Rural households face mounting out-of-pocket expenses as primary care clinics consolidate and close, forcing patients to travel longer distances for basic services. This economic burden disproportionately affects low-income families, elderly residents, and those without reliable transportation, creating measurable gaps in preventive care and chronic disease management.",
+    "Policy simulations show that targeted subsidies for mobile clinics and telehealth infrastructure could reduce average travel costs by up to 40 percent while improving early diagnosis rates. Without intervention, accessibility disparities are projected to widen, increasing long-term system costs through delayed treatment and emergency care utilization."
+  ],
+  "highlights": [
+    {
+      "kicker": "Average travel cost increase",
+      "value": "62",
+      "unit": "%",
+      "label": "since 2015 for rural patients"
+    },
+    {
+      "kicker": "Rural clinic closures",
+      "value": "18",
+      "unit": "%",
+      "label": "of facilities closed since 2018"
+    },
+    {
+      "kicker": "Households delaying care",
+      "value": "44",
+      "unit": "%",
+      "label": "due to transportation costs"
+    },
+    {
+      "kicker": "Projected accessibility gap",
+      "value": "31",
+      "unit": "%",
+      "label": "widening by 2030 without intervention"
+    }
+  ],
+  "jel": [
+    "I11",
+    "H51",
+    "R58"
+  ],
+  "method": "Panel regression of household survey data and facility location records from 2015 to 2024, controlling for income, age, and regional variation.",
+  "readingTime": 11,
+  "topics": [
+    "Human Capital & Public Health",
+    "Global Development & Emerging Markets"
+  ],
+  "keywords": [
+    "rural healthcare",
+    "accessibility",
+    "travel costs",
+    "clinic closures",
+    "health economics"
+  ],
+  "sections": [
+    {
+      "id": "executive-summary",
+      "label": "Executive Summary"
+    },
+    {
+      "id": "travel-time-barriers-and-distance-decay",
+      "label": "Travel-Time Barriers and Distance-Decay in Rural Healthcare"
+    },
+    {
+      "id": "clinic-placement-optimization-and-spatial-equity",
+      "label": "Clinic Placement Optimization and Spatial Equity"
+    },
+    {
+      "id": "transport-vouchers-emergency-referral-and-mobile-outreach",
+      "label": "Transport Vouchers, Emergency Referral Networks, and Mobile Outreach"
+    },
+    {
+      "id": "telemedicine-drone-delivery-and-clinician-retention",
+      "label": "Telemedicine, Medical Drone Delivery, and Clinician Retention"
+    },
+    {
+      "id": "conclusions-and-policy-recommendations",
+      "label": "Conclusions and Policy Recommendations"
+    }
+  ],
+  "number": "2026-1046",
+  "themeColor": "#1D3557",
+  "published": "2026-12-27",
+  "updated": "2026-12-27",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "charts": [
+    {
+      "id": "chart-1",
+      "title": "Rural Healthcare Travel Costs and Accessibility"
+    },
+    {
+      "id": "chart-2",
+      "title": "Care Delayed by Distance"
+    }
+  ]
+}

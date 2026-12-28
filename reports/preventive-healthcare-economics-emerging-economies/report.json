@@ -1,0 +1,97 @@
+{
+  "title": "Preventive Healthcare Economics in Emerging Economies",
+  "subtitle": "Cost-benefit analysis of preventive interventions and their long-term fiscal impact on health systems",
+  "dek": "Quantifying the economic returns of preventive healthcare investments in developing markets.",
+  "abstract": [
+    "Preventive healthcare interventions offer substantial economic returns in emerging economies, yet remain underfunded relative to curative care. This report evaluates the cost-effectiveness of immunization, screening, and health promotion programs across multiple disease burdens.",
+    "We model the long-term fiscal implications of shifting resources toward prevention, accounting for productivity gains, reduced hospitalization, and health system strengthening under varying fiscal constraints."
+  ],
+  "highlights": [
+    {
+      "kicker": "Return on preventive investment",
+      "value": "4",
+      "unit": "x",
+      "label": "economic return per dollar invested in prevention"
+    },
+    {
+      "kicker": "Hospitalization reduction",
+      "value": "30",
+      "unit": "%",
+      "label": "decrease in avoidable admissions through screening"
+    },
+    {
+      "kicker": "Productivity gain",
+      "value": "15",
+      "unit": "%",
+      "label": "increase in workforce productivity from health programs"
+    },
+    {
+      "kicker": "Current prevention spending",
+      "value": "5",
+      "unit": "%",
+      "label": "of total health expenditure allocated to prevention"
+    }
+  ],
+  "jel": [
+    "I15",
+    "I12",
+    "H51",
+    "O15"
+  ],
+  "method": "Econometric modeling of intervention cost-effectiveness using WHO-CHOICE methodology and national health accounts data.",
+  "readingTime": 10,
+  "topics": [
+    "Human Capital & Public Health",
+    "Institutions, Governance & Policy",
+    "Global Development & Emerging Markets"
+  ],
+  "keywords": [
+    "preventive care",
+    "health economics",
+    "emerging economies",
+    "cost benefit",
+    "health financing"
+  ],
+  "sections": [
+    {
+      "id": "executive-summary",
+      "label": "Executive Summary"
+    },
+    {
+      "id": "immunizations-vector-control",
+      "label": "Immunizations and Vector Control Economics"
+    },
+    {
+      "id": "ncd-screening-fiscal-taxes",
+      "label": "Non-Communicable Disease Screening and Fiscal Taxation"
+    },
+    {
+      "id": "upstream-environmental-prevention",
+      "label": "Upstream Environmental Prevention: Clean Air, Cooking, and WASH"
+    },
+    {
+      "id": "dav-daly-analysis",
+      "label": "DALYs Averted per Dollar and Budget Reallocation"
+    },
+    {
+      "id": "policy-recommendations-conclusion",
+      "label": "Policy Recommendations and Conclusion"
+    }
+  ],
+  "number": "2026-1050",
+  "themeColor": "#2D6A4F",
+  "published": "2026-12-27",
+  "updated": "2026-12-27",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "charts": [
+    {
+      "id": "chart-1",
+      "title": "Preventive vs Curative Spending Trends"
+    },
+    {
+      "id": "chart-2",
+      "title": "Cost-Effectiveness by Intervention Type"
+    }
+  ]
+}

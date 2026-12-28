@@ -1,0 +1,101 @@
+{
+  "title": "Medical Cold Chain Economics",
+  "subtitle": "Cost structures, infrastructure gaps, and investment pathways for temperature-sensitive pharmaceutical distribution",
+  "dek": "Analyzing the financial and operational dynamics of cold chain logistics in healthcare delivery.",
+  "abstract": [
+    "Medical cold chains represent critical infrastructure for vaccine and biologic distribution, yet economic inefficiencies persist across emerging and developed markets. This report examines capital expenditure, operational costs, and failure rates in temperature-controlled logistics networks.",
+    "We model the trade-offs between centralized hub-and-spoke systems and decentralized last-mile solutions, identifying break-even points for solar refrigeration, real-time monitoring, and third-party logistics partnerships under varying demand scenarios."
+  ],
+  "highlights": [
+    {
+      "kicker": "Cold chain failure rate",
+      "value": "25",
+      "unit": "%",
+      "label": "of vaccine shipments experience temperature excursions"
+    },
+    {
+      "kicker": "Last-mile delivery cost premium",
+      "value": "40",
+      "unit": "%",
+      "label": "higher than ambient pharmaceutical logistics"
+    },
+    {
+      "kicker": "Solar refrigeration payback",
+      "value": "3",
+      "unit": "years",
+      "label": "average payback period for off-grid units"
+    },
+    {
+      "kicker": "Market growth projection",
+      "value": "8",
+      "unit": "x",
+      "label": "increase in cold chain capacity needed by 2030"
+    }
+  ],
+  "jel": [
+    "I15",
+    "I12",
+    "O15",
+    "L43"
+  ],
+  "method": "Mixed-method analysis combining primary logistics cost data, secondary market sizing, and scenario modeling across 12 country case studies.",
+  "readingTime": 15,
+  "topics": [
+    "Human Capital & Public Health",
+    "Institutions, Governance & Policy",
+    "Industrialization & Trade"
+  ],
+  "keywords": [
+    "cold chain",
+    "vaccine logistics",
+    "pharmaceutical distribution",
+    "temperature control",
+    "healthcare infrastructure"
+  ],
+  "sections": [
+    {
+      "id": "executive-summary",
+      "label": "Executive Summary"
+    },
+    {
+      "id": "cold-chain-cost-structure",
+      "label": "Cold Chain Cost Structure and Capital Expenditure"
+    },
+    {
+      "id": "solar-pcm-off-grid",
+      "label": "Solar Direct-Drive Refrigeration and Phase-Change Materials"
+    },
+    {
+      "id": "iot-monitoring-wastage",
+      "label": "IoT Remote Temperature Monitoring and Wastage Reduction"
+    },
+    {
+      "id": "maintenance-supply-chains",
+      "label": "Maintenance Supply Chains and Total Cost of Ownership"
+    },
+    {
+      "id": "last-mile-passive-carriers",
+      "label": "Last-Mile Passive Carriers and Outreach Economics"
+    },
+    {
+      "id": "gavi-cceop-scaling",
+      "label": "Gavi CCEOP Scaling and Health System Financing"
+    }
+  ],
+  "number": "2026-1048",
+  "themeColor": "#8B1E2D",
+  "published": "2026-12-27",
+  "updated": "2026-12-27",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "charts": [
+    {
+      "id": "chart-1",
+      "title": "Cold Chain Capacity Growth vs Demand"
+    },
+    {
+      "id": "chart-2",
+      "title": "Cost Breakdown by Cold Chain Stage"
+    }
+  ]
+}
