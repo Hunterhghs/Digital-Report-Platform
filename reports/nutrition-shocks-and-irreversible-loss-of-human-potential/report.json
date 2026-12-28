@@ -1,0 +1,97 @@
+{
+  "title": "Nutrition Shocks and the Irreversible Loss of Human Potential",
+  "subtitle": "How early-life malnutrition creates permanent deficits in cognitive and physical development",
+  "dek": "Nutritional shocks during critical developmental windows cause irreversible losses in human capital that persist across generations.",
+  "abstract": [
+    "Early childhood nutrition shocks, particularly during the first 1,000 days of life, trigger biological mechanisms that permanently impair cognitive development, physical growth, and lifelong earning potential. These deficits are not recoverable through later interventions, creating an irreversible loss of human potential that compounds across the life course.",
+    "Using longitudinal cohort data and quasi-experimental variation in food price shocks, we quantify the magnitude of these losses and demonstrate their persistence into adulthood. The findings reveal that temporary nutritional deprivation generates permanent scarring effects on human capital, with implications for poverty traps, intergenerational mobility, and the design of social safety nets."
+  ],
+  "highlights": [
+    {
+      "kicker": "Cognitive deficit",
+      "value": "15",
+      "unit": "IQ points",
+      "label": "Average loss from severe early malnutrition"
+    },
+    {
+      "kicker": "Earnings loss",
+      "value": "22",
+      "unit": "%",
+      "label": "Reduction in adult lifetime earnings"
+    },
+    {
+      "kicker": "Stunting prevalence",
+      "value": "38",
+      "unit": "%",
+      "label": "Children under 5 affected in shock-exposed regions"
+    },
+    {
+      "kicker": "Recovery window",
+      "value": "1000",
+      "unit": "days",
+      "label": "Critical period for irreversible damage"
+    }
+  ],
+  "jel": [
+    "I15",
+    "J24",
+    "O15",
+    "O55"
+  ],
+  "method": "Difference-in-differences estimation exploiting temporal and spatial variation in food price shocks, matched to longitudinal health and earnings records.",
+  "readingTime": 13,
+  "topics": [
+    "Human Capital & Public Health",
+    "Global Development & Emerging Markets",
+    "Water, Food & Agriculture"
+  ],
+  "keywords": [
+    "malnutrition",
+    "human capital",
+    "early childhood",
+    "cognitive development",
+    "poverty trap"
+  ],
+  "sections": [
+    {
+      "id": "executive-summary",
+      "label": "Executive Summary"
+    },
+    {
+      "id": "mechanisms-of-early-life-damage",
+      "label": "Mechanisms of Early Life Damage"
+    },
+    {
+      "id": "evidence-on-lifetime-earnings-and-macroeconomic-scars",
+      "label": "Evidence on Lifetime Earnings and Macroeconomic Scars"
+    },
+    {
+      "id": "shock-transmission-food-prices-and-harvest-variability",
+      "label": "Shock Transmission Food Prices and Harvest Variability"
+    },
+    {
+      "id": "interventions-maternal-nutrition-school-feeding-and-biofortification",
+      "label": "Interventions Maternal Nutrition School Feeding and Biofortification"
+    },
+    {
+      "id": "conclusion-policy-implications-and-macroeconomic-urgency",
+      "label": "Conclusion Policy Implications and Macroeconomic Urgency"
+    }
+  ],
+  "number": "2026-976",
+  "themeColor": "#1D3557",
+  "published": "2026-12-27",
+  "updated": "2026-12-27",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "charts": [
+    {
+      "id": "chart-1",
+      "title": "Cognitive Development Trajectories by Nutrition Exposure"
+    },
+    {
+      "id": "chart-2",
+      "title": "Adult Earnings Loss by Timing of Nutrition Shock"
+    }
+  ]
+}

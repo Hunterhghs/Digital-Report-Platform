@@ -1,0 +1,97 @@
+{
+  "title": "Air Pollution and the Productivity of Whole Economies",
+  "subtitle": "How ambient and household air pollution reduce labor output, cognitive performance, and aggregate economic growth across nations.",
+  "dek": "Air pollution is not merely an environmental problem; it is a direct drag on whole-economy productivity.",
+  "abstract": [
+    "Ambient and household air pollution impose hidden costs on economies by reducing worker productivity, increasing absenteeism, and impairing cognitive function. While mortality statistics capture the most visible toll, the subtler erosion of labor output across entire populations represents a larger, underappreciated economic burden.",
+    "This report quantifies the macroeconomic impact of PM2.5 exposure across 95 economies, demonstrating that pollution-related productivity losses can shave several percentage points off annual GDP. It argues that clean air policies should be treated as core economic infrastructure rather than peripheral environmental regulation."
+  ],
+  "highlights": [
+    {
+      "kicker": "GDP loss from pollution",
+      "value": "6.2",
+      "unit": "%",
+      "label": "average annual GDP loss in highly polluted economies"
+    },
+    {
+      "kicker": "Labor productivity decline",
+      "value": "14",
+      "unit": "%",
+      "label": "drop in output per worker at high PM2.5 exposure"
+    },
+    {
+      "kicker": "Cognitive performance",
+      "value": "22",
+      "unit": "%",
+      "label": "reduction in test scores linked to long-term exposure"
+    },
+    {
+      "kicker": "Sick days annually",
+      "value": "200",
+      "unit": "million",
+      "label": "additional workdays lost globally due to pollution"
+    }
+  ],
+  "jel": [
+    "Q53",
+    "J24",
+    "O47",
+    "I15"
+  ],
+  "method": "Econometric analysis linking satellite-derived PM2.5 data with labor force surveys and national accounts for 95 countries, 2010-2023.",
+  "readingTime": 11,
+  "topics": [
+    "Technology & AI Economics",
+    "Climate & Environmental Economics",
+    "Human Capital & Public Health"
+  ],
+  "keywords": [
+    "air pollution",
+    "productivity",
+    "PM2.5",
+    "labor output",
+    "economic growth"
+  ],
+  "sections": [
+    {
+      "id": "executive-summary",
+      "label": "Executive Summary"
+    },
+    {
+      "id": "transmission-mechanisms",
+      "label": "Transmission Mechanisms"
+    },
+    {
+      "id": "empirical-evidence",
+      "label": "Empirical Evidence"
+    },
+    {
+      "id": "policy-interventions",
+      "label": "Policy Interventions"
+    },
+    {
+      "id": "macroeconomic-returns",
+      "label": "Macroeconomic Returns"
+    },
+    {
+      "id": "conclusion",
+      "label": "Conclusion"
+    }
+  ],
+  "number": "2026-974",
+  "themeColor": "#0F4C5C",
+  "published": "2026-12-27",
+  "updated": "2026-12-27",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "charts": [
+    {
+      "id": "chart-1",
+      "title": "Labor Productivity vs. PM2.5 Exposure"
+    },
+    {
+      "id": "chart-2",
+      "title": "Annual GDP Loss by Income Group"
+    }
+  ]
+}

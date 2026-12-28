@@ -1,0 +1,101 @@
+{
+  "title": "Powering Health Facilities Through Climate and Grid Emergencies",
+  "subtitle": "Resilient energy systems for critical healthcare infrastructure during climate disasters",
+  "dek": "Climate-resilient power systems are essential to maintain health service continuity during grid failures and extreme weather events.",
+  "abstract": [
+    "Health facilities in climate-vulnerable regions face increasing risk of power outages from extreme weather events and grid instability. When electricity fails, critical medical equipment stops functioning, vaccines spoil, and emergency services collapse, directly threatening patient lives and public health outcomes.",
+    "This report assesses the vulnerability of health facility power systems to climate and grid emergencies, evaluates solar-plus-storage and microgrid solutions, and provides a framework for prioritizing investments in energy resilience. The analysis demonstrates that decentralized clean energy systems can maintain critical health services during extended grid outages while reducing operational costs and carbon emissions."
+  ],
+  "highlights": [
+    {
+      "kicker": "Facilities at risk",
+      "value": "45",
+      "unit": "%",
+      "label": "Health clinics in high-climate-risk zones with unreliable power"
+    },
+    {
+      "kicker": "Outage duration",
+      "value": "72",
+      "unit": "hours",
+      "label": "Average power loss during major climate events"
+    },
+    {
+      "kicker": "Solar-plus-storage coverage",
+      "value": "12",
+      "unit": "%",
+      "label": "Current adoption among rural health facilities"
+    },
+    {
+      "kicker": "Cost of outage",
+      "value": "8500",
+      "unit": "USD",
+      "label": "Estimated cost per day of power loss for a district hospital"
+    }
+  ],
+  "jel": [
+    "Q42",
+    "I11",
+    "O13",
+    "Q54"
+  ],
+  "method": "Facility-level survey data combined with climate exposure modeling and engineering cost-benefit analysis of backup power systems.",
+  "readingTime": 14,
+  "topics": [
+    "Clean Energy & Electrification",
+    "Human Capital & Public Health",
+    "Climate & Environmental Economics"
+  ],
+  "keywords": [
+    "energy resilience",
+    "health facilities",
+    "solar microgrid",
+    "climate adaptation",
+    "grid emergency"
+  ],
+  "sections": [
+    {
+      "id": "executive-summary",
+      "label": "Executive Summary"
+    },
+    {
+      "id": "healthcare-energy-demand",
+      "label": "Healthcare Energy Demand and Critical Load Profiles"
+    },
+    {
+      "id": "resilience-economics",
+      "label": "The Economics of Distributed Solar-Plus-Storage Microgrids"
+    },
+    {
+      "id": "grid-emergencies-climate",
+      "label": "Climate and Grid Emergencies: Vulnerability and Exposure"
+    },
+    {
+      "id": "implementation-framework",
+      "label": "Implementation Framework and Reliability Standards"
+    },
+    {
+      "id": "policy-implications",
+      "label": "Policy Implications and Financing Pathways"
+    },
+    {
+      "id": "conclusion",
+      "label": "Concluding Synthesis"
+    }
+  ],
+  "number": "2026-977",
+  "themeColor": "#6B4226",
+  "published": "2026-12-27",
+  "updated": "2026-12-27",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "charts": [
+    {
+      "id": "chart-1",
+      "title": "Health Facility Power Reliability by Region"
+    },
+    {
+      "id": "chart-2",
+      "title": "Critical Services Maintained During Grid Outage"
+    }
+  ]
+}
