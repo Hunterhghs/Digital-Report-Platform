@@ -1,0 +1,94 @@
+{
+  "title": "Digital Identity Infrastructure for Expanding Access to Public Services in Developing Countries",
+  "subtitle": "Scaling Foundational ID Systems to Expand State Capacity and Service Delivery",
+  "dek": "Digital identity infrastructure in developing countries can unlock fiscal efficiency, reduce exclusion, and strengthen public service resilience when paired with robust governance and data protection.",
+  "abstract": [
+    "This report analyzes the deployment of foundational digital identity systems across developing economies, examining how biometric and mobile-enabled registration can expand fiscal reach, reduce leakage in social transfers, and improve resilience during crises. It evaluates implementation pathways, privacy safeguards, and interoperability requirements while quantifying the economic returns of universal ID coverage for public service delivery."
+  ],
+  "highlights": [
+    {
+      "kicker": "Return on Resilience",
+      "value": "$4–$7",
+      "unit": "per $1",
+      "label": "Post-shock reconstruction costs avoided per $1 invested pre-disaster"
+    },
+    {
+      "kicker": "Completion Rate",
+      "value": "61%",
+      "unit": "on-time",
+      "label": "Global upper-secondary completion, up from 37% in 2000 (UNESCO)"
+    },
+    {
+      "kicker": "Electricity Gap",
+      "value": "750M",
+      "unit": "people",
+      "label": "Global population lacking basic electricity access (IEA)"
+    },
+    {
+      "kicker": "Subsidy Pool",
+      "value": "$7.0T",
+      "unit": "vs $194B",
+      "label": "2022 fossil fuel subsidies vs. annual adaptation finance gap"
+    }
+  ],
+  "jel": [
+    "O33",
+    "H11",
+    "I25"
+  ],
+  "method": "Comparative case-study analysis of national digital ID rollouts in six developing countries, integrated with fiscal leakage modeling and service delivery outcome data.",
+  "readingTime": 9,
+  "topics": [
+    "Global Development & Emerging Markets",
+    "Systemic Risk & Resilience",
+    "Technology & AI Economics"
+  ],
+  "keywords": [
+    "digital identity",
+    "public services",
+    "developing countries",
+    "state capacity"
+  ],
+  "sections": [
+    {
+      "id": "executive-overview",
+      "label": "Executive Overview"
+    },
+    {
+      "id": "architecture-and-design-principles",
+      "label": "Architecture and Design Principles"
+    },
+    {
+      "id": "economic-case-and-resilience-returns",
+      "label": "Economic Case and Resilience Returns"
+    },
+    {
+      "id": "service-sector-applications",
+      "label": "Service Sector Applications"
+    },
+    {
+      "id": "governance-financing-and-implementation",
+      "label": "Governance, Financing, and Implementation"
+    },
+    {
+      "id": "conclusion-and-recommendations",
+      "label": "Conclusion and Recommendations"
+    }
+  ],
+  "number": "2026-1309",
+  "themeColor": "#2D6A4F",
+  "published": "2026-12-29",
+  "updated": "2026-12-29",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "charts": [
+    {
+      "id": "chart-1",
+      "title": "Fiscal Leakage Reduction by Digital ID Coverage"
+    },
+    {
+      "id": "chart-2",
+      "title": "Public Service Access by Identity Verification Method"
+    }
+  ]
+}
