@@ -1,0 +1,98 @@
+{
+  "title": "The Geography of Human Exposure to Air Pollution in Vulnerable Developing Regions",
+  "subtitle": "Spatial patterns of pollution exposure determine who bears the health and economic costs in developing regions",
+  "dek": "Proximity to traffic, industry, and solid-fuel combustion concentrates air pollution exposure among urban poor and rural households, depressing local living standards.",
+  "abstract": [
+    "Proximity to traffic, industry, and solid-fuel combustion concentrates air pollution exposure among urban poor and rural households, depressing local living standards."
+  ],
+  "highlights": [
+    {
+      "kicker": "Global deaths",
+      "value": "6.7M",
+      "unit": "deaths per year",
+      "label": "Total air pollution-attributable mortality worldwide"
+    },
+    {
+      "kicker": "Household deaths",
+      "value": "3.2M",
+      "unit": "deaths per year",
+      "label": "Deaths from household air pollution, concentrated in developing regions"
+    },
+    {
+      "kicker": "Cooking exposure",
+      "value": "2.4B",
+      "unit": "people",
+      "label": "People exposed to polluting cooking fuels, mostly rural and peri-urban"
+    },
+    {
+      "kicker": "Subsidy cost",
+      "value": "$7.0T",
+      "unit": "in 2022",
+      "label": "Fossil fuel subsidies that sustain polluting energy geographies"
+    }
+  ],
+  "jel": [
+    "R11",
+    "Q53",
+    "O18"
+  ],
+  "method": "Geospatial overlay of satellite-derived PM2.5 with gridded population and land-use data for 60 developing regions, 2015–2023.",
+  "readingTime": 17,
+  "topics": [
+    "Climate & Environmental Economics",
+    "Human Capital & Public Health",
+    "Clean Energy & Electrification"
+  ],
+  "keywords": [
+    "air pollution exposure",
+    "developing regions",
+    "geographic inequality",
+    "environmental health"
+  ],
+  "sections": [
+    {
+      "id": "executive-summary",
+      "label": "Executive Summary"
+    },
+    {
+      "id": "human-exposure-economics-framework",
+      "label": "Human Exposure Economics: Conceptual Foundations"
+    },
+    {
+      "id": "mapping-exposed-populations",
+      "label": "Mapping Populations Exposed to Persistent Pollution"
+    },
+    {
+      "id": "geographic-hotspots-and-development-disparities",
+      "label": "Geographic Hotspots and Regional Development Disparities"
+    },
+    {
+      "id": "exposure-and-economic-development",
+      "label": "Exposure, Health Costs, and Economic Development"
+    },
+    {
+      "id": "policy-implications-and-interventions",
+      "label": "Policy Implications and Targeted Interventions"
+    },
+    {
+      "id": "references",
+      "label": "References"
+    }
+  ],
+  "number": "2026-1339",
+  "themeColor": "#2D6A4F",
+  "published": "2026-12-29",
+  "updated": "2026-12-29",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "charts": [
+    {
+      "id": "chart-1",
+      "title": "PM2.5 Exposure by Settlement Type"
+    },
+    {
+      "id": "chart-2",
+      "title": "Attributable Deaths by Exposure Setting"
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "title": "The Global Air Pollution Trap and Its Implications for Economic Development in Emerging Economies",
+  "subtitle": "How ambient and household air pollution lock emerging economies into low-growth, low-health equilibria",
+  "dek": "Air pollution cuts labor productivity, raises health spending, and suppresses human capital, slowing convergence in living standards across emerging markets.",
+  "abstract": [
+    "Ambient and household air pollution impose a heavy economic burden on emerging economies by reducing worker productivity and increasing premature mortality. The resulting health costs and lost output divert resources from productive investment, reinforcing a self-sustaining trap of poverty and environmental degradation. Breaking this cycle requires coordinated clean-air and clean-energy policies to restore the path toward sustainable economic convergence."
+  ],
+  "highlights": [
+    {
+      "kicker": "Premature deaths",
+      "value": "6.7M",
+      "unit": "deaths per year",
+      "label": "Global annual mortality attributable to air pollution"
+    },
+    {
+      "kicker": "Cooking exposure",
+      "value": "2.4B",
+      "unit": "people",
+      "label": "Population relying on polluting cooking fuels"
+    },
+    {
+      "kicker": "Household deaths",
+      "value": "3.2M",
+      "unit": "deaths per year",
+      "label": "Annual deaths linked to household air pollution"
+    },
+    {
+      "kicker": "Fiscal cost",
+      "value": "$7.0T",
+      "unit": "in 2022",
+      "label": "Global fossil fuel consumption subsidies"
+    }
+  ],
+  "jel": [
+    "Q53",
+    "O13",
+    "I15"
+  ],
+  "method": "Panel regression of GDP per capita growth on PM2.5 exposure across 90 emerging economies, 2000–2023, with instrumental variables for energy mix.",
+  "readingTime": 14,
+  "topics": [
+    "Climate & Environmental Economics",
+    "Human Capital & Public Health",
+    "Clean Economic Convergence"
+  ],
+  "keywords": [
+    "air pollution",
+    "emerging economies",
+    "economic growth",
+    "health costs"
+  ],
+  "sections": [
+    {
+      "id": "executive-summary",
+      "label": "Executive Summary"
+    },
+    {
+      "id": "mechanisms-of-the-trap",
+      "label": "Mechanisms of the Air Pollution Trap"
+    },
+    {
+      "id": "human-exposure-economics",
+      "label": "Human Exposure Economics and the Distribution of Harm"
+    },
+    {
+      "id": "clean-cooking-clean-energy",
+      "label": "Clean Cooking Economics and Clean Energy Economics"
+    },
+    {
+      "id": "empirical-evidence",
+      "label": "Empirical Evidence and Macroeconomic Consequences"
+    },
+    {
+      "id": "policy-framework",
+      "label": "Policy Framework for Clean Economic Convergence"
+    },
+    {
+      "id": "references",
+      "label": "References"
+    }
+  ],
+  "number": "2026-1337",
+  "themeColor": "#0F4C5C",
+  "published": "2026-12-29",
+  "updated": "2026-12-29",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "charts": [
+    {
+      "id": "chart-1",
+      "title": "Air Pollution Mortality by Exposure Source"
+    },
+    {
+      "id": "chart-2",
+      "title": "Fossil Fuel Subsidies vs. Energy Access Investment Gap"
+    }
+  ]
+}
