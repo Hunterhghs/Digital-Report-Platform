@@ -6,10 +6,30 @@
     "This report benchmarks 50 global actors across six dimensions of polycrisis resilience: risk anticipation, preventive investment, cross-sector coordination, adaptive governance, financing flexibility, and accountability mechanisms. Using H Heuristics scoring methodology, the analysis reveals significant gaps between stated resilience commitments and operational capacity. Multilateral development banks score highest on financing but lowest on cross-sector coordination, while national governments demonstrate strong policy frameworks but weak preventive budgeting. The benchmark identifies top performers and laggards, providing a roadmap for institutional reform."
   ],
   "highlights": [
-    "Top 10 actors control 68% of global development financing but score below 60 on cross-sector coordination",
-    "UN agencies lead in risk anticipation but rank last in financing flexibility",
-    "Private investors show the largest gap between resilience commitments and actual preventive capital deployment",
-    "Only 3 of 50 actors have dedicated polycrisis resilience units with budget authority"
+    {
+      "kicker": "Core Institutions",
+      "value": "10–12",
+      "unit": "globally",
+      "label": "Dedicated organizations treating development as polycrisis mitigation"
+    },
+    {
+      "kicker": "Causal Shift",
+      "value": "4:1",
+      "unit": "BCR",
+      "label": "Preventive infrastructure return vs. reactive crisis recovery"
+    },
+    {
+      "kicker": "Access Burden",
+      "value": "2.4B",
+      "unit": "people",
+      "label": "Lack clean cooking; 3.5B lack safe sanitation (WHO / UN-Water)"
+    },
+    {
+      "kicker": "Finance Pool",
+      "value": "$7.0T",
+      "unit": "vs $214B",
+      "label": "2022 fossil fuel subsidies vs. annual ODA ($213.7B)"
+    }
   ],
   "jel": [
     "O10",

@@ -6,10 +6,30 @@
     "This report frames distributed solar-plus-storage systems as resilience infrastructure that mitigates the economic costs of systemic power disruptions. Using outage event studies and household expenditure data, it quantifies how behind-the-meter generation reduces income losses, spoilage costs, and coping expenditures during grid failures. The analysis finds that communities with higher distributed energy penetration experience 40 percent smaller GDP contractions during multi-day outages and recover full economic activity twice as fast. The report evaluates financing mechanisms that treat solar-storage installations as insurance products, including risk-pooling tariffs and resilience credits, and shows that these mechanisms lower effective system costs by 15 to 22 percent while expanding coverage to low-income households."
   ],
   "highlights": [
-    "Distributed solar-storage reduces household income losses during outages by an average of 40 percent.",
-    "Communities with high decentralized penetration restore economic activity twice as fast after grid failures.",
-    "Resilience financing models lower effective system costs by 15 to 22 percent compared with upfront cash purchases.",
-    "Critical loads such as refrigeration and communications remain operational for 72 to 96 hours with typical storage configurations."
+    {
+      "kicker": "Access Deficit",
+      "value": "750M",
+      "unit": "people",
+      "label": "Global population still lacking basic electricity access (IEA)"
+    },
+    {
+      "kicker": "Energy Gap",
+      "value": "$60B",
+      "unit": "per year",
+      "label": "Estimated annual investment gap for universal energy access"
+    },
+    {
+      "kicker": "Clean Cooking",
+      "value": "2.4B",
+      "unit": "people",
+      "label": "Rely on polluting cooking fuels (3.2M annual deaths, WHO)"
+    },
+    {
+      "kicker": "Subsidy Pool",
+      "value": "$7.0T",
+      "unit": "2022",
+      "label": "Global fossil fuel subsidies dwarfing grid & access gaps (IMF)"
+    }
   ],
   "jel": [
     "O13",

@@ -6,10 +6,30 @@
     "This report examines how grid reliability functions as a platform for productive uses of energy in developing economies. Using firm-level panel data and outage frequency metrics, it establishes that electricity reliability exhibits threshold effects: below approximately eight hours of daily supply, firms cannot justify capital-intensive equipment, while above this threshold, productivity rises non-linearly. The analysis distinguishes between access expansion and reliability improvement, showing that the latter drives measurable gains in output per worker, formal employment, and technology adoption. Policy simulations indicate that targeted reliability investments yield higher economic returns per dollar than universal access programs alone in contexts where basic connections already exist."
   ],
   "highlights": [
-    "Firms receiving more than eight hours of daily power show 34 percent higher labor productivity than those with intermittent supply.",
-    "Reliability improvements generate twice the output growth per dollar invested compared with new connections in already-electrified regions.",
-    "Outage-related downtime reduces capital utilization by an average of 22 percent across manufacturing subsectors.",
-    "Reliability thresholds vary by sector, with agro-processing requiring steadier supply than light assembly."
+    {
+      "kicker": "Access Deficit",
+      "value": "750M",
+      "unit": "people",
+      "label": "Global population still lacking basic electricity access (IEA)"
+    },
+    {
+      "kicker": "Energy Gap",
+      "value": "$60B",
+      "unit": "per year",
+      "label": "Estimated annual investment gap for universal energy access"
+    },
+    {
+      "kicker": "Clean Cooking",
+      "value": "2.4B",
+      "unit": "people",
+      "label": "Rely on polluting cooking fuels (3.2M annual deaths, WHO)"
+    },
+    {
+      "kicker": "Subsidy Pool",
+      "value": "$7.0T",
+      "unit": "2022",
+      "label": "Global fossil fuel subsidies dwarfing grid & access gaps (IMF)"
+    }
   ],
   "jel": [
     "O13",
