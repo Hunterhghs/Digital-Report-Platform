@@ -1,0 +1,98 @@
+{
+  "title": "Healthcare Technology Diffusion for Improving Health Outcomes in Low-Income Countries",
+  "subtitle": "Technology Diffusion and Health Outcomes in Low-Income Countries",
+  "dek": "Analyzing how healthcare technology adoption correlates with improved health metrics across low-income settings.",
+  "abstract": [
+    "This report examines the diffusion pathways of healthcare technology in low-income countries, assessing the correlation between technology adoption rates and measurable health outcomes. It identifies systemic barriers to implementation and proposes frameworks for scaling effective interventions."
+  ],
+  "highlights": [
+    {
+      "kicker": "Air Mortality",
+      "value": "6.7M",
+      "unit": "per year",
+      "label": "Combined annual deaths from air pollution (WHO; 3.2M cooking)"
+    },
+    {
+      "kicker": "Clean Cooking",
+      "value": "2.4B",
+      "unit": "people",
+      "label": "Rely on polluting cooking fuels globally (WHO)"
+    },
+    {
+      "kicker": "Sanitation Gap",
+      "value": "3.5B",
+      "unit": "people",
+      "label": "Lack safely managed sanitation (1.4M diarrheal deaths/yr)"
+    },
+    {
+      "kicker": "Return on Resilience",
+      "value": "$4–$7",
+      "unit": "per $1",
+      "label": "Post-shock reconstruction costs avoided per $1 invested pre-disaster"
+    }
+  ],
+  "jel": [
+    "I15",
+    "I18",
+    "O15"
+  ],
+  "method": "Regression analysis of technology adoption indices against WHO health outcome datasets across 30 low-income countries.",
+  "readingTime": 17,
+  "topics": [
+    "Human Capital & Public Health",
+    "Global Development & Emerging Markets",
+    "Systemic Risk & Resilience"
+  ],
+  "keywords": [
+    "healthcare technology",
+    "digital health",
+    "clean cooking",
+    "maternal healthcare"
+  ],
+  "sections": [
+    {
+      "id": "executive-overview",
+      "label": "Executive Overview"
+    },
+    {
+      "id": "technology-landscape",
+      "label": "Technology Landscape and Diffusion Mechanics"
+    },
+    {
+      "id": "infrastructure-prerequisites",
+      "label": "Infrastructure Prerequisites and Energy Constraints"
+    },
+    {
+      "id": "clinical-integration",
+      "label": "Clinical Integration and Workforce Capacity"
+    },
+    {
+      "id": "financing-models",
+      "label": "Financing Models and Sustainability"
+    },
+    {
+      "id": "equity-distribution",
+      "label": "Equity and Distributional Impacts"
+    },
+    {
+      "id": "policy-recommendations",
+      "label": "Policy Recommendations for 2026–2030"
+    }
+  ],
+  "number": "2026-1292",
+  "themeColor": "#0F4C5C",
+  "published": "2026-12-29",
+  "updated": "2026-12-29",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "charts": [
+    {
+      "id": "chart-1",
+      "title": "Health Outcomes vs Technology Diffusion in LICs"
+    },
+    {
+      "id": "chart-2",
+      "title": "Global Infrastructure Access Gaps"
+    }
+  ]
+}

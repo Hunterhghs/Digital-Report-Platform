@@ -1,0 +1,98 @@
+{
+  "title": "Water Sanitation Infrastructure Development for Improving Public Health and Economic Productivity",
+  "subtitle": "Assessing the macroeconomic returns of WASH investments in low- and middle-income countries",
+  "dek": "Investments in water and sanitation infrastructure reduce disease burdens and drive measurable gains in labor productivity.",
+  "abstract": [
+    "This report analyzes the causal link between safely managed water and sanitation infrastructure and economic productivity in developing regions. By integrating epidemiological data on diarrheal disease with labor market indicators, the study demonstrates that WASH deficits act as a systemic drag on human capital, reducing workforce participation and increasing healthcare expenditures. The analysis concludes that targeted infrastructure spending yields high social returns by preventing premature mortality and improving cognitive and physical health outcomes."
+  ],
+  "highlights": [
+    {
+      "kicker": "Sanitation Gap",
+      "value": "3.5B",
+      "unit": "people",
+      "label": "Lack safely managed sanitation (1.4M diarrheal deaths/yr)"
+    },
+    {
+      "kicker": "Water Deficit",
+      "value": "2.2B",
+      "unit": "people",
+      "label": "Lack safely managed drinking water globally (WHO / UN-Water)"
+    },
+    {
+      "kicker": "Support Ratio",
+      "value": "3.9",
+      "unit": "by 2050",
+      "label": "Workers per senior, down from 9.4 (1997) and 6.5 (2026) (UN WPP)"
+    },
+    {
+      "kicker": "Return on Resilience",
+      "value": "$4–$7",
+      "unit": "per $1",
+      "label": "Post-shock reconstruction costs avoided per $1 invested pre-disaster"
+    }
+  ],
+  "jel": [
+    "I15",
+    "Q25",
+    "J11"
+  ],
+  "method": "A synthesis of WHO and UN-Water datasets combined with econometric modeling of infrastructure investment and GDP per capita growth.",
+  "readingTime": 12,
+  "topics": [
+    "Human Capital & Public Health",
+    "Technology & AI Economics",
+    "Global Development & Emerging Markets"
+  ],
+  "keywords": [
+    "WASH infrastructure",
+    "sanitation gap",
+    "economic productivity",
+    "public health"
+  ],
+  "sections": [
+    {
+      "id": "executive-overview",
+      "label": "Executive Overview"
+    },
+    {
+      "id": "intervention-economics-and-mortality-reduction",
+      "label": "Intervention Economics and Mortality Reduction"
+    },
+    {
+      "id": "financing-architecture-and-capital-mobilization",
+      "label": "Financing Architecture and Capital Mobilization"
+    },
+    {
+      "id": "decentralized-treatment-and-fecal-sludge-management",
+      "label": "Decentralized Treatment and Fecal-Sludge Management"
+    },
+    {
+      "id": "climate-resilient-piped-networks-and-solar-pumping",
+      "label": "Climate-Resilient Piped Networks and Solar Pumping"
+    },
+    {
+      "id": "gender-time-poverty-and-labor-productivity",
+      "label": "Gender, Time Poverty, and Labor Productivity"
+    },
+    {
+      "id": "policy-recommendations-and-conclusion",
+      "label": "Policy Recommendations and Conclusion"
+    }
+  ],
+  "number": "2026-1299",
+  "themeColor": "#2D6A4F",
+  "published": "2026-12-29",
+  "updated": "2026-12-29",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "charts": [
+    {
+      "id": "chart-1",
+      "title": "Global Deficits in Essential Infrastructure Services"
+    },
+    {
+      "id": "chart-2",
+      "title": "Decline in the Global Support Ratio"
+    }
+  ]
+}
