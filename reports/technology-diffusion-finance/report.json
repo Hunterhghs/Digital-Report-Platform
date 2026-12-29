@@ -1,32 +1,98 @@
 {
-  "number": "2026-225",
   "title": "Technology Diffusion Finance",
-  "subtitle": "Capital Markets, Credit Constraints, Structured Scaling Mechanisms, and Global Productivity Convergence",
-  "dek": "Economic Research Monograph (December 2026). While frontier invention captures the majority of scholarly attention in innovation economics, sustained aggregate productivity growth depends fundamentally on Technology Diffusion Finance—the study of how capital markets, credit access, and structured financing mechanisms enable or constrain the spread and scaling of new technologies across firms, industries, and economies. Profitable, productivity-enhancing technologies—ranging from industrial automation and cloud enterprise software to clean-energy grids, efficient appliances, and high-yield agricultural inputs—routinely stall on the adoption frontier not because of engineering deficits, but because collateral-constrained banks, thin equity markets, liquidity-constrained households, and elevated emerging-market costs of capital prevent commercial scaling. Synthesizing five decades of financial-development macroeconomics, corporate-finance leasing and equity-market studies, randomized last-mile adoption trials, and multilateral blended-finance econometrics, this monograph develops a unified capital-market framework for technology diffusion. We demonstrate how matching financial instruments to technology maturity—combining deep equity markets, equipment leasing, programmable digital collateral, risk insurance, and blended first-loss guarantees—compresses adoption hurdle rates, accelerates cross-industry scaling, and unlocks an estimated +17.6% developing-economy output-per-worker convergence dividend through 2060.",
-  "author": "Hunter Hughes",
-  "affiliation": "H Heuristics",
-  "date": "2026-12-14",
-  "published": "2026-12-14",
-  "displayDate": "December 2026",
-  "category": "Economic Research Monograph",
-  "readingTime": "20 min",
-  "themeColor": "#152b3c",
-  "doi": "10.5281/zenodo.25205248",
-  "pdf": "/pdf/technology-diffusion-finance.pdf",
-  "jel": [
-    "G21",
-    "G24",
-    "G32",
-    "O16",
-    "O33",
-    "O47"
-  ],
+  "subtitle": "Scaling Technology Diffusion Through Targeted Development Finance",
+  "dek": "This report analyzes how strategic financing mechanisms can accelerate technology adoption in emerging markets to drive inclusive economic growth.",
   "abstract": [
-    "While frontier invention captures the majority of scholarly attention in innovation economics, sustained aggregate productivity growth depends fundamentally on Technology Diffusion Finance—the study of how capital markets, credit access, and structured financing mechanisms enable or constrain the spread and scaling of new technologies across firms, industries, and economies. Profitable, productivity-enhancing technologies—ranging from industrial automation and cloud enterprise software to clean-energy grids, efficient appliances, and high-yield agricultural inputs—routinely stall on the adoption frontier not because of engineering deficits, but because collateral-constrained banks, thin equity markets, liquidity-constrained households, and elevated emerging-market costs of capital prevent commercial scaling. Synthesizing five decades of financial-development macroeconomics, corporate-finance leasing and equity-market studies, randomized last-mile adoption trials, and multilateral blended-finance econometrics, this monograph develops a unified capital-market framework for technology diffusion. We demonstrate how matching financial instruments to technology maturity—combining deep equity markets, equipment leasing, programmable digital collateral, risk insurance, and blended first-loss guarantees—compresses adoption hurdle rates, accelerates cross-industry scaling, and unlocks an estimated +17.6% developing-economy output-per-worker convergence dividend through 2060."
+    "Technology diffusion remains a critical bottleneck for emerging market development, with capital constraints and infrastructure gaps limiting the adoption of productivity-enhancing innovations. This report examines the role of development finance in bridging the technology gap, focusing on pay-as-you-go models, digital infrastructure investment, and targeted credit facilities. By analyzing demographic trends, electricity access constraints, and clean cooking needs, the study identifies priority sectors where financial intervention can catalyze widespread technology adoption and support clean economic convergence."
   ],
+  "highlights": [
+    {
+      "kicker": "Productivity Target",
+      "value": "2–4×",
+      "unit": "accel.",
+      "label": "AI & technology productivity acceleration needed in emerging markets"
+    },
+    {
+      "kicker": "Educated Youth",
+      "value": "1.81B",
+      "unit": "by 2050",
+      "label": "Ages 22–40 with high school+, up +560M from 1.25B in 2026"
+    },
+    {
+      "kicker": "Electricity Gap",
+      "value": "750M",
+      "unit": "people",
+      "label": "Global population lacking basic electricity access (IEA)"
+    },
+    {
+      "kicker": "Clean Cooking",
+      "value": "2.4B",
+      "unit": "people",
+      "label": "Rely on polluting cooking fuels (3.2M annual deaths, WHO)"
+    }
+  ],
+  "jel": [
+    "O33",
+    "G24",
+    "O16"
+  ],
+  "method": "The analysis combines demographic projections from IIASA/Wittgenstein SSP2 scenarios with IEA energy access data and WHO health impact assessments to model technology diffusion pathways under varying finance scenarios.",
+  "readingTime": 13,
   "topics": [
-    "Clean Economic Convergence",
+    "Technology & AI Economics",
     "Development Finance & Capital",
-    "Technology & AI Economics"
+    "Global Development & Emerging Markets"
+  ],
+  "keywords": [
+    "technology diffusion finance",
+    "AI diffusion finance",
+    "PAYGO",
+    "clean economic convergence"
+  ],
+  "sections": [
+    {
+      "id": "executive-overview",
+      "label": "Executive Overview"
+    },
+    {
+      "id": "instrument-architecture",
+      "label": "Instrument Architecture and Taxonomic Distinction"
+    },
+    {
+      "id": "s-curve-dynamics",
+      "label": "S-Curve Acceleration Across Underserved Segments"
+    },
+    {
+      "id": "repayment-infrastructure",
+      "label": "Digital Repayment Rails and Credit Scoring"
+    },
+    {
+      "id": "rbf-and-capital-mobilization",
+      "label": "Results-Based Financing and Private Capital Mobilization"
+    },
+    {
+      "id": "instrument-mapping",
+      "label": "Technology Diffusion Finance Instrument Mapping"
+    },
+    {
+      "id": "conclusion",
+      "label": "Conclusion and Strategic Implications"
+    }
+  ],
+  "number": "2026-1250",
+  "themeColor": "#8B1E2D",
+  "published": "2026-12-28",
+  "updated": "2026-12-28",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "charts": [
+    {
+      "id": "chart-1",
+      "title": "Educated Youth Population Projections by Region"
+    },
+    {
+      "id": "chart-2",
+      "title": "Technology Adoption Trajectory in Emerging Markets"
+    }
   ]
 }
