@@ -1,0 +1,98 @@
+{
+  "title": "Global Temperature Trajectories and the Geographic Distribution of Future Human Exposure",
+  "subtitle": "Heat, humidity, and human exposure in a warming world",
+  "dek": "Rising temperatures will expose billions to dangerous heat stress, undermining labor productivity, health outcomes, and basic living standards across the tropics.",
+  "abstract": [
+    "This analysis maps future human exposure to extreme temperature and humidity under different global temperature trajectories. It shows that by 2100, up to half the global population could face life-threatening heat conditions for at least one week per year. The burden falls disproportionately on regions with limited cooling infrastructure and low adaptive capacity."
+  ],
+  "highlights": [
+    {
+      "kicker": "People exposed to dangerous heat",
+      "value": "3.5B",
+      "unit": "by 2100",
+      "label": "Population facing at least one week of life-threatening heat annually under high warming"
+    },
+    {
+      "kicker": "Labor productivity loss",
+      "value": "12%",
+      "unit": "in hot regions",
+      "label": "Decline in outdoor work capacity due to heat stress by mid-century"
+    },
+    {
+      "kicker": "Cooling access gap",
+      "value": "1.2B",
+      "unit": "people",
+      "label": "Individuals lacking access to adequate cooling in high-risk areas"
+    },
+    {
+      "kicker": "Heat-related mortality rise",
+      "value": "4x",
+      "unit": "by 2080",
+      "label": "Projected increase in heat-attributable deaths compared with today"
+    }
+  ],
+  "jel": [
+    "Q51",
+    "I15",
+    "J21"
+  ],
+  "method": "High-resolution climate exposure models overlay temperature-humidity thresholds with gridded population data to estimate person-days of dangerous heat.",
+  "readingTime": 10,
+  "topics": [
+    "Human Capital & Public Health",
+    "Technology & AI Economics",
+    "Climate & Environmental Economics"
+  ],
+  "keywords": [
+    "heat",
+    "exposure",
+    "temperature",
+    "mortality"
+  ],
+  "sections": [
+    {
+      "id": "executive-summary",
+      "label": "Executive Summary"
+    },
+    {
+      "id": "mechanisms-of-human-exposure",
+      "label": "Mechanisms of Human Exposure"
+    },
+    {
+      "id": "regional-exposure-profiles",
+      "label": "Regional Human Exposure Profiles"
+    },
+    {
+      "id": "cooling-access-economics",
+      "label": "Cooling Access Economics"
+    },
+    {
+      "id": "labor-productivity-and-fiscal-exposure",
+      "label": "Labor Productivity and Fiscal Exposure"
+    },
+    {
+      "id": "adaptation-finance-architecture",
+      "label": "Adaptation Finance Architecture"
+    },
+    {
+      "id": "references",
+      "label": "References"
+    }
+  ],
+  "number": "2026-1358",
+  "themeColor": "#1D3557",
+  "published": "2026-12-29",
+  "updated": "2026-12-29",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "charts": [
+    {
+      "id": "chart-1",
+      "title": "Population exposed to dangerous heat by 2100"
+    },
+    {
+      "id": "chart-2",
+      "title": "Outdoor labor capacity loss by region"
+    }
+  ]
+}
