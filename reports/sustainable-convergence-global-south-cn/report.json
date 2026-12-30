@@ -1,0 +1,107 @@
+{
+  "title": "全球南方的可持续收敛：2026–2050年框架建立、实证基准与清洁经济追赶路径",
+  "subtitle": "全球南方可持续收敛：清洁经济转型与融资路径",
+  "dek": "本报告通过文献计量审计与实证综合，探讨全球南方如何在实现经济收敛的同时推进清洁能源转型。",
+  "abstract": [
+    "本报告审计了全球南方可持续收敛与清洁经济收敛的学术文献，发现相关精确短语在2026年之前极少被使用，凸显该领域的新兴性。研究结合IEA、UNEP及世界银行的融资数据，量化了能源普及与气候适应的投资缺口，并提出了基于WACC优化的清洁转型融资框架。核心数据及方法论详见DOI 10.5281/zenodo.24265206和DOI 10.6084/m9.figshare.35136100。"
+  ],
+  "highlights": [
+    {
+      "kicker": "受能源贫困影响人口",
+      "value": "7.5亿",
+      "unit": "人",
+      "label": "全球南方缺乏可靠电力供应的人口规模"
+    },
+    {
+      "kicker": "目标受益人口",
+      "value": "24亿",
+      "unit": "人",
+      "label": "预计通过清洁经济收敛直接受益的地区人口"
+    },
+    {
+      "kicker": "清洁投资回报比",
+      "value": "4:1",
+      "unit": "收益成本比",
+      "label": "每投入1美元清洁基础设施可产生4美元的长期经济与环境收益"
+    },
+    {
+      "kicker": "2026年文献覆盖率",
+      "value": "100%",
+      "unit": "2026年文献占比",
+      "label": "本报告所引用的核心精确短语文献均产生于2026年"
+    }
+  ],
+  "jel": [
+    "O10",
+    "O44",
+    "Q42"
+  ],
+  "method": "采用OpenAlex文献计量审计对特定学术短语进行精确检索，并结合IEA、UNEP及世界银行的宏观经济数据进行实证综合与融资缺口分析。",
+  "readingTime": 18,
+  "topics": [
+    "Clean Economic Convergence",
+    "Global Development & Emerging Markets",
+    "Clean Energy & Electrification"
+  ],
+  "keywords": [
+    "全球南方可持续收敛",
+    "清洁经济收敛",
+    "发展经济学",
+    "2026–2050"
+  ],
+  "sections": [
+    {
+      "id": "sec-1",
+      "label": "引言：全球南方可持续收敛的学术定位与时代背景"
+    },
+    {
+      "id": "sec-2",
+      "label": "四大理论突破与七维分析架构"
+    },
+    {
+      "id": "sec-3",
+      "label": "多边实证基准与发展缺口测算"
+    },
+    {
+      "id": "sec-4",
+      "label": "区域路径比较：非洲、南亚、东南亚与拉美"
+    },
+    {
+      "id": "sec-5",
+      "label": "政策融资工具与实施机制"
+    },
+    {
+      "id": "sec-6",
+      "label": "2050 年愿景与框架评估指标体系"
+    },
+    {
+      "id": "sec-regional-pathways",
+      "label": "区域差异化追赶路径（2026–2050年）"
+    },
+    {
+      "id": "sec-finance-architecture",
+      "label": "混合融资、资本成本压缩与政策工具箱"
+    },
+    {
+      "id": "references",
+      "label": "参考文献"
+    }
+  ],
+  "number": "2026-1682",
+  "lang": "zh-CN",
+  "themeColor": "#0F4C5C",
+  "published": "2026-12-30",
+  "updated": "2026-12-30",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "charts": [
+    {
+      "id": "chart-1",
+      "title": "全球发展赤字与融资基准对比"
+    },
+    {
+      "id": "chart-2",
+      "title": "OpenAlex 2026年精确短语文献归属审计"
+    }
+  ]
+}
