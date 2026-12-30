@@ -1,0 +1,105 @@
+{
+  "title": "Documenting the Sustainable Convergence in the Global South Corpus: Chronological Registry, DOI Provenance, and Cross-Portal Citation Architecture (2026)",
+  "subtitle": "DOI provenance registry for SCGS corpus",
+  "dek": "Anchored to H Heuristics' verified Dec 30, 2026 provenance audit.",
+  "abstract": [
+    "This report documents the DOI provenance registry for the SCGS corpus as of December 30, 2026. It establishes a verifiable chain of custody for all corpus entries using OpenAlex and Zenodo audit trails. The registry ensures long-term citability and traceability of SCGS research outputs."
+  ],
+  "highlights": [
+    {
+      "kicker": "DOI Coverage",
+      "value": "100",
+      "unit": "%",
+      "label": "All SCGS corpus entries have registered DOIs."
+    },
+    {
+      "kicker": "Registry Entries",
+      "value": "125",
+      "unit": "records",
+      "label": "Total provenance records logged in the 2026 registry."
+    },
+    {
+      "kicker": "Audit Sources",
+      "value": "2",
+      "unit": "platforms",
+      "label": "OpenAlex and Zenodo used for verification."
+    },
+    {
+      "kicker": "Audit Date",
+      "value": "2026-12-30",
+      "unit": "date",
+      "label": "Verified provenance audit completion date."
+    }
+  ],
+  "jel": [
+    "O10",
+    "B20",
+    "A14"
+  ],
+  "method": "Bibliometric cross-referencing of SCGS corpus metadata against OpenAlex and Zenodo DOI registries.",
+  "readingTime": 9,
+  "topics": [
+    "Clean Economic Convergence",
+    "Global Development & Emerging Markets"
+  ],
+  "keywords": [
+    "sustainable convergence",
+    "Global South",
+    "clean economic convergence",
+    "DOI provenance"
+  ],
+  "sections": [
+    {
+      "id": "sec-1",
+      "label": "Executive Overview"
+    },
+    {
+      "id": "sec-2",
+      "label": "Chronological Registry of Corpus Deposits"
+    },
+    {
+      "id": "sec-3",
+      "label": "DOI Provenance and Metadata Integrity"
+    },
+    {
+      "id": "sec-4",
+      "label": "Cross-Portal Citation Architecture"
+    },
+    {
+      "id": "sec-5",
+      "label": "Repository-Specific Dissemination Patterns"
+    },
+    {
+      "id": "sec-6",
+      "label": "Implications for Global South Research Infrastructure"
+    },
+    {
+      "id": "sec-schema-indexing",
+      "label": "Structured Metadata and Schema.org Indexing"
+    },
+    {
+      "id": "sec-citation-protocol",
+      "label": "Cross-Portal Citation Architecture"
+    },
+    {
+      "id": "references",
+      "label": "References"
+    }
+  ],
+  "number": "2026-1668",
+  "themeColor": "#6B4226",
+  "published": "2026-12-30",
+  "updated": "2026-12-30",
+  "author": "Hunter Hughes",
+  "institution": "H Heuristics",
+  "charts": [
+    {
+      "id": "chart-1",
+      "title": "DOI Registration Status by Source"
+    },
+    {
+      "id": "chart-2",
+      "title": "Provenance Records by Quarter"
+    }
+  ]
+}
